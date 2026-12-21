@@ -1,0 +1,192 @@
+{
+  "id": 134,
+  "slug": "cordaje-tension-jugadores-seniors-potencia-facil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Cordaje y tensión ideales para jugadores seniors (+55 años)",
+  "metaDescription": "Cómo combinar elasticidad de multifilamento o tripa con tensiones confortables para ganar profundidad en pista con menos desgaste articular.",
+  "primaryKeyword": "mejor cordaje jugadores mayores seniors tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre NRG2 1.32",
+    "Wilson NXT 16",
+    "Head Ti.S6"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Multifilamento / Tripa natural",
+    "recommendedTension": "22–25 kg (48–55 lbs) según aro",
+    "gaugeOrWeight": "1.25–1.32 mm (17–16)",
+    "playerLevel": "Jugadores seniors (+55) y dobles de club"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cordaje ideal para jugadores seniors (+55 años) es un multifilamento elástico de poliuretano y poliamida (como Tecnifibre NRG2 1.32 o Wilson NXT 16) o tripa natural, evitando los monofilamentos de poliéster rígidos. La tensión óptima se sitúa entre 22 y 23,5 kg en raquetas de aro 100 in², o entre 24 y 25,5 kg en raquetas oversize (107–115 in²), logrando profundidad gratuita, un punto dulce amplio y máxima absorción de vibraciones en codo y hombro.",
+  "products": [
+    {
+      "name": "Tecnifibre NRG2 1.32",
+      "badge": "Potencia y tacto",
+      "bestFor": "Jugadores seniors que buscan máxima salida de bola y protección articular",
+      "stringOrGearType": "Multifilamento de poliamida elástica impregnado en poliuretano (PU)",
+      "gaugeOrWeight": "1.32 mm (16)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "16–20 €/$ (set 12 m)",
+      "keySpecs": [
+        "Más de 1.000 microfibras unidas en matriz de poliuretano elástico",
+        "Calibre 1.32 mm para buena durabilidad en aros abiertos",
+        "Respuesta muy cercana a la tripa natural en potencia y confort",
+        "Excelente retención de tensión durante meses"
+      ],
+      "pros": [
+        "Devuelve la bola profunda con swings compactos sin forzar el hombro",
+        "Filtra prácticamente todas las vibraciones secas en golpes descentrados",
+        "Mantiene elasticidad útil hasta el día que se rompe"
+      ],
+      "cons": [
+        "Las cuerdas se mueven algo más que un poliéster tras golpes cortados",
+        "Precio superior al de una tripa sintética básica"
+      ],
+      "analysis": "Tecnifibre NRG2 1.32 es uno de los cordajes más agradecidos para tenistas a partir de los 55 años. Su secreto es la altísima proporción de poliuretano líquido que envuelve las microfibras, logrando una elasticidad dinámica que ayuda a acelerar la pelota incluso cuando llegas algo justo a la devolución. En raquetas oversize como la Head Ti.S6 o en marcos de club de 100 pulgadas cuadradas, el calibre 1.32 mm aporta un plus de durabilidad y una sensación acolchada que protege tanto el epicóndilo como la muñeca en partidos de dobles.",
+      "queryES": "Tecnifibre NRG2 1.32 cordaje tenis",
+      "queryUS": "Tecnifibre NRG2 16 tennis string"
+    },
+    {
+      "name": "Wilson NXT 16",
+      "badge": "Máxima suavidad",
+      "bestFor": "Tenistas veteranos con sensibilidad en el codo que priorizan amortiguación y control",
+      "stringOrGearType": "Multifilamento de microfibras Xycro con recubrimiento de PU",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "17–22 €/$ (set 12 m)",
+      "keySpecs": [
+        "Diseño enfocado a ampliar el punto dulce efectivo del tamiz",
+        "Calibre 1.30 mm equilibrado en toque y duración",
+        "Impacto muy suave y silencioso en voleas y dejadas",
+        "Referencia histórica para prevención de epicondilitis"
+      ],
+      "pros": [
+        "Tacto exquisito en la red y golpes cortados",
+        "Cero vibraciones agresivas incluso en días fríos",
+        "Muy fácil de encontrar en sets de 12 m en Amazon"
+      ],
+      "cons": [
+        "Se deshilacha progresivamente si juegas con mucho liftado",
+        "Un poco menos explosivo que Tecnifibre NRG2 o X-One Biphase"
+      ],
+      "analysis": "Wilson NXT 16 es sinónimo de comodidad desde hace más de veinte años. Comparado con el Tecnifibre NRG2, ofrece una salida de bola ligeramente más contenida y un tacto un punto más suave y aterciopelado, lo que encanta a jugadores veteranos de estilo clásico que suben a la red, cortan el revés y colocan la bola en las esquinas. En una raqueta confortable a 23 kg, convierte cada impacto en una sensación limpia y sin fatiga residual en el antebrazo al terminar el partido.",
+      "queryES": "Wilson NXT 16 cordaje tenis",
+      "queryUS": "Wilson NXT 16 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el poliéster rígido castiga el brazo después de los 55 años",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los años, el juego suele evolucionar hacia swings más compactos, mayor presencia en la red en partidos de dobles y una menor velocidad máxima de aceleración de brazo. Al mismo tiempo, los tendones del codo (epicóndilo) y del manguito rotador tienen menor capacidad de recuperación tras microtraumatismos repetidos.",
+        "Jugar con un monofilamento de poliéster duro en esta etapa produce un doble perjuicio: por un lado, como la cuerda casi no se deforma a velocidades de swing medias, te obliga a hacer más fuerza con el hombro para pasar la bola profunda; por otro, transmite ondas de choque de alta frecuencia directamente a las articulaciones. Pasar a un multifilamento elástico o a un híbrido suave devuelve la fluidez al golpe."
+      ],
+      "table": {
+        "caption": "Guía de tensión recomendada para jugadores seniors (+55) según tamaño de aro",
+        "headers": [
+          "Tamaño de aro de la raqueta",
+          "Cordaje recomendado",
+          "Tensión óptima (kg / lbs)",
+          "Objetivo en pista"
+        ],
+        "rows": [
+          [
+            "98–100 in² (Estándar)",
+            "Multifilamento 1.25–1.30 mm",
+            "21,5–23 kg (47–51 lbs)",
+            "Punto dulce amplio y profundidad fácil"
+          ],
+          [
+            "102–107 in² (Mid-Plus / OS)",
+            "Multifilamento 1.30 mm",
+            "22,5–24,5 kg (50–54 lbs)",
+            "Equilibrio potencia-control y confort"
+          ],
+          [
+            "108–115 in² (Oversize)",
+            "Multifilamento 1.30–1.32 mm",
+            "24–25,5 kg (53–56 lbs)",
+            "Evitar efecto catapulta manteniendo suavidad"
+          ],
+          [
+            "Cualquier aro (con epicondilitis)",
+            "Tripa natural o Multifilamento suave",
+            "20,5–22 kg (45–48 lbs)",
+            "Mínima transmisión de vibración al codo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Multifilamento, tripa natural o híbrido suave: qué elegir",
+      "level": 2,
+      "paragraphs": [
+        "La tripa natural sigue siendo el material rey en elasticidad, retención de tensión y cuidado articular, aunque su precio (40–55 € por set) y su sensibilidad a la humedad en pistas descubiertas hacen que muchos jugadores prefieran el multifilamento de gama alta. Cordajes como Tecnifibre NRG2, Wilson NXT o Tecnifibre X-One Biphase ofrecen alrededor del 85–90% de las sensaciones de la tripa natural por menos de la mitad de precio.",
+        "¿Y si eres un jugador senior competitivo que aún pega con mucho topspin y rompe multifilamentos cada diez horas? La solución ideal es un montaje híbrido invertido: multifilamento en las cuerdas verticales (para conservar el confort y la potencia) y un poliéster blando liso de 1.20–1.25 mm en las horizontales a 1,5 kg menos (para que las cuerdas deslicen sin serrarse entre sí)."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Muchos jugadores veteranos piden 26 o 27 kg por costumbre de los años 80 y 90 con raquetas de aro pequeño. En las raquetas actuales más rígidas, bajar 2 kg en multifilamento amplía el punto dulce y reduce al instante la sobrecarga en el hombro."
+      }
+    },
+    {
+      "heading": "Cómo influye el calibre (1.25 vs 1.30–1.32 mm) en el confort",
+      "level": 2,
+      "paragraphs": [
+        "En los multifilamentos, elegir entre 1.25 mm (calibre 17) y 1.30–1.32 mm (calibre 16) es una cuestión de equilibrio entre salida de bola y duración. Un calibre 1.25 mm es ligeramente más vivo y facilita levantar bolas bajas desde el fondo, ideal si no rompes cuerdas nunca y juegas con raquetas de aro 98–100.",
+        "En cambio, si utilizas una raqueta oversize de 108–115 pulgadas con patrón abierto (16x17 o 16x19), el calibre 1.30–1.32 mm aporta mayor cuerpo a la malla de cuerdas, controla mejor el ángulo de salida y evita que el cordaje se deshilache prematuramente."
+      ],
+      "bullets": [
+        "Calibre 1.25 mm: más potencia gratuita y efecto en aros 98–100.",
+        "Calibre 1.30–1.32 mm: mayor control y vida útil en raquetas oversize."
+      ]
+    },
+    {
+      "heading": "Cuándo cambiar un multifilamento aunque no se haya roto",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del poliéster, que se vuelve duro y muerto en 15 horas, el multifilamento conserva su comodidad mucho más tiempo. Puedes jugar perfectamente con él mientras las fibras externas mantengan buena respuesta, habitualmente entre 3 y 6 meses para jugadores que salen a pista dos veces por semana.",
+        "El momento de cortar y reencordar llega cuando notas que las cuerdas se quedan completamente desalineadas tras cada punto o cuando el recubrimiento exterior de poliuretano desaparece y los filamentos centrales empiezan a deshilacharse en el centro del tamiz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor tensión si tengo 60 años y juego con una raqueta de 100 pulgadas?",
+      "answer": "Entre 22 y 23 kg (48–51 lbs) con un multifilamento de 1.30 mm es el punto dulce ideal. Obtendrás profundidad sin forzar el brazo y mantendrás buen control en golpes colocados y voleas."
+    },
+    {
+      "question": "¿Puedo usar tripa sintética (Synthetic Gut) barata si juego poco?",
+      "answer": "Sí, una tripa sintética de calidad (como Prince Synthetic Gut Duraflex o Babolat Synthetic Gut) a 22–23 kg es una opción económica válida si juegas de forma muy ocasional. Aun así, el multifilamento absorbe claramente mejor las vibraciones."
+    },
+    {
+      "question": "¿Por qué las cuerdas de multifilamento se mueven más que las de poliéster?",
+      "answer": "Porque tienen mayor fricción superficial y menor rigidez de retorno que un poliéster recubierto de silicona. Es completamente normal y no indica que el cordaje esté mal encordado; basta con recolocarlas con los dedos entre puntos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "como-pasar-multifilamento-primer-poliester-sin-lesion",
+    "que-cordaje-poner-raqueta-nino-junior",
+    "tecnifibre-x-one-biphase-analisis"
+  ],
+  "wordCount": 1279,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,194 @@
+{
+  "id": 145,
+  "slug": "cada-cuantos-partidos-cambiar-overgrip-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Cada cuántos partidos cambiar el overgrip para evitar giros y ampollas",
+  "metaDescription": "Señales de pérdida de agarre, por qué un overgrip viejo te obliga a apretar de más el puño y cómo ahorrar comprando cubos de 30 unidades.",
+  "primaryKeyword": "cada cuanto cambiar overgrip tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Pro Overgrip",
+    "Yonex Super Grap AC102",
+    "Tourna Grip Original XL"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Agarre, ergonomía y prevención",
+    "recommendedTension": "Cambiar cada 2–4 partidos (3–6 h)",
+    "gaugeOrWeight": "0,55–0,65 mm de grosor",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes cambiar el overgrip cada 2 a 4 partidos (entre 3 y 6 horas de juego efectivo), o incluso antes en verano si sudas mucho. Cuando el recubrimiento pierde adherencia o se cristaliza, la raqueta gira en golpes descentrados y te obliga a apretar el puño en exceso, disparando el riesgo de ampollas y sobrecarga en el antebrazo.",
+  "products": [
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Estándar adherente (Pack ahorro)",
+      "bestFor": "Jugadores que buscan tacto adherente (tacky), confort y gran relación calidad-precio en cubos",
+      "stringOrGearType": "Overgrip de poliuretano y fieltro fino de tacto adherente",
+      "gaugeOrWeight": "0,60 mm de grosor / 110 cm de longitud",
+      "tensionOrSpec": "Disponible en packs de 3, 12, 30 y cubo de 60 unidades",
+      "priceRange": "35–48 €/$ (pack 30 uds)",
+      "keySpecs": [
+        "Grosor equilibrado de 0,60 mm que respeta las aristas del puño",
+        "Superficie adherente muy confortable desde el primer minuto",
+        "Excelente durabilidad en climas templados y secos",
+        "Fácil instalación con cinta de remate incluida"
+      ],
+      "pros": [
+        "Tacto suave y pegajoso favorito en el circuito profesional",
+        "No altera apenas la talla del grip base (L2/L3)",
+        "Muy económico por unidad al comprarlo en cubos de 30 o 60"
+      ],
+      "cons": [
+        "El color blanco se ensucia rápido en pistas de tierra batida",
+        "Pierde adherencia si se empapa por sudoración extrema"
+      ],
+      "analysis": "El Wilson Pro Overgrip es la referencia más utilizada en clubes de todo el mundo gracias a su equilibrio entre grosor, amortiguación y agarre. Con sus 0,60 mm, permite sentir perfectamente los biseles del puño para cambiar rápido de empuñadura entre derecha, revés y volea. Comprar el formato cubo o bolsa de 30 unidades reduce el coste por cambio a poco más de 1,30 euros, eliminando la pereza de apurar un overgrip viejo y resbaladizo.",
+      "queryES": "Wilson Pro Overgrip 30 unidades tenis",
+      "queryUS": "Wilson Pro Overgrip 30 pack tennis"
+    },
+    {
+      "name": "Yonex Super Grap AC102",
+      "badge": "Alternativa ultra duradera",
+      "bestFor": "Jugadores que priorizan máxima adherencia y resistencia al desgaste",
+      "stringOrGearType": "Overgrip de poliuretano de alta densidad y tacto pegajoso",
+      "gaugeOrWeight": "0,60 mm de grosor / 120 cm de longitud",
+      "tensionOrSpec": "Packs de 3, 12 y 30 unidades",
+      "priceRange": "38–52 €/$ (pack 30 uds)",
+      "keySpecs": [
+        "Longitud extra de 120 cm ideal para raquetas de puño largo",
+        "Gran capacidad de absorción sin perder el tacto tacky",
+        "Alta resistencia al deshilachado en zonas de fricción",
+        "Amplia gama de colores y packs de ahorro"
+      ],
+      "pros": [
+        "Suele durar un partido más que la media antes de perder agarre",
+        "Cubre sin problemas empuñaduras largas de revés a dos manos",
+        "Muy estable en cambios de empuñadura rápidos"
+      ],
+      "cons": [
+        "Algo más pegajoso al principio si prefieres un tacto seco",
+        "Ligeramente más caro por unidad que opciones genéricas"
+      ],
+      "analysis": "El Yonex Super Grap AC102 compite directamente con el Wilson Pro como el overgrip adherente más fiable del mercado. Su gran ventaja práctica es la longitud de 120 cm, que permite solapar con comodidad hasta el cono superior en raquetas de mango largo o en jugadores con revés a dos manos que suben mucho la mano izquierda. Mantiene la elasticidad durante varias sesiones sin endurecerse, evitando que tengas que estrangular el mango.",
+      "queryES": "Yonex Super Grap AC102 30 tenis",
+      "queryUS": "Yonex Super Grap AC102 30 pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El coste oculto de apurar un overgrip: giros de raqueta y tendinitis",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores cambian de cordaje con regularidad, pero juegan durante meses con el mismo overgrip sucio, liso y endurecido. Desde el punto de vista biomecánico, es un error grave. Un overgrip nuevo te permite sujetar la raqueta con una presión relajada (en torno a un 3 o 4 sobre 10) porque la fricción del poliuretano impide que el puño resbale durante el impacto.",
+        "Cuando el overgrip pierde su textura y se cristaliza por el sudor y el polvo de la pista, la raqueta tiende a girar en la mano ante una bola pesada o un golpe descentrado. Para evitar que se gire, tu cerebro ordena automáticamente apretar los dedos con mucha más fuerza antes del impacto. Esa tensión continua contrae los músculos del antebrazo, bloquea la soltura de la muñeca, favorece la aparición de ampollas por cizallamiento y sobrecarga los tendones del codo."
+      ],
+      "callout": {
+        "label": "Consejo de pista",
+        "text": "Un overgrip cuesta poco más de un euro si compras packs de 30 unidades. Cambiarlo a tiempo es la mejora más barata y efectiva que puedes hacer para ganar control en el saque y proteger tu antebrazo."
+      }
+    },
+    {
+      "heading": "Señales claras de que tu overgrip ha muerto",
+      "level": 2,
+      "paragraphs": [
+        "No siempre hay que guiarse solo por el color sucio, especialmente en tierra batida donde un overgrip blanco se mancha en el primer juego. Lo que marca el fin de su vida útil es la pérdida de sus propiedades mecánicas y de absorción. Si notas cualquiera de los síntomas habituales de desgaste, es momento de retirarlo antes del siguiente partido.",
+        "Además, dejar un overgrip viejo y empapado durante semanas sobre la raqueta acelera la degradación del grip base (el reemplazo que va pegado al puño), haciendo que se pudra por humedad y pierda su acolchado original."
+      ],
+      "bullets": [
+        "Superficie brillante o cristalizada: al pasar el dedo no hay agarre, resbala como plástico liso.",
+        "Pérdida de acolchado: notas las aristas del puño duras y sientes más vibración en la palma.",
+        "Descamación o rotura en la zona del talón de la mano (base del puño).",
+        "Olor persistente o rigidez tras secarse el sudor acumulado."
+      ]
+    },
+    {
+      "heading": "Frecuencia de cambio según clima, sudoración y tipo de overgrip",
+      "level": 2,
+      "paragraphs": [
+        "La duración exacta de un overgrip depende de tres factores: tu nivel de sudoración palmar, la temperatura ambiental y el tipo de material (adherente/tacky frente a seco/dry). En invierno y con manos secas, un overgrip adherente como el Wilson Pro o el Yonex Super Grap puede rendir bien durante 4 o 5 partidos (6 a 8 horas).",
+        "En verano, con temperaturas superiores a 28 °C o humedad alta, el sudor satura el fieltro en apenas un partido largo. En esos casos, los overgrips secos como el Tourna Grip Original XL rinden mejor con humedad, aunque se desgastan mecánicamente más rápido y suelen requerir cambio cada 1 o 2 partidos."
+      ],
+      "table": {
+        "caption": "Guía de renovación del overgrip según condiciones de juego",
+        "headers": [
+          "Perfil / Condiciones",
+          "Tipo de overgrip ideal",
+          "Frecuencia de cambio",
+          "Señal de alerta"
+        ],
+        "rows": [
+          [
+            "Clima templado / sudoración baja",
+            "Adherente (Wilson Pro / Yonex AC102)",
+            "Cada 4–5 partidos (6–8 h)",
+            "Pérdida de tacto pegajoso"
+          ],
+          [
+            "Verano o sudoración moderada",
+            "Adherente perforado o mixto",
+            "Cada 2–3 partidos (3–5 h)",
+            "Resbalamiento en el saque"
+          ],
+          [
+            "Sudoración extrema / humedad alta",
+            "Seco absorbente (Tourna Grip XL)",
+            "Cada 1–2 partidos (2–3 h)",
+            "Desgaste del fieltro azul"
+          ],
+          [
+            "Entrenamiento diario / competición",
+            "Según preferencia personal",
+            "Cada sesión intensa (2–3 h)",
+            "Aparición de rozaduras en palma"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo ahorrar dinero comprando cubos y evitar errores al colocarlo",
+      "level": 2,
+      "paragraphs": [
+        "Comprar blísteres individuales de 3 overgrips en la tienda del club suele costar entre 7 y 9 euros (cerca de 3 euros por unidad), lo que invita a estirarlos demasiado tiempo. Al dar el salto a bolsas de 12 o cubos de 30 y 60 unidades, el precio por overgrip cae a menos de la mitad. Si guardas el cubo bien cerrado en un lugar fresco y sin sol directo, los overgrips conservan intacta su adherencia durante más de dos años.",
+        "Al instalarlo, estira el overgrip de forma suave y constante sin pasarte de tensión para no afinarlo en exceso, y mantén un solapamiento uniforme de unos 2–3 milímetros entre vueltas para no crear escalones incómodos que provoquen ampollas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede lavar o limpiar un overgrip para que dure más?",
+      "answer": "No es recomendable. Lavar un overgrip de poliuretano con agua y jabón elimina los polímeros adherentes de la superficie y endurece la capa interna de fieltro al secarse. Es un consumible económico diseñado para desecharse una vez saturado de sudor y polvo."
+    },
+    {
+      "question": "¿Es mejor usar overgrip blanco o de colores?",
+      "answer": "Aunque parezca un detalle estético, el overgrip blanco suele ofrecer el mejor agarre natural porque no lleva tintes químicos en la capa superficial. Los colores oscuros o flúor a veces resultan ligeramente más secos o resbaladizos, aunque aguantan mejor la suciedad visual de la tierra batida."
+    },
+    {
+      "question": "¿Puedo poner dos overgrips uno encima del otro para aumentar el puño?",
+      "answer": "Puedes hacerlo puntualmente si necesitas subir media talla (por ejemplo, de L2 a L2,5), pero llevar dos overgrips amortigua demasiado y redondea las aristas del mango, haciéndote perder sensibilidad. Si necesitas más grosor permanente, es mejor cambiar el grip base o usar un termorretráctil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "mejores-grips-base-reemplazo-tenis",
+    "como-poner-overgrip-tenis-paso-a-paso",
+    "como-saber-talla-grip-puno-raqueta-tenis"
+  ],
+  "wordCount": 1341,
+  "readTime": "7 min de lectura"
+}

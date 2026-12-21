@@ -1,0 +1,191 @@
+{
+  "id": 49,
+  "slug": "como-funciona-presurizador-pelotas-tenis-psi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cómo funciona un presurizador de pelotas de tenis (PSI y mantenimiento)",
+  "metaDescription": "Guía práctica de presiones recomendadas, cómo evitar fugas en la junta tórica con grasa de silicona y por qué no resucita pelotas pinchadas.",
+  "primaryKeyword": "como funciona presurizador pelotas tenis psi",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Pascal Box 3B",
+    "Ball Rescuer Plus",
+    "Head Tour"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Presurización y PSI",
+    "recommendedTension": "22–28 PSI (tenis)",
+    "gaugeOrWeight": "Capacidad 3 a 4 pelotas",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un presurizador de pelotas de tenis funciona igualando o superando la presión interna de fábrica de las pelotas (aproximadamente 14 PSI sobre la presión atmosférica) dentro de un cilindro hermético, normalmente inflado entre 22 y 28 PSI. Al impedir que el aire escape por los poros microscópicos del caucho entre partidos, mantiene el bote reglamentario durante semanas, aunque no puede reparar pelotas ya pinchadas ni regenerar el fieltro gastado.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Pascal Box 3B",
+      "badge": "Estándar profesional con manómetro",
+      "bestFor": "Tenistas que buscan control exacto de la presión en PSI/bar y máxima estanqueidad",
+      "stringOrGearType": "Cilindro presurizador rígido con válvula y bomba",
+      "gaugeOrWeight": "Capacidad para 3 pelotas (versión 3B)",
+      "tensionOrSpec": "22–28 PSI recomendados para tenis",
+      "priceRange": "45–55 €/$",
+      "keySpecs": [
+        "Manómetro integrado con código de colores para tenis y pádel",
+        "Válvula de inflado estándar compatible con bomba manual o compresor",
+        "Junta tórica de alta resistencia y válvula de seguridad"
+      ],
+      "pros": [
+        "Permite medir exactamente a cuántos PSI dejas tus pelotas",
+        "Mantiene la presión estable durante semanas si se lubrica la junta",
+        "Construcción muy sólida pensada para durar años"
+      ],
+      "cons": [
+        "Precio inicial más alto que los tubos de rosca sin bomba",
+        "Ocupa algo más de espacio en el raquetero que un bote convencional"
+      ],
+      "analysis": "El Pascal Box 3B es el presurizador de referencia cuando se busca precisión real. Al incorporar un manómetro calibrado, sabes exactamente si estás metiendo 22 PSI para pelotas recién abiertas o 28 PSI para mantener bolas con varios partidos encima. Su sistema de cierre sin rosca directa sobre el plástico reduce el desgaste del sellado con el uso diario.",
+      "queryES": "Pascal Box 3B presurizador pelotas tenis",
+      "queryUS": "Pascal Box 3B tennis ball pressurizer"
+    },
+    {
+      "name": "Ball Rescuer Plus",
+      "badge": "Ligero y adaptable a botes",
+      "bestFor": "Jugadores que quieren un sistema compacto y ligero aprovechando botes estándar",
+      "stringOrGearType": "Cabezal presurizador con manómetro para bote de plástico",
+      "gaugeOrWeight": "Compatible con botes de 3 o 4 pelotas",
+      "tensionOrSpec": "Hasta 30–35 PSI según versión",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Se acopla directamente a botes transparentes compatibles de marcas principales",
+        "Incluye manómetro y bomba compacta en el kit Plus",
+        "Peso muy reducido para llevar siempre en el bolsillo del raquetero"
+      ],
+      "pros": [
+        "Muy ligero y fácil de transportar en mochila o raquetero",
+        "Buena relación entre precio y prestaciones con manómetro",
+        "Recambios de juntas sencillos de sustituir"
+      ],
+      "cons": [
+        "Hay que asegurarse de que el bote de plástico esté en perfecto estado y sin grietas"
+      ],
+      "analysis": "El Ball Rescuer Plus ofrece una solución ingeniosa y muy portátil: en lugar de cargar con un cilindro grueso, convierte un bote estándar compatible en una cámara presurizada. Con su manómetro integrado puedes trabajar cómodamente en el rango de 22 a 28 PSI y ahorrar en botes nuevos desde el segundo mes de uso.",
+      "queryES": "Ball Rescuer Plus presurizador pelotas tenis",
+      "queryUS": "Ball Rescuer Plus tennis ball pressurizer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La física detrás del bote de pelotas y los PSI",
+      "level": 2,
+      "paragraphs": [
+        "Una pelota de tenis presurizada sale de fábrica con una presión interna aproximada de 12 a 14 PSI por encima de la presión atmosférica exterior (unos 26–29 PSI absolutos). Mientras el bote metálico o plástico permanece sellado de fábrica, la presión del aire dentro del bote iguala la del interior de la pelota, por lo que no existe gradiente de presión y el aire no escapa.",
+        "En el instante en que abres la anilla del bote, escuchas ese característico siseo: la presión exterior cae a 0 PSI relativos (presión atmosférica normal). A partir de ese segundo, el aire comprimido dentro de cada pelota empieza a filtrarse hacia fuera a través del núcleo de caucho, incluso aunque no juegues con ellas. Un presurizador vuelve a crear una atmósfera comprimida alrededor de las pelotas para detener esa fuga."
+      ],
+      "bullets": [
+        "Presión atmosférica estándar: ~14,7 PSI absolutos (0 PSI en un manómetro convencional).",
+        "Presión interna de una pelota nueva: ~14 PSI relativos por encima del ambiente.",
+        "Presión recomendada en presurizador: entre 22 y 28 PSI relativos para compensar pequeños escapes."
+      ]
+    },
+    {
+      "heading": "Qué presión usar según el estado de las pelotas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pelotas necesitan la misma presión dentro del tubo. Si metes pelotas recién estrenadas tras un solo partido en un presurizador a 35 PSI durante dos semanas, acabarán sobrepresurizadas y botarán como piedras en el siguiente partido. En cambio, si ya han perdido algo de viveza, un ligero extra de presión ayuda a compensar el aire perdido.",
+        "La siguiente tabla sirve como guía práctica para ajustar el manómetro tras cada sesión."
+      ],
+      "table": {
+        "caption": "Presiones recomendadas en presurizador según desgaste de las pelotas",
+        "headers": [
+          "Estado de las pelotas",
+          "Presión recomendada (PSI)",
+          "Presión aproximada (Bar)",
+          "Objetivo del presurizado"
+        ],
+        "rows": [
+          [
+            "Recién abiertas (1 partido)",
+            "20 – 22 PSI",
+            "1,4 – 1,5 bar",
+            "Mantener la presión original de fábrica sin sobreinflar"
+          ],
+          [
+            "Uso medio (2 – 3 partidos)",
+            "24 – 26 PSI",
+            "1,65 – 1,8 bar",
+            "Frenar la caída de bote y recuperar firmeza ligera"
+          ],
+          [
+            "Bolas blandas (sin grietas)",
+            "26 – 28 PSI",
+            "1,8 – 1,95 bar",
+            "Estabilizar para entrenamientos o peloteos informales"
+          ],
+          [
+            "Pelotas pinchadas o muy viejas",
+            "No recuperables",
+            "—",
+            "Pasar al cesto de entrenamiento o reciclar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Mantenimiento de la junta tórica: el secreto para que no pierda aire",
+      "level": 2,
+      "paragraphs": [
+        "La queja número uno de quienes compran un presurizador es descubrir al cabo de cuatro días que el manómetro ha bajado a cero. En el 90 % de los casos el problema no es una rotura del tubo, sino suciedad o sequedad en la junta tórica de goma que sella la tapa.",
+        "En pistas de tierra batida, el polvo fino se pega a la rosca y a la goma en cuanto abres el tubo junto al banco. Si cierras el presurizador con granos de tierra en la junta, se crea un canal microscópico por donde escapa todo el aire en cuestión de horas."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Limpia la junta tórica con un paño húmedo cada pocas semanas y aplica una capa muy fina de grasa de silicona pura (nunca vaselina ni aceites minerales derivados del petróleo, que resecan y cuartean la goma). Con ese gesto mínimo, el sellado aguanta semanas sin fugas."
+      }
+    },
+    {
+      "heading": "Lo que un presurizador NO puede hacer por tus pelotas",
+      "level": 2,
+      "paragraphs": [
+        "Conviene tener expectativas realistas: un presurizador conserva el núcleo interno, pero no regenera el fieltro exterior. En pistas duras abrasivas (cemento o resina), el fieltro se desgasta y se alisa en dos o tres partidos; aunque la pelota siga botando bien gracias al presurizador, volará más rápido y agarrará menos efecto porque está calva.",
+        "Tampoco puede resucitar una pelota pinchada o con el caucho fatigado por meses de uso. Si presionas una pelota con el pulgar y se hunde fácilmente antes de meterla en el cilindro, significa que tiene una microfisura o ha perdido su estructura interna: el aire entrará y volverá a salir en cuanto la saques a la pista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que dejar las pelotas dentro del presurizador?",
+      "answer": "Lo ideal es guardarlas inmediatamente después de terminar el partido y dejarlas presurizadas hasta la siguiente sesión (mínimo 24–48 horas entre usos). Cuanto menos tiempo pasen al aire libre, menor será la pérdida acumulada."
+    },
+    {
+      "question": "¿Puedo usar un presurizador sin bomba ni manómetro?",
+      "answer": "Existen tubos de rosca simple que comprimen el aire al cerrar, pero alcanzan presiones mucho más bajas (alrededor de 14–16 PSI como máximo) y no compensan pérdidas previas. Los modelos con válvula y manómetro son bastante más eficaces para tenis."
+    },
+    {
+      "question": "¿Es peligroso meter demasiados PSI en el cilindro?",
+      "answer": "Sí. Aunque la mayoría de modelos de calidad incluyen válvula de seguridad o límite estructural en torno a 30–35 PSI, superar la presión recomendada por el fabricante puede dañar el cierre o sobrepresurizar las pelotas, alterando su bote."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "head-tour-xt-pelotas-analisis",
+    "wilson-us-open-pelotas-analisis",
+    "cuantos-partidos-dura-bote-pelotas-tenis"
+  ],
+  "wordCount": 1213,
+  "readTime": "6 min de lectura"
+}

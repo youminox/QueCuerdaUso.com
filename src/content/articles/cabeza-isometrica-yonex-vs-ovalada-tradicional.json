@@ -1,0 +1,193 @@
+{
+  "id": 138,
+  "slug": "cabeza-isometrica-yonex-vs-ovalada-tradicional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Cabeza isométrica vs ovalada tradicional: ¿realmente amplía el punto dulce?",
+  "metaDescription": "Analizamos la geometría cuadrada de Yonex en las cuerdas largas exteriores y cómo se traduce en estabilidad en golpes descentrados.",
+  "primaryKeyword": "cabeza isometrica vs ovalada raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Yonex EZONE 100",
+    "Yonex VCORE 100",
+    "Yonex PolyTour Pro 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Geometría de aro y punto dulce",
+    "recommendedTension": "21–24 kg (46–53 lbs)",
+    "gaugeOrWeight": "Aro 98–100 sq in / 300 g",
+    "playerLevel": "Intermedio a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, la cabeza isométrica de Yonex amplía de forma real el punto dulce en torno a un 7 % frente a una cabeza ovalada tradicional de igual tamaño. Al ensanchar las esquinas superiores a las 10 y las 2 del reloj, iguala la longitud de las cuerdas verticales y horizontales exteriores, reduciendo la pérdida de potencia y torsión en golpes descentrados.",
+  "products": [
+    {
+      "name": "Yonex EZONE 100",
+      "badge": "Referencia isométrica en potencia",
+      "bestFor": "Jugadores de club y competición que buscan perdón en golpes descentrados sin perder pegada",
+      "stringOrGearType": "Raqueta de grafito con diseño de cabeza isométrica",
+      "gaugeOrWeight": "300 g sin encordar / Aro 100 sq in (645 cm²)",
+      "tensionOrSpec": "20–27 kg (45–60 lbs) / Patrón 16x19",
+      "priceRange": "220–260 €/$",
+      "keySpecs": [
+        "Cabeza isométrica con zona dulce ampliada hacia la punta",
+        "Peso de 300 g con balance equilibrado a 320 mm",
+        "Tecnología de absorción de vibraciones VDM en el puño",
+        "Perfil aerodinámico estable ante bolas pesadas"
+      ],
+      "pros": [
+        "Perdona muchísimo los impactos altos cerca del marco",
+        "Salida de bola fácil y profunda desde el fondo de la pista",
+        "Gran control de calidad y tolerancia mínima de peso en fábrica"
+      ],
+      "cons": [
+        "Sensación ligeramente más amortiguada y menos clásica que una ovalada",
+        "Requiere cuerdas de control si pegas muy plano"
+      ],
+      "analysis": "La Yonex EZONE 100 es el ejemplo más claro de por qué la geometría isométrica funciona en la pista moderna. Al observar su aro frente a una Babolat Pure Drive o una Head Speed MP de 100 pulgadas cuadradas, se aprecia que las esquinas superiores de la EZONE son más cuadradas. Esto alarga las dos últimas cuerdas verticales exteriores y las primeras horizontales superiores, creando una cama de cuerdas mucho más uniforme. En partido, cuando llegas forzado a un resto o impactas arriba en la punta del aro, la pelota no se queda muerta en la red sino que mantiene profundidad y estabilidad.",
+      "queryES": "Yonex EZONE 100 raqueta tenis",
+      "queryUS": "Yonex EZONE 100 tennis racquet"
+    },
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Cordaje ideal para aro isométrico",
+      "bestFor": "Jugadores que buscan control homogéneo y confort en poliéster",
+      "stringOrGearType": "Monofilamento de poliéster de sección redonda",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Perfil redondo suave que favorece el snap-back limpio",
+        "Excelente retención de tensión respecto a poliésteres rígidos",
+        "Respuesta predecible en toda la superficie del aro",
+        "Menor fatiga en codo y muñeca en sesiones largas"
+      ],
+      "pros": [
+        "Complementa la salida de bola de los marcos isométricos",
+        "Muy predecible en golpes planos y liftados",
+        "Gran equilibrio entre durabilidad y confort"
+      ],
+      "cons": [
+        "Menos mordida extrema que un cordaje pentagonal o rugoso",
+        "Pierde algo de chispa tras 12–15 horas de juego intenso"
+      ],
+      "analysis": "Combinar un marco isométrico con Yonex PolyTour Pro 1.25 permite aprovechar al máximo la uniformidad de la cama de cuerdas. Su sección perfectamente redonda se desliza con muy poca fricción sobre las cuerdas horizontales, ofreciendo una respuesta lineal desde el centro hasta los bordes del aro. A una tensión media de 22–23 kg (48–51 lbs), controla la potencia extra de la cabeza isométrica sin castigar el brazo.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Física de la geometría isométrica frente al óvalo clásico",
+      "level": 2,
+      "paragraphs": [
+        "En una raqueta ovalada tradicional, las cuerdas centrales verticales son considerablemente más largas que las cuerdas exteriores, mientras que las horizontales superiores son mucho más cortas que las del ecuador del aro. Esa diferencia brusca de longitudes provoca que la rigidez del encordado cambie de forma drástica en cuanto la pelota impacta unos centímetros fuera del centro: las cuerdas cortas apenas flexan y devuelven una respuesta seca y corta.",
+        "La patente isométrica que Yonex popularizó en el tenis busca hacer más cuadradas las esquinas superiores e inferiores del aro. Al ensanchar la parte alta de la cabeza, las cuerdas horizontales superiores ganan milímetros vitales y las verticales exteriores se acercan a la longitud de las centrales. En términos mecánicos, se crea una zona de intersección más amplia donde la deflexión de la cuerda es homogénea, generando ese famoso 7 % adicional de punto dulce efectivo."
+      ],
+      "callout": {
+        "label": "Dato técnico de pista",
+        "text": "El punto dulce de una raqueta moderna no está en el centro geométrico exacto, sino ligeramente desplazado hacia arriba. La forma isométrica refuerza precisamente esa zona alta donde más impactan los jugadores con empuñaduras semi-oeste y oeste."
+      }
+    },
+    {
+      "heading": "Impacto real en golpes descentrados y estabilidad torsional",
+      "level": 2,
+      "paragraphs": [
+        "Donde más se nota la diferencia entre una cabeza isométrica y una ovalada no es cuando golpeas limpio en el centro, sino en defensa o al resto. Cuando bloqueas un primer saque potente y la pelota toca el encordado cerca de las 10 o las 2 del reloj, una cabeza ovalada tiende a cabecear (torsión lateral) y a perder velocidad de salida. La estructura más ancha en las esquinas de un marco isométrico aumenta el momento de inercia transversal (twistweight), estabilizando la cara de la raqueta.",
+        "Esto se traduce en pelotas que cruzan la red con mayor consistencia incluso cuando llegas tarde al impacto. Para jugadores de club que alternan tierra batida (polvo de ladrillo) y pista dura, esta tolerancia extra reduce los errores no forzados en intercambios rápidos."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: cabeza isométrica vs cabeza ovalada tradicional (aro 100 sq in)",
+        "headers": [
+          "Parámetro técnico",
+          "Cabeza Isométrica (Yonex)",
+          "Cabeza Ovalada Tradicional",
+          "Ventaja práctica en pista"
+        ],
+        "rows": [
+          [
+            "Longitud cuerdas exteriores",
+            "Más larga y uniforme",
+            "Progresivamente más corta",
+            "Mayor salida en golpes descentrados"
+          ],
+          [
+            "Tamaño del punto dulce",
+            "~7 % más amplio en zona alta",
+            "Más concentrado en el centro",
+            "Menos vibración y más profundidad"
+          ],
+          [
+            "Estabilidad lateral (Twistweight)",
+            "Alta en las 10 y las 2 del reloj",
+            "Depende del grosor del perfil",
+            "Mejor bloqueo en voleas y restos"
+          ],
+          [
+            "Sensación en el impacto",
+            "Homogénea y ligeramente amortiguada",
+            "Más viva y directa en el centro",
+            "Preferencia según gusto del jugador"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Afecta la forma isométrica al encordado y a la tensión?",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de encordar, una cabeza isométrica exige prestar atención a las recomendaciones específicas de tensión diferencial. Debido a que las cuerdas horizontales superiores son más largas que en un marco ovalado, muchos encordadores profesionales aplican exactamente la misma tensión en verticales y horizontales o bajan solo 1 kg (2 lbs) en las cruzadas, evitando tensiones excesivamente altas en las esquinas.",
+        "También conviene revisar los canutillos (grommets) en las zonas más cuadradas del marco, ya que los ángulos de salida de las cuerdas exteriores son algo distintos a los de un aro ovalado. Usar un calibre intermedio como 1.25 mm en patrón 16x19 suele ofrecer la mejor sinergia entre efectos y control."
+      ],
+      "bullets": [
+        "En marcos isométricos de 98 o 100 pulgadas, una tensión de 21–23 kg en poliéster optimiza el punto dulce.",
+        "El encordado a 4 nudos es siempre recomendable para respetar la simetría de las esquinas.",
+        "Evita tensiones extremas por encima de 26 kg si buscas aprovechar el confort natural del aro."
+      ]
+    },
+    {
+      "heading": "¿Cuándo conviene elegir una cabeza isométrica frente a una ovalada?",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una cabeza isométrica tiene mucho sentido si sientes que las raquetas de aro 98 ovaladas te castigan demasiado en días en los que no mueves bien los pies. Un modelo isométrico de 98 pulgadas, por ejemplo, ofrece una sensación de perdón cercana a la de un aro 100 ovalado, pero manteniendo la maniobrabilidad y precisión quirúrgica de un aro compacto.",
+        "Por el contrario, si eres un jugador muy clásico con empuñadura continental o este que busca sentir con exactitud milimétrica dónde ha impactado la pelota en la cama de cuerdas, una cabeza ovalada tradicional puede darte ese feedback más nítido y directo en el centro del cordaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una Yonex 98 isométrica tiene el mismo punto dulce que una 100 ovalada?",
+      "answer": "Se acerca bastante, pero no es idéntico. Una Yonex de 98 pulgadas cuadradas tiene un punto dulce ligeramente mayor que una 98 ovalada convencional, situándose a medio camino en tolerancia respecto a una 100 ovalada, sin perder la velocidad de swing de un aro compacto."
+    },
+    {
+      "question": "¿La forma isométrica genera más efecto (topspin) que la ovalada?",
+      "answer": "No por sí sola. El efecto depende sobre todo del patrón de encordado, la velocidad de tu brazo y la textura del cordaje. Sin embargo, al ampliar la zona útil en la parte alta del aro, te permite cepillar la pelota con mayor confianza sin miedo a perder potencia si impactas alto."
+    },
+    {
+      "question": "¿Se encuerda igual una raqueta isométrica que una tradicional?",
+      "answer": "El proceso básico es idéntico: alternar verticales desde el centro, tejer horizontales de arriba hacia abajo y usar 4 nudos. Solo debes comprobar que los brazos laterales de tu máquina de encordar apoyen suavemente sobre el contorno más recto de la cabeza sin forzar las esquinas."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "cuantos-anos-dura-raqueta-tenis-grafito",
+    "perfil-marco-beam-width-raqueta-tenis",
+    "mejores-raquetas-tenis-nivel-intermedio"
+  ],
+  "wordCount": 1376,
+  "readTime": "7 min de lectura"
+}

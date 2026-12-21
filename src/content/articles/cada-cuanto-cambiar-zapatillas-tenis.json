@@ -1,0 +1,195 @@
+{
+  "id": 117,
+  "slug": "cada-cuanto-cambiar-zapatillas-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-de-tenis",
+  "title": "Cada cuántos meses u horas cambiar tus zapatillas de tenis",
+  "metaDescription": "Señales en la mediasuela EVA, desgaste de la zona metatarsal y pérdida de torsión que avisan antes de que aparezcan dolores de rodilla.",
+  "primaryKeyword": "cada cuanto cambiar zapatillas tenis horas",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "zapatillas tenis clay espiga",
+    "suela all court",
+    "estabilidad lateral"
+  ],
+  "amazonBrandsModels": [
+    "Asics Gel-Resolution 9",
+    "Head Revolt Pro 4.5",
+    "Babolat Propulse Fury 3"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento de calzado",
+    "recommendedTension": "Cambio cada 60–90 h",
+    "gaugeOrWeight": "340–420 g (según modelo)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por norma general, conviene cambiar tus zapatillas de tenis cada 60 a 90 horas de juego efectivo, lo que equivale a unos 4 a 6 meses si juegas tres veces por semana. Aunque el dibujo de la suela todavía aguante, la mediasuela de espuma EVA pierde su capacidad de amortiguación y el chasis cede antes de llegar a las 100 horas, aumentando el riesgo de molestias en rodillas, tobillos y fascia plantar.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Asics Gel-Resolution 9",
+      "badge": "Referencia en durabilidad y estabilidad",
+      "bestFor": "Jugadores de fondo que desgastan rápido el lateral y buscan soporte firme durante meses",
+      "stringOrGearType": "Zapatilla de estabilidad alta (Clay o All Court)",
+      "gaugeOrWeight": "400 g aprox. (talla 42,5 EU)",
+      "tensionOrSpec": "Chasis Dynawall + suela AHARPLUS",
+      "priceRange": "115–150 €/$",
+      "keySpecs": [
+        "Compuesto de caucho AHARPLUS de alta resistencia a la abrasión",
+        "Refuerzo PGUARD en la puntera interna para frenadas y arrastres",
+        "Mediasuela FlyteFoam con buena conservación de respuesta",
+        "Soporte lateral Dynawall que frena la torsión excesiva"
+      ],
+      "pros": [
+        "Aguanta más horas en pista dura abrasiva que zapatillas ultraligeras",
+        "Mantiene la sujeción del talón y mediopié tras decenas de partidos",
+        "Excelente protección frente a torceduras en apoyos abiertos"
+      ],
+      "cons": [
+        "Algo más pesada y rígida al principio que modelos de velocidad",
+        "Requiere un breve periodo de adaptación en el empeine"
+      ],
+      "analysis": "Si sientes que tus zapatillas actuales se hunden o se deforman en apenas dos meses, la Asics Gel-Resolution 9 es una de las opciones más sólidas del mercado. Su refuerzo lateral evita que la parte superior ceda en los cambios de dirección agresivos, alargando la vida útil real del chasis incluso en jugadores pesados.",
+      "queryES": "Asics Gel Resolution 9 zapatillas tenis",
+      "queryUS": "Asics Gel Resolution 9 tennis shoes"
+    },
+    {
+      "name": "Head Revolt Pro 4.5",
+      "badge": "Gran relación resistencia-precio",
+      "bestFor": "Tenistas frecuentes que buscan amortiguación robusta y puntera muy protegida",
+      "stringOrGearType": "Zapatilla de durabilidad reforzada",
+      "gaugeOrWeight": "395 g aprox.",
+      "tensionOrSpec": "Chasis T-Kore 360° + goma Hybrasion+",
+      "priceRange": "90–120 €/$",
+      "keySpecs": [
+        "Refuerzo integral en zona metatarsal y puntera",
+        "Mediasuela de triple densidad para absorber impactos",
+        "Estabilizador lateral contra vuelcos",
+        "Disponible en suela espiga clay y all court"
+      ],
+      "pros": [
+        "Resiste muy bien el arrastre del pie trasero en el saque",
+        "Comodidad inmediata sin sacrificar estabilidad",
+        "Precio competitivo frente a topes de gama"
+      ],
+      "cons": [
+        "Ventilación algo menor que modelos de malla ligera",
+        "Estética más voluminosa"
+      ],
+      "analysis": "La Head Revolt Pro 4.5 está diseñada precisamente para quienes devoran zapatillas en pista rápida. Su cubierta moldeada protege las zonas críticas de fricción y su mediasuela de triple densidad tarda más en compactarse, ofreciendo un margen de uso fiable cuando juegas varias veces por semana.",
+      "queryES": "Head Revolt Pro 4.5 zapatillas tenis",
+      "queryUS": "Head Revolt Pro 4.5 tennis shoes"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla de vida útil estimada según frecuencia de juego y superficie",
+      "level": 2,
+      "paragraphs": [
+        "No dura lo mismo una zapatilla ligera pensada para volar en tierra batida que un modelo blindado para pistas de resina dura y granulada. Además, el peso corporal del jugador, el estilo de deslizamiento y el uso de plantilla ortopédica aceleran o frenan la fatiga de los materiales.",
+        "Esta referencia te ayudará a calcular cuándo toca renovar tu calzado antes de que pierda sus propiedades de protección."
+      ],
+      "table": {
+        "caption": "Duración orientativa de unas zapatillas de tenis según horas semanales",
+        "headers": [
+          "Frecuencia de juego",
+          "Horas semanales",
+          "Cambio en pista dura (All Court)",
+          "Cambio en tierra batida (Clay)"
+        ],
+        "rows": [
+          [
+            "1 vez / semana",
+            "1,5 – 2 h",
+            "Cada 9 – 12 meses",
+            "Cada 12 meses (por caducidad de espuma)"
+          ],
+          [
+            "2 – 3 veces / semana",
+            "4 – 5 h",
+            "Cada 4 – 5 meses (70–85 h)",
+            "Cada 5 – 7 meses"
+          ],
+          [
+            "4 – 5 veces / semana",
+            "8 – 10 h",
+            "Cada 2,5 – 3,5 meses",
+            "Cada 3,5 – 4,5 meses"
+          ],
+          [
+            "Competición / Alto peso",
+            "+12 h",
+            "Cada 1,5 – 2 meses",
+            "Cada 2 – 3 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Señales físicas en la mediasuela, el talón y la zona metatarsal",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es fijarse únicamente en si la suela tiene agujeros. En realidad, la mediasuela de espuma EVA o poliuretano comprimido suele colapsar antes que el caucho exterior, especialmente en zapatillas de gama media. Cuando la espuma se aplasta, pierde su efecto rebote y deja de disipar la fuerza de las frenadas.",
+        "Acostúmbrate a revisar tus zapatillas sobre una mesa plana una vez al mes. Si ves arrugas profundas y permanentes en el lateral de la mediasuela, o si al mirarlas desde atrás el contrafuerte del talón está inclinado hacia dentro o hacia fuera, la estructura ha cedido y está forzando tu pisada."
+      ],
+      "bullets": [
+        "Desgaste liso bajo la cabeza del primer metatarsiano (dedo gordo) y borde interno de la puntera.",
+        "Arrugas horizontales muy marcadas en la espuma lateral de la mediasuela, señal de compresión irreversible.",
+        "Prueba de torsión: sujeta puntera y talón e intenta retorcer la zapatilla; si se dobla con facilidad en el arco, el puente estabilizador está fatigado.",
+        "Aparición de sobrecarga en tendón de Aquiles, fascia plantar o cara interna de la rodilla al terminar de jugar."
+      ]
+    },
+    {
+      "heading": "Por qué la pista dura desgasta distinto que la tierra batida",
+      "level": 2,
+      "paragraphs": [
+        "En pista dura de hormigón poroso o resina acrílica, el enemigo principal es la abrasión directa del caucho y los impactos secos sobre las articulaciones. El dibujo de la suela desaparece rápido en la zona de apoyo delantero y la espuma sufre microcompresiones constantes en cada salto o split step.",
+        "En tierra batida o polvo de ladrillo, la capa de arcilla permite deslizar y reduce el desgaste del dibujo en espiga, por lo que una zapatilla puede parecer casi nueva por fuera tras seis meses. Sin embargo, el polvo fino penetra en la malla, reseca los adhesivos y las frenadas laterales siguen venciendo el upper textil. Por eso conviene respetar el límite anual incluso cuando la suela de espiga siga intacta."
+      ],
+      "callout": {
+        "label": "Truco de rotación",
+        "text": "Si juegas más de tres días por semana, alternar dos pares de zapatillas permite que la espuma de la mediasuela recupere su grosor durante 24–48 horas entre partidos, alargando la vida útil conjunta de ambos pares."
+      }
+    },
+    {
+      "heading": "Riesgos de alargar demasiado unas zapatillas vencidas",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar cincuenta euros estirando unas zapatillas gastadas suele salir caro en fisioterapia. Cuando la suela pierde agarre en espiga o all court, te ves obligado a forzar los frenos con los aductores y la musculatura estabilizadora de la rodilla. Y cuando la mediasuela ya no absorbe, cada impacto de aterrizaje tras el servicio viaja directo a la tibia y la espalda baja.",
+        "Si notas que resbalas más de lo habitual en arrancadas laterales o sientes el suelo duro bajo la planta del pie al acabar el primer set, es el momento de jubilar ese par para caminar por la calle y estrenar calzado específico como unas Asics Gel-Resolution 9 o Head Revolt Pro 4.5."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar zapatillas de tenis de hace dos años si apenas tienen uso?",
+      "answer": "Depende de cómo se hayan guardado. La espuma EVA y los pegamentos se degradan con el paso del tiempo aunque no pisen la pista, sobre todo si han estado expuestas al calor del maletero del coche. Si llevan más de 2–3 años paradas, revisa que la suela no esté cristalizada ni rígida."
+    },
+    {
+      "question": "¿Por qué siempre rompo la zapatilla por la puntera interna?",
+      "answer": "Es completamente normal si arrastras el pie trasero durante el servicio o en los deslizamientos de revés abierto. Para evitar romper la malla en pocas semanas, busca modelos con refuerzo plástico o goma extendida en la cara medial de la puntera."
+    },
+    {
+      "question": "¿Cambiar la plantilla alarga la vida de unas zapatillas gastadas?",
+      "answer": "Poner una plantilla nueva mejora ligeramente el confort bajo el pie, pero no repara una mediasuela comprimida ni devuelve rigidez a un chasis lateral vencido. Si el exterior está deformado o la suela lisa, cambiar solo la plantilla no evita el riesgo de lesión."
+    }
+  ],
+  "relatedSlugs": [
+    "asics-gel-resolution-9-analisis",
+    "suela-espiga-clay-vs-all-court-vs-omni-tenis",
+    "usar-zapatillas-tierra-batida-pista-dura-o-padel",
+    "mejores-zapatillas-tenis-tierra-batida"
+  ],
+  "wordCount": 1237,
+  "readTime": "6 min de lectura"
+}

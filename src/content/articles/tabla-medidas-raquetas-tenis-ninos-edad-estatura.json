@@ -1,0 +1,211 @@
+{
+  "id": 85,
+  "slug": "tabla-medidas-raquetas-tenis-ninos-edad-estatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Tabla de medidas de raquetas para niños (17\" a 26\") por estatura y edad",
+  "metaDescription": "Cómo medir el largo exacto de raqueta infantil en pulgadas para evitar lesiones de hombro y asegurar un aprendizaje técnico fluido.",
+  "primaryKeyword": "medidas raquetas tenis ninos edad estatura",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Ballfighter 23",
+    "Wilson US Open Junior 25",
+    "Head Radical Jr 26"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía de tallas junior (17\"–26\")",
+    "recommendedTension": "18–22 kg en modelos de grafito",
+    "gaugeOrWeight": "160–255 g según talla",
+    "playerLevel": "Iniciación infantil a Junior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir la medida correcta de raqueta infantil (de 17 a 26 pulgadas) manda siempre la estatura del niño por encima de su edad. Como regla práctica, con el niño de pie y el brazo relajado sujetando el puño, la punta del aro debe quedar justo a la altura del tobillo sin tocar el suelo. Si toca el suelo o le obliga a doblar el codo, la raqueta es demasiado larga.",
+  "products": [
+    {
+      "name": "Babolat Ballfighter 23",
+      "badge": "Ideal etapa naranja (7–9 años)",
+      "bestFor": "Niños de entre 115 y 130 cm que empiezan a jugar con bola naranja en pista reducida",
+      "stringOrGearType": "Raqueta infantil de aluminio ligero (23 pulgadas)",
+      "gaugeOrWeight": "205 g · 23\" (58,4 cm)",
+      "tensionOrSpec": "Encordada de fábrica · Aro 95\"",
+      "priceRange": "30–42 € / $35–45 USD",
+      "keySpecs": [
+        "Puño educativo con guías visuales de colores",
+        "Peso ligero de 205 g muy fácil de acelerar",
+        "Incluye funda básica de transporte",
+        "Aro amplio adaptado a pelota de punto naranja"
+      ],
+      "pros": [
+        "Ayuda a los niños a colocar correctamente la empuñadura",
+        "Muy resistente a golpes contra el suelo o la red",
+        "Excelente relación calidad-precio para etapa de crecimiento"
+      ],
+      "cons": [
+        "Material de aluminio que no conviene cuando ya compiten con bola verde",
+        "Talla superada rápidamente en estirones fuertes"
+      ],
+      "analysis": "La Babolat Ballfighter 23 es una de las opciones más didácticas para niños de 115 a 130 cm de estatura. Su principal ventaja frente a modelos genéricos es el diseño del puño con marcas de colores que enseñan visualmente al pequeño dónde colocar la mano para el golpe de derecha o el saque. Con 205 gramos y 23 pulgadas de longitud, permite ejecutar un swing completo sin arrastrar el brazo ni cargar el hombro.",
+      "queryES": "Babolat Ballfighter 23 raqueta tenis ninos",
+      "queryUS": "Babolat Ballfighter 23 junior tennis racquet"
+    },
+    {
+      "name": "Head Radical Jr 26",
+      "badge": "Transición a adulto (10–12 años)",
+      "bestFor": "Jóvenes de 140 a 152 cm con técnica en desarrollo que juegan con bola verde o amarilla",
+      "stringOrGearType": "Raqueta junior de grafito completo (26 pulgadas)",
+      "gaugeOrWeight": "245 g · 26\" (66,0 cm)",
+      "tensionOrSpec": "20–24 kg · Patrón 16x19",
+      "priceRange": "75–105 € / $89–109 USD",
+      "keySpecs": [
+        "Construcción 100 % grafito como las raquetas de adulto",
+        "Tecnología Auxetic para mejor absorción de impactos",
+        "Aro de 100 pulgadas cuadradas con patrón 16x19",
+        "Peso contenido de 245 g sin encordar"
+      ],
+      "pros": [
+        "Absorbe vibraciones mucho mejor que los modelos de aluminio",
+        "Permite reencordar con multifilamentos suaves a medida que progresan",
+        "Puente ideal antes de saltar a una raqueta de 27\" y 265–275 g"
+      ],
+      "cons": [
+        "Precio superior al de raquetas de iniciación",
+        "Demasiado larga para menores de 138 cm"
+      ],
+      "analysis": "Cuando un niño supera los 140 cm y empieza a pelotear con bolas verdes o amarillas de presión normal, seguir usando una raqueta de aluminio transmite vibraciones innecesarias al codo y limita el control. La Head Radical Jr 26 ya está fabricada en grafito real con tecnología Auxetic, pesa 245 gramos y ofrece un patrón 16x19 que facilita los primeros golpes liftados con total seguridad articular.",
+      "queryES": "Head Radical Jr 26 raqueta tenis",
+      "queryUS": "Head Radical Jr 26 tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué nunca debes comprar una raqueta junior 'para que le dure más años'",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes de madres y padres al comprar la primera raqueta de tenis es elegir una talla superior a la que corresponde al niño con la idea de amortizar la compra durante tres o cuatro temporadas. En el tenis infantil, ese ahorro sale muy caro en términos técnicos y físicos.",
+        "Una raqueta demasiado larga obliga al niño a flexionar el codo de forma antinatural para no golpear el suelo, retrasa el punto de impacto respecto al cuerpo y multiplica el peso de palanca sobre la articulación del hombro y la muñeca. El resultado habitual es que el menor acaba sujetando la raqueta con las dos manos en todos los golpes o adquiriendo vicios técnicos difíciles de corregir."
+      ],
+      "bullets": [
+        "Prevención de lesiones: un peso excesivo sobrecarga los cartílagos de crecimiento en hombro y codo.",
+        "Biomecánica limpia: la talla justa permite terminar el golpe por encima del hombro con fluidez.",
+        "Mejor coordinación: facilita centrar la pelota en la zona dulce del aro."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Haz la prueba del tobillo en casa o en tienda: con el niño erguido y el brazo completamente estirado hacia abajo sujetando el tapón de la raqueta, la cabeza del marco debe quedar a la altura del tobillo, nunca tocando el suelo."
+      }
+    },
+    {
+      "heading": "Tabla oficial de medidas de raquetas infantiles (17\" a 26\")",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla relaciona la longitud de la raqueta en pulgadas y centímetros con la estatura real del niño, su edad orientativa y el tipo de pelota de tenis recomendada según las etapas oficiales de aprendizaje (etapas roja, naranja y verde)."
+      ],
+      "table": {
+        "caption": "Guía de tallas de raquetas de tenis para niños por estatura, edad y pelota",
+        "headers": [
+          "Talla (Pulgadas / cm)",
+          "Estatura del niño",
+          "Edad orientativa",
+          "Peso aprox.",
+          "Pelota recomendada"
+        ],
+        "rows": [
+          [
+            "17\" (43,2 cm)",
+            "Menos de 90 cm",
+            "2 a 4 años",
+            "155–165 g",
+            "Espuma o Roja (75 % menos presión)"
+          ],
+          [
+            "19\" (48,3 cm)",
+            "90 a 100 cm",
+            "4 a 5 años",
+            "170–180 g",
+            "Roja (punto rojo)"
+          ],
+          [
+            "21\" (53,3 cm)",
+            "101 a 114 cm",
+            "5 a 6 años",
+            "180–195 g",
+            "Roja (punto rojo)"
+          ],
+          [
+            "23\" (58,4 cm)",
+            "115 a 129 cm",
+            "7 a 8 años",
+            "200–215 g",
+            "Naranja (50 % menos presión)"
+          ],
+          [
+            "25\" (63,5 cm)",
+            "130 a 140 cm",
+            "9 a 10 años",
+            "220–240 g",
+            "Naranja o Verde (25 % menos presión)"
+          ],
+          [
+            "26\" (66,0 cm)",
+            "141 a 152 cm",
+            "10 a 12 años",
+            "240–255 g",
+            "Verde o Amarilla estándar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Aluminio, compuesto o grafito: cuándo cambiar de material",
+      "level": 2,
+      "paragraphs": [
+        "En las tallas pequeñas (17\", 19\", 21\" y 23\"), prácticamente todas las raquetas del mercado están fabricadas en aluminio. Es un material ligero, económico y muy resistente a los roces contra la pista, perfecto mientras los niños golpean pelotas de espuma, rojas o naranjas que tienen menor masa y velocidad.",
+        "El salto importante llega a partir de las tallas 25\" y 26\". Si el niño solo juega una hora a la semana de forma recreativa, una raqueta de aluminio o compuesto sigue cumpliendo. Pero si entrena dos o más días por semana o empieza a jugar con pelotas verdes y amarillas de presión normal, conviene dar el salto a una raqueta de grafito 100 % (como la Head Radical Jr 26 o Babolat Pure Drive Jr 26), que absorbe mucho mejor el impacto y permite montar cordajes multifilamento suaves."
+      ]
+    },
+    {
+      "heading": "Cuándo dar el salto a la raqueta de adulto de 27 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Un joven tenista está preparado para pasar de la talla 26\" a una raqueta de adulto estándar de 27 pulgadas (68,5 cm) cuando supera los 152–155 cm de estatura y domina el intercambio regular con pelota amarilla sin perder la postura técnica.",
+        "Incluso entonces, la transición debe ser progresiva en peso: no pases directamente a una raqueta de 300 gramos. Lo ideal es elegir primero un modelo adulto ligero (Lite o Team) de entre 260 y 275 gramos sin encordar, con aro de 100 pulgadas y un cordaje multifilamento cómodo entre 21 y 23 kg."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si mi hijo está justo entre dos estaturas de la tabla?",
+      "answer": "Si el niño está en el límite entre dos tallas (por ejemplo, mide 129–130 cm entre 23\" y 25\"), elige la talla inferior si es principiante o tiene poca fuerza, y la talla superior únicamente si ya lleva tiempo jugando con buena técnica y coordinación."
+    },
+    {
+      "question": "¿Qué cordaje y tensión se recomienda en raquetas infantiles?",
+      "answer": "En raquetas de 17\" a 23\" basta con el nailon de fábrica. En raquetas de grafito de 25\" o 26\" que necesiten reencordado, utiliza siempre tripa sintética o multifilamento blando entre 18 y 21 kg; nunca pongas poliéster rígido en niños menores de 13 años."
+    },
+    {
+      "question": "¿Cómo saber si el grosor del puño de una raqueta junior es correcto?",
+      "answer": "Al empuñar la raqueta con agarre de derecha, debe caber aproximadamente el grosor del dedo meñique del propio niño entre las puntas de sus dedos y la palma de la mano. Las raquetas de 25\" y 26\" suelen llevar talla de puño L0 (4 pulgadas)."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "mejores-raquetas-tenis-ninos-junior",
+    "babolat-pure-drive-analisis-opiniones",
+    "babolat-pure-strike-analisis"
+  ],
+  "wordCount": 1290,
+  "readTime": "7 min de lectura"
+}

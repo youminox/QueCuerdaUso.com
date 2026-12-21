@@ -1,0 +1,193 @@
+{
+  "id": 175,
+  "slug": "causas-reales-codo-tenista-raqueta-cuerda-tecnica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Codo de tenista: ¿culpa del cordaje, la raqueta, el puño o la técnica?",
+  "metaDescription": "Checklist de los 5 factores que desencadenan la epicondilitis lateral en pista para atacar la raíz del problema y no solo el síntoma.",
+  "primaryKeyword": "causas codo de tenista raqueta cordaje tecnica",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Clash 100",
+    "Tecnifibre X-One Biphase 1.30",
+    "Wilson Pro Overgrip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Prevención de epicondilitis lateral",
+    "recommendedTension": "Bajar a 19–22 kg o pasar a multifilamento",
+    "gaugeOrWeight": "RA ≤ 64 y masa ≥ 295 g estable",
+    "playerLevel": "Jugadores con sobrecarga o prevención"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El codo de tenista (epicondilitis lateral) rara vez tiene un único culpable: suele desencadenarse por la suma de un cordaje demasiado rígido o muerto, una raqueta ligera y muy rígida (RA > 68), una talla de puño inadecuada que obliga a apretar en exceso y fallos técnicos como golpear tarde o forzar el revés a una mano con muñeca inestable.",
+  "products": [
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Máximo confort en brazo",
+      "bestFor": "Sustituir poliésteres duros y reducir el impacto en el tendón",
+      "stringOrGearType": "Multifilamento premium de fibras de poliamida y poliuretano",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "17–22 €/$ (set 12 m)",
+      "keySpecs": [
+        "Elasticidad cercana a la tripa natural",
+        "Absorción superior de vibraciones de alta frecuencia",
+        "Buena salida de bola sin exigir swing extremo",
+        "Tratamiento Biphasic para mayor resistencia al deshilachado"
+      ],
+      "pros": [
+        "Alivia notablemente el impacto seco respecto a cualquier monofilamento",
+        "Mantiene vivacidad jugable hasta la rotura",
+        "Excelente potencia fácil en peloteos largos"
+      ],
+      "cons": [
+        "Precio elevado frente a poliésteres comerciales",
+        "Menor durabilidad si eres rompedor agresivo con mucho topspin"
+      ],
+      "analysis": "Tecnifibre X-One Biphase 1.30 es uno de los cambios más efectivos que puede hacer un jugador que empieza a notar pinchazos en la cara externa del codo. Cuando juegas con un monofilamento de poliéster pasado de horas, el polímero pierde elasticidad y transfiere el choque del impacto directamente hacia los extensores del antebrazo. Al montar un multifilamento elástico como X-One Biphase, la cama de cuerdas se deforma progresivamente, prolongando el tiempo de contacto y filtrando las vibraciones nocivas antes de que lleguen al marco y a la muñeca.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje tenis",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    },
+    {
+      "name": "Wilson Clash 100",
+      "badge": "Marco de baja rigidez",
+      "bestFor": "Jugadores que necesitan una raqueta flexible sin perder estabilidad",
+      "stringOrGearType": "Raqueta de grafito flexible (tecnología FORTYFIVE)",
+      "gaugeOrWeight": "295 g sin encordar / Aro 645 cm² (100 sq in)",
+      "tensionOrSpec": "Rigidez ~55–57 RA / Patrón 16x19",
+      "priceRange": "210–260 €/$",
+      "keySpecs": [
+        "Índice de rigidez RA muy bajo (~56) frente a la media del mercado",
+        "Peso equilibrado de 295 g con buena masa estable",
+        "Balance head light (~310 mm) muy maniobrable",
+        "Gran punto dulce para reducir torsiones en golpes descentrados"
+      ],
+      "pros": [
+        "Filtra impactos fuera de centro sin castigar el epicóndilo",
+        "Apto tanto con multifilamento como con poliéster suave a baja tensión",
+        "Muy fácil de mover en defensa y en la red"
+      ],
+      "cons": [
+        "Sensación algo amortiguada para quienes buscan respuesta clásica muy seca",
+        "En bolas muy rápidas de competición puede requerir algo de peso extra"
+      ],
+      "analysis": "La Wilson Clash 100 destaca en el mercado precisamente porque rompe el vínculo habitual entre ligereza y rigidez extrema. Muchas raquetas de 280 o 295 gramos compensan la falta de masa con marcos muy rígidos (69–72 RA) que rebotan las vibraciones hacia el codo en cada golpe descentrado. Con su índice RA cercano a 56 y un balance hacia la mano, la Clash flexa de forma controlada en el impacto, ofreciendo un colchón mecánico real para jugadores en recuperación o que entrenan varias horas por semana sobre pista dura.",
+      "queryES": "Wilson Clash 100 raqueta tenis",
+      "queryUS": "Wilson Clash 100 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El cordaje muerto: el detonante silencioso más frecuente",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores atribuyen el dolor de codo a su raqueta cuando el problema real lleva meses montado en el tamiz. Un monofilamento de poliéster pierde sus propiedades elásticas tras 12 a 20 horas de juego activo, aunque no se haya roto. Cuando el poliéster se queda 'muerto', deja de estirarse en el impacto y transmite un golpe seco de alta frecuencia directo al tendón extensor común.",
+        "Encordar poliéster por encima de 24 kg en raquetas rígidas agrava todavía más el problema. Cambiar a un multifilamento, a una tripa sintética elástica o bajar la tensión del poliéster a 20–21 kg renovándolo cada pocas semanas suele producir un alivio inmediato."
+      ],
+      "bullets": [
+        "Poliéster pasado de horas: primer sospechoso si el dolor apareció sin cambiar de raqueta.",
+        "Tensión excesiva (> 24 kg): reduce el efecto trampolín y multiplica el choque inicial.",
+        "Calibre grueso (1.30 mm en poliéster): más rígido que un 1.20 mm equivalente."
+      ]
+    },
+    {
+      "heading": "Raqueta demasiado ligera o demasiado rígida: el efecto masa",
+      "level": 2,
+      "paragraphs": [
+        "Existe la falsa creencia de que una raqueta ligera de 260–275 gramos protege mejor el brazo. En realidad, cuando impactas contra una pelota rápida con un marco muy ligero, la raqueta retrocede bruscamente y tu antebrazo tiene que absorber la diferencia de momento lineal, especialmente si golpeas fuera del punto dulce.",
+        "Si a esa falta de masa se suma una rigidez estructural alta (RA superior a 68), el marco no flexa y transfiere toda la energía residual al codo. Un peso en torno a 295–305 gramos con balance hacia el mango y una rigidez moderada (RA ≤ 64) absorbe mucha más fuerza de choque."
+      ],
+      "table": {
+        "caption": "Checklist de los 5 factores que provocan epicondilitis lateral",
+        "headers": [
+          "Factor evaluado",
+          "Situación de riesgo",
+          "Corrección práctica en pista"
+        ],
+        "rows": [
+          [
+            "Cordaje y tensión",
+            "Poliéster viejo o tensado > 24 kg",
+            "Pasar a multifilamento o poliéster blando a 20–21 kg"
+          ],
+          [
+            "Rigidez y peso de raqueta",
+            "Marco ligero (< 280 g) y rígido (RA > 68)",
+            "Subir a 295–300 g con RA ≤ 64 y balance HL"
+          ],
+          [
+            "Talla de puño y overgrip",
+            "Puño muy fino o muy grueso; overgrip gastado",
+            "Ajustar talla L2/L3 con espacio de 1 dedo y overgrip nuevo"
+          ],
+          [
+            "Técnica de golpeo",
+            "Punto de impacto tardío o revés con codo adelantado",
+            "Impactar delante del cuerpo con rotación de tronco"
+          ],
+          [
+            "Carga y pelotas",
+            "Pelotas húmedas/pesadas y aumento brusco de horas",
+            "Evitar pelotas viejas o mojadas y dosificar sesiones"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El tamaño del puño y la tensión muscular al sujetar la raqueta",
+      "level": 2,
+      "paragraphs": [
+        "Un puño demasiado pequeño provoca que la raqueta gire en la mano en bolas descentradas, obligando a los músculos extensores del antebrazo a contraerse con fuerza refleja para estabilizar el marco. Por el contrario, un puño excesivamente grueso impide soltar la muñeca y mantiene el antebrazo en tensión constante durante todo el peloteo.",
+        "La comprobación clásica sigue siendo válida: al empuñar de derecha, debe caber aproximadamente el grosor de un dedo índice entre las yemas de los dedos y la base del pulgar. Igualmente importante es renovar el overgrip cuando pierde adherencia: si la raqueta resbala, aprietas el mango inconscientemente un 30 % más fuerte."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si no quieres renunciar al control de tus cuerdas verticales pero te duele el codo, prueba un híbrido con multifilamento en las verticales y poliéster suave redondo en las horizontales (o viceversa a baja tensión) antes de descartar por completo tu raqueta actual."
+      }
+    },
+    {
+      "heading": "Errores técnicos que sobrecargan el epicóndilo aunque uses buen material",
+      "level": 2,
+      "paragraphs": [
+        "Ni el mejor multifilamento del mercado compensa una mecánica defectuosa. El desencadenante técnico número uno de la epicondilitis lateral es llegar tarde al revés a una mano, impactando detrás de la cadera con la muñeca doblada hacia atrás y el codo liderando el golpe en extensión forzada.",
+        "Otro fallo habitual ocurre en la derecha con exceso de 'muñecazo' para buscar topspin cuando los pies no están colocados, o al intentar frenar una volea rápida dejando la muñeca blanda. Trabajar el punto de impacto delante del cuerpo y usar el giro de hombros descarga inmediatamente el tendón del codo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve de algo el antivibrador de silicona para curar el codo de tenista?",
+      "answer": "El antivibrador elimina el sonido agudo y las vibraciones de alta frecuencia de las cuerdas tras el impacto, lo que aporta mejor sensación acústica, pero no reduce el choque estructural que llega al brazo. Para proteger el tendón necesitas actuar sobre el tipo de cordaje, la tensión, la rigidez del marco y tu técnica."
+    },
+    {
+      "question": "¿Es mejor jugar con tripa sintética o con multifilamento si tengo molestias?",
+      "answer": "Ambos son mucho más seguros que el poliéster para el codo, pero el multifilamento de calidad (como Tecnifibre X-One Biphase o Wilson NXT) ofrece mayor elasticidad y absorción de vibraciones que una tripa sintética básica de núcleo sólido. Es la opción más recomendable mientras recuperas el brazo."
+    },
+    {
+      "question": "¿Debo dejar de jugar por completo si siento dolor en el codo?",
+      "answer": "Si el dolor aparece en actividades cotidianas como levantar una taza o girar un pomo, conviene parar temporalmente y consultar a un fisioterapeuta deportivo para tratar el tendón con ejercicios excéntricos. Volver a pista sin corregir cuerda, puño y técnica hará que la molestia reaparezca en pocos días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "tecnifibre-x-one-biphase-analisis",
+    "wilson-nxt-cordaje-multifilamento-analisis",
+    "mejores-cordajes-tenis-principiantes"
+  ],
+  "wordCount": 1334,
+  "readTime": "7 min de lectura"
+}

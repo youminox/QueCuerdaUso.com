@@ -1,0 +1,225 @@
+{
+  "id": 301,
+  "slug": "yonex-polytour-pro-vs-luxilon-alu-power",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Yonex PolyTour Pro vs Luxilon ALU Power: confort frente a potencia",
+  "metaDescription": "¿Prefieres la suavidad y constancia de PolyTour Pro o la chispa directa de ALU Power? Tabla técnica y recomendación según tu raqueta.",
+  "primaryKeyword": "yonex polytour pro vs luxilon alu power",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Luxilon ALU Power 1.25",
+    "Head Hawk Touch 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Monofilamento co-poliéster liso (sección redonda)",
+    "recommendedTension": "20–23 kg (44–51 lbs)",
+    "gaugeOrWeight": "1.25 mm (calibre 16L)",
+    "playerLevel": "Intermedio avanzado a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Yonex PolyTour Pro 1.25 es un poliéster redondo mucho más suave, cómodo para el codo y predecible en su pérdida de tensión, ideal para jugadores frecuentes de club. Luxilon ALU Power 1.25 ofrece una chispa explosiva, tacto metálico único y potencia controlable inigualable en las primeras horas, aunque es más rígido, más caro y pierde su punto óptimo más rápido.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Yonex PolyTour Pro vs Luxilon ALU Power (1.25 mm)",
+    "headers": [
+      "Modelo",
+      "Confort articular",
+      "Potencia / Chispa",
+      "Estabilidad de tensión",
+      "Precio habitual (12 m)"
+    ],
+    "rows": [
+      [
+        "Yonex PolyTour Pro 1.25",
+        "Alto (para ser poliéster)",
+        "Media (muy controlada)",
+        "Muy buena",
+        "10–14 € / $"
+      ],
+      [
+        "Luxilon ALU Power 1.25",
+        "Medio-bajo (firme)",
+        "Muy alta (explosiva)",
+        "Media (cae tras 8–10 h)",
+        "18–24 € / $"
+      ],
+      [
+        "Head Hawk Touch 1.25",
+        "Alto",
+        "Media-baja (control puro)",
+        "Sobresaliente",
+        "12–16 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "El poliéster más equilibrado y cómodo",
+      "bestFor": "Jugadores intermedios y avanzados que buscan control suave sin castigar el brazo",
+      "stringOrGearType": "Monofilamento co-poliéster liso",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "10–14 € / 11–15 $ (set 12 m)",
+      "keySpecs": [
+        "Sección circular uniforme para un snapback limpio y predecible",
+        "Compuesto más elástico que reduce el choque en impactos descentrados",
+        "Disponible en amarillo flúor, grafito y azul",
+        "Excelente relación prestaciones-precio en bobina de 200 m"
+      ],
+      "pros": [
+        "Muy amigable con el codo y la muñeca dentro del mundo del poliéster",
+        "Mantiene sensaciones consistentes durante más sesiones que ALU Power",
+        "Cuesta casi la mitad por set que Luxilon"
+      ],
+      "cons": [
+        "Menor efecto trampolín y potencia pura que ALU Power",
+        "Al ser liso, genera algo menos de mordida que poliésteres perfilados"
+      ],
+      "analysis": "Yonex PolyTour Pro 1.25 es uno de los cordajes más recomendados por encordadores para dar el salto al monofilamento sin arrepentirse. Su gran virtud es el equilibrio: ofrece el control direccional y la baja potencia de un poliéster de competición, pero con una elasticidad suave que filtra las vibraciones secas en raquetas modernas como EZONE 100 o Pure Drive. En pista, la pelota responde de manera muy lineal a la velocidad de tu brazo y la pérdida de tensión resulta gradual y manejable. Para jugadores de club que no quieren cambiar cuerdas cada semana, es difícil encontrar un poliéster redondo más fiable.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 125 tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "La leyenda del circuito profesional",
+      "bestFor": "Competidores con swing rápido que quieren máxima chispa y precisión en cada torneo",
+      "stringOrGearType": "Monofilamento co-poliéster con aluminio",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–22 kg (44–49 lbs)",
+      "priceRange": "18–24 € / 20–25 $ (set 12 m)",
+      "keySpecs": [
+        "Fórmula exclusiva de co-poliéster con fibras de aluminio integradas",
+        "Respuesta viva e inmediata con altísima precisión en golpes rápidos",
+        "El cordaje más utilizado en el circuito ATP/WTA durante décadas",
+        "Disponible en plata clásico, azul hielo y lima"
+      ],
+      "pros": [
+        "Sensación única de potencia explosiva combinada con control total",
+        "Conexión extraordinaria con la pelota en golpes de ataque y saque",
+        "Gran rendimiento también en encordados híbridos con tripa natural"
+      ],
+      "cons": [
+        "Pierde su chispa inicial y cae de tensión tras 8–10 horas de juego intenso",
+        "Precio elevado y tacto más exigente para brazos sensibles"
+      ],
+      "analysis": "Luxilon ALU Power 1.25 es historia viva del tenis por una razón física concreta: cuando está fresco, logra combinar una rigidez que frena la bola larga con un retorno elástico instantáneo que acelera el golpe ganador. Ningún otro poliéster iguala exactamente esa sensación metálica, nítida y potente en las primeras seis u ocho horas de uso. Sin embargo, ese rendimiento de élite tiene un precio: literalmente cuesta casi el doble que PolyTour Pro, transmite más impacto si golpeas tarde y decae de forma apreciable cuando acumula horas en el raquetero. Por eso brilla especialmente en torneos o en híbrido.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje tenis",
+      "queryUS": "Luxilon ALU Power 125 tennis string"
+    },
+    {
+      "name": "Head Hawk Touch 1.25",
+      "badge": "Alternativa de tacto y retención",
+      "bestFor": "Jugadores avanzados de raqueta clásica que buscan máximo tacto y durabilidad de tensión",
+      "stringOrGearType": "Monofilamento co-poliéster liso",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "12–16 € / 14–18 $ (set 12 m)",
+      "keySpecs": [
+        "Tecnología Crystal Core para equilibrar núcleo blando y capa exterior firme",
+        "Excelente retención de tensión a lo largo de varias semanas",
+        "Tacto muy conectado para voleas, dejadas y golpes planos",
+        "Menor caída de prestaciones que ALU Power"
+      ],
+      "pros": [
+        "Mantiene la tensión de forma sobresaliente",
+        "Más suave que ALU Power con gran control direccional",
+        "Precio intermedio muy razonable"
+      ],
+      "cons": [
+        "Menos potencia fácil y chispa que Luxilon ALU Power",
+        "Exige generar velocidad propia para desbordar al rival"
+      ],
+      "analysis": "Head Hawk Touch es la tercera vía si te gusta el perfil redondo de PolyTour Pro y ALU Power pero priorizas la estabilidad de tensión por encima de la potencia explosiva. Se siente algo más firme que el Yonex pero mucho más dócil y duradero en prestaciones que el Luxilon.",
+      "queryES": "Head Hawk Touch 1.25 cordaje tenis",
+      "queryUS": "Head Hawk Touch 17 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Sensación en pista: suavidad constante vs chispa explosiva",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre Yonex PolyTour Pro y Luxilon ALU Power se percibe en los primeros diez golpes. PolyTour Pro amortigua el impacto de forma limpia y ofrece una salida de bola moderada y muy predecible: si aceleras el brazo, la pelota profundiza; si bloqueas un resto, la bola cae dentro sin salir disparada.",
+        "Luxilon ALU Power tiene una personalidad mucho más eléctrica. Al golpear fuerte, el cordaje devuelve una energía extra acompañada de un sonido seco característico y una precisión milimétrica. Es esa chispa la que ha enamorado a generaciones de profesionales, aunque exige un swing rápido y centrado para exprimirla."
+      ],
+      "callout": {
+        "label": "Regla de tensión",
+        "text": "Con Luxilon ALU Power encuerda siempre entre 1 y 2 kg más bajo que con un sintético o un poliéster blando; entre 20 y 22 kg ofrece su mejor combinación de control y punto dulce."
+      }
+    },
+    {
+      "heading": "Retención de tensión y coste por hora de tenis",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el jugador de club debe hacer números con frialdad. Luxilon ALU Power es legendario durante sus primeras 6 a 10 horas de juego, pero a partir de ese umbral sufre una caída brusca de elasticidad: el lecho de cuerdas se vuelve más muerto, vibra más y pierde ese punto mágico de respuesta.",
+        "Yonex PolyTour Pro pierde tensión de forma mucho más progresiva y noble, manteniendo un rendimiento sólido durante 12 a 18 horas en jugadores de club antes de pedir el cambio. Sumado a que su precio por set y por bobina de 200 m es bastante inferior, resulta mucho más rentable para entrenamientos semanales."
+      ],
+      "bullets": [
+        "Si encuerdas cada 15–20 horas: Yonex PolyTour Pro te dará un rendimiento mucho más estable.",
+        "Si compites en torneo y encuerdas con frecuencia: Luxilon ALU Power te da un techo de rendimiento único.",
+        "En raquetas rígidas (>68 RA), PolyTour Pro protege mucho mejor el codo."
+      ]
+    },
+    {
+      "heading": "Cómo combinarlos según tu raqueta (aro 98 vs aro 100)",
+      "level": 2,
+      "paragraphs": [
+        "En raquetas de potencia de aro 100 (como Babolat Pure Drive o Yonex EZONE 100), Yonex PolyTour Pro 1.25 a 22–23 kg doma el exceso de salida del marco manteniendo el confort articular. Si montas ALU Power en una Pure Drive, asegúrate de no pasar de 22 kg para no convertir el conjunto en una tabla demasiado rígida.",
+        "En marcos clásicos de control de aro 97 o 98 (como Wilson Blade 98 o Yonex VCORE Pro/Percept), Luxilon ALU Power a 20–21 kg aporta esa viveza y profundidad extra que a veces falta al defender, mientras que PolyTour Pro a 21 kg prioriza la comodidad y la regularidad."
+      ]
+    },
+    {
+      "heading": "Veredicto: cuándo elegir PolyTour Pro y cuándo ALU Power",
+      "level": 2,
+      "paragraphs": [
+        "Elige Yonex PolyTour Pro 1.25 si juegas varias veces por semana, valoras cuidar tu brazo, buscas un poliéster consistente durante semanas y quieres una relación calidad-precio excelente.",
+        "Elige Luxilon ALU Power 1.25 si compites a nivel alto, tienes un brazo sano con swing rápido, encuerdas con regularidad y buscas ese plus incomparable de chispa, precisión y potencia en los momentos clave."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta al comprar en Amazon",
+    "paragraphs": [
+      "En ambos modelos el calibre 1.25 mm (16L) es el estándar más versátil. Yonex PolyTour Pro también se vende en 1.20 mm (para más efecto y tacto) y 1.30 mm (para máxima duración); Luxilon ALU Power dispone de versiones como ALU Power Rough (texturizada para más spin) o Soft.",
+      "Si ya sabes que PolyTour Pro encaja con tu brazo, la bobina de 200 metros en Amazon ofrece uno de los mejores costes por encordado de todo el mercado de competición."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es verdad que el Luxilon ALU Power pierde tensión muy rápido?",
+      "answer": "Sí, es una característica conocida del modelo. Ofrece un rendimiento espectacular durante las primeras 6 a 10 horas de juego intenso, tras las cuales cae de tensión y pierde su viveza característica más rápido que otros poliésteres modernos."
+    },
+    {
+      "question": "¿Cuál es más cómodo para el codo: PolyTour Pro o ALU Power?",
+      "answer": "Yonex PolyTour Pro es claramente más suave y amigable con el codo y la muñeca. ALU Power es un poliéster más firme y exigente, especialmente si se encuerda por encima de 23 kg o en raquetas rígidas."
+    },
+    {
+      "question": "¿De qué color conviene comprar el Yonex PolyTour Pro?",
+      "answer": "En la práctica, los encordadores suelen coincidir en que el amarillo clásico es ligeramente más elástico y vivo, mientras que el grafito (negro) resulta un punto más firme y controlado, aunque la diferencia es sutil."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "mejores-cordajes-tenis-calidad-precio",
+    "mejores-cordajes-tenis-efectos-topspin",
+    "mejores-bobinas-cordaje-tenis-200m"
+  ],
+  "wordCount": 1458,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,190 @@
+{
+  "id": 247,
+  "slug": "influencia-pelota-pesada-desgaste-cordaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cómo una pelota pesada y deshilachada acelera la rotura de tu cordaje",
+  "metaDescription": "La relación oculta entre jugar con botes gastados en tierra húmeda y la pérdida prematura de tensión en poliésteres finos 1.20–1.25 mm.",
+  "primaryKeyword": "pelota pesada desgasta cordaje tension tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head Tour XT",
+    "Babolat RPM Blast 1.25",
+    "Pascal Box 3B"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Física del impacto pelota-cuerda",
+    "recommendedTension": "Evitar calibres < 1.20 mm con bola húmeda",
+    "gaugeOrWeight": "Pelota estándar 58 g vs húmeda > 65 g",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una pelota gastada, blanda o cargada de humedad y tierra batida aumenta varios gramos de peso efectivo y prolonga el tiempo de deformación sobre la malla. Al aplastarse sin rebote limpio, exige más fuerza de brazo y somete a los poliésteres finos (1.20–1.25 mm) a mayor elongación repetida, acelerando la caída de tensión, la aparición de muescas por arenilla y las vibraciones hacia el codo.",
+  "products": [
+    {
+      "name": "Head Tour XT",
+      "badge": "Fieltro resistente a humedad",
+      "bestFor": "Jugadores de club en tierra batida o climas húmedos que buscan tacto consistente sin pelotas esponja",
+      "stringOrGearType": "Pelota presurizada de competición con tecnología Impact Core",
+      "gaugeOrWeight": "57,5 g aprox. · Fieltro Encore de alta densidad",
+      "tensionOrSpec": "Bote vivo y controlado · Homologación ITF",
+      "priceRange": "7–9 € / $8–10 USD (bote 3 o 4 pelotas)",
+      "keySpecs": [
+        "Fieltro tratado para minimizar el apelmazamiento en tierra húmeda",
+        "Núcleo Impact Core diseñado para ofrecer toque preciso en golpes rápidos",
+        "Menor tendencia a hincharse y volverse excesivamente pesada tras dos sets",
+        "Buena retención de presión inicial en partidos largos"
+      ],
+      "pros": [
+        "Mantiene un tamaño y peso más estables que otras pelotas en polvo de ladrillo",
+        "No castiga en exceso el cordaje con pelusa deshilachada en el primer set",
+        "Tacto muy nítido en voleas y saques"
+      ],
+      "cons": [
+        "En pista dura muy rápida puede resultar algo más viva los primeros juegos",
+        "Precio ligeramente superior al de botes básicos de entrenamiento"
+      ],
+      "analysis": "Cuando juegas en tierra batida recién regada o con humedad ambiental, una pelota con fieltro demasiado flojo absorbe agua y polvo rojo como una esponja, pasando de 58 gramos a más de 65 en cuestión de veinte minutos. La Head Tour XT destaca por un tejido de fieltro más compacto que recoge menos barro y resiste mejor el deshilachado. Al conservar su esfericidad y peso reglamentario durante más juegos, protege tanto tu encordado fino como tus articulaciones.",
+      "queryES": "Head Tour XT pelotas tenis",
+      "queryUS": "Head Tour XT tennis balls"
+    },
+    {
+      "name": "Pascal Box 3B",
+      "badge": "Presión siempre óptima",
+      "bestFor": "Tenistas que reutilizan botes entre semana y quieren evitar el impacto pesado de pelotas blandas",
+      "stringOrGearType": "Presurizador de pelotas con manómetro integrado",
+      "gaugeOrWeight": "Capacidad 3 pelotas · Bomba manual",
+      "tensionOrSpec": "Mantiene 14–15 PSI entre sesiones",
+      "priceRange": "45–55 € / $50–60 USD",
+      "keySpecs": [
+        "Evita que el núcleo pierda gas entre partidos",
+        "Manómetro calibrado para no pasarse de presión",
+        "Permite jugar siempre con bote vivo sin estrenar bote cada día"
+      ],
+      "pros": [
+        "Impide que la pelota se vuelva blanda y pesada para el cordaje",
+        "Ahorra dinero en botes nuevos y protege encordados finos de 1.20 mm"
+      ],
+      "cons": [
+        "No limpia la tierra incrustada: conviene cepillar la pelota antes de guardarla",
+        "Requiere espacio extra dentro del raquetero"
+      ],
+      "analysis": "A menudo se culpa al cordaje de haber perdido salida de bola a las pocas horas, cuando el verdadero culpable es un bote de pelotas con apenas 8 PSI de presión interna. Guardar las pelotas en un Pascal Box 3B al salir de pista garantiza que, en el siguiente entrenamiento, el núcleo siga respondiendo con firmeza. De ese modo, la pelota rebota en el tiempo justo sobre la malla sin obligarte a forzar el brazo ni estirar en exceso las cuerdas.",
+      "queryES": "Pascal Box 3B presurizador tenis",
+      "queryUS": "Pascal Box 3B tennis ball pressurizer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una pelota muerta o húmeda castiga tanto al cordaje",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores piensan que una pelota vieja y blanda es más suave para la raqueta y para las cuerdas, pero en términos físicos sucede exactamente lo contrario. Una pelota presurizada sana (14 PSI) se comprime lo justo al chocar contra el encordado y devuelve energía elástica en apenas 4 o 5 milisegundos, permitiendo un intercambio limpio.",
+        "Cuando esa pelota ha perdido presión o se ha empapado de humedad en tierra batida, su masa aumenta y su estructura se vuelve fofa. Al impactar, se aplasta demasiado contra el centro de la malla y arrastra las cuerdas durante más tiempo, obligando al jugador a acelerar con más violencia para que la bola cruce la red."
+      ],
+      "bullets": [
+        "Pelota húmeda = +5 a +8 gramos extra de masa golpeando el mismo punto dulce.",
+        "Fieltro deshilachado (pelota 'peluda') = mayor fricción y frenado aerodinámico que exige golpes más fuertes.",
+        "Polvo de ladrillo incrustado = micro-lija que sierra las intersecciones entre verticales y horizontales."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si entrenas habitualmente con pelotas de canasto gastadas o en tierra húmeda, evita calibres ultrafinos de 1.15 o 1.20 mm. Un poliéster 1.25 o 1.30 mm soporta mucho mejor la masa extra y la abrasión de la sílice."
+      }
+    },
+    {
+      "heading": "Comparativa de impacto: pelota fresca vs pelota pesada y gastada",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar cómo afecta el estado de la pelota tanto a la vida útil de tu encordado como a la fatiga de tu antebrazo, observa la diferencia entre jugar con un bote en condiciones óptimas y estirar demasiado un juego de pelotas."
+      ],
+      "table": {
+        "caption": "Efecto del estado de la pelota sobre el cordaje y la biomecánica del golpe",
+        "headers": [
+          "Estado de la pelota",
+          "Peso y presión aprox.",
+          "Comportamiento del cordaje",
+          "Riesgo principal"
+        ],
+        "rows": [
+          [
+            "Nueva / Presurizada",
+            "57–58 g · 13–14 PSI",
+            "Deflexión limpia y snapback rápido",
+            "Desgaste normal y predecible"
+          ],
+          [
+            "Sin presión (bote viejo)",
+            "58 g · < 8 PSI",
+            "Mayor hundimiento, pérdida acelerada de tensión",
+            "Forzar el swing y sobrecargar codo/muñeca"
+          ],
+          [
+            "Deshilachada en pista dura",
+            "55–57 g · Fieltro liso",
+            "Resbalamiento irregular y menor agarre",
+            "Falta de control y tiros que flotan"
+          ],
+          [
+            "Empapada en tierra húmeda",
+            "63–67 g · Fieltro sucio",
+            "Abrasión por sílice y muescas rápidas",
+            "Rotura prematura en poliéster 1.20 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El doble golpe al poliéster fino: caída de tensión y muescas por tierra",
+      "level": 2,
+      "paragraphs": [
+        "Los monofilamentos de poliéster modernos en calibres finos (1.20 mm o 1.23 mm) están diseñados para ofrecer máximo tacto y spin frente a pelotas vivas, pero tienen poca masa plástica para absorber impactos pesados continuos. Al golpear cientos de pelotas despresurizadas o húmedas, el polímero sufre picos de estiramiento que aceleran la relajación molecular, dejando el encordado 'muerto' en menos de diez horas.",
+        "Al mismo tiempo, cada vez que una pelota cargada de polvo de ladrillo húmedo impacta contra la raqueta, libera partículas minerales justo en los cruces donde las cuerdas deslizan. Esas partículas actúan como pasta abrasiva y excavan surcos en las verticales hasta provocar la rotura anticipada."
+      ]
+    },
+    {
+      "heading": "Cómo proteger tu cordaje si juegas con botes usados o en invierno",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta estrenar bote cada partido para cuidar tu raqueta, pero sí aplicar tres hábitos sencillos. Primero, cepilla suavemente las pelotas con una toalla seca al terminar en tierra batida antes de guardarlas en un presurizador; así evitas que la humedad selle el polvo dentro del fieltro.",
+        "Segundo, si sabes que vas a disputar un partido nocturno con rocío o en pista recién regada, lleva preparada una segunda raqueta con calibre 1.25 o 1.30 mm y deja la de 1.20 mm para días secos con bola rápida. Tercero, cambia las pelotas del canasto cuando suenen huecas y pesadas al botar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De verdad una pelota gastada hace que se rompa antes el cordaje?",
+      "answer": "Sí, especialmente en tierra batida o clima húmedo. Aunque una pelota blanda tenga menos presión interna, al volverse más pesada y sucia obliga al tenista a golpear más fuerte y deposita arenilla abrasiva en los cruces del cordaje, acelerando tanto la pérdida de tensión como el corte por muesca."
+    },
+    {
+      "question": "¿Es malo entrenar con pelotas muy viejas si tengo un cordaje de poliéster rígido?",
+      "answer": "Es una combinación poco recomendable para el brazo. Un poliéster rígido ya transmite vibración, y si la pelota está muerta y pesada, tendrás que imprimir más fuerza en cada golpe, aumentando la fatiga en muñeca y codo."
+    },
+    {
+      "question": "¿Cuándo debo retirar una pelota húmeda de un partido?",
+      "answer": "En cuanto notes que el fieltro está oscuro, apelmazado y al botar en el suelo apenas sube a la altura habitual. Seguir jugando con ella no solo arruina el ritmo del partido, sino que castiga innecesariamente tus cuerdas y tu hombro en el saque."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "guia-pelotas-transicion-itf-play-stay-ninos",
+    "como-limpiar-secar-pelotas-tenis-tierra-batida",
+    "pelotas-entrenamiento-canasto-vs-competicion-itf"
+  ],
+  "wordCount": 1253,
+  "readTime": "6 min de lectura"
+}

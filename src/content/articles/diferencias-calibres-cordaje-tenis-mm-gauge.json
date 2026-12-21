@@ -1,0 +1,203 @@
+{
+  "id": 33,
+  "slug": "diferencias-calibres-cordaje-tenis-mm-gauge",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Calibres de cordaje de tenis (1.15 a 1.35 mm): equivalencia Gauge y uso",
+  "metaDescription": "Aprende a elegir entre calibre fino (1.20 mm / 17L), medio (1.25 mm / 17) y grueso (1.30 mm / 16) según spin, tacto y frecuencia de rotura.",
+  "primaryKeyword": "calibres cordaje tenis diferencias mm gauge",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Solinco Hyper-G 1.20 / 1.25 / 1.30",
+    "Luxilon ALU Power 1.25",
+    "Head Lynx Tour 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía técnica de calibres (mm y Gauge)",
+    "recommendedTension": "Ajuste ±1 kg al cambiar de calibre",
+    "gaugeOrWeight": "1.15 mm (18) a 1.35 mm (15L)",
+    "playerLevel": "Todos los niveles y patrones de encordado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calibre de un cordaje mide su grosor en milímetros (y su equivalente americano en Gauge, donde a mayor número más fina es la cuerda). Un calibre fino (1.20 mm / 17L) aporta más mordida de efecto, tacto y potencia, pero rompe antes. El 1.25 mm (17) es el estándar universal, mientras el 1.30 mm (16) prioriza control plano y máxima durabilidad.",
+  "products": [
+    {
+      "name": "Solinco Hyper-G (1.20 / 1.25 / 1.30 mm)",
+      "badge": "Ideal para probar calibres",
+      "bestFor": "Jugadores que quieren notar exactamente cómo cambia el spin y la rigidez al subir o bajar 0,05 mm en el mismo co-poliéster cuadrado.",
+      "stringOrGearType": "Monofilamento co-poliéster perfil cuadrado",
+      "gaugeOrWeight": "Disponible en 1.15, 1.20, 1.25 y 1.30 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "11–14 € / 12–15 $ (set 12 m)",
+      "keySpecs": [
+        "Sección cuadrada de 4 aristas vivas para morder la pelota",
+        "Amplia oferta de calibres desde 1.15 mm (18) hasta 1.30 mm (16)",
+        "Excelente retención de tensión en calibre 1.25 mm",
+        "Respuesta firme y predecible en golpes con topspin"
+      ],
+      "pros": [
+        "Permite comparar sensaciones entre 1.20 y 1.30 mm manteniendo el mismo compuesto",
+        "En 1.20 mm genera una salida con efecto sobresaliente en patrones 18x20"
+      ],
+      "cons": [
+        "El perfil cuadrado en 1.30 mm puede sentirse muy rígido en raquetas ligeras",
+        "Pierde arista tras 12–15 horas de juego agresivo"
+      ],
+      "analysis": "Solinco Hyper-G es uno de los mejores bancos de pruebas para entender la diferencia entre calibres en pista. En 1.20 mm (17L) ofrece una flexión inmediata y una mordida brutal en derechas liftadas, ideal si juegas con un patrón cerrado 18x20 o buscas ayuda extra de spin. Al pasar a 1.25 mm (17) encuentras el equilibrio perfecto entre durabilidad y respuesta, mientras que el 1.30 mm (16) frena la salida de bola para pegadores planos que rompen cuerda cada pocas horas.",
+      "queryES": "Solinco Hyper-G 1.25 cordaje tenis",
+      "queryUS": "Solinco Hyper-G tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25 mm (16L)",
+      "badge": "Referencia profesional en 1.25 mm",
+      "bestFor": "Jugadores avanzados que buscan precisión quirúrgica y tacto conectado en el calibre intermedio estándar.",
+      "stringOrGearType": "Co-poliéster con aluminio y fibras de éter",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "18–22 € / 20–24 $ (set 12 m)",
+      "keySpecs": [
+        "Calibre 1.25 mm con tolerancia de fabricación milimétrica",
+        "Tacto metálico limpio y gran control direccional",
+        "Referencia del circuito ATP en calibre medio",
+        "Compatible con montajes híbridos junto a tripa o multifilamento"
+      ],
+      "pros": [
+        "Equilibrio magistral entre precisión, velocidad de bola y sensación",
+        "Funciona bien tanto en patrones 16x19 como en 18x20"
+      ],
+      "cons": [
+        "Caída de tensión apreciable pasadas las 10–12 horas de golpeo fuerte",
+        "Precio por set superior al promedio de poliésteres"
+      ],
+      "analysis": "Luxilon ALU Power 1.25 mm demuestra por qué el 1.25 mm domina el tenis moderno. Con un diámetro exacto de 1.25 mm (etiquetado por Luxilon como 16L según su escala interna), ofrece suficiente masa para soportar golpes planos a alta velocidad sin ceder en control, pero es lo bastante fino como para encajar en los surcos del fieltro y generar un snapback rápido.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje tenis",
+      "queryUS": "Luxilon ALU Power 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla de equivalencias entre milímetros (mm) y Gauge (G)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores quebraderos de cabeza al comprar cordaje online es que las marcas europeas suelen destacar el grosor en milímetros (1.25 mm) mientras las marcas estadounidenses priorizan el sistema Gauge (17, 17L, 16). Además, no existe una norma industrial única: un 1.25 mm puede figurar como 17 en Babolat o Solinco y como 16L en Luxilon o Wilson.",
+        "La regla básica del Gauge es inversa: cuanto mayor es el número de Gauge, más fina es la cuerda. Si añades una 'L' (Light), significa un paso intermedio ligeramente más delgado que ese número entero."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica de calibres de cordaje de tenis (mm vs Gauge)",
+        "headers": [
+          "Grosor (mm)",
+          "Gauge habitual",
+          "Perfil físico",
+          "Durabilidad",
+          "Recomendado para"
+        ],
+        "rows": [
+          [
+            "1.15 – 1.18 mm",
+            "18 / 18L",
+            "Ultrafino",
+            "Baja (rotura rápida)",
+            "Patrones 18x20 cerrados, toque y máximo spin sin rotura"
+          ],
+          [
+            "1.20 mm",
+            "17L",
+            "Fino",
+            "Media-baja",
+            "Jugadores que buscan efecto, salida fácil y confort en brazo"
+          ],
+          [
+            "1.25 mm",
+            "17 (o 16L)",
+            "Medio estándar",
+            "Media-alta",
+            "Uso universal en raquetas 16x19 y 100 sq in"
+          ],
+          [
+            "1.30 mm",
+            "16",
+            "Grueso",
+            "Alta",
+            "Rompedores frecuentes, pegadores planos y multifilamentos"
+          ],
+          [
+            "1.35 mm",
+            "15L",
+            "Extragrueso",
+            "Muy alta",
+            "Tripa sintética/multifilamento en jugadores de altísima rotura"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo cambia tu golpe al pasar de 1.20 mm a 1.30 mm",
+      "level": 2,
+      "paragraphs": [
+        "Variar tan solo 0,05 o 0,10 milímetros el diámetro de la cuerda modifica tres variables físicas en la raqueta: la rigidez del lecho de cuerdas, el peso en la cabeza (swingweight) y el agarre sobre el fieltro de la pelota.",
+        "Un calibre fino de 1.20 mm se estira con menos fuerza ante el mismo impacto, lo que amplía ligeramente el punto dulce, aporta más comodidad en el codo y permite que la cuerda penetre más en el pelo de la pelota para generar efecto. Por el contrario, un 1.30 mm presenta mayor sección transversal de plástico: se deforma menos, ofrece una respuesta más seca y controlada en golpes planos, resiste mejor el rozamiento entre verticales y horizontales y añade entre 2 y 3 gramos extra en la cabeza de la raqueta."
+      ],
+      "bullets": [
+        "Más fino (1.20 mm): mayor potencia gratuita, mejor tacto en dejadas y más spin.",
+        "Más grueso (1.30 mm): mayor estabilidad direccional, menor pérdida de tensión inicial y más horas antes de romper.",
+        "Peso en punta: pasar de 1.20 a 1.30 mm suma aprox. 2–3 g en el tamiz, elevando ligeramente la inercia."
+      ]
+    },
+    {
+      "heading": "Qué calibre elegir según el patrón de tu raqueta (16x19 vs 18x20)",
+      "level": 2,
+      "paragraphs": [
+        "El calibre nunca debe elegirse aislado del patrón de encordado de tu raqueta. En una raqueta abierta 16x19 con mucho espacio entre cuerdas (como una Babolat Pure Aero o Yonex EZONE 100), las verticales se desplazan mucho en cada impacto y sufren mayor fricción. Aquí el 1.25 mm es el punto de partida más sensato, subiendo a 1.30 mm si rompes en menos de 8 horas.",
+        "En cambio, en raquetas de control con patrón cerrado 18x20 (como una Wilson Blade 98 18x20 o Head Prestige), las cuerdas están tan juntas que un calibre 1.30 mm apelmaza el tamiz y deja la bola sin altura ni efecto. En patrones 18x20, bajar a 1.20 mm o incluso 1.18 mm abre el lecho de cuerdas, recupera el ángulo de lanzamiento y mantiene una durabilidad sorprendentemente alta porque las cuerdas se reparten el impacto."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si decides bajar de 1.25 mm a 1.20 mm en el mismo modelo de cuerda, sube la tensión entre 0,5 y 1 kg si no quieres perder control, ya que el calibre más fino cede más en el impacto. Si subes de 1.25 mm a 1.30 mm, baja 1 kg para no sentir el tamiz demasiado rígido."
+      }
+    },
+    {
+      "heading": "Calibres en cordajes híbridos y multifilamentos",
+      "level": 2,
+      "paragraphs": [
+        "La elección de calibre también varía según el material. Un multifilamento de nailon o una tripa natural de 1.25 mm rompe mucho antes que un poliéster del mismo grosor, por lo que en multifilamentos suele recomendarse empezar en 1.30 mm (16) para lograr una vida útil razonable.",
+        "En montajes híbridos (poliéster en verticales y multifilamento o tripa en horizontales), una combinación muy equilibrada es usar 1.25 mm en el poliéster vertical y 1.30 mm en el multifilamento horizontal, evitando que la cuerda dura corte rápido a la cuerda blanda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor calibre para empezar si nunca he prestado atención al grosor?",
+      "answer": "El 1.25 mm (equivalente habitual a Gauge 17 o 16L) es el estándar universal. Ofrece el mejor equilibrio entre control, capacidad de efecto, confort y resistencia para la gran mayoría de raquetas de 98 a 100 pulgadas cuadradas."
+    },
+    {
+      "question": "¿Por qué algunas marcas llaman 16L al 1.25 mm y otras lo llaman 17?",
+      "answer": "No existe una norma única obligatoria para los números de Gauge en tenis. Marcas como Luxilon o Wilson suelen etiquetar 1.25 mm como 16L, mientras Babolat, Head o Solinco lo llaman 17. Por eso conviene fijarse siempre en la medida exacta en milímetros (mm) impresa en el paquete."
+    },
+    {
+      "question": "¿Un calibre más fino (1.20 mm) es mejor para el codo?",
+      "answer": "Sí, a igual material y tensión, un calibre más fino tiene menos masa rígida y flexiona con más facilidad al impactar la pelota, reduciendo ligeramente el choque transmitido al antebrazo frente a un 1.30 mm del mismo poliéster."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "que-es-efecto-snapback-cordaje-tenis",
+    "que-tension-cordaje-usar-tenis-kg-libras",
+    "tension-alta-vs-tension-baja-tenis"
+  ],
+  "wordCount": 1333,
+  "readTime": "7 min de lectura"
+}

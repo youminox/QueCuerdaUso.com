@@ -1,0 +1,188 @@
+{
+  "id": 279,
+  "slug": "mantenimiento-junta-torica-presurizador-fugas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cómo detectar fugas y lubricar la junta tórica de tu presurizador",
+  "metaDescription": "Solución paso a paso cuando el manómetro pierde presión durante la noche y cómo identificar una pelota microperforada dentro del tubo.",
+  "primaryKeyword": "mantenimiento presurizador pelotas fugas junta",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Pascal Box 3B",
+    "Ball Rescuer Plus",
+    "TuboPlus X4"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento de presurizadores de tenis",
+    "recommendedTension": "18–28 PSI según modelo y estado de bolas",
+    "gaugeOrWeight": "Junta tórica O-ring + válvula Schrader",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Si tu presurizador pierde presión durante la noche, el 90 % de las veces la fuga está en la junta tórica sucia de tierra batida o reseca, en una tapa apretada con exceso de fuerza que muerde la goma, o en el obús de la válvula de inflado. Limpiar la goma con un paño húmedo, aplicar una capa fina de grasa de silicona y realizar la prueba del agua jabonosa localiza y repara la pérdida en cinco minutos.",
+  "products": [
+    {
+      "name": "Pascal Box 3B",
+      "badge": "Presurizador con manómetro",
+      "bestFor": "Jugadores que quieren controlar la presión exacta (PSI/bares) y detectar fugas al instante",
+      "stringOrGearType": "Tubo presurizador de alta presión con bomba y manómetro",
+      "gaugeOrWeight": "Capacidad 3 pelotas · Hasta 40+ PSI",
+      "tensionOrSpec": "Junta tórica intercambiable + válvula de seguridad",
+      "priceRange": "42–55 € / $49–62 USD",
+      "keySpecs": [
+        "Manómetro integrado codificado por colores para tenis y pádel",
+        "Junta tórica reemplazable de acceso sencillo en la tapa",
+        "Válvula de inflado estándar compatible con bomba incluida",
+        "Vaso de policarbonato transparente para revisar el estado interno"
+      ],
+      "pros": [
+        "Detectas visualmente en el manómetro cualquier pérdida de estanqueidad",
+        "Repuestos de juntas tóricas muy fáciles de conseguir",
+        "Permite trabajar a presiones reales de recuperación sin forzar la rosca"
+      ],
+      "cons": [
+        "La tierra batida adherida a las pelotas puede ensuciar la rosca si no se limpian",
+        "Requiere lubricación periódica de la junta para girar suave"
+      ],
+      "analysis": "El Pascal Box 3B es el estándar de referencia entre los presurizadores con manómetro precisamente porque te permite diagnosticar cualquier fuga de aire con exactitud. Su junta tórica se extrae con facilidad para limpiarla cuando juegas en tierra batida y volver a hidratarla con una gota de grasa de silicona. Manteniendo limpia la rosca y el anillo de goma, conserva la presión estable durante semanas.",
+      "queryES": "Pascal Box 3B presurizador pelotas",
+      "queryUS": "Pascal Box 3B tennis ball pressurizer"
+    },
+    {
+      "name": "Ball Rescuer Plus",
+      "badge": "Sistema sobre bote original",
+      "bestFor": "Tenistas que buscan un presurizador ligero de raquetero fácil de sellar",
+      "stringOrGearType": "Cabezal presurizador acoplable a botes transparentes compatibles",
+      "gaugeOrWeight": "Muy ligero · Hasta 30–35 PSI",
+      "tensionOrSpec": "Indicador visual de presión y doble junta",
+      "priceRange": "28–38 € / $32–42 USD",
+      "keySpecs": [
+        "Se enrosca sobre botes estándar compatibles reduciendo peso en el bolso",
+        "Cierre hermético mediante junta tórica de goma de alta elasticidad",
+        "Válvula superior estándar para bombín manual",
+        "Mantenimiento mínimo con limpieza ocasional del borde del bote"
+      ],
+      "pros": [
+        "Muy compacto y ligero para llevar siempre dentro del raquetero",
+        "Si se raya el bote plástico inferior puedes sustituirlo fácilmente",
+        "Buena retención de presión cuando el borde del envase está limpio"
+      ],
+      "cons": [
+        "Cualquier muesca en el labio superior del bote de plástico puede causar fuga",
+        "Conviene comprobar que el envase sea de marca compatible sin deformaciones"
+      ],
+      "analysis": "En modelos ligeros como el Ball Rescuer Plus, la estanqueidad depende tanto de la junta del cabezal como de que el borde superior del bote de plástico no tenga arañazos ni restos de arena. Revisar que el labio del envase esté limpio antes de enroscar y aplicar una película mínima de vaselina neutra o silicona en la goma garantiza un cierre hermético sin tener que apretar la tapa con fuerza bruta.",
+      "queryES": "Ball Rescuer Plus presurizador tenis",
+      "queryUS": "Ball Rescuer Plus tennis ball pressurizer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué pierde presión un presurizador (y por qué no siempre es la junta)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando hinchas el presurizador a 22–28 PSI por la tarde y a la mañana siguiente el manómetro marca cero, la primera sospecha suele recaer sobre la junta tórica principal. Y en la mayoría de casos acierta: unos granos de tierra batida, pelusa del fieltro o arena atrapados entre la goma y la pared del vaso rompen la estanqueidad al instante.",
+        "Sin embargo, existen otras dos causas frecuentes: un obús de válvula ligeramente flojo (la pieza metálica interior donde conectas la bomba) o una microfisura en el plástico del vaso tras un golpe en el maletero. Antes de comprar un presurizador nuevo, conviene hacer un diagnóstico rápido de cinco minutos."
+      ],
+      "bullets": [
+        "Causa #1 (75 %): suciedad, tierra o sequedad en la junta tórica principal.",
+        "Causa #2 (15 %): válvula de inflado (obús) desenroscada media vuelta o con goma interna dañada.",
+        "Causa #3 (10 %): borde del vaso agrietado o tapa apretada en exceso que deforma la junta."
+      ]
+    },
+    {
+      "heading": "Prueba del agua jabonosa: cómo localizar la fuga exacta en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Para saber exactamente por dónde escapa el aire sin adivinar, cierra el presurizador vacío (sin pelotas dentro), dale presión hasta unos 20 PSI y aplica agua con un poco de lavavajillas usando una esponja o pulverizador alrededor de tres puntos críticos: la unión entre la tapa y el vaso, la boquilla de la válvula de inflado y la base del manómetro.",
+        "En pocos segundos verás aparecer burbujas finas en el punto exacto de la fuga. Hacer la prueba con el tubo vacío también te permite descartar un fenómeno normal que confunde a muchos usuarios: cuando metes pelotas blandas dentro, la presión del manómetro cae ligeramente durante las primeras horas porque el aire del tubo está penetrando dentro de las pelotas, no fugándose al exterior."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de fugas según dónde aparecen las burbujas",
+        "headers": [
+          "Zona de burbujas",
+          "Causa probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Unión tapa / rosca",
+            "Junta tórica sucia, seca o mordida",
+            "Limpiar, lubricar con silicona o sustituir O-ring"
+          ],
+          [
+            "Boca de la válvula",
+            "Obús flojo o suciedad en el muelle",
+            "Apretar con llave de obús de bici/coche"
+          ],
+          [
+            "Cuerpo o base del vaso",
+            "Microfisura en policarbonato/plástico",
+            "Sustituir vaso (no intentar pegar a presión)"
+          ],
+          [
+            "Ninguna burbuja (con bolas baja)",
+            "Absorción normal hacia el interior de las bolas",
+            "Reajustar presión tras 12 horas; es normal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo limpiar y lubricar la junta tórica paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Retira la junta tórica con cuidado usando los dedos o una pieza plástica roma (nunca un destornillador afilado que pueda cortar la goma). Lávala bajo el grifo con agua tibia y jabón neutro para eliminar polvo de ladrillo y pelusa pegada, y limpia igualmente el surco de la tapa y el borde superior del tubo. Sécalo todo por completo con papel de cocina.",
+        "Aplica después una película casi imperceptible de grasa de silicona pura (o aceite de silicona específico para juntas) repartida con los dedos por todo el anillo. Evita aceites minerales agresivos o sprays tipo WD-40, ya que ciertos disolventes hinchan y degradan el caucho con el tiempo. Al cerrar la tapa, gira hasta notar contacto firme con la goma y aprieta apenas un cuarto de vuelta adicional: apretar con fuerza extrema aplasta la junta y provoca fugas."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Si juegas habitualmente en tierra batida, sacude las pelotas golpeándolas suavemente fuera del tubo antes de meterlas en el presurizador; evitarás que el polvo rojo se deposite en la rosca y la junta."
+      }
+    },
+    {
+      "heading": "Cómo detectar una pelota microperforada dentro del presurizador",
+      "level": 2,
+      "paragraphs": [
+        "A veces el presurizador mantiene perfectamente la presión en el manómetro, pero al abrirlo una de las tres pelotas sale blanda mientras las otras dos rebotan como nuevas. Esa pelota tiene un microporo en la costura de caucho o en la unión interna y ha perdido su estanqueidad individual.",
+        "Para identificarla, presiona cada pelota con los pulgares o déjalas caer desde dos metros sobre suelo duro: la pelota pinchada sonará hueca y rebotará diez o quince centímetros menos. También puedes sumergir las pelotas sospechosas en un cubo de agua durante diez segundos; un hilillo constante de microburbujas delatará el poro para que la apartes al cesto de entrenamiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar vaselina de farmacia para lubricar la junta del presurizador?",
+      "answer": "En una emergencia puntual funciona, pero a medio plazo los derivados del petróleo pueden ablandar ciertos tipos de goma NBR. Es mucho más seguro y duradero usar grasa de silicona pura."
+    },
+    {
+      "question": "¿Es normal que baje un poco el manómetro después de meter pelotas usadas?",
+      "answer": "Sí. Durante las primeras 6 a 12 horas, parte del aire a presión del tubo se equilibra entrando hacia el interior de las pelotas (que estaban a menor presión). Si tras rellenar una vez se mantiene estable, no hay fuga."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene limpiar y engrasar la junta tórica?",
+      "answer": "En pista dura basta con hacerlo cada dos o tres meses. Si juegas sobre tierra batida, es recomendable limpiar el borde y repasar la junta una vez al mes para evitar que la arena raye el cierre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "pelotas-tenis-infantiles-stage-rojo-naranja-verde",
+    "mejores-pelotas-head-wilson-dunlop-gamas",
+    "head-tour-vs-wilson-us-open-pelotas"
+  ],
+  "wordCount": 1322,
+  "readTime": "7 min de lectura"
+}

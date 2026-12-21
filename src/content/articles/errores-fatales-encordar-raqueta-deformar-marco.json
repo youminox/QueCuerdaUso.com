@@ -1,0 +1,166 @@
+{
+  "id": 136,
+  "slug": "errores-fatales-encordar-raqueta-deformar-marco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Errores fatales al encordar una raqueta que pueden deformar el marco",
+  "metaDescription": "Por qué nunca debes encordar un lado entero antes que el otro ni tensar cruzadas de abajo hacia arriba en marcos modernos de grafito.",
+  "primaryKeyword": "errores al encordar raqueta tenis deformar marco",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma Progression II 602FC",
+    "Gamma X-2",
+    "Wilson Blade 98 16x19"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Técnica de encordado y grafito",
+    "recommendedTension": "20–25 kg (44–55 lbs)",
+    "gaugeOrWeight": "Sujección de 6 puntos",
+    "playerLevel": "Encordadores y jugadores avanzados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los errores que más deforman un marco de grafito son encordar todas las cuerdas verticales de un lado antes que el otro, tensar las horizontales de abajo hacia arriba (del corazón a la punta) y apretar mal los soportes de la máquina. La clave para proteger la raqueta es alternar las verticales desde el centro y tejer las cruzadas siempre de arriba hacia abajo.",
+  "products": [
+    {
+      "name": "Gamma Progression II 602FC",
+      "badge": "Máquina recomendada 6 puntos",
+      "bestFor": "Jugadores y encordadores domésticos que buscan máxima protección del marco",
+      "stringOrGearType": "Encordadora de contrapeso (drop weight) con 6 puntos de apoyo y pinzas fijas",
+      "gaugeOrWeight": "Sistema de montaje de 6 puntos / pinzas metálicas dual-action",
+      "tensionOrSpec": "4–41 kg (9–90 lbs) con tensión constante",
+      "priceRange": "550–680 €/$",
+      "keySpecs": [
+        "Montaje de 6 puntos con soportes laterales regulables",
+        "Pinzas fijas de acción doble que reducen la pérdida de tensión",
+        "Mecanismo de carraca rotativa de alta precisión",
+        "Base estable compatible con raquetas de perfil fino y ancho"
+      ],
+      "pros": [
+        "Distribuye la presión en seis zonas evitando ovalamientos en el aro",
+        "Tensión constante real sin necesidad de calibración electrónica",
+        "Pinzas fijas mucho más rápidas y seguras que las volantes"
+      ],
+      "cons": [
+        "Mayor volumen y peso que una máquina portátil básica",
+        "Curva de aprendizaje inicial para dominar el brazo de contrapeso"
+      ],
+      "analysis": "La Gamma Progression II 602FC destaca frente a las encordadoras económicas de dos puntos porque su sistema de seis apoyos bloquea las zonas críticas a las 12, las 6, las 2, las 4, las 8 y las 10 del reloj del aro. Cuando tiras de las verticales a 24 kg (53 lbs), el marco intenta comprimirse longitudinalmente y expandirse lateralmente. Con solo dos puntos, la resistencia recae únicamente en la cabeza y el cuello. Aquí, los cuatro brazos laterales contienen el ensanchamiento y absorben el estrés estructural, permitiendo trabajar con poliésteres rígidos o marcos flexibles como la Wilson Blade 98 sin riesgo de grietas internas.",
+      "queryES": "Gamma Progression II 602FC maquina encordar tenis",
+      "queryUS": "Gamma Progression II 602FC stringing machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Encordar un lado entero antes que el otro: asimetría letal",
+      "level": 2,
+      "paragraphs": [
+        "Un marco moderno de grafito está diseñado para soportar cargas totales cercanas a los 400 kg de compresión combinada, pero solo cuando esa fuerza se distribuye de forma simétrica. Si cometes el error de tensar las ocho o nueve cuerdas verticales (mains) del lado izquierdo antes de empezar con el derecho, sometes a una mitad del aro a más de 180 kg de tracción mientras el lado opuesto permanece completamente libre. El resultado inmediato es una torsión lateral visible que fatiga las resinas del carbono.",
+        "La regla de oro de todo taller profesional exige alternar siempre desde el centro hacia los extremos: primero se tensan una o dos cuerdas de un lado, luego se compensa con dos o tres del lado opuesto, manteniendo en todo momento un desequilibrio máximo de una o dos cuerdas entre ambos lados. Incluso en máquinas de seis puntos, respetar esta alternancia evita que el aro presione de forma desigual contra las torres laterales de sujeción."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Nunca dejes más de dos cuerdas de diferencia entre el lado izquierdo y el derecho durante el montaje de las verticales. La alternancia simétrica es la mejor garantía de longevidad para el grafito."
+      }
+    },
+    {
+      "heading": "Tensar las horizontales de abajo hacia arriba (Bottom-Up)",
+      "level": 2,
+      "paragraphs": [
+        "La parte superior de la raqueta (la punta o cabeza) es estructuralmente más delgada y estrecha que la zona del corazón o puente, donde el cuello en V refuerza el marco. Cuando se encordan las cuerdas horizontales o cruzadas (crosses) empezando por el corazón hacia la punta, toda la fuerza acumulada de las primeras cruzadas empuja la presión hacia arriba, comprimiendo y aplastando la zona más débil del aro justo al final del proceso.",
+        "Salvo contadas excepciones históricas de fabricantes específicos que exigen lo contrario en su ficha técnica, todas las raquetas actuales deben encordarse de arriba hacia abajo (top-down), comenzando por la primera cruzada en la punta y bajando progresivamente hacia el corazón. Así, la tensión residual se disipa hacia la garganta reforzada de la raqueta. Si necesitas hacer un encordado de dos nudos y tu cuerda larga termina abajo, utiliza la técnica Around The World (ATW) para iniciar las cruzadas desde la punta sin comprometer el marco."
+      ],
+      "bullets": [
+        "Top-down (arriba a abajo): estándar obligatorio en casi todos los marcos modernos de grafito.",
+        "Bottom-up (abajo a arriba): provoca microfisuras en la punta a las 12 del reloj y acorta el aro.",
+        "ATW (Around The World): solución técnica segura cuando se encuerda a 2 nudos."
+      ]
+    },
+    {
+      "heading": "Mal ajuste de los soportes de la máquina y pérdida de simetría",
+      "level": 2,
+      "paragraphs": [
+        "Otro fallo habitual ocurre antes de tensar la primera cuerda: montar mal la raqueta en la cuna de la encordadora. Si aprietas demasiado las torres centrales de las 12 y las 6 del reloj para inmovilizar el marco, estás pre-comprimiendo el aro antes de aplicar tensión. Al empezar a tirar de las verticales, el marco se acortará aún más y quedará literalmente atrapado contra los soportes, dificultando liberar la raqueta al terminar o provocando que las esquinas de plástico marquen el barniz y el carbono.",
+        "Por el contrario, si dejas los soportes laterales flojos en una máquina de seis puntos, el aro se ensanchará lateralmente al tensar las verticales y luego se deformará en forma de huevo al tirar de las cruzadas. El ajuste ideal es firme al tacto con dos dedos: el soporte debe tocar el marco sin forzarlo ni dejar holgura."
+      ],
+      "table": {
+        "caption": "Errores críticos al encordar y su impacto estructural en el marco",
+        "headers": [
+          "Error cometido",
+          "Efecto físico en el aro",
+          "Consecuencia en pista",
+          "Solución correcta"
+        ],
+        "rows": [
+          [
+            "Encordar un lado completo primero",
+            "Torsión asimétrica y fatiga de resina",
+            "Pérdida de estabilidad y vibración extra",
+            "Alternar 2–3 cuerdas por lado desde el centro"
+          ],
+          [
+            "Cruzadas de abajo a arriba",
+            "Aplastamiento de la punta del aro",
+            "Riesgo de rotura a las 12 del reloj",
+            "Encordar siempre top-down (o usar ATW)"
+          ],
+          [
+            "Soportes demasiado apretados",
+            "Pre-compresión del marco en la cuna",
+            "Aro acortado y marcas en el grafito",
+            "Apretar solo hasta hacer contacto firme"
+          ],
+          [
+            "Diferencia excesiva M/C (>4 kg)",
+            "Ovalamiento o redondeo de la cabeza",
+            "Cambio en el punto dulce y control",
+            "Mantener diferencia máxima de 1–2 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencias extremas de tensión y nudos mal ejecutados",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores experimentan bajando mucho la tensión en las cruzadas respecto a las verticales, o viceversa, buscando efectos extremos. Aunque es habitual restar 1 kg (2 lbs) en las horizontales porque tienen menos recorrido, aplicar diferencias de 4 o 5 kg deforma la geometría original del molde. Si las verticales tiran muchísimo más fuerte que las cruzadas, el aro se vuelve más corto y ancho, alterando el patrón de encordado y estresando los ojales (grommets).",
+        "Asimismo, dejar una raqueta encordada solo con las verticales durante horas —por ejemplo, si te llaman por teléfono o se rompe una cuerda a mitad de trabajo— es muy peligroso. Si la cuerda se rompe mientras tensas o debes interrumpir el encordado, libera inmediatamente la tensión de las cuerdas ya montadas cortándolas en diagonal desde el centro hacia afuera, nunca de una en una desde un extremo, para que la liberación de energía sea uniforme."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si una raqueta ya se ha deformado al encordarla?",
+      "answer": "Mide la longitud y el ancho interior del aro antes y después de encordar con un metro rígido o compárala superponiéndola sobre una raqueta idéntica sin cuerdas. Una variación superior a 2–3 milímetros indica que la máquina no sujetó bien el marco o que el patrón de tensión fue asimétrico."
+    },
+    {
+      "question": "¿Es más seguro encordar a 4 nudos que a 2 nudos para el marco?",
+      "answer": "Sí, especialmente para quienes encuerdan en casa. El método de 4 nudos te permite montar todas las verticales de forma simétrica y luego empezar las horizontales directamente desde la punta hacia el corazón sin tener que recurrir a técnicas avanzadas como Around The World."
+    },
+    {
+      "question": "¿Puedo deformar mi raqueta si uso una máquina básica de 2 puntos?",
+      "answer": "No necesariamente, siempre que alternes las verticales desde el centro, encuerdes las cruzadas de arriba hacia abajo y no excedas las tensiones recomendadas por el fabricante (normalmente hasta 27 kg / 60 lbs). No obstante, una máquina de 6 puntos ofrece un margen de seguridad muy superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "como-encordar-raqueta-tenis-en-casa-paso-a-paso",
+    "como-hacer-nudo-parnell-y-starting-knot-tenis",
+    "encordado-2-nudos-vs-4-nudos-diferencias"
+  ],
+  "wordCount": 1349,
+  "readTime": "7 min de lectura"
+}

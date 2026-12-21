@@ -1,0 +1,187 @@
+{
+  "id": 271,
+  "slug": "epitrocleitis-codo-golfista-en-tenis-cordaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Epitrocleítis (dolor cara interna del codo) en tenis: ajustes de material",
+  "metaDescription": "Por qué aparece dolor en la cara interna del codo al sacar o liftar derechas agresivas y qué combinación de marco y cordaje la alivia.",
+  "primaryKeyword": "epitrocleitis codo interno tenis cordaje",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Wilson NXT 16",
+    "Head Gravity MP",
+    "Wilson Pro Overgrip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Prevención de epitrocleítis y confort articular",
+    "recommendedTension": "20–23 kg (44–51 lbs) con multifilamento o híbrido",
+    "gaugeOrWeight": "Raqueta RA < 64 · Multifilamento 1.30 mm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La epitrocleítis o codo de golfista duele en la cara interna del codo (epitróclea) y en tenistas suele activarse al sacar fuerte o golpear derechas muy liftadas con muñeca agresiva. Para reducir la carga sobre los tendones flexores conviene sustituir el poliéster completo por un multifilamento elástico o tripa natural entre 21 y 23 kg, usar un marco más flexible (RA ≤ 63) y revisar que el puño no sea demasiado pequeño.",
+  "products": [
+    {
+      "name": "Wilson NXT 16 (1.30 mm)",
+      "badge": "Máxima absorción de impacto",
+      "bestFor": "Tenistas con molestias en la cara interna del codo que necesitan aliviar el golpeo",
+      "stringOrGearType": "Cordaje multifilamento de poliamida con recubrimiento de poliuretano",
+      "gaugeOrWeight": "1.30 mm (16) · Set 12,2 m",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "15–19 € / $19–22 USD",
+      "keySpecs": [
+        "Más de 1.000 microfibras flexibles diseñadas para imitar la tripa natural",
+        "Absorción sobresaliente del choque en impactos de derecha y servicio",
+        "Calibre 1.30 mm que aporta confort sin sacrificar durabilidad básica",
+        "Tacto suave y punto dulce ampliado"
+      ],
+      "pros": [
+        "Reduce drásticamente la vibración seca frente a cualquier monofilamento",
+        "Devuelve potencia fácil sin obligar a forzar el antebrazo",
+        "Muy agradable en días fríos o partidos largos"
+      ],
+      "cons": [
+        "Se deshilacha y rompe antes que un poliéster en jugadores de mucho spin",
+        "Menor retención de efecto extremo en derechas muy cerradas"
+      ],
+      "analysis": "Cuando aparece dolor en la epitróclea, seguir jugando con un monofilamento de poliéster a 24 kg perpetúa la inflamación del tendón flexor. El Wilson NXT 16 (1.30 mm) es un multifilamento clásico que absorbe el pico de choque en el milisegundo del impacto, amortiguando tanto las derechas aceleradas como la pronación del saque. Si rompes cuerda muy rápido, puede montarse como horizontal en un híbrido suave con un poliéster blando en las verticales.",
+      "queryES": "Wilson NXT 16 cordaje multifilamento",
+      "queryUS": "Wilson NXT 16 tennis string"
+    },
+    {
+      "name": "Head Gravity MP",
+      "badge": "Marco flexible para el brazo",
+      "bestFor": "Jugadores que buscan pasar de raquetas rígidas (RA 68–72) a un marco amable con el codo",
+      "stringOrGearType": "Raqueta de control flexible con aro amplio",
+      "gaugeOrWeight": "295 g sin encordar · 100 in² · RA 62",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) · 16x20",
+      "priceRange": "200–250 € / $239–269 USD",
+      "keySpecs": [
+        "Índice de rigidez bajo (RA ~62) que flexa suavemente al impacto",
+        "Cabeza en forma de lágrima redondeada con punto dulce alto y generoso",
+        "Peso manejable de 295 g y balance neutro-ligero (325 mm)",
+        "Patrón 16x20 que combina confort con control direccional"
+      ],
+      "pros": [
+        "Protege muñeca y codo incluso en impactos descentrados hacia la punta",
+        "Sensación sólida y amortiguada sin vibraciones metálicas",
+        "Más fácil de mover en el saque que marcos pesados de 315 g"
+      ],
+      "cons": [
+        "Menos potencia gratuita que una raqueta de perfil ancho (RA 70)",
+        "Exige acompañar el golpe para dar profundidad"
+      ],
+      "analysis": "Muchos casos de epitrocleítis coinciden con el uso prolongado de raquetas muy rígidas (RA por encima de 68) que devuelven toda la energía del impacto hacia el brazo. La Head Gravity MP, con una rigidez alrededor de 62 RA y un punto dulce amplio en la zona alta del aro, absorbe parte de esa deformación en el propio grafito, ofreciendo una transición segura para volver a pista tras una lesión.",
+      "queryES": "Head Gravity MP raqueta tenis",
+      "queryUS": "Head Gravity MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia entre epicondilitis y epitrocleítis en el tenista",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la epicondilitis (dolor en la cara externa del codo, asociado al revés a una mano) es más famosa, la epitrocleítis —conocida como codo de golfista— es cada vez más frecuente en el tenis moderno. En este caso la molestia se localiza en la prominencia ósea interna del codo, donde se insertan los músculos flexores de la muñeca y pronadores del antebrazo.",
+        "Su aparición está estrechamente ligada a dos gestos explosivos: el servicio (especialmente la fase final de pronación y flexión de muñeca) y la derecha moderna con empuñadura semi-oeste u oeste, donde el jugador acelera la cabeza de la raqueta con un latigazo de muñeca para generar máximo topspin."
+      ],
+      "bullets": [
+        "Epicondilitis (cara externa): sobrecarga de extensores, habitual en reveses tardíos a una mano.",
+        "Epitrocleítis (cara interna): sobrecarga de flexores y pronadores, habitual en saques fuertes y derechas muy liftadas."
+      ]
+    },
+    {
+      "heading": "Por qué el poliéster rígido y las tensiones altas agravan el dolor interno",
+      "level": 2,
+      "paragraphs": [
+        "El tendón flexor soporta una tracción muy alta cada vez que frenas la raqueta o corriges un impacto descentrado. Si a ese esfuerzo biomecánico le sumas un cordaje de poliéster rígido encordado por encima de 24 kg —o peor aún, un poliéster que lleva cuatro meses montado y ha perdido toda elasticidad—, el tamiz actúa como una tabla de madera que transfiere un pico de vibración directo al codo.",
+        "El primer paso en el equipamiento no es comprar una codera mágica, sino cortar inmediatamente ese poliéster envejecido y bajar la exigencia mecánica del encordado. Pasar a un multifilamento de calibre 1.30 mm o a tripa natural reduce el impacto percibido desde el primer peloteo."
+      ],
+      "table": {
+        "caption": "Ajustes de material recomendados ante molestias en la epitróclea",
+        "headers": [
+          "Elemento del equipo",
+          "Qué evitar",
+          "Alternativa recomendada"
+        ],
+        "rows": [
+          [
+            "Tipo de cordaje",
+            "Poliéster completo rígido o muerto",
+            "Multifilamento (1.30 mm), tripa natural o híbrido suave"
+          ],
+          [
+            "Tensión de encordado",
+            "Tensiones altas (25–27 kg)",
+            "Rango confortable (20–23 kg / 44–51 lbs)"
+          ],
+          [
+            "Rigidez de raqueta (RA)",
+            "Marcos muy rígidos (RA 69–73)",
+            "Marcos flexibles o medios (RA 58–64)"
+          ],
+          [
+            "Grosor del puño",
+            "Mango demasiado fino que obliga a apretar",
+            "Talla correcta + overgrip fresco para agarrar relajado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El papel oculto del puño, el overgrip y el peso del marco",
+      "level": 2,
+      "paragraphs": [
+        "Un factor que pasa desapercibido en muchas epitrocleítis es el tamaño del puño y el estado del overgrip. Cuando juegas con un mango demasiado pequeño para tu mano o con un overgrip liso y resbaladizo por el sudor, los dedos se ven obligados a apretar con mucha más fuerza para evitar que la raqueta gire en el impacto. Esa contracción constante mantiene en tensión permanente a los flexores del antebrazo.",
+        "Comprueba que al empuñar la raqueta quepa un dedo índice (aproximadamente 1 cm) entre la punta de los dedos y la palma. Si queda menos espacio, añade un segundo overgrip o cambia a una talla superior, y renueva el overgrip exterior cada pocas sesiones para poder sujetar el mango con la mano relajada."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Nunca dejes un cordaje de poliéster más de 20–25 horas de juego en tu raqueta aunque no se haya roto: aunque conserve aspecto entero, el polímero endurecido multiplica la carga sobre los tendones del codo."
+      }
+    },
+    {
+      "heading": "Vuelta progresiva a pista y cuándo consultar a un fisioterapeuta",
+      "level": 2,
+      "paragraphs": [
+        "Los ajustes de material reducen la agresión mecánica en cada golpe, pero no sustituyen al tratamiento médico ni al descanso activo cuando el tendón ya está inflamado. Si notas dolor agudo al apretar un pomo, coger una botella o realizar el gesto de saque en vacío, detén los partidos durante unos días y acude a un fisioterapeuta deportivo para iniciar trabajo excéntrico de flexores.",
+        "Al regresar a la pista, evita entrenar series largas de saques máximos durante las dos primeras semanas, calienta bien muñeca y antebrazo con bandas elásticas y prioriza peloteos controlados con multifilamento fresco a 21–22 kg antes de volver a competir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una cinta de epicondilitis para aliviar la epitrocleítis?",
+      "answer": "Sí, colocada correctamente dos dedos por debajo del pliegue del codo (con la almohadilla presionando la masa muscular interna del antebrazo) ayuda a descargar parcialmente la inserción del tendón mientras juegas, aunque debe acompañarse de un cordaje blando."
+    },
+    {
+      "question": "¿Es mejor usar una raqueta muy ligera (260 g) si tengo dolor en la cara interna del codo?",
+      "answer": "No necesariamente. Las raquetas demasiado ligeras y rígidas tienen poca masa para absorber la pelota y transmiten más choque al brazo. Suele ser más protector un peso medio (290–305 g) con balance Head Light y rigidez baja (RA < 64)."
+    },
+    {
+      "question": "¿Puedo usar un cordaje híbrido en lugar de multifilamento completo?",
+      "answer": "Sí, especialmente si rompes cuerda rápido. Montar multifilamento en las cuerdas verticales (las que más absorben el impacto) y un poliéster suave a baja tensión en las horizontales ofrece un gran equilibrio entre confort y durabilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "tecnifibre-nrg2-analisis",
+    "tecnifibre-triax-analisis-opiniones",
+    "babolat-touch-vs-tripa-natural-analisis"
+  ],
+  "wordCount": 1288,
+  "readTime": "7 min de lectura"
+}

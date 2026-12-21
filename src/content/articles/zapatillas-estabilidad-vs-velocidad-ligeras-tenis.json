@@ -1,0 +1,199 @@
+{
+  "id": 157,
+  "slug": "zapatillas-estabilidad-vs-velocidad-ligeras-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-de-tenis",
+  "title": "Zapatillas de estabilidad vs ligeras de velocidad: cuál va con tu juego",
+  "metaDescription": "Comparamos peso, soporte lateral y vida útil para decidir según tu peso corporal, frecuencia semanal y estilo defensivo u ofensivo.",
+  "primaryKeyword": "zapatillas tenis estabilidad vs velocidad ligeras",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "zapatillas tenis clay espiga",
+    "suela all court",
+    "estabilidad lateral"
+  ],
+  "amazonBrandsModels": [
+    "Asics Gel-Resolution 9",
+    "Babolat Jet Mach 3",
+    "Asics Solution Speed FF 3"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía biomecánica de calzado de tenis",
+    "recommendedTension": "Elección según peso corporal, superficie y estilo",
+    "gaugeOrWeight": "Ligeras: 310–345 g | Estabilidad: 380–430 g",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las zapatillas de estabilidad (380–430 g) ofrecen chasis reforzados, suelas más gruesas y protección articular para jugadores físicos, pesados (+80 kg) o defensivos de fondo. Las zapatillas ligeras de velocidad (310–345 g) sacrifican algo de contención lateral y vida útil a cambio de máxima aceleración hacia delante y agilidad para tenistas rápidos y ofensivos.",
+  "products": [
+    {
+      "name": "Asics Gel-Resolution 9",
+      "badge": "Referencia en estabilidad",
+      "bestFor": "Jugadores de fondo, físicos o de peso medio-alto que priorizan seguridad lateral",
+      "stringOrGearType": "Zapatilla de tenis de estabilidad y máxima durabilidad",
+      "gaugeOrWeight": "~415 g (42,5 EU / 9 US)",
+      "tensionOrSpec": "Sistema Dynawall + Gel amortiguador + suela AHAR+",
+      "priceRange": "130–160 € / $",
+      "keySpecs": [
+        "Refuerzo lateral Dynawall que frena la torsión en cambios de dirección",
+        "Suela AHAR+ de caucho de alta densidad resistente a la abrasión",
+        "Puntera protegida con PGuard contra arrastres en tierra y pista dura",
+        "Disponible en versiones Clay (espiga) y All Court"
+      ],
+      "pros": [
+        "Sensación de anclaje total en frenadas extremas y deslizamientos",
+        "Vida útil muy superior en jugadores que entrenan 3 o más días por semana"
+      ],
+      "cons": [
+        "Peso superior a los 400 gramos que resta algo de chispa inicial",
+        "Upper algo rígido durante los dos primeros partidos"
+      ],
+      "analysis": "La Asics Gel-Resolution 9 es el estándar indiscutible dentro de la categoría de estabilidad. Cuando corres de lado a lado detrás de la línea de fondo y clavas el pie exterior para recuperar un golpe abierto, su chasis lateral impide que el pie se desborde sobre el borde de la suela, reduciendo drásticamente el riesgo de torceduras de tobillo y el desgaste prematuro del upper.",
+      "queryES": "Asics Gel Resolution 9 zapatillas tenis",
+      "queryUS": "Asics Gel Resolution 9 tennis shoes"
+    },
+    {
+      "name": "Babolat Jet Mach 3",
+      "badge": "Referencia en velocidad",
+      "bestFor": "Tenistas ágiles de peso ligero o medio que atacan la red y buscan reactividad",
+      "stringOrGearType": "Zapatilla de tenis rápida y ligera con tejido Matryx EVO",
+      "gaugeOrWeight": "~335 g (42,5 EU / 9 US)",
+      "tensionOrSpec": "Upper Matryx EVO de aramida + talón KPRSX + suela Michelin",
+      "priceRange": "125–155 € / $",
+      "keySpecs": [
+        "Casi 80 gramos más ligera que una zapatilla de estabilidad pura",
+        "Tejido técnico de una pieza con hilos de aramida de alta tenacidad",
+        "Perfil bajo en el antepié para sentir la pista y arrancar más rápido",
+        "Suela Michelin reforzada en versiones Clay y All Court"
+      ],
+      "pros": [
+        "Aceleración explosiva hacia dejadas y subidas a la red",
+        "Muy transpirable y cómoda desde el primer entrenamiento"
+      ],
+      "cons": [
+        "Menor amortiguación integral en aterrizajes pesados que un modelo robusto",
+        "Horma ceñida en el mediopié para pies anchos"
+      ],
+      "analysis": "Frente a la contención acorazada de la Gel-Resolution 9, la Babolat Jet Mach 3 representa la filosofía opuesta: liberar al pie de peso muerto para ganar décimas de segundo en el primer paso tras el split-step. Gracias a su tejido Matryx EVO y a la suela Michelin reforzada, logra mantener una durabilidad muy digna sin caer en la fragilidad de otras zapatillas pluma.",
+      "queryES": "Babolat Jet Mach 3 zapatillas tenis",
+      "queryUS": "Babolat Jet Mach 3 tennis shoes"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias estructurales entre una zapatilla de estabilidad y una de velocidad",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista pueden parecer similares, pero la ingeniería interna de una zapatilla de estabilidad y una ligera responde a fuerzas biomecánicas distintas. Los modelos de estabilidad incorporan placas anti-torsión más rígidas en el arco plantar (como el puente de TPU central), contrafuertes taloneros duros y paredes laterales elevadas que abrazan la mediasuela para que el pie no ruede hacia fuera en apoyos laterales de alta carga.",
+        "Las zapatillas de velocidad eliminan parte de esas armaduras rígidas y reducen el espesor de la mediasuela en el antepié para bajar de los 345 gramos. De este modo logran una flexión mucho más rápida en la zona de los metatarsos y una sensación directa del suelo, favoreciendo la carrera frontal y los cambios de ritmo cortos."
+      ],
+      "bullets": [
+        "Estabilidad: prioridad en frenada lateral, absorción de impacto y grosor de suela.",
+        "Velocidad: prioridad en ligereza, flexión delantera rápida y transpirabilidad."
+      ]
+    },
+    {
+      "heading": "Comparativa técnica: peso, soporte lateral y vida útil",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el perfil equivocado suele traducirse en dolor articular o en suelas destrozadas en ocho semanas. La siguiente tabla resume los criterios objetivos para decidir entre ambos segmentos."
+      ],
+      "table": {
+        "caption": "Zapatillas de estabilidad vs zapatillas ligeras de velocidad en pista",
+        "headers": [
+          "Criterio técnico",
+          "Zapatillas de estabilidad",
+          "Zapatillas ligeras de velocidad",
+          "Impacto en el juego"
+        ],
+        "rows": [
+          [
+            "Peso medio (42,5 EU)",
+            "380 – 430 gramos",
+            "310 – 345 gramos",
+            "Menor fatiga al final del 3.er set vs mayor chispa inicial"
+          ],
+          [
+            "Soporte lateral",
+            "Muy alto (chasis TPU / Dynawall)",
+            "Medio (tejido reforzado)",
+            "Seguridad en deslizamientos límite y frenazos bruscos"
+          ],
+          [
+            "Amortiguación",
+            "Alta en talón y antepié",
+            "Media / perfil bajo delantero",
+            "Protección articular en pista dura vs tacto directo"
+          ],
+          [
+            "Vida útil suela (3 días/sem)",
+            "7 a 10 meses",
+            "4 a 6 meses",
+            "Mayor grosor de caucho en modelos de estabilidad"
+          ],
+          [
+            "Peso corporal óptimo",
+            "Más de 78–80 kg (o cualquiera con historial de esguinces)",
+            "Menos de 78 kg con buena musculatura de tobillo",
+            "Evita el colapso de la espuma bajo cargas altas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo influyen tu peso corporal, superficie y frecuencia semanal",
+      "level": 2,
+      "paragraphs": [
+        "Tu peso corporal y la superficie donde juegas son los dos filtros más honestos para acertar. Un jugador de 85 kilos que juega tres veces por semana sobre cemento o resina rápida genera fuerzas laterales enormes en cada frenada. Si usa una zapatilla ultrafina de 315 gramos, comprimirá la espuma EVA en pocas semanas y someterá a sus rodillas y fascia plantar a microimpactos continuos.",
+        "En cambio, en tierra batida la propia arcilla permite un deslizamiento progresivo que disipa parte de la energía de frenado. Por eso muchos jugadores de club en polvo de ladrillo disfrutan enormemente de zapatillas ligeras con suela de espiga, siempre que no tengan tobillos inestables."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Si juegas más de 3 veces por semana en pista dura y pesas más de 80 kg, prioriza estabilidad (Gel-Resolution, Barricade, Court FF). Si pesas menos de 75 kg, juegas 1–2 días o atacas mucho la red, una zapatilla ligera (Jet Mach 3, Solution Speed) te hará más rápido."
+      }
+    },
+    {
+      "heading": "El punto intermedio: zapatillas híbridas de alto rendimiento",
+      "level": 2,
+      "paragraphs": [
+        "Para quienes no quieren renunciar ni a la agilidad ni a la sujeción lateral, las marcas han desarrollado modelos híbridos en torno a los 360–385 gramos (como la Asics Court FF 3 o la Babolat Propulse Fury en sus versiones más estilizadas). Estas zapatillas mantienen un cuello tipo calcetín muy estable pero recortan volumen en el talón.",
+        "Otra estrategia inteligente utilizada por jugadores frecuentes es tener dos pares en rotación: unas zapatillas de estabilidad robustas para entrenar entre semana y desgastar en sesiones largas de carro, y unas zapatillas ligeras reservadas exclusivamente para los partidos de liga o torneo del fin de semana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las zapatillas ligeras de velocidad provocan más esguinces?",
+      "answer": "No por sí solas, pero ofrecen menor resistencia mecánica cuando el pie se tuerce hacia el exterior en una frenada mal apoyada. Si tienes historial de esguinces de tobillo o poca fuerza propioceptiva, una zapatilla de estabilidad con pared lateral reforzada te dará mucha más seguridad."
+    },
+    {
+      "question": "¿Cuántos gramos de diferencia se notan realmente en pista?",
+      "answer": "Una diferencia de 70 a 90 gramos por pie (como comparar unas de 330 g frente a unas de 415 g) se percibe desde el primer sprint hacia una dejada. Al cabo de dos horas de partido, equivale a levantar cientos de kilos menos en desplazamientos acumulados, aunque a costa de menos amortiguación."
+    },
+    {
+      "question": "¿Puedo usar zapatillas de running ligeras para jugar al tenis?",
+      "answer": "Nunca es recomendable. Las zapatillas de running están diseñadas únicamente para avanzar en línea recta y tienen suelas altas y blandas sin refuerzos laterales. En el primer apoyo lateral fuerte en pista de tenis, la suela cede hacia un lado y el riesgo de esguince grave es altísimo."
+    },
+    {
+      "question": "¿Cuándo debo jubilar mis zapatillas aunque la suela aún tenga dibujo?",
+      "answer": "Aunque la suela externa conserve parte del relieve, la espuma interna de amortiguación (EVA o poliuretano) suele perder su capacidad de recuperación tras unas 60 a 80 horas de tenis intenso. Si empiezas a notar molestias en talones, rodillas o planta del pie al terminar de jugar, es momento de cambiarlas."
+    }
+  ],
+  "relatedSlugs": [
+    "asics-gel-resolution-9-analisis",
+    "cada-cuanto-cambiar-zapatillas-tenis",
+    "zapatillas-tenis-pie-ancho-plano-plantillas",
+    "prevenir-unas-negras-ampollas-lazado-heel-lock"
+  ],
+  "wordCount": 1298,
+  "readTime": "7 min de lectura"
+}

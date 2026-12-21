@@ -1,0 +1,197 @@
+{
+  "id": 189,
+  "slug": "que-tension-usar-raqueta-rigida-cordaje-suave",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Qué tensión usar al combinar una raqueta rígida (RA > 68) con cuerda suave",
+  "metaDescription": "Cómo equilibrar el extra de potencia de marcos rígidos tipo Pure Drive usando multifilamento o híbrido sin que la bola salga despedida.",
+  "primaryKeyword": "tension cordaje raqueta rigida ra alto",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Pure Drive 100",
+    "Head Velocity MLT 1.30",
+    "Tecnifibre Triax 1.28"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Ajuste de tensión en marcos rígidos",
+    "recommendedTension": "24–26,5 kg (53–58 lbs) en multifilamento",
+    "gaugeOrWeight": "Calibre 1.28–1.32 mm · RA > 68",
+    "playerLevel": "Intermedio y club con molestias en brazo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al encordar una raqueta rígida (RA superior a 68) con un cordaje suave como multifilamento o tripa sintética, debes subir la tensión entre 1,5 y 2,5 kg respecto a un poliéster, moviéndote normalmente entre 24 y 26,5 kg (53–58 lbs) en calibre 1.30 mm. Así compensas el efecto catapulta del marco rígido sin perder la amortiguación que protege tu codo.",
+  "products": [
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Multifilamento controlado",
+      "bestFor": "Jugadores con raqueta rígida que buscan confort sin perder el control en bolas planas",
+      "stringOrGearType": "Multifilamento de poliamida con recubrimiento de baja fricción",
+      "gaugeOrWeight": "1.30 mm (calibre 16)",
+      "tensionOrSpec": "24–26,5 kg (53–58 lbs) en marcos RA > 68",
+      "priceRange": "11–15 € set / $11–14 USD",
+      "keySpecs": [
+        "Uno de los multifilamentos más contenidos en potencia libre",
+        "Recubrimiento exterior que facilita el retorno de las cuerdas (snapback)",
+        "Excelente absorción de vibraciones en marcos de perfil ancho",
+        "Calibre 1.30 mm que aporta solidez frente a golpes planos"
+      ],
+      "pros": [
+        "No dispara la bola descontrolada como otros multifilamentos muy elásticos",
+        "Protege codo y muñeca en raquetas rígidas de 100 pulgadas",
+        "Precio muy competitivo frente a multifilamentos de gama alta"
+      ],
+      "cons": [
+        "Menor capacidad de spin que un co-poliéster perfilado",
+        "En color negro tiende a ser algo más firme que en versión natural"
+      ],
+      "analysis": "El Head Velocity MLT en calibre 1.30 mm es el compañero ideal cuando necesitas quitar un poliéster por dolor en el codo pero juegas con una raqueta potente y rígida tipo Babolat Pure Drive o Wilson Ultra. Muchos multifilamentos elásticos convierten un marco de RA 71 en un auténtico tirachinas difícil de mantener dentro de la línea de fondo. Velocity MLT ofrece una respuesta más amortiguada y predecible, permitiendo encordar a 24,5–25,5 kg con gran seguridad direccional y un confort inmediato.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    },
+    {
+      "name": "Tecnifibre Triax 1.28",
+      "badge": "Fusión multi-poliéster",
+      "bestFor": "Jugadores intermedios-avanzados que buscan control de poliéster con tacto amable",
+      "stringOrGearType": "Co-poliéster multifilamento híbrido en una sola cuerda (50 % poliamida / 50 % poliéster)",
+      "gaugeOrWeight": "1.28 mm (calibre 16L)",
+      "tensionOrSpec": "23–25 kg (51–55 lbs) en aro 100\"",
+      "priceRange": "18–23 € set / $19–22 USD",
+      "keySpecs": [
+        "Construcción mixta de filamentos de poliéster y poliamida",
+        "Mayor durabilidad y control que un multifilamento clásico",
+        "Rigidez dinámica muy inferior a un monofilamento tradicional",
+        "Buena retención de tensión durante las primeras 12 horas"
+      ],
+      "pros": [
+        "Control superior al golpear fuerte con marcos rígidos",
+        "Mantiene mucho mejor las cuerdas en su sitio sin moverse tanto",
+        "Transición perfecta para quienes dejan el poliéster por prevención"
+      ],
+      "cons": [
+        "Más caro que un multifilamento estándar",
+        "Algo más firme que un X-One Biphase o Wilson NXT"
+      ],
+      "analysis": "Tecnifibre Triax 1.28 ocupa un espacio único para quienes usan raquetas rígidas de perfil grueso (RA 68–72) y sienten que cualquier multifilamento puro les resta mordiente o se deshilacha demasiado rápido. Al combinar fibras de poliéster dentro de una matriz de poliamida y poliuretano, Triax frena el exceso de rebote del marco sin castigar las articulaciones. En una raqueta de 300 g y aro 100, trabajar entre 23,5 y 25 kg da un equilibrio excelente entre profundidad controlada y suavidad.",
+      "queryES": "Tecnifibre Triax 1.28 cordaje tenis",
+      "queryUS": "Tecnifibre Triax 1.28 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una raqueta rígida (RA > 68) exige otra lógica de tensión",
+      "level": 2,
+      "paragraphs": [
+        "El índice de rigidez (RA) mide cuánto se flexiona el marco al impactar la pelota. Una raqueta rígida —por encima de 68 RA, como una Pure Drive, Pure Aero o Ultra 100— apenas se deforma en el impacto y devuelve una gran parte de la energía hacia la bola. Esa eficiencia mecánica genera potencia fácil, pero también reduce el tiempo de contacto (dwell time) y transmite vibraciones de alta frecuencia hacia el codo.",
+        "Cuando montas un cordaje muy suave y elástico (multifilamento o tripa sintética) a la misma tensión baja que usarías con un poliéster (por ejemplo, 22 kg), sumas el rebote del marco rígido al efecto trampolín de la cuerda blanda. El resultado es una bola que vuela medio metro más larga de lo esperado en golpes planos y restos bloqueados."
+      ],
+      "bullets": [
+        "Marco rígido + poliéster a baja tensión (21–22 kg): control aceptable por la baja elasticidad del poliéster, pero riesgo de fatiga si el poliéster muere.",
+        "Marco rígido + multifilamento a baja tensión (21–22 kg): exceso de catapulta y falta de control direccional.",
+        "Marco rígido + multifilamento a tensión media-alta (24,5–26 kg): confort articular con trayectoria contenida."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Subir 2 kg un multifilamento en un marco rígido no lo vuelve tan lesivo como un poliéster a 22 kg: la rigidez intrínseca del material sigue siendo casi la mitad y la absorción de vibraciones se mantiene."
+      }
+    },
+    {
+      "heading": "Rangos de tensión recomendados según el tipo de cuerda suave",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cuerdas suaves tienen el mismo módulo elástico. Una tripa sintética básica suele ser algo más firme que un multifilamento premium de poliuretano, y un cordaje mixto tipo Triax admite tensiones intermedias sin disparar la bola. También influye el tamaño del aro (98 frente a 100 o 105 pulgadas) y la densidad del patrón (16x19 frente a 18x20).",
+        "Usa esta tabla orientativa para acertar con los kilos en tu raqueta de RA > 68 según el cordaje suave elegido:"
+      ],
+      "table": {
+        "caption": "Tensiones recomendadas en raquetas rígidas (RA 68–73, aro 100\", patrón 16x19)",
+        "headers": [
+          "Tipo de cordaje suave",
+          "Calibre ideal",
+          "Tensión recomendada",
+          "Sensación en pista"
+        ],
+        "rows": [
+          [
+            "Multifilamento elástico (NXT / X-One)",
+            "1.30–1.32 mm",
+            "25,0–26,5 kg (55–58 lbs)",
+            "Máximo confort, requiere tensión firme para contener vuelo"
+          ],
+          [
+            "Multifilamento controlado (Velocity MLT)",
+            "1.30 mm",
+            "24,0–25,5 kg (53–56 lbs)",
+            "Respuesta sólida y menos efecto trampolín"
+          ],
+          [
+            "Fusión multi-poliéster (Triax)",
+            "1.28–1.33 mm",
+            "23,0–24,5 kg (51–54 lbs)",
+            "Equilibrio entre control moderno y suavidad"
+          ],
+          [
+            "Híbrido (Multi en verticales / Poli liso en cruzadas)",
+            "1.30 mm / 1.25 mm",
+            "24,5 kg V / 23,0 kg H",
+            "Gran control de efectos sin castigar el antebrazo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El papel del calibre grueso (1.30 mm) para domar la potencia",
+      "level": 2,
+      "paragraphs": [
+        "Además de subir entre 1,5 y 2,5 kg la tensión, el calibre de la cuerda es tu segundo regulador de control en un marco rígido. Pasar de un multifilamento fino de 1.24 mm a uno de 1.30 o 1.32 mm reduce ligeramente la elasticidad del cordaje, cierra un poco la ventana de lanzamiento de la pelota y aumenta de forma notable la resistencia al deshilachado en patrones abiertos 16x19.",
+        "De este modo consigues controlar la profundidad de tus derechas sin tener que irte a tensiones extremas de 28 kg que acabarían volviendo el encordado demasiado seco y acortando la vida útil del núcleo de poliamida."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene pasar a un híbrido suave en lugar de multifilamento completo",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas con mucho efecto liftado (topspin) en una raqueta rígida y notas que un multifilamento completo a 25,5 kg se mueve demasiado y se rompe en menos de 8 horas, la solución intermedia más inteligente es montar un híbrido con multifilamento o tripa natural en las cuerdas verticales y un co-poliéster liso y blando (como Yonex PolyTour Pro o Isospeed Cream) en las horizontales.",
+        "En esa configuración, mantén las horizontales de poliéster 1,5 kg por debajo de las verticales suaves (por ejemplo, 24,5 kg verticales / 23 kg horizontales). El poliéster liso permite que las verticales deslicen y vuelvan a su sitio generando spin, mientras que el confort principal sigue recayendo en las verticales blandas que absorben la mayor parte del impacto."
+      ],
+      "bullets": [
+        "Evita encordar un multifilamento por encima de 27 kg salvo indicación expresa en aros oversize (> 105\").",
+        "Si el dolor de codo persiste con multifilamento a 25 kg en un marco RA 72, considera probar una raqueta más flexible (RA < 64)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si subo la tensión a 25,5 kg en un multifilamento me volverá a doler el codo?",
+      "answer": "En la inmensa mayoría de casos no, porque la rigidez dinámica de un multifilamento a 25,5 kg sigue siendo mucho menor que la de un monofilamento de poliéster a 22 kg. El multifilamento se deforma progresivamente y disipa mejor las vibraciones de alta frecuencia que generan los marcos rígidos."
+    },
+    {
+      "question": "¿Qué pasa si pongo la misma tensión (23 kg) al cambiar de poliéster a multifilamento en una Pure Drive?",
+      "answer": "Notarás muchísima más salida de bola y un tacto agradable, pero es muy probable que tus golpes planos se vayan largos más allá de la línea de fondo. Subir 2 kg desde el primer encordado te ahorra ese periodo de descontrol."
+    },
+    {
+      "question": "¿Es mejor poner la cuerda suave en las verticales o en las horizontales en un híbrido?",
+      "answer": "Si buscas confort para el codo y mejor toque en un marco rígido, colócala en las verticales (que realizan alrededor del 75 % del trabajo de absorción y potencia) con un poliéster liso en las horizontales 1,5 kg más flojo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "tecnifibre-x-one-biphase-analisis",
+    "wilson-nxt-cordaje-multifilamento-analisis",
+    "mejores-cordajes-tenis-principiantes"
+  ],
+  "wordCount": 1395,
+  "readTime": "7 min de lectura"
+}

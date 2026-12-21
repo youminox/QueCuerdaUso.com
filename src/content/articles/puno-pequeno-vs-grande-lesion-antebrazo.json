@@ -1,0 +1,197 @@
+{
+  "id": 221,
+  "slug": "puno-pequeno-vs-grande-lesion-antebrazo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Por qué una talla de puño incorrecta provoca sobrecarga en el antebrazo",
+  "metaDescription": "Biomecánica del agarre: cómo un puño demasiado fino multiplica la torsión muscular y uno excesivamente grueso bloquea la muñeca en el topspin.",
+  "primaryKeyword": "talla puno incorrecta lesion codo antebrazo tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Pro Overgrip",
+    "Babolat VS Original",
+    "Head Hydrosorb Pro"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Biomecánica del grip y prevención",
+    "recommendedTension": "Ajuste óptimo L2–L4 + overgrip",
+    "gaugeOrWeight": "Overgrip 0.4–0.6 mm (+1/2 talla aprox.)",
+    "playerLevel": "Todos los niveles / prevención epicondilitis"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una talla de puño incorrecta sobrecarga el antebrazo porque altera la palanca muscular al impactar. Un puño demasiado pequeño obliga a apretar los flexores y extensores para evitar que la raqueta gire en golpes descentrados, disparando el riesgo de epicondilitis. Uno demasiado grande impide cerrar bien la mano y bloquea la muñeca, generando tensión en pronadores y tendones.",
+  "products": [
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Ajuste estándar (+0.6 mm) y agarre seguro",
+      "bestFor": "Jugadores que necesitan engrosar media talla un puño L2/L3 y mejorar la adherencia sin apretar",
+      "stringOrGearType": "Overgrip fino de fieltro y poliuretano",
+      "gaugeOrWeight": "0.60 mm de grosor / Pack 3, 12 o 30 uds",
+      "tensionOrSpec": "Aumenta el perímetro del puño aprox. media talla",
+      "priceRange": "7–10 €/$ (pack 3) / 45–60 €/$ (cubo 30)",
+      "keySpecs": [
+        "Grosor equilibrado de 0.60 mm que rellena sin borrar las aristas",
+        "Tacto seco-adherente que evita que el mango resbale por sudor",
+        "Fácil instalación con cinta adhesiva de acabado incluida",
+        "El más utilizado en circuito profesional y clubes"
+      ],
+      "pros": [
+        "Permite sujetar la raqueta con menor presión de dedos",
+        "Ideal para ajustar un puño ligeramente fino a tu medida exacta",
+        "Mantiene muy bien las aristas del bisel para cambiar de empuñadura"
+      ],
+      "cons": [
+        "En color blanco se ensucia visualmente tras pocas sesiones en arcilla",
+        "Si sudas muchísimo en verano exige cambio frecuente"
+      ],
+      "analysis": "Wilson Pro Overgrip es una herramienta biomecánica sencilla pero decisiva para descargar el antebrazo. Cuando un overgrip está gastado y liso, el tenista compensa inconscientemente apretando el mango con mucha más fuerza antes de impactar, lo que tensa los tendones del codo. Renovar el overgrip cada pocas sesiones —y usar este grosor estándar de 0.60 mm para llevar un L2 hacia un L2.5— permite mantener la mano relajada en la fase de preparación y apretar solo en el instante del contacto.",
+      "queryES": "Wilson Pro Overgrip tenis",
+      "queryUS": "Wilson Pro Overgrip tennis"
+    },
+    {
+      "name": "Babolat VS Original",
+      "badge": "Ultrafino (0.43 mm) para no engrosar el puño",
+      "bestFor": "Jugadores con puño L3 o L4 justo que buscan tacto seco sin aumentar la talla",
+      "stringOrGearType": "Overgrip ultrafino de tacto seco",
+      "gaugeOrWeight": "0.43 mm de grosor / Pack 3 o 12 uds",
+      "tensionOrSpec": "Incremento mínimo de circunferencia",
+      "priceRange": "7–9 €/$ (pack 3)",
+      "keySpecs": [
+        "Uno de los overgrips más finos del mercado (0.43 mm)",
+        "Tacto seco de alta absorción de humedad",
+        "Conserva intactas las aristas del grip base",
+        "Peso mínimo para no alterar el balance de la raqueta"
+      ],
+      "pros": [
+        "No convierte un puño correcto en uno demasiado grande",
+        "Sensación muy directa de los biseles en cambios de derecha a revés",
+        "Absorbe muy bien el sudor sin volverse resbaladizo"
+      ],
+      "cons": [
+        "Aporta menos acolchado que un overgrip de 0.60 mm",
+        "Menor vida útil si tienes un agarre muy abrasivo"
+      ],
+      "analysis": "Si ya compraste una raqueta con la talla exacta de tu mano (por ejemplo, una L3 que te queda justa), poner un overgrip grueso puede pasarte de medida y empezar a bloquear la soltura de tu muñeca. En ese escenario, Babolat VS Original de 0.43 mm es la solución perfecta: protege el grip base del desgaste y mejora la fricción frente al sudor añadiendo un grosor casi imperceptible. Así evitas tanto el deslizamiento del mango como la rigidez de un puño sobredimensionado.",
+      "queryES": "Babolat VS Original overgrip tenis",
+      "queryUS": "Babolat VS Original overgrip"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué ocurre en tu antebrazo cuando el puño es demasiado pequeño",
+      "level": 2,
+      "paragraphs": [
+        "En los últimos años se ha popularizado bajar una talla de puño (pasar de L3 a L2) para imitar a algunos profesionales que buscan más látigo de muñeca en el topspin. Sin embargo, para un jugador de club sin una musculatura de antebrazo entrenada a diario, un puño demasiado pequeño suele ser el camino más rápido hacia la sobrecarga. Al quedar los dedos demasiado cerrados sobre la palma, la palanca mecánica para frenar el giro de la raqueta disminuye.",
+        "Cada vez que golpeas una pelota descentrada o bloqueas un saque rápido, el marco tiende a rotar en tu mano. Para impedir ese giro, los músculos extensores y flexores del antebrazo se contraen con fuerza máxima de forma refleja, generando microtraumatismos repetidos en la inserción del codo (epicondilitis lateral o medial)."
+      ],
+      "bullets": [
+        "Síntoma típico de puño fino: fatiga en los dedos y dolor en la cara externa del codo tras pelotear.",
+        "Otro indicio claro: notas que la raqueta se te tuerce en las voleas bajas o restos rápidos.",
+        "Solución rápida: añadir un overgrip de 0.60 mm o cambiar el grip base por uno más acolchado."
+      ]
+    },
+    {
+      "heading": "El problema contrario: cuando el puño es demasiado grande",
+      "level": 2,
+      "paragraphs": [
+        "Un puño excesivamente grueso (por ejemplo, un L4 en una mano mediana o usar dos overgrips encima de un L3) provoca el fallo biomecánico opuesto. Cuando las yemas de los dedos casi tocan o no dejan espacio frente a la eminencia tenar de la palma, la mano no puede envolver las aristas con seguridad. El jugador pierde sensibilidad fina y tiende a sujetar la raqueta como un martillo.",
+        "Ese bloqueo impide que la muñeca realice la pronación natural en el servicio y la aceleración fluida de la derecha liftada. Al intentar forzar el efecto con una muñeca rígida, la tensión se traslada al pronador redondo y al hombro, acortando además el recorrido de la cabeza de la raqueta."
+      ],
+      "table": {
+        "caption": "Guía de tallas de puño (L1 a L5) y síntomas de desajuste",
+        "headers": [
+          "Talla europea / US",
+          "Perímetro (pulgadas / mm)",
+          "Cómo comprobar si es tu talla",
+          "Riesgo si no coincide"
+        ],
+        "rows": [
+          [
+            "L1 (4 1/8\")",
+            "105 mm",
+            "Espacio de un dedo índice entre yemas y palma",
+            "Torsión excesiva en manos adultas"
+          ],
+          [
+            "L2 (4 1/4\")",
+            "108 mm",
+            "Estándar femenino / manos medianas o con 1 overgrip",
+            "Sobrecarga en dedos si la mano es grande"
+          ],
+          [
+            "L3 (4 3/8\")",
+            "111 mm",
+            "Estándar masculino habitual",
+            "Equilibrio entre sujeción y soltura"
+          ],
+          [
+            "L4 (4 1/2\")",
+            "114 mm",
+            "Manos grandes; cuidado al añadir overgrips",
+            "Bloqueo de muñeca si queda grande"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo medir tu talla real y hacer la prueba del dedo",
+      "level": 2,
+      "paragraphs": [
+        "La comprobación clásica en pista sigue siendo la más fiable si se hace correctamente: sujeta la raqueta con tu empuñadura habitual de derecha (Este o Semi-Oeste), relajando la mano sin apretar. Con la otra mano, intenta introducir el dedo índice en el hueco que queda entre las puntas de los dedos anular y corazón y la base del pulgar (eminencia tenar).",
+        "Si el dedo índice entra con comodidad pero tocando ambos lados, estás en tu talla ideal. Si apenas cabe un folio o los dedos chocan contra la palma, el puño es demasiado pequeño. Si sobra espacio holgado para más de un dedo, el puño es demasiado grande y te restará maniobrabilidad."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Ante la duda entre dos tallas al comprar una raqueta nueva, elige siempre la talla inmediatamente inferior (por ejemplo, L2 en lugar de L3). Aumentar media talla con un overgrip o una funda termorretráctil es facilísimo; reducir un puño de L3 a L2 sin perder las aristas del mango es mucho más complejo."
+      }
+    },
+    {
+      "heading": "Por qué un overgrip gastado lesiona tanto como una talla errónea",
+      "level": 2,
+      "paragraphs": [
+        "Incluso teniendo la talla perfecta de fábrica, dejar un overgrip viejo, brillante y resbaladizo durante meses arruina la biomecánica del agarre. En cuanto el poliuretano pierde su adherencia inicial o se empapa de sudor, el cerebro detecta que la raqueta puede escaparse y ordena a los músculos del antebrazo apretar un 30 % o 40 % más fuerte.",
+        "Jugar con la mano tensa reduce la velocidad de la raqueta y transmite todas las vibraciones del impacto directamente al codo. Cambiar el overgrip con regularidad es una de las inversiones más baratas y efectivas para jugar suelto y sin molestias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos milímetros aumenta un overgrip normal la talla del puño?",
+      "answer": "Un overgrip estándar de 0.60 mm aumenta el perímetro total del mango en unos 3 a 4 milímetros, lo que equivale aproximadamente a media talla (de L2 a L2.5). Un overgrip ultrafino de 0.43 mm apenas modifica el tamaño."
+    },
+    {
+      "question": "¿Puedo poner dos overgrips juntos si mi puño L2 es pequeño?",
+      "answer": "Puedes hacerlo de forma temporal, pero dos overgrips seguidos redondean las aristas del mango y empeoran el tacto al cambiar de empuñadura. Si necesitas subir una talla completa de forma permanente, es mejor instalar una funda termorretráctil bajo el grip base."
+    },
+    {
+      "question": "¿Un puño fino genera realmente más efecto liftado?",
+      "answer": "Facilita ligeramente el látigo de muñeca en jugadores con técnica depurada y antebrazo fuerte, pero si te obliga a apretar de más por falta de estabilidad, acabarás perdiendo soltura y arriesgando una lesión."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo cambiar el grip base frente al overgrip?",
+      "answer": "El overgrip conviene cambiarlo cada 4 a 8 partidos (o antes si juegas con mucho sudor). El grip base dura mucho más, pero si notas que se ha aplastado perdiendo grosor o se deshace por el borde, renuévalo cada 6 a 12 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "diferencia-grip-base-y-overgrip-tenis",
+    "sirve-realmente-antivibrador-tenis-codo",
+    "donde-colocar-antivibrador-reglamento-itf"
+  ],
+  "wordCount": 1398,
+  "readTime": "7 min de lectura"
+}

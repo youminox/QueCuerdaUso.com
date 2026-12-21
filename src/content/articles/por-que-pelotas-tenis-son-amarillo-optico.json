@@ -1,0 +1,187 @@
+{
+  "id": 292,
+  "slug": "por-que-pelotas-tenis-son-amarillo-optico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Por qué las pelotas de tenis son amarillo óptico y cómo actúa el fieltro",
+  "metaDescription": "Historia técnica del cambio de blanco a amarillo óptico y cómo la proporción de lana natural vs nylon controla la velocidad en el aire.",
+  "primaryKeyword": "por que pelotas tenis son amarillas fieltro",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head Tour",
+    "Wilson US Open",
+    "Dunlop Fort All Court"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Fieltro lana/nylon + Núcleo presurizado",
+    "recommendedTension": "Presión interna ~12–14 psi",
+    "gaugeOrWeight": "56.0–59.4 g / Diámetro 65.4–68.6 mm",
+    "playerLevel": "Todos los niveles y superficies"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pelotas de tenis son de color amarillo óptico desde 1972 porque la Federación Internacional (ITF) comprobó que ese tono ofrece el máximo contraste visual para el ojo humano y las cámaras de televisión en color. Además, su fieltro mezcla lana natural y fibras sintéticas de nylon para generar resistencia aerodinámica, permitir que las cuerdas muerdan la bola y controlar la velocidad del bote.",
+  "products": [
+    {
+      "name": "Head Tour",
+      "badge": "Estándar ATP en club",
+      "bestFor": "Jugadores de club y competición que buscan bote vivo y buena visibilidad",
+      "stringOrGearType": "Pelota presurizada con fieltro Encore y núcleo Impact Core",
+      "gaugeOrWeight": "56.7–58.5 g (bote de 3 o 4 pelotas)",
+      "tensionOrSpec": "Homologada ITF para todas las superficies",
+      "priceRange": "6–8 €/$ (bote de 4) / 85–105 €/$ (cajón)",
+      "keySpecs": [
+        "Fieltro amarillo óptico de alta visibilidad incluso con luz artificial",
+        "Mezcla equilibrada de lana y nylon para tacto nítido",
+        "Tecnología Encore para frenar el desgaste del pelo",
+        "Bote vivo y predecible en tierra batida y pista rápida"
+      ],
+      "pros": [
+        "Excelente contraste visual al anochecer",
+        "Mantiene buena presión durante 2–3 partidos de club",
+        "Salida ágil desde el encordado"
+      ],
+      "cons": [
+        "En pistas muy abrasivas de hormigón poroso el fieltro se pela algo antes",
+        "Más rápida que modelos específicos lentos de tierra batida"
+      ],
+      "analysis": "La Head Tour es un ejemplo claro de cómo el fieltro y el tinte amarillo óptico trabajan juntos en pista. Al abrir un bote nuevo, el pelo compacto ofrece una aerodinámica rápida y una visibilidad sobresaliente frente al fondo verde o azul de las pistas duras y al naranja de la tierra batida. Tras las primeras dos horas de peloteo, las fibras de lana se ahuecan ligeramente (efecto fluffing), aumentando la resistencia al aire lo justo para que el jugador de nivel medio mantenga el control sin que la pelota se vuelva pesada o difícil de leer bajo los focos.",
+      "queryES": "Head Tour pelotas tenis bote 4",
+      "queryUS": "Head Tour tennis balls can"
+    },
+    {
+      "name": "Wilson US Open",
+      "badge": "Fieltro Extra Duty",
+      "bestFor": "Pistas duras de resina o cemento donde el fieltro normal dura un solo partido",
+      "stringOrGearType": "Pelota presurizada con fieltro tex/tech de lana tejida de alta densidad",
+      "gaugeOrWeight": "Peso reglamentario ITF (versión Extra Duty / Regular Duty)",
+      "tensionOrSpec": "Alta resistencia a la abrasión en pista rápida",
+      "priceRange": "7–9 €/$ (bote de 3–4) / 95–120 €/$ (cajón)",
+      "keySpecs": [
+        "Fieltro denso que resiste el lijado del cemento y resinas acrílicas",
+        "Color amarillo óptico uniforme que no amarillea rápido con polvo",
+        "Tacto firme y consistente en golpes planos y liftados",
+        "Costura de caucho estrecha y resistente"
+      ],
+      "pros": [
+        "Soporta intercambios largos en pista dura sin quedarse calva",
+        "Lectura muy limpia de la rotación en el aire",
+        "Bote estable y homogéneo entre las pelotas del mismo bote"
+      ],
+      "cons": [
+        "Puede resultar algo pesada en tierra batida húmeda si compras la versión Extra Duty",
+        "Precio ligeramente superior a gamas básicas"
+      ],
+      "analysis": "La Wilson US Open ilustra por qué no todos los fieltros amarillos se comportan igual. Su versión Extra Duty incorpora una trama más tupida y rica en fibras sintéticas reforzadas para soportar la abrasión de las pistas duras sin perder pelo en el primer set. Ese tejido denso retiene el aire a su alrededor y estabiliza el vuelo cuando la pelota viaja a más de 160 km/h, evitando trayectorias erráticas y permitiendo que las cuerdas de poliéster encuentren agarre para generar topspin.",
+      "queryES": "Wilson US Open pelotas tenis",
+      "queryUS": "Wilson US Open Extra Duty tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "De blancas o negras a amarillo óptico: la revolución televisiva de 1972",
+      "level": 2,
+      "paragraphs": [
+        "Durante casi un siglo, las pelotas de tenis oficiales fueron blancas o negras, dependiendo del color del suelo sobre el que se jugaba. En hierba o tierra batida, el contraste del blanco resultaba aceptable para los espectadores en directo, pero con la llegada masiva de las retransmisiones de televisión en color a finales de los años sesenta surgió un problema evidente: la pelota desaparecía visualmente al cruzar las líneas blancas de la pista o los carteles del fondo.",
+        "En 1972, tras realizar pruebas científicas de percepción visual junto a David Attenborough y la BBC, la Federación Internacional de Tenis (ITF) introdujo oficialmente el llamado amarillo óptico (optic yellow), un tono fluorescente situado en la frontera entre el amarillo y el verde lima (alrededor de 555 nanómetros de longitud de onda). Precisamente en esa franja espectral es donde los conos de la retina humana alcanzan su máxima sensibilidad diurna. Curiosamente, Wimbledon mantuvo la pelota blanca hasta 1986 para preservar la tradición, antes de rendirse también a la evidencia visual."
+      ]
+    },
+    {
+      "heading": "Qué hace realmente el fieltro en el vuelo, el bote y el spin",
+      "level": 2,
+      "paragraphs": [
+        "Si golpearas una pelota de caucho completamente lisa sin fieltro, jugarla sería casi imposible: viajaría demasiado rápido, describiría trayectorias impredecibles y resbalaría sobre las cuerdas sin coger efecto. El fieltro actúa como un regulador aerodinámico. Sus miles de fibras crean una capa límite turbulenta alrededor de la esfera que frena la pelota en el aire aproximadamente un 20–30% respecto a una bola lisa, dando tiempo al tenista para leer el golpe.",
+        "Además, la textura fibrosa del fieltro aumenta de forma notable el coeficiente de fricción contra el encordado. Cuando cepillas la pelota de abajo arriba con un co-poliéster, el fieltro se engancha brevemente en las cuerdas, permitiendo el desplazamiento y retorno (snapback) que multiplica las revoluciones por minuto del topspin o del slice."
+      ],
+      "table": {
+        "caption": "Composición del fieltro y comportamiento técnico en pista según el tipo de pelota",
+        "headers": [
+          "Tipo de fieltro",
+          "Proporción típica lana / nylon",
+          "Superficie recomendada",
+          "Comportamiento en pista"
+        ],
+        "rows": [
+          [
+            "Extra Duty (tejido más suelto)",
+            "Mayor % de nylon sintético",
+            "Pista dura / cemento / resina",
+            "Se ahueca más rápido para frenar la bola y resistir abrasión"
+          ],
+          [
+            "Regular Duty (tejido compacto)",
+            "Mayor % de lana natural",
+            "Tierra batida / moqueta cubierta",
+            "Retiene menos polvo y humedad; vuelo más limpio"
+          ],
+          [
+            "All Court estándar",
+            "Mezcla equilibrada (~50–65% lana)",
+            "Uso mixto en club",
+            "Compromiso entre velocidad inicial y durabilidad media"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si juegas en pista dura con pelotas muy peludas (como las Extra Duty tras un set), el mayor volumen del fieltro frena la bola antes de llegar a tu raqueta; bajar 0,5 kg tu tensión habitual ayuda a mantener la profundidad."
+      }
+    },
+    {
+      "heading": "Lana natural vs nylon: por qué unas pelotas duran más que otras",
+      "level": 2,
+      "paragraphs": [
+        "El fieltro de una pelota de tenis de calidad combina lana virgen (habitualmente procedente de Nueva Zelanda) con fibras sintéticas de nylon y poliéster. La lana aporta suavidad al tacto, capacidad de esponjarse de forma uniforme y mejor agarre sobre el cordaje, pero se desgasta con rapidez frente a superficies muy abrasivas.",
+        "El nylon, por su parte, aporta resistencia mecánica y elasticidad frente al rozamiento continuo contra el asfalto o las resinas acrílicas. Por eso las pelotas de gama alta para pista dura aumentan la proporción de fibra sintética y tejen el hilo de manera distinta a las versiones pensadas para polvo de ladrillo, donde el exceso de pelo atraparía arena y volvería la bola pesada."
+      ],
+      "bullets": [
+        "Una pelota con mucha lana ofrece mejor toque en voleas y menos vibración en el brazo.",
+        "Una pelota económica con fibra sintética dura y poco contenido de lana suele sentirse como una piedra y perder pelo en bloques.",
+        "El tinte fluorescente del amarillo óptico también incluye tratamientos UV para no apagarse bajo el sol."
+      ]
+    },
+    {
+      "heading": "Por qué se pierde la presión y cómo influye en la lectura del fieltro",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del núcleo de goma de una pelota nueva hay una presión aproximada de 12 a 14 psi (casi el doble que la atmósfera exterior), lo que explica que los botes vengan sellados a presión. Desde el instante en que abres la lata, el gas comienza a escapar lentamente a través de los poros microscópicos del caucho, haciendo que el bote baje incluso aunque no hayas golpeado la pelota.",
+        "Cuando el núcleo pierde presión y el fieltro queda aplastado o calvo, el jugador sufre un doble problema: la pelota no rebota a la altura de la cintura y además desliza sin frenarse en el aire ni agarrarse al encordado. Guardar las pelotas en un presurizador tras cada sesión mantiene la presión interna, aunque conviene jubilarlas en cuanto el fieltro amarillo pierda su textura uniforme."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las pelotas de tenis son amarillas o verdes?",
+      "answer": "Técnicamente la ITF define el color oficial como amarillo óptico (optic yellow). Al tener una longitud de onda cercana a los 555 nanómetros, justo entre el amarillo y el verde lima, algunas personas lo perciben con matiz verdoso y otras claramente amarillo, especialmente según la luz del día o los focos."
+    },
+    {
+      "question": "¿Por qué una pelota nueva se vuelve más lenta después de tres juegos?",
+      "answer": "Al principio el fieltro viene prensado y liso tras el proceso de fabricación. Con los primeros impactos contra las cuerdas y la pista, las fibras de lana se abren y levantan (fluffing), aumentando la resistencia aerodinámica y frenando ligeramente la velocidad de vuelo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el fieltro de una pelota de tenis y una de pádel?",
+      "answer": "Aunque ambas son amarillo óptico, la pelota de tenis suele llevar mayor presión interna y un fieltro pensado para soportar velocidades de impacto más altas y rozamiento con cuerdas de poliéster. Las pelotas de pádel tienen menor presión y un bote más controlado adaptado al vidrio y al césped sintético."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "cuantos-partidos-dura-bote-pelotas-tenis",
+    "pelotas-all-court-vs-clay-vs-hard-extra-duty"
+  ],
+  "wordCount": 1477,
+  "readTime": "8 min de lectura"
+}

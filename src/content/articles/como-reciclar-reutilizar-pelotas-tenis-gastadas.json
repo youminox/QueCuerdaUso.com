@@ -1,0 +1,201 @@
+{
+  "id": 230,
+  "slug": "como-reciclar-reutilizar-pelotas-tenis-gastadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cómo reciclar y reutilizar pelotas de tenis gastadas de forma responsable",
+  "metaDescription": "Programas de reciclaje de caucho para pistas deportivas y usos prácticos en casa cuando el fieltro ya no admite más presurización.",
+  "primaryKeyword": "como reciclar reutilizar pelotas tenis usadas",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Triniti",
+    "Pascal Box 3B",
+    "Tourna Ball Tube 18"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Sostenibilidad y gestión de material",
+    "recommendedTension": "12–14 PSI (presión de juego ITF)",
+    "gaugeOrWeight": "56,0–59,4 g por pelota",
+    "playerLevel": "Todos los niveles y clubes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pelotas de tenis gastadas no deben ir al contenedor amarillo de envases ni al de papel. Su núcleo de caucho vulcanizado y su fieltro de nailon y lana tardan siglos en degradarse. La vía más responsable es entregarlas en puntos de recogida de clubes o programas de reciclaje de caucho para pavimentos deportivos, o bien reutilizarlas antes para carros de entrenamiento, fisioterapia plantar o protección doméstica.",
+  "products": [
+    {
+      "name": "Wilson Triniti",
+      "badge": "Alternativa sostenible",
+      "bestFor": "Jugadores que buscan alargar la vida útil del bote y reducir residuos plásticos",
+      "stringOrGearType": "Pelota de tenis con núcleo de plastómero sin bote presurizado",
+      "gaugeOrWeight": "57,5 g aprox. · Bote de cartón 100 % reciclable",
+      "tensionOrSpec": "Mantiene el bote vivo hasta 4 veces más tiempo sin presión externa",
+      "priceRange": "9–12 € / $10–14 USD (bote 3 o 4 pelotas)",
+      "keySpecs": [
+        "Envase octogonal de cartón reciclable sin anilla metálica ni plástico",
+        "Núcleo de plastómero de pared más gruesa que conserva el rebote sin gas",
+        "Fieltro STR flexible diseñado para resistir pista dura y tierra batida",
+        "Homologada por la ITF para entrenamiento y competición"
+      ],
+      "pros": [
+        "Reduce drásticamente la cantidad de botes plásticos desechados al año",
+        "No pierde presión al abrir el envase aunque juegues una vez por semana",
+        "Ideal para llevar en la mochila como pelota de reserva permanente"
+      ],
+      "cons": [
+        "Tacto ligeramente más firme al impacto que una pelota presurizada recién abierta",
+        "El fieltro termina pelándose igual que en una pelota convencional en pista dura"
+      ],
+      "analysis": "La Wilson Triniti ataca el problema del desperdicio desde el origen. Mientras una pelota presurizada tradicional pierde buena parte de sus 14 PSI internos en pocos días tras abrir el bote, su núcleo de plastómero compensa la ausencia de gas con una pared elástica más densa. En pista se nota algo más viva y seca en los primeros golpes, pero a cambio evita tirar botes enteros de plástico PET tras dos partidos sueltos. Para jugadores de club que entrenan una o dos veces por semana, supone alargar la vida útil antes de pasar la pelota a canasto o reciclaje.",
+      "queryES": "Wilson Triniti pelotas tenis",
+      "queryUS": "Wilson Triniti tennis balls"
+    },
+    {
+      "name": "Pascal Box 3B",
+      "badge": "Extensor de vida útil",
+      "bestFor": "Tenistas habituales que quieren triplicar los partidos por bote antes de reciclar",
+      "stringOrGearType": "Presurizador manual con manómetro de precisión",
+      "gaugeOrWeight": "Capacidad para 3 pelotas · Bomba incluida",
+      "tensionOrSpec": "Regulación hasta 14–16 PSI según normativa ITF",
+      "priceRange": "45–55 € / $50–60 USD",
+      "keySpecs": [
+        "Manómetro analógico integrado con escala de colores por deporte",
+        "Cuerpo de policarbonato de alta resistencia y junta tórica hermética",
+        "Incluye bombín de inflado para restaurar la presión tras cada partido",
+        "Compatible con pelotas de tenis presurizadas estándar"
+      ],
+      "pros": [
+        "Multiplica por 3 o 4 la vida útil del núcleo mientras el fieltro aguante",
+        "Amortiza su coste en pocos meses para quienes juegan dos veces por semana",
+        "Reduce el volumen de pelotas muertas generadas en casa o en el club"
+      ],
+      "cons": [
+        "No regenera el fieltro desgastado ni la lana apelmazada",
+        "Requiere engrasar y limpiar la junta tórica cada cierto tiempo"
+      ],
+      "analysis": "Antes de pensar en cómo deshacerte de tus pelotas, el paso más eficaz es evitar que mueran de forma prematura por pérdida de presión. El Pascal Box 3B permite introducir las tres pelotas al terminar el partido y devolverles entre 14 y 15 PSI en treinta segundos. De este modo, el núcleo de caucho no se queda blando entre semana y solo jubilarás la pelota cuando el fieltro esté realmente liso o quemado por la pista dura. Es la herramienta más práctica para reducir tu huella de caucho sin renunciar al bote vivo de competición.",
+      "queryES": "Pascal Box 3B presurizador tenis",
+      "queryUS": "Pascal Box 3B tennis ball pressurizer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las pelotas de tenis gastadas son un residuo complejo",
+      "level": 2,
+      "paragraphs": [
+        "Cada año se fabrican cientos de millones de pelotas de tenis en todo el mundo y la inmensa mayoría acaba en vertederos tras apenas unas horas de juego. El problema técnico radica en su composición mixta: un núcleo hueco de caucho natural y sintético vulcanizado, recubierto por una capa de adhesivo industrial y un fieltro que combina nailon y lana.",
+        "Al estar fusionados químicamente mediante calor y cola, los centros de reciclaje doméstico convencionales no pueden separar ambos materiales. Si las depositas en el contenedor amarillo de envases ligeros, contaminan la línea de plásticos y terminan rechazadas hacia incineración o vertedero, donde tardan más de cuatrocientos años en descomponerse."
+      ],
+      "bullets": [
+        "No las tires nunca al contenedor amarillo (envases) ni al azul (papel).",
+        "El caucho vulcanizado no se funde fácilmente como un termoplástico común.",
+        "El desgaste real ocurre antes en la presión interna (PSI) que en el propio caucho."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Cuando notes la pelota pesada y sin bote en tierra batida húmeda, no la fuerces en partidos serios: úsala solo para sesiones de saque o carro técnico, y evita que esa humedad extra deteriore tus cordajes finos."
+      }
+    },
+    {
+      "heading": "Programas de reciclaje de caucho y segunda vida en pistas deportivas",
+      "level": 2,
+      "paragraphs": [
+        "La solución más limpia para las pelotas que ya han perdido el fieltro consiste en llevarlas a clubes, federaciones territoriales o tiendas especializadas adheridas a iniciativas de economía circular. Proyectos como RecycleBalls en Norteamérica o campañas de recogida de clubes en España y Latinoamérica trituran la pelota entera mediante procesos mecánicos que separan la borra textil del grano de caucho.",
+        "Ese granulado de caucho recuperado se reutiliza como base amortiguadora en pistas de atletismo, parques infantiles, superficies ecuestres y pavimentos deportivos de resina. Si tu club todavía no cuenta con un cajón de recogida, puedes reunir bolsas de cien o ciento cincuenta unidades entre varios compañeros para enviarlas en un solo porte a una planta gestora."
+      ]
+    },
+    {
+      "heading": "Usos prácticos en casa y en entrenamiento según el estado de la pelota",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enviar una pelota a reciclaje, conviene clasificarla según el estado de su fieltro y su rebote residual. Muchas pelotas que ya no sirven para un partido de liga mantienen suficiente firmeza para ejercicios de coordinación mano-ojo, canasto de iniciación o tareas domésticas cotidianas."
+      ],
+      "table": {
+        "caption": "Guía de destino recomendado según el desgaste del fieltro y la presión",
+        "headers": [
+          "Estado de la pelota",
+          "Uso deportivo residual",
+          "Reutilización doméstica o clínica",
+          "Destino final correcto"
+        ],
+        "rows": [
+          [
+            "Bote bajo (8–10 PSI), fieltro entero",
+            "Canasto de clases, máquina lanzapelotas o práctica de saque",
+            "Masaje de fascia plantar y descarga de gemelos",
+            "Donación a escuelas base o clubes"
+          ],
+          [
+            "Fieltro muy liso, bote irregular",
+            "Ejercicios de reflejos en pared o calentamiento",
+            "Topes de puertas, patas de sillas y secadora (suaviza ropa)",
+            "Punto de recogida de reciclaje de caucho"
+          ],
+          [
+            "Pelota rajada o sin presión (< 5 PSI)",
+            "No apta para golpeo con raqueta (riesgo de vibración)",
+            "Protector de bordes metálicos o almacenamiento en garaje",
+            "Contenedor de reciclaje deportivo o punto limpio"
+          ],
+          [
+            "Empapada en barro o disolventes",
+            "Descartar de inmediato para no dañar el cordaje",
+            "No recomendada para uso interior ni mascotas",
+            "Punto limpio / fracción resto si está contaminada"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Precauciones con mascotas, secadora y reciclaje responsable",
+      "level": 2,
+      "paragraphs": [
+        "Un uso doméstico muy extendido es dar las pelotas viejas a perros, pero conviene tomar dos precauciones importantes. El fieltro abrasivo de nailon y la sílice que atrapa en pista dura desgastan el esmalte dental del animal si las muerde de forma compulsiva; además, si la pelota está rajada, puede tragar fragmentos de goma.",
+        "También puedes meter dos pelotas limpias y secas en la secadora junto a edredones o chaquetas de plumas para ahuecar el relleno sin usar suavizantes químicos. En cambio, para limpiar rozaduras de suela en tarima, una pelota cortada en cruz encajada en el palo de una escoba elimina marcas negras sin rayar el barniz."
+      ],
+      "bullets": [
+        "Lava la pelota con agua tibia y jabón neutro antes de meterla en la secadora.",
+        "No uses pelotas recién salidas de tierra batida sobre suelos claros o textiles.",
+        "Guarda las pelotas de canasto en lugar seco para evitar moho en el fieltro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden tirar las pelotas de tenis al contenedor amarillo?",
+      "answer": "No. Aunque el envase plástico del bote sí va al contenedor amarillo (quitando la tapa metálica si la lleva), la pelota está fabricada con caucho vulcanizado y fieltro sintético adherido, por lo que no es un envase y contamina el reciclaje de plásticos domésticos."
+    },
+    {
+      "question": "¿Cuántos partidos dura una pelota antes de pasar a reciclaje o canasto?",
+      "answer": "En pista dura abrasiva, un bote presurizado estándar pierde la presión óptima tras 2 o 3 partidos exigentes (unas 4 a 6 horas de juego). Si utilizas un presurizador tras cada sesión, puedes estirar su vida hasta 8 o 10 partidos mientras el fieltro mantenga dibujo."
+    },
+    {
+      "question": "¿Es seguro usar pelotas de tenis usadas para masajear la planta del pie?",
+      "answer": "Sí, es uno de los mejores usos tras el tenis. La firmeza de una pelota que conserva algo de presión interna resulta ideal para liberar la fascia plantar, los isquiotibiales o la musculatura paravertebral apoyándola contra el suelo o la pared."
+    },
+    {
+      "question": "¿Qué diferencia hay entre reciclar pelotas presurizadas y sin presión?",
+      "answer": "Ambos tipos comparten el problema de la unión entre caucho y fieltro, por lo que requieren triturado industrial en plantas especializadas. La ventaja de modelos sin gas como Wilson Triniti es que mantienen el bote útil mucho más tiempo y reducen el volumen total de residuos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "pelotas-all-court-vs-clay-vs-hard-extra-duty",
+    "pelotas-presurizadas-vs-sin-presion-diferencias",
+    "reglamento-itf-peso-tamano-bote-pelota-tenis"
+  ],
+  "wordCount": 1466,
+  "readTime": "7 min de lectura"
+}

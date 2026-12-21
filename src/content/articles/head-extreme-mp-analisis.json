@@ -1,0 +1,269 @@
+{
+  "id": 107,
+  "slug": "head-extreme-mp-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "raquetas-de-tenis",
+  "title": "Head Extreme MP: análisis de la máquina de spin de Head",
+  "metaDescription": "Analizamos Head Extreme MP (300 g): ojales Spin Grommets para mayor movimiento de cuerda, potencia fácil desde el fondo y duelo contra Pure Aero.",
+  "primaryKeyword": "head extreme mp analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Extreme MP",
+    "Babolat Pure Aero 100",
+    "Yonex VCORE 100",
+    "Head Speed MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Grafito Auxetic · Raqueta de efecto y potencia",
+    "recommendedTension": "22–26 kg (48–57 lbs)",
+    "gaugeOrWeight": "300 g sin encordar · Aro 100 in² · 16x19",
+    "playerLevel": "Intermedio a avanzado de fondo de pista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Head Extreme MP es una de las raquetas de 300 gramos más eficaces para generar topspin fácil y potencia desde el fondo de la pista. Gracias a sus ojales Spin Grommets, un perfil de marco ancho y la tecnología Auxetic, ofrece un punto dulce generoso y una sensación más amortiguada que la Babolat Pure Aero, resultando ideal para jugadores agresivos de nivel intermedio y avanzado.",
+  "comparisonTable": {
+    "caption": "Comparativa de Head Extreme MP frente a sus rivales de 300 g en Amazon",
+    "headers": [
+      "Raqueta",
+      "Peso / Aro",
+      "Patrón",
+      "Potencia y Spin",
+      "Confort / Tacto"
+    ],
+    "rows": [
+      [
+        "Head Extreme MP",
+        "300 g / 100 in²",
+        "16x19 (Spin Grommets)",
+        "Muy alta / Alto",
+        "Medio-alto (Auxetic)"
+      ],
+      [
+        "Babolat Pure Aero 100",
+        "300 g / 100 in²",
+        "16x19 abierto",
+        "Muy alta / Máximo",
+        "Medio-bajo (más firme)"
+      ],
+      [
+        "Yonex VCORE 100",
+        "300 g / 100 in²",
+        "16x19 (Isometric)",
+        "Alta / Muy alto",
+        "Medio-alto (muy estable)"
+      ],
+      [
+        "Head Speed MP",
+        "300 g / 100 in²",
+        "16x19 estándar",
+        "Media-alta / Medio-alto",
+        "Alto (muy versátil)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Extreme MP",
+      "badge": "Análisis principal · Spin y potencia",
+      "bestFor": "Jugadores de fondo que buscan levantar la bola con peso y comodidad",
+      "stringOrGearType": "Raqueta de grafito para efectos (Auxetic)",
+      "gaugeOrWeight": "300 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 320 mm · Patrón 16x19 · 22–26 kg",
+      "priceRange": "190–250 €/$ (según generación)",
+      "keySpecs": [
+        "Ojales Spin Grommets en forma de embudo",
+        "Aro de 100 pulgadas con perfil 23/26/21 mm",
+        "Tecnología Auxetic para mejor feedback de impacto",
+        "Balance 320 mm (ligeramente head light)"
+      ],
+      "pros": [
+        "Acceso inmediato al topspin incluso sin un swing profesional",
+        "Punto dulce amplio y muy tolerante en bolas descentradas",
+        "Tacto más suave y menos vibrante que otras raquetas de efecto"
+      ],
+      "cons": [
+        "Algo menos precisa en golpes totalmente planos a máxima velocidad",
+        "El perfil ancho se nota menos ágil en voleas reflejas"
+      ],
+      "analysis": "En cancha, la Head Extreme MP destaca por lo fácil que resulta imprimir altura y rotación a la pelota. Sus Spin Grommets permiten un mayor desplazamiento de las cuerdas centrales, generando un efecto trampolín controlado que dispara la bola con arco alto y bote vivo en tierra batida. A diferencia de generaciones antiguas algo huecas, la incorporación de Auxetic aporta un impacto más sólido y conectado en el centro del tamiz. En el servicio, permite cargar kick y slice con mínimo esfuerzo, mientras que en defensa ayuda a devolver bolas profundas desde posiciones forzadas. Su único límite aparece si golpeas completamente plano: el ángulo de lanzamiento alto exige encordar con un poliéster firme para mantener la pelota dentro de la línea de fondo.",
+      "queryES": "Head Extreme MP raqueta tenis",
+      "queryUS": "Head Extreme MP tennis racquet"
+    },
+    {
+      "name": "Babolat Pure Aero 100",
+      "badge": "Rival directa de spin",
+      "bestFor": "Pegadores físicos con aceleración rápida que buscan rotación extrema",
+      "stringOrGearType": "Raqueta aerodinámica de grafito",
+      "gaugeOrWeight": "300 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 320 mm · Patrón 16x19 · 23–27 kg",
+      "priceRange": "220–270 €/$",
+      "keySpecs": [
+        "Marco aerodinámico Aeromodular",
+        "Ojales FSI Spin para mayor movimiento",
+        "Rigidez superior (alrededor de 69 RA)",
+        "Alta velocidad de cabeza de raqueta"
+      ],
+      "pros": [
+        "Aceleración del aire incomparable en golpes liftados",
+        "Bola más pesada cuando se golpea con máxima velocidad",
+        "Gran estabilidad frente a pelotas rápidas del rival"
+      ],
+      "cons": [
+        "Más exigente para el codo y la muñeca que la Head Extreme MP",
+        "Menos permisiva si tu swing es corto o lento"
+      ],
+      "analysis": "La Babolat Pure Aero 100 es el espejo natural frente al que medir la Head Extreme MP. La versión de Babolat corta el aire con algo más de agresividad y produce una respuesta más seca y directa. Si tienes un brazo entrenado y una técnica muy limpia, la Pure Aero ofrece un techo de efecto ligeramente superior. En cambio, la Extreme MP resulta más cómoda, más amable en días de cansancio y más fácil de manejar para jugadores intermedios en progresión.",
+      "queryES": "Babolat Pure Aero 100 raqueta tenis",
+      "queryUS": "Babolat Pure Aero 100 tennis racquet"
+    },
+    {
+      "name": "Yonex VCORE 100",
+      "badge": "Alternativa isométrica",
+      "bestFor": "Jugadores de club que buscan spin alto con gran estabilidad torsional",
+      "stringOrGearType": "Raqueta isométrica de grafito",
+      "gaugeOrWeight": "300 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 320 mm · Patrón 16x19 · 20–27 kg",
+      "priceRange": "220–270 €/$",
+      "keySpecs": [
+        "Cabeza isométrica con punto dulce ampliado",
+        "Aletas aerodinámicas Aero Trench",
+        "Control de calidad japonés muy estricto",
+        "Gran estabilidad en el resto"
+      ],
+      "pros": [
+        "Punto dulce superior hacia la parte alta del aro",
+        "Excelente combinación de efecto y control en la red",
+        "Tolerancias de peso muy precisas de fábrica"
+      ],
+      "cons": [
+        "Sensación ligeramente más amortiguada y menos cruda",
+        "Precio habitualmente algo más elevado"
+      ],
+      "analysis": "La Yonex VCORE 100 compite directamente en el segmento de los 300 gramos orientados al liftado. Su forma isométrica amplía la zona útil de impacto y brinda una estabilidad notable al restar primeros saques potentes. Frente a la Head Extreme MP, la VCORE se siente algo más rápida y nítida en la red, mientras que la Head ofrece una sensación de potencia gratuita ligeramente superior desde atrás.",
+      "queryES": "Yonex VCORE 100 raqueta tenis",
+      "queryUS": "Yonex VCORE 100 tennis racquet"
+    },
+    {
+      "name": "Head Speed MP",
+      "badge": "Opción todo terreno",
+      "bestFor": "Jugadores completos que alternan fondo, plano y subidas a la red",
+      "stringOrGearType": "Raqueta polivalente de grafito",
+      "gaugeOrWeight": "300 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 320 mm · Patrón 16x19 · 22–26 kg",
+      "priceRange": "200–255 €/$",
+      "keySpecs": [
+        "Perfil constante de 23 mm más fino",
+        "Ángulo de lanzamiento medio muy predecible",
+        "Mayor control en golpes planos",
+        "Gran maniobrabilidad en todo tipo de pistas"
+      ],
+      "pros": [
+        "Equilibrio sobresaliente entre potencia, control y toque",
+        "Más precisa en voleas y dejadas que la Extreme MP",
+        "Se adapta a casi cualquier estilo de juego"
+      ],
+      "cons": [
+        "No regala tanta altura ni topspin gratuito",
+        "Exige algo más de impulso propio en bolas defensivas"
+      ],
+      "analysis": "Dentro de la propia marca, la Head Speed MP es la alternativa lógica si dudas sobre cuánto spin necesitas. Con el mismo peso de 300 gramos y aro 100, la Speed MP tiene un perfil más delgado de 23 mm y un patrón más tradicional. Esto la hace más precisa en tiros planos y voleas, aunque no iguala la potencia fácil ni el ángulo de lanzamiento elevado de la Extreme MP.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Spin Grommets y Auxetic: cómo genera efecto la Head Extreme MP",
+      "level": 2,
+      "paragraphs": [
+        "El secreto técnico de la Head Extreme MP reside en la combinación de su geometría de marco y sus ojales Spin Grommets situados en las cuerdas principales. A diferencia de los ojales cilíndricos convencionales, estos tienen una forma ensanchada en embudo que permite que las cuerdas verticales se desplacen lateralmente con mayor libertad al impactar la pelota y regresen a su sitio con rapidez (efecto snapback).",
+        "A esto se suma un perfil de marco variable de 23/26/21 mm que aporta rigidez en la zona media del aro para no desperdiciar energía, junto con la construcción Auxetic en el puente. El resultado en pista es una raqueta que perdona mucho cuando golpeas ligeramente fuera del centro y que proyecta la pelota con una parábola segura por encima de la cinta."
+      ],
+      "bullets": [
+        "Mayor movimiento de cuerdas centrales para multiplicar las revoluciones por minuto.",
+        "Potencia accesible incluso en peloteos rápidos donde cuesta preparar el golpe.",
+        "Respuesta más filtrada y agradable para el antebrazo que generaciones anteriores."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Como la Extreme MP tiene un ángulo de lanzamiento alto de serie, evita encordarla a tensiones muy bajas con multifilamentos blandos si ya golpeas fuerte; perderás control en profundidad."
+      }
+    },
+    {
+      "heading": "Rendimiento en pista: fondo, saque, resto y juego en la red",
+      "level": 2,
+      "paragraphs": [
+        "Desde la línea de fondo es donde la Head Extreme MP justifica su reputación. Permite jugar con margen sobre la red y empujar al rival hacia atrás mediante derechas pesadas y reveses liftados con mucha altura tras el bote. En tierra batida o polvo de ladrillo resulta especialmente dañina porque su capacidad de rotación hace que la bola salte hacia arriba en lugar de deslizarse plana.",
+        "En el servicio brilla sobre todo en segundos saques con efecto kick y primeros saques cortados abiertos, donde la cabeza acelera con soltura. Al restar y en la red cumple con solvencia gracias a sus 300 gramos y un peso de swing manejable en torno a 320–325 kg·cm², aunque en voleas muy rápidas de dobles una Speed MP o una Gravity MP ofrecen un tacto más fino y quirúrgico."
+      ]
+    },
+    {
+      "heading": "Mejor cordaje y tensión recomendada para la Head Extreme MP",
+      "level": 2,
+      "paragraphs": [
+        "Para exprimir el ADN de esta raqueta sin que la bola se escape larga, el maridaje ideal pasa por un co-poliéster de control o perfilado en calibre 1.25 mm. Cuerdas como Head Lynx Tour, Tecnifibre Black Code o Solinco Confidential permiten sujetar la potencia natural del marco y aprovechar los Spin Grommets al máximo, encordando entre 22 y 24 kg (48 a 53 lbs).",
+        "Si eres un jugador intermedio con molestias previas en el codo o prefieres un tacto más elástico, conviene evitar poliésteres demasiado rígidos. En ese caso, un híbrido con poliéster suave en las verticales y multifilamento como Head Velocity MLT en las horizontales (a 23/24 kg) mantiene un gran confort sin renunciar al efecto."
+      ],
+      "bullets": [
+        "Para máximo control y spin: Head Lynx Tour 1.25 mm a 22–23 kg.",
+        "Para equilibrio y confort: Tecnifibre Black Code 1.24 mm a 22 kg.",
+        "Para cuidar el brazo: híbrido o multifilamento firme a 24 kg."
+      ]
+    },
+    {
+      "heading": "Comparativa real: Head Extreme MP vs Babolat Pure Aero y Head Speed MP",
+      "level": 2,
+      "paragraphs": [
+        "La duda más frecuente antes de comprar en Amazon es elegir entre Head Extreme MP y Babolat Pure Aero. La Pure Aero exige más velocidad de brazo y transmite una rigidez más seca; si golpeas al 100 % durante dos horas seguidas, su bola pesa un punto más. Sin embargo, la Extreme MP es claramente más cómoda, más tolerante en días grises y mucho menos agresiva con el codo del tenista.",
+        "Frente a la Head Speed MP, la elección depende de tu patrón de golpeo. Si golpeas plano o buscas precisión en los ángulos cortos y las subidas a la red, la Speed MP es superior. Si construyes tus puntos con arco, topspin pesado desde el fondo y segundos saques agresivos, la Extreme MP te dará una ventaja inmediata."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar la Head Extreme MP en Amazon",
+    "paragraphs": [
+      "Dentro de la familia Extreme existen varias versiones con pesos distintos, así que fíjate bien en las siglas antes de confirmar el pedido. La versión MP pesa 300 gramos sin encordar y es la recomendada para la mayoría de hombres adultos de nivel intermedio o avanzado y jugadoras competitivas. Si buscas algo más ligero (285 g), tu modelo es la Extreme MP L; si prefieres un aro 98 más exigente y de mayor control (305 g), debes mirar la Extreme Pro.",
+      "Comprueba también la talla del puño (grip L2 o L3 son los más habituales en adultos) y recuerda que la mayoría de raquetas de gama media-alta en Amazon se venden sin encordar o con un cordaje básico de fábrica. Invertir en un buen encordado adaptado a tu nivel marcará más diferencia en pista que cualquier otro ajuste."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Para qué nivel de jugador está pensada la Head Extreme MP?",
+      "answer": "Está orientada a jugadores de nivel intermedio sólido a avanzado (desde 3.5 NTRP en adelante) que juegan principalmente desde el fondo de pista con empuñaduras semi-oeste u oeste y buscan potenciar el efecto liftado y la profundidad."
+    },
+    {
+      "question": "¿Es una raqueta cómoda para el codo?",
+      "answer": "Sí, dentro del segmento de raquetas de potencia y spin de 300 gramos es una de las más amables gracias a la tecnología Auxetic y a una rigidez más moderada que la de la Babolat Pure Aero, especialmente si no usas tensiones excesivas."
+    },
+    {
+      "question": "¿Viene encordada al comprarla en Amazon?",
+      "answer": "Depende del vendedor específico, aunque la norma habitual en marcos de 300 gramos de gama alta es que lleguen sin encordar o con un sintético básico de cortesía. Revisa siempre la descripción del anuncio y calcula el coste de poner tu cordaje ideal."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Head Extreme MP y la Extreme Tour o Pro?",
+      "answer": "La Extreme MP tiene aro de 100 pulgadas cuadradas, pesa 300 g y prioriza potencia fácil y punto dulce amplio. Las versiones Tour/Pro reducen el aro a 98 pulgadas, pesan 305 g y tienen un perfil más fino orientado al control para jugadores de nivel alto."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "que-es-swingweight-peso-swing-tenis",
+    "balance-raqueta-head-light-vs-head-heavy",
+    "tabla-medidas-raquetas-tenis-ninos-edad-estatura"
+  ],
+  "wordCount": 1951,
+  "readTime": "10 min de lectura"
+}

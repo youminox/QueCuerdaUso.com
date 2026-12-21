@@ -1,0 +1,196 @@
+{
+  "id": 155,
+  "slug": "guia-pelotas-transicion-itf-play-stay-ninos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Guía ITF Play & Stay: cuándo usar pelota roja, naranja y verde en niños",
+  "metaDescription": "Reducción exacta de velocidad (75%, 50% y 25%), altura de bote por edad y medidas de pista recomendadas para formar buena técnica.",
+  "primaryKeyword": "pelotas tenis punto rojo naranja verde itf",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head T.I.P. Red / Orange / Green",
+    "Wilson Starter Green",
+    "Babolat Ballfighter 23"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Metodología ITF Tennis Play and Stay (Etapas 3, 2 y 1)",
+    "recommendedTension": "Reducción progresiva de velocidad: 75 %, 50 % y 25 %",
+    "gaugeOrWeight": "Diámetros 63,5–75 mm / Presión adaptada",
+    "playerLevel": "Iniciación infantil y adultos principiantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El programa ITF Play & Stay divide el aprendizaje en tres etapas progresivas: pelota roja (75 % más lenta, 5–8 años, pista de 11 m), pelota naranja (50 % más lenta, 8–10 años, pista de 18 m) y pelota verde (25 % más lenta, 9–11 años o adultos principiantes, pista completa). Respetar esta transición evita golpes forzados por encima del hombro y construye una técnica limpia.",
+  "products": [
+    {
+      "name": "Head T.I.P. Red / Orange / Green",
+      "badge": "Pack oficial ITF",
+      "bestFor": "Escuelas, padres y entrenadores que siguen las tres etapas de progresión",
+      "stringOrGearType": "Pelotas de baja compresión homologadas por la ITF",
+      "gaugeOrWeight": "Etapa 3 (Roja), Etapa 2 (Naranja), Etapa 1 (Verde)",
+      "tensionOrSpec": "Bote reducido 75 % / 50 % / 25 % respecto a pelota amarilla",
+      "priceRange": "12–18 €/$ (bolsa 3–12 uds)",
+      "keySpecs": [
+        "Desarrolladas junto a entrenadores certificados ITF Play & Stay",
+        "Fieltro bicolor de alta visibilidad para leer el efecto de la bola",
+        "Composición de caucho blando que protege la muñeca infantil",
+        "Disponibles en tubos de 3, bolsas de 12 y cubos de 24 o 36 unidades"
+      ],
+      "pros": [
+        "Exactitud de bote muy consistente entre lotes",
+        "Colores muy contrastados sobre cemento o tierra batida"
+      ],
+      "cons": [
+        "La versión roja de fieltro se desgasta rápido si se usa en asfalto rugoso",
+        "Conviene vigilar la presión en la etapa verde tras varios meses de uso"
+      ],
+      "analysis": "La serie Head T.I.P. (Tennis Instruction Program) es la referencia más extendida en clubes europeos para enseñar desde los cinco años hasta el paso a pelota amarilla. Su gran acierto es la fidelidad milimétrica a los porcentajes de compresión y altura de bote exigidos por la Federación Internacional de Tenis. Al botar a la altura exacta de la cintura del niño, le permite armar el golpe por debajo de la línea del hombro y ejecutar una terminación natural sin vicios de muñeca.",
+      "queryES": "Head TIP pelotas tenis roja naranja verde",
+      "queryUS": "Head TIP red orange green tennis balls"
+    },
+    {
+      "name": "Wilson Starter Green",
+      "badge": "Paso previo a amarilla",
+      "bestFor": "Niños de 9 a 11 años y adultos que empiezan a pelotear en pista completa",
+      "stringOrGearType": "Pelota Etapa 1 punto verde de baja compresión",
+      "gaugeOrWeight": "63,5–66,7 mm / ~47–51 g",
+      "tensionOrSpec": "25 % más lenta y bote más bajo que una pelota estándar",
+      "priceRange": "7–10 €/$ (pack 3–4 uds)",
+      "keySpecs": [
+        "Tamaño idéntico al de la pelota amarilla pero menor presión interna",
+        "Ideal para consolidar intercambios largos desde el fondo de la pista",
+        "Fieltro suave de buena duración en pistas duras y arcilla",
+        "Homologada para torneos sub-10 y circuitos juveniles"
+      ],
+      "pros": [
+        "Transición sumamente natural hacia la pelota presurizada de adulto",
+        "Permite a principiantes adultos mantener peloteos de más de diez golpes"
+      ],
+      "cons": [
+        "En días de mucho viento se desvía algo más que la pelota estándar",
+        "No apta para niños menores de 8 años con raquetas de 19 o 21 pulgadas"
+      ],
+      "analysis": "Las Wilson Starter Green son una herramienta extraordinaria no solo para niños de nueve a once años, sino también para adultos que se inician en el tenis y se frustran porque la pelota amarilla bota demasiado alto o sale despedida tras dos golpes. Al reducir un 25 % la velocidad y el rebote, el jugador dispone de unas décimas extra para colocar los pies, preparar la raqueta y golpear delante del cuerpo.",
+      "queryES": "Wilson Starter Green pelotas tenis punto verde",
+      "queryUS": "Wilson Starter Green tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué nunca se debe empezar con pelota amarilla estándar",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas, el error más frecuente al iniciar a un niño de seis o siete años consistía en darle una pelota amarilla presurizada en una pista reglamentaria de 23,77 metros. Una pelota estándar bota aproximadamente entre 135 y 147 centímetros cuando cae desde 2,54 metros: es decir, por encima de la cabeza de un niño pequeño. Para poder devolverla, el alumno se ve obligado a abrir la empuñadura, empujar la bola hacia arriba o golpear con el codo encogido.",
+        "La metodología Play & Stay de la ITF resuelve este desajuste biomecánico adaptando la pelota, la raqueta y el tamaño del campo a la estatura real del jugador. Al reducir la presión interna y ajustar el diámetro, la pelota bota exactamente en la zona ideal de impacto (entre la cadera y la cintura), permitiendo desarrollar desde el primer día un movimiento fluido, transferencia de peso hacia delante y control direccional."
+      ],
+      "bullets": [
+        "Menor riesgo de sobrecarga en muñeca y hombro gracias al menor peso y compresión.",
+        "Intercambios mucho más largos desde la primera semana de clase, aumentando la motivación.",
+        "Desarrollo temprano de la táctica: abrir ángulos, subir a la red y jugar puntos reales."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa oficial ITF: Etapa Roja, Naranja y Verde",
+      "level": 2,
+      "paragraphs": [
+        "Para saber cuándo dar el salto de un color al siguiente no basta con mirar el DNI del niño; hay que observar su coordinación, su estatura y la longitud de su raqueta. La siguiente tabla resume los parámetros técnicos fijados por la Federación Internacional de Tenis para cada fase."
+      ],
+      "table": {
+        "caption": "Especificaciones técnicas de pelotas, pistas y raquetas ITF Play & Stay",
+        "headers": [
+          "Etapa / Color",
+          "Edad orientativa",
+          "Reducción velocidad",
+          "Altura de bote",
+          "Medidas de pista",
+          "Raqueta recomendada"
+        ],
+        "rows": [
+          [
+            "Etapa 3 (Roja)",
+            "5 a 8 años",
+            "75 % más lenta",
+            "85–105 cm",
+            "11 x 5–6 m (red 80 cm)",
+            "19–23 pulgadas"
+          ],
+          [
+            "Etapa 2 (Naranja)",
+            "8 a 10 años",
+            "50 % más lenta",
+            "105–120 cm",
+            "18 x 6,5–8,2 m (red 80–91 cm)",
+            "23–25 pulgadas"
+          ],
+          [
+            "Etapa 1 (Verde)",
+            "9 a 11 años / Adultos",
+            "25 % más lenta",
+            "120–135 cm",
+            "Pista completa (23,77 m)",
+            "25–26 pulgadas (o 27 adulto)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo identificar el momento exacto para cambiar de color",
+      "level": 2,
+      "paragraphs": [
+        "Pasar demasiado pronto a la pelota naranja o verde suele estancar el progreso técnico. Un niño está listo para dejar la pelota roja cuando domina los desplazamientos básicos, realiza intercambios regulares de ocho a diez golpes desde la línea de fondo de la pista pequeña y logra sacar por arriba metiendo la bola en el cuadro contrario sin forzar la espalda.",
+        "De igual modo, el salto de naranja a verde debe producirse cuando el jugador ya cubre bien los 18 metros, empieza a imprimir algo de efecto liftado (topspin) y necesita una bola que responda con mayor viveza al impacto. Forzar el cambio a pelota amarilla antes de que el brazo y la raqueta de 26 o 27 pulgadas tengan suficiente velocidad de swing provoca peloteos cortos y pérdida de confianza."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si entrenas a adultos principiantes, dedica sus cuatro o cinco primeras sesiones a la pelota punto verde en pista completa: aprenderán la mecánica del topspin y del saque con mucha menos frustración que con bolas presurizadas rápidas."
+      }
+    },
+    {
+      "heading": "Pelota roja de espuma vs pelota roja de fieltro: diferencias en pista",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la Etapa 3 (pelota roja) conviven dos formatos muy distintos: las pelotas de espuma (foam) de 75–80 mm y las pelotas de caucho blando cubiertas de fieltro de unos 70–75 mm. Las de espuma son ideales para niños de cuatro a seis años, sesiones en pabellones cubiertos de parqué o ejercicios en casa porque no dañan nada y vuelan muy despacio.",
+        "En cuanto el alumno sale a pistas exteriores de cemento o tierra batida y empieza a pelotear con algo de ritmo a partir de los seis años, conviene pasar a la pelota roja de fieltro. Esta mantiene un comportamiento más fiel al tenis real frente a la brisa ligera y desliza de manera predecible sobre la arcilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pueden usar los adultos principiantes pelotas de punto verde o naranja?",
+      "answer": "Sí, y de hecho es una práctica muy recomendada por entrenadores modernos. La pelota punto verde reduce un 25 % la velocidad en pista completa, dando tiempo al adulto que empieza para ajustar los pies y completar el gesto técnico sin que la bola se escape constantemente larga."
+    },
+    {
+      "question": "¿Cuánto dura el bote de una pelota roja, naranja o verde?",
+      "answer": "Las pelotas rojas de espuma y las naranjas de baja compresión sin presión interna no se desinflan como las estándar, por lo que duran meses hasta que se desgasta el fieltro. Las pelotas punto verde tienen algo de presión interna y suelen perder viveza tras varias semanas de uso frecuente."
+    },
+    {
+      "question": "¿Qué raqueta corresponde a cada color de pelota?",
+      "answer": "De forma orientativa, la pelota roja se combina con raquetas de 19, 21 o 23 pulgadas; la pelota naranja funciona mejor con 23 o 25 pulgadas; y la pelota verde encaja con marcos de 25 o 26 pulgadas en niños, o de 27 pulgadas ligeras en adultos principiantes."
+    },
+    {
+      "question": "¿Es malo mezclar pelotas amarillas y verdes en el mismo carro de entrenamiento?",
+      "answer": "Sí, conviene evitarlo. Al tener pesos, compresiones y alturas de bote muy distintas, mezclarlas en una misma serie obliga al niño a recalibrar constantemente su punto de impacto y timing, perjudicando la automatización de la técnica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "pelotas-all-court-vs-clay-vs-hard-extra-duty",
+    "pelotas-presurizadas-vs-sin-presion-diferencias",
+    "reglamento-itf-peso-tamano-bote-pelota-tenis"
+  ],
+  "wordCount": 1401,
+  "readTime": "7 min de lectura"
+}

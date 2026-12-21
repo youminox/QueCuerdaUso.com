@@ -1,0 +1,269 @@
+{
+  "id": 126,
+  "slug": "babolat-rpm-power-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Babolat RPM Power: análisis del monofilamento de salida explosiva",
+  "metaDescription": "Revisamos Babolat RPM Power (1.25 mm): recubrimiento especial de baja fricción, sonido nítido, más velocidad de bola que RPM Blast y tensión recomendada.",
+  "primaryKeyword": "babolat rpm power analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Power 1.25",
+    "Babolat RPM Blast 1.25",
+    "Luxilon ALU Power 1.25",
+    "Yonex PolyTour Fire 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Monofilamento co-poliéster extruido con recubrimiento especial",
+    "recommendedTension": "22–24.5 kg (48–54 lbs)",
+    "gaugeOrWeight": "1.25 mm (17) / 1.30 mm (16)",
+    "playerLevel": "Intermedio avanzado a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Babolat RPM Power es la alternativa más viva, sonora y rápida dentro de la familia RPM. Su sección redonda con recubrimiento especial genera más potencia gratuita y un tacto ligeramente más elástico que RPM Blast, manteniendo buen snapback y un sonido seco muy nítido ideal para jugadores agresivos que buscan profundidad sin perder control.",
+  "comparisonTable": {
+    "caption": "Comparativa de Babolat RPM Power 1.25 frente a sus rivales directos de potencia controlada",
+    "headers": [
+      "Cordaje",
+      "Perfil",
+      "Potencia",
+      "Control",
+      "Spin / Efecto",
+      "Confort relativo"
+    ],
+    "rows": [
+      [
+        "Babolat RPM Power 1.25",
+        "Redondo con recubrimiento especial",
+        "Alta",
+        "Alto",
+        "Medio-Alto",
+        "Medio (más vivo que Blast)"
+      ],
+      [
+        "Babolat RPM Blast 1.25",
+        "Octogonal",
+        "Media-Baja",
+        "Muy alto",
+        "Muy alto",
+        "Medio-Bajo (más seco)"
+      ],
+      [
+        "Luxilon ALU Power 1.25",
+        "Redondo co-poliéster + aluminio",
+        "Alta",
+        "Muy alto",
+        "Alto",
+        "Medio-Bajo (exigente)"
+      ],
+      [
+        "Yonex PolyTour Fire 1.25",
+        "Redondo SIF",
+        "Media-Alta",
+        "Alto",
+        "Alto",
+        "Medio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Babolat RPM Power 1.25",
+      "badge": "Más velocidad que RPM Blast",
+      "bestFor": "Jugadores ofensivos que quieren un poliéster redondo con salida explosiva y sonido nítido",
+      "stringOrGearType": "Monofilamento co-poliéster redondo de baja fricción",
+      "gaugeOrWeight": "1.25 mm (17) / también en 1.30 mm",
+      "tensionOrSpec": "22–24.5 kg (48–54 lbs)",
+      "priceRange": "13–17 € / $ (set 12 m)",
+      "keySpecs": [
+        "Proceso de extrusión orientado a mayor retorno elástico",
+        "Recubrimiento especial que favorece el deslizamiento y snapback",
+        "Sonido característico nítido en impactos centrados",
+        "Mayor velocidad de bola con menor esfuerzo que RPM Blast"
+      ],
+      "pros": [
+        "Excelente equilibrio entre potencia explosiva y control direccional",
+        "Más cómodo y tolerante en golpes descentrados que RPM Blast",
+        "Buena trayectoria en golpes planos y semi-liftados"
+      ],
+      "cons": [
+        "Menor mordida extrema que un poliéster octogonal puro",
+        "Para swings muy lentos sigue siendo un monofilamento firme"
+      ],
+      "analysis": "Desarrollado con la colaboración de jugadores como Dominic Thiem en su momento, Babolat RPM Power 1.25 cubre un hueco clave en el catálogo francés: ofrecer la estabilidad de la gama RPM a quienes encuentran demasiado muerto y exigente al RPM Blast. Al impactar, destaca un chasquido limpio y una sensación elástica controlada que empuja la bola hacia el fondo con menos desgaste físico. En golpes planos y servicios rápidos permite acelerar con confianza sin que la pelota flote sin control. Su sección redonda y superficie tratada deslizan con suavidad, logrando un snapback más que digno en patrones 16x19.",
+      "queryES": "Babolat RPM Power 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Power 1.25 tennis string"
+    },
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Máximo spin y control seco",
+      "bestFor": "Pegadores de swing muy rápido y liftado extremo con brazo entrenado",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal con silicona",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "14–18 € / $ (set 12 m)",
+      "keySpecs": [
+        "Sección octogonal de 8 caras para máxima mordida de bola",
+        "Respuesta firme y de bajo rebote para controlar swings enormes",
+        "Estándar histórico en tierra batida",
+        "Recubrimiento de silicona reticulada"
+      ],
+      "pros": [
+        "Genera más rotación y caída vertical en topspin agresivo",
+        "Control sobresaliente cuando pegas al 100 % de potencia",
+        "Gran precisión en ángulos cortos"
+      ],
+      "cons": [
+        "Se siente muerto con mayor rapidez tras 8–10 horas de juego",
+        "Castiga más el codo y el hombro que RPM Power"
+      ],
+      "analysis": "La comparación directa entre Babolat RPM Power y RPM Blast es muy clara en pista: Blast frena más la pelota y muerde mejor el fieltro gracias a sus ocho aristas, mientras que Power despide con mayor viveza y mantiene el brazo más descansado. Si tu pelota suele quedarse corta en la zona de saque rival cuando juegas con RPM Blast, pasar a RPM Power te dará ese metro extra de profundidad de inmediato.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "Estándar profesional de precisión",
+      "bestFor": "Jugadores avanzados y de competición que buscan respuesta quirúrgica",
+      "stringOrGearType": "Monofilamento co-poliéster con fibras de aluminio",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "17–22 € / $ (set 12.2 m)",
+      "keySpecs": [
+        "Combinación icónica de potencia controlada y sensación nítida",
+        "Respuesta muy predecible en golpes a alta velocidad",
+        "Usado ampliamente en circuito profesional",
+        "Excelente en híbridos con tripa natural"
+      ],
+      "pros": [
+        "Sensación conectada y precisa difícil de igualar",
+        "Gran velocidad de bola cuando el swing es rápido",
+        "Excelente estabilidad en restos agresivos"
+      ],
+      "cons": [
+        "Ventana de rendimiento óptimo corta (pierde viveza rápido)",
+        "Precio por set más elevado"
+      ],
+      "analysis": "Luxilon ALU Power 1.25 es la referencia con la que compite RPM Power en el segmento de poliésteres redondos rápidos. ALU Power ofrece un punto extra de precisión quirúrgica cuando golpeas en el centro con técnica avanzada, pero exige reencordar con mucha frecuencia y resulta más seco. RPM Power se acerca mucho en velocidad de bola, con un precio algo más contenido y un tacto ligeramente más amable para tenistas de club.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje tenis",
+      "queryUS": "Luxilon ALU Power 1.25 tennis string"
+    },
+    {
+      "name": "Yonex PolyTour Fire 1.25",
+      "badge": "Alternativa de gran retención",
+      "bestFor": "Jugadores agresivos que quieren snapback constante durante más semanas",
+      "stringOrGearType": "Monofilamento co-poliéster con infusión de silicona (SIF)",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "12–16 € / $ (set 12 m)",
+      "keySpecs": [
+        "Tecnología SIF interna para deslizamiento prolongado",
+        "Buena estabilidad de tensión a lo largo de las sesiones",
+        "Tacto firme con buena salida en golpes acelerados",
+        "Perfil redondo duradero"
+      ],
+      "pros": [
+        "Mantiene el snapback más tiempo que muchos rivales",
+        "Gran control en tiros planos potentes",
+        "Buena resistencia al desgaste por fricción"
+      ],
+      "cons": [
+        "Menos elástico y menos generoso en defensa que RPM Power",
+        "Sonido menos vivo en el impacto"
+      ],
+      "analysis": "Yonex PolyTour Fire 1.25 comparte con RPM Power la búsqueda de potencia controlada y retorno rápido de cuerdas sin recurrir a aristas agresivas. La diferencia está en el carácter: PolyTour Fire se siente algo más firme y conserva mejor su tensión inicial con el paso de las semanas, mientras que RPM Power ofrece una respuesta más viva y explosiva desde la primera bola.",
+      "queryES": "Yonex PolyTour Fire 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Fire 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué aporta el recubrimiento especial de Babolat RPM Power",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los cordajes perfilados que buscan fricción mecánica contra la pelota, Babolat RPM Power apuesta por una sección completamente redonda combinada con un tratamiento superficial de baja fricción y una extrusión orientada a mejorar la elasticidad longitudinal. En la práctica, esto se nota en dos aspectos: las cuerdas deslizan con suavidad entre sí para generar efecto y devuelven la pelota con un chasquido nítido muy característico.",
+        "Ese sonido limpio no es solo estético; refleja una transferencia de energía más viva que la del clásico RPM Blast. Jugadores que golpean plano o con liftado medio perciben enseguida que la bola sale de la raqueta con mayor aceleración sin tener que forzar el hombro en cada intercambio."
+      ],
+      "bullets": [
+        "Mayor salida de bola que RPM Blast a igualdad de tensión.",
+        "Tacto más elástico y menos seco en golpes ligeramente descentrados.",
+        "Deslizamiento limpio de las cuerdas principales sobre las transversales."
+      ]
+    },
+    {
+      "heading": "Rendimiento en pista: potencia, control y duración real",
+      "level": 2,
+      "paragraphs": [
+        "En pista dura y rápida, Babolat RPM Power 1.25 se siente en su salsa. Permite mantener la iniciativa desde el fondo con derechas profundas y rápidas, y responde con firmeza en primeros servicios planos donde la velocidad de salida marca diferencias. En el revés cortado y en la volea ofrece un tacto bastante directo y fiable, sin la sensación excesivamente apagada de otros poliésteres de competición.",
+        "En cuanto a la retención de tensión, mantiene su nivel óptimo durante unas 12 a 15 horas de juego intenso. Como todo co-poliéster elástico, cuando supera ese ciclo empieza a perder algo de su chispa inicial y a ceder control en los golpes más fuertes, aunque su caída es más progresiva que la de RPM Blast."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si vienes de Babolat RPM Blast a 23 kg y pruebas RPM Power, no bajes la tensión de golpe: mantenla en 23–24 kg (50–53 lbs) para compensar su mayor potencia natural y mantener la bola dentro de la línea."
+      }
+    },
+    {
+      "heading": "En qué raquetas brilla más Babolat RPM Power",
+      "level": 2,
+      "paragraphs": [
+        "RPM Power rinde de maravilla en raquetas orientadas al control o de potencia moderada, como Babolat Pure Strike, Wilson Blade 98, Head Speed MP o Yonex Percept 100. En estos marcos de aro algo más cerrado o perfil fino, el cordaje aporta esa chispa extra de profundidad que evita que tus bolas se queden cortas en intercambios largos.",
+        "También funciona muy bien en raquetas de 100 pulgadas como Pure Aero o Pure Drive si buscas un tacto más limpio y rápido que el de un poliéster octogonal, siempre que lo encuerdes en la parte media-alta de tu rango habitual de tensión (23–24.5 kg) y utilices calibre 1.30 mm si eres rompedor frecuente."
+      ]
+    },
+    {
+      "heading": "Babolat RPM Power vs RPM Blast vs RPM Team: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la familia RPM, cada modelo responde a una necesidad distinta. RPM Blast es el rey del topspin pesado y del control máximo cuando tienes un swing muy rápido y físico. RPM Team incorpora microburbujas de aire para suavizar el impacto y ayudar a jugadores intermedios que buscan comodidad.",
+        "RPM Power se sitúa en el punto dulce para el jugador ofensivo moderno: más vivo, potente y rápido que Blast, pero con más firmeza, precisión y sonido nítido que Team. Es el poliéster ideal si quieres dominar los puntos con velocidad de bola y profundidad constante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: calibre y tensión para Babolat RPM Power",
+    "paragraphs": [
+      "El calibre 1.25 mm (disponible en colores marrón eléctrico y azul) es el más equilibrado para la mayoría de jugadores de club y competición regional, ofreciendo la mejor combinación de sonido, salida de bola y efecto. Si juegas con patrones muy abiertos 16x19 y rompes cuerdas en menos de 10 horas, el calibre 1.30 mm alarga la durabilidad manteniendo un control sólido.",
+      "Para acertar con la tensión, muévete entre 22 y 24.5 kg (48–54 lbs). Si sufres molestias en el codo o vienes de multifilamento, ten en cuenta que sigue siendo un monofilamento de poliéster firme: en ese caso conviene probar primero un híbrido con RPM Power en las principales y un multifilamento suave en las transversales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Babolat RPM Power y RPM Blast?",
+      "answer": "RPM Power tiene sección redonda y ofrece mayor velocidad de bola, potencia fácil y un sonido más vivo. RPM Blast es octogonal, genera más topspin extremo y frena más la pelota para jugadores de swing muy rápido."
+    },
+    {
+      "question": "¿Es cómodo Babolat RPM Power para el codo?",
+      "answer": "Es más cómodo y menos seco que RPM Blast o Luxilon 4G, pero sigue siendo un monofilamento de poliéster orientado a jugadores intermedios-avanzados. Si tienes epicondilitis activa, es preferible optar por multifilamento o un híbrido suave."
+    },
+    {
+      "question": "¿A qué tensión se recomienda encordar Babolat RPM Power 1.25?",
+      "answer": "El rango óptimo en raquetas de aro 98 a 100 pulgadas está entre 22 y 24.5 kg (48 a 54 lbs). En marcos potentes de 100 pulgadas conviene acercarse a los 23–24 kg para controlar su salida explosiva."
+    },
+    {
+      "question": "¿Cuánto dura el rendimiento óptimo de Babolat RPM Power?",
+      "answer": "Ofrece sus mejores prestaciones de potencia controlada y snapback durante unas 12 a 15 horas de juego real. Pasado ese tiempo, aunque no se rompa, pierde elasticidad y conviene reencordar para evitar fatiga en el brazo."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "mejores-cordajes-tenis-calidad-precio",
+    "mejores-cordajes-tenis-efectos-topspin",
+    "mejores-bobinas-cordaje-tenis-200m"
+  ],
+  "wordCount": 1708,
+  "readTime": "9 min de lectura"
+}

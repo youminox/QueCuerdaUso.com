@@ -1,0 +1,189 @@
+{
+  "id": 100,
+  "slug": "duracion-tension-multifilamento-vs-poliester",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Cuánto aguanta la tensión un multifilamento frente a un poliéster",
+  "metaDescription": "Curva real de pérdida de tensión hora por hora: por qué un buen multifilamento suele ser más barato por hora jugable de lo que parece.",
+  "primaryKeyword": "duracion tension multifilamento vs poliester",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre X-One Biphase 1.30",
+    "Head Velocity MLT 1.30",
+    "Yonex PolyTour Pro 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Retención de tensión",
+    "recommendedTension": "22–25 kg (multi) / 20–23 kg (poli)",
+    "gaugeOrWeight": "1.25–1.30 mm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un multifilamento de calidad mantiene mejor su tensión y su elasticidad jugable (25 a 45 horas o hasta que rompe) que un monofilamento de poliéster, que sufre una caída brusca del 10–15% en las primeras 24 horas y se vuelve rígido y muerto entre las 12 y las 20 horas de juego. Por eso, para quien no rompe cuerdas rápido, el multifilamento suele resultar más económico por hora útil.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Estabilidad elástica de élite",
+      "bestFor": "Jugadores que buscan un multifilamento que mantenga tensión y tacto vivo hasta la rotura",
+      "stringOrGearType": "Multifilamento con proceso térmico Biphase",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–25 kg (51–55 lbs)",
+      "priceRange": "17–21 €/$ (set 12 m)",
+      "keySpecs": [
+        "Tratamiento Biphase pensado para prolongar la retención de tensión",
+        "Elasticidad constante sin efecto \"cuerda muerta\" con el paso de las semanas",
+        "Gran confort articular para jugadores de club"
+      ],
+      "pros": [
+        "Rinde de forma muy homogénea desde el primer partido hasta que se deshilacha",
+        "Ahorra reencordados prematuros si juegas 1–2 veces por semana",
+        "Sensación muy limpia en voleas y dejadas"
+      ],
+      "cons": [
+        "Coste por set más elevado si rompes cuerda en menos de 10 horas"
+      ],
+      "analysis": "Aunque el Tecnifibre X-One Biphase 1.30 parezca caro al ver el precio del set, su curva de retención de tensión explica por qué tantos jugadores de club terminan gastando menos con él. En lugar de tener que cortarlo cada mes como un poliéster muerto, sigue siendo cómodo y jugable durante meses hasta que las fibras ceden.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje tenis",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    },
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Poliéster de referencia en retención",
+      "bestFor": "Jugadores frecuentes con liftado que necesitan durabilidad física y buena estabilidad dentro del poliéster",
+      "stringOrGearType": "Monofilamento co-poliéster redondo",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Mantiene mejor su elasticidad que poliésteres rígidos y perfilados",
+        "Desgaste uniforme y predecible durante 15–20 horas",
+        "Muy popular en bobina de 200 m para reducir el coste por encordado"
+      ],
+      "pros": [
+        "Curva de pérdida de tensión más gradual que otros co-poliésteres",
+        "Excelente relación entre control, confort y precio",
+        "No se vuelve ingobernable de golpe tras las primeras dos horas"
+      ],
+      "cons": [
+        "Como todo poliéster, pierde su vida útil elástica mucho antes de romperse"
+      ],
+      "analysis": "Dentro del mundo del co-poliéster, el Yonex PolyTour Pro 1.25 es uno de los modelos más honestos en retención de tensión. Mientras otros monofilamentos se sienten espectaculares las dos primeras horas y luego caen en picado, este modelo aguanta con dignidad unas 15–20 horas antes de pedir tijera.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La gran paradoja: resistencia física vs vida útil de la tensión",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados confunden la durabilidad física (cuántas horas tarda una cuerda en partirse) con la retención de tensión (cuántas horas conserva su elasticidad y respuesta original). En el tenis actual, ambos conceptos funcionan casi al revés según el material que elijas.",
+        "Un monofilamento de poliéster es extraordinariamente resistente al roce: un jugador medio puede tenerlo puesto seis meses sin romperlo. Sin embargo, su estructura plástica sufre relajación viscoelástica rápida: pierde tensión nada más bajar de la máquina y, tras 12–20 horas de impacto, se cristaliza y deja de recuperar su forma, transmitiendo vibraciones secas y perdiendo control."
+      ]
+    },
+    {
+      "heading": "Curva comparativa de pérdida de tensión: multifilamento vs co-poliéster",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar por qué el multifilamento suele ser mejor inversión para quien juega una o dos veces por semana, basta con comparar cómo evoluciona la tensión y la elasticidad desde que la raqueta sale del taller.",
+        "En esta tabla detallamos el comportamiento real de ambos materiales en las distintas fases de uso."
+      ],
+      "table": {
+        "caption": "Evolución de tensión y jugabilidad: multifilamento vs co-poliéster hora por hora",
+        "headers": [
+          "Fase de uso",
+          "Multifilamento (ej. Velocity MLT / X-One)",
+          "Monofilamento co-poliéster"
+        ],
+        "rows": [
+          [
+            "Primeras 24 h (reposo)",
+            "Pérdida moderada (~5–8%)",
+            "Pérdida brusca inicial (~10–15%)"
+          ],
+          [
+            "Horas 2 a 12",
+            "Estable, cómodo y con salida homogénea",
+            "Punto óptimo de control y snapback"
+          ],
+          [
+            "Horas 15 a 25",
+            "Mantiene elasticidad útil; ligero deshilachado",
+            "Cuerda \"muerta\": pierde rebote y castiga el brazo"
+          ],
+          [
+            "Más de 30 horas",
+            "Sigue jugable y seguro hasta que rompe",
+            "Riesgo alto de lesión y falta de control"
+          ],
+          [
+            "Coste real por hora útil (jugador ocasional)",
+            "Más bajo (se aprovecha hasta la rotura)",
+            "Más alto si se corta a las 15–20 h como se debe"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si tardas más de tres meses en romper un poliéster, estás jugando la mayor parte del año con una cuerda muerta. Prueba un multifilamento de 1.30 mm a 23–24 kg: notarás la raqueta viva hasta el último día."
+      }
+    },
+    {
+      "heading": "Por qué un multifilamento de 18 € puede salir más barato que un poliéster de 10 €",
+      "level": 2,
+      "paragraphs": [
+        "Hagamos cuentas reales incluyendo la mano de obra del encordador (unos 12 €/$ de media). Si montas un poliéster de 10 €/$, cada encordado te cuesta 22 €/$ y deberías cortarlo a las 18 horas de juego como máximo para no perder prestaciones ni sobrecargar el codo: eso supone unos 1,22 €/$ por hora jugable.",
+        "Si montas un buen multifilamento de 17 €/$ (29 €/$ en total con mano de obra) y no eres un gran rompedor de cuerdas, puedes disfrutar de 35 a 45 horas de tenis cómodo y estable antes de que se deshilache y parta. El coste real baja a unos 0,65–0,80 €/$ por hora útil, con el añadido de cuidar tus tendones."
+      ],
+      "bullets": [
+        "El multifilamento no exige \"cortar por calendario\": avisa deshilachándose poco a poco.",
+        "Si rompes multifilamento en menos de 8–10 horas, entonces sí te compensa pasar a poliéster o a un híbrido."
+      ]
+    },
+    {
+      "heading": "Cómo alargar todavía más la vida útil de un multifilamento",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres exprimir al máximo la retención de tensión de un multifilamento sin que se mueva en exceso ni se desgaste prematuramente, el truco más sencillo es elegir un calibre de 1.30 mm (en lugar de 1.24 mm) y evitar encordarlo a tensiones extremas de más de 26 kg.",
+        "Además, guardar la raqueta en un raquetero con compartimento térmico evita que los cambios bruscos de temperatura en el maletero del coche aceleren la pérdida de tensión entre partidos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El multifilamento pierde tensión aunque no juegue con la raqueta?",
+      "answer": "Todas las cuerdas pierden algo de tensión en reposo, pero un multifilamento de calidad se estabiliza tras las primeras 48 horas y conserva su elasticidad durante meses si se guarda lejos del calor extremo. Un poliéster, en cambio, sigue perdiendo respuesta con mucha mayor rapidez."
+    },
+    {
+      "question": "¿Cuánto tarda en romperse un multifilamento para un jugador de club?",
+      "answer": "Para un jugador intermedio que golpea con liftado moderado y entrena 2 horas a la semana, un multifilamento de 1.30 mm suele durar entre 25 y 45 horas (de 3 a 5 meses). Si juegas muy plano, puede superar las 50 horas."
+    },
+    {
+      "question": "¿Es buena idea hacer un pre-estirado (pre-stretch) al encordar multifilamento?",
+      "answer": "Un pre-estirado ligero del 5–10% en máquina electrónica ayuda a reducir la caída de tensión de las primeras 24 horas en multifilamentos muy elásticos, aunque reduce mínimamente la suavidad inicial. En poliéster, en cambio, no suele recomendarse porque lo vuelve aún más rígido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "encordado-hibrido-tenis-como-funciona-mains-crosses",
+    "hibrido-clasico-vs-hibrido-invertido-federer",
+    "que-cordaje-tension-usar-epicondilitis-codo-tenista"
+  ],
+  "wordCount": 1128,
+  "readTime": "6 min de lectura"
+}

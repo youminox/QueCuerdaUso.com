@@ -1,0 +1,269 @@
+{
+  "id": 112,
+  "slug": "head-gravity-mp-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "raquetas-de-tenis",
+  "title": "Head Gravity MP: análisis del aro lágrima con punto dulce elevado",
+  "metaDescription": "Revisamos Head Gravity MP (295 g · 16x20): baja rigidez para el codo, enorme punto dulce en la zona alta del tamiz y configuración de encordado ideal.",
+  "primaryKeyword": "head gravity mp analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Gravity MP",
+    "Wilson Clash 100",
+    "Head Speed MP",
+    "Wilson Blade 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Grafito Auxetic · Raqueta de control moderno",
+    "recommendedTension": "22–26 kg (48–57 lbs)",
+    "gaugeOrWeight": "295 g sin encordar · Aro 100 in² · 16x20",
+    "playerLevel": "Intermedio avanzado a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Head Gravity MP (295 g) destaca por su forma de cabeza en lágrima redondeada que desplaza el punto dulce hacia la zona alta del tamiz, justo donde golpean los jugadores modernos. Con su patrón 16x20, perfil fino de 22 mm y baja rigidez (en torno a 59–62 RA), combina un control sobresaliente y gran confort para el brazo frente a raquetas de perfil ancho.",
+  "comparisonTable": {
+    "caption": "Comparativa de Head Gravity MP frente a sus rivales de control y confort en Amazon",
+    "headers": [
+      "Raqueta",
+      "Peso / Aro",
+      "Patrón",
+      "Rigidez aprox.",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Head Gravity MP",
+        "295 g / 100 in²",
+        "16x20",
+        "Baja (59–62 RA)",
+        "Control moderno y punto dulce alto"
+      ],
+      [
+        "Wilson Clash 100",
+        "295 g / 100 in²",
+        "16x19",
+        "Muy baja (55–57 RA)",
+        "Confort extremo y potencia fácil"
+      ],
+      [
+        "Head Speed MP",
+        "300 g / 100 in²",
+        "16x19",
+        "Media (60–62 RA)",
+        "Polivalencia total fondo/red"
+      ],
+      [
+        "Wilson Blade 100",
+        "300 g / 100 in²",
+        "16x19",
+        "Media-baja (60–62 RA)",
+        "Sensación clásica y control estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Gravity MP",
+      "badge": "Análisis principal · Aro lágrima 16x20",
+      "bestFor": "Jugadores de swing medio-largo que buscan control preciso sin castigar el codo",
+      "stringOrGearType": "Raqueta de control moderno (Grafito + Auxetic)",
+      "gaugeOrWeight": "295 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 325 mm · Patrón 16x20 · 22–26 kg",
+      "priceRange": "195–250 €/$",
+      "keySpecs": [
+        "Cabeza en lágrima con zona ancha en la parte superior",
+        "Perfil fino constante de 22 mm",
+        "Patrón híbrido 16x20 de control direccional",
+        "Baja rigidez estructural muy amable con el brazo"
+      ],
+      "pros": [
+        "Punto dulce enorme en la zona alta donde se acelera la pelota",
+        "Sensación de conexión y flexión muy agradable para el codo",
+        "Control muy fiable al atacar bolas bajas o rematar en la red"
+      ],
+      "cons": [
+        "No regala potencia gratuita si tu swing es corto o lento",
+        "El peso de swing (swingweight) se siente algo superior a sus 295 g"
+      ],
+      "analysis": "En pista, la Head Gravity MP ofrece una personalidad inconfundible dentro del segmento de las 100 pulgadas. Su cabeza más ancha hacia la punta eleva el punto dulce respecto a una raqueta ovalada clásica, algo que se nota de inmediato al sacar, restar alto o acelerar derechas liftadas cerca de la parte superior del tamiz. Al combinar un perfil delgado de 22 mm con un patrón 16x20 y una rigidez baja, la sensación de bola es profunda y conectada: sabes exactamente hacia dónde sale cada golpe. Eso sí, exige acompañar el swing con decisión para generar velocidad. A cambio, premia al tenista técnico con una precisión direccional y una comodidad articular difíciles de igualar en un aro de 100 pulgadas.",
+      "queryES": "Head Gravity MP raqueta tenis",
+      "queryUS": "Head Gravity MP tennis racquet"
+    },
+    {
+      "name": "Wilson Clash 100",
+      "badge": "Máximo confort",
+      "bestFor": "Jugadores con historial de codo de tenista que buscan potencia fácil y flexibilidad",
+      "stringOrGearType": "Raqueta ultraflexible FORTYFIVE",
+      "gaugeOrWeight": "295 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 310 mm · Patrón 16x19 · 22–26 kg",
+      "priceRange": "200–250 €/$",
+      "keySpecs": [
+        "Rigidez en torno a 55–57 RA",
+        "Balance muy maniobrable (310 mm)",
+        "Patrón 16x19 de fácil salida de bola",
+        "Gran absorción de vibraciones"
+      ],
+      "pros": [
+        "La raqueta más cómoda de su peso para brazos sensibles",
+        "Mucho más fácil de mover en voleas rápidas",
+        "Despide la pelota con menos esfuerzo en defensa"
+      ],
+      "cons": [
+        "Respuesta menos predecible cuando sube el ritmo del partido",
+        "Menor precisión direccional que la Head Gravity MP"
+      ],
+      "analysis": "La Wilson Clash 100 comparte los 295 gramos de peso y la filosofía amigable con el brazo, pero su comportamiento en cancha es distinto. La Clash flexa muchísimo más en el impacto y despide la bola con mayor facilidad gracias a su patrón 16x19 y su perfil más ancho, mientras que la Head Gravity MP mantiene una respuesta mucho más lineal, estable y precisa cuando juegas contra rivales que pegan duro.",
+      "queryES": "Wilson Clash 100 raqueta tenis",
+      "queryUS": "Wilson Clash 100 tennis racquet"
+    },
+    {
+      "name": "Head Speed MP",
+      "badge": "Hermana polivalente",
+      "bestFor": "Jugadores de club que quieren más potencia gratuita y spin fácil en 300 g",
+      "stringOrGearType": "Raqueta polivalente de grafito",
+      "gaugeOrWeight": "300 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 320 mm · Patrón 16x19 · 22–26 kg",
+      "priceRange": "200–255 €/$",
+      "keySpecs": [
+        "Perfil de 23 mm y patrón abierto 16x19",
+        "Mayor aceleración gratuita de la pelota",
+        "Equilibrio clásico todo terreno",
+        "Excelente maniobrabilidad desde el fondo"
+      ],
+      "pros": [
+        "Más potencia fácil en golpes defensivos y restos bloqueados",
+        "Genera topspin con menos exigencia física",
+        "Curva de adaptación casi inmediata"
+      ],
+      "cons": [
+        "Un punto menos de control quirúrgico en ataques planos",
+        "Punto dulce menos focalizado en la parte alta que la Gravity MP"
+      ],
+      "analysis": "La Head Speed MP es la comparación obligada dentro de la marca. Con cinco gramos más de masa estática pero un balance más hacia el puño y patrón 16x19, la Speed MP resulta algo más rápida en la mano y regala profundidad con mayor facilidad. La Gravity MP, en cambio, ofrece mayor estabilidad en el impacto alto, un ángulo de lanzamiento más contenido gracias al 16x20 y un tacto todavía más fino para jugadores que generan su propia potencia.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    },
+    {
+      "name": "Wilson Blade 100",
+      "badge": "Rival de control",
+      "bestFor": "Tenistas de nivel intermedio-alto que buscan tacto clásico con aro 100",
+      "stringOrGearType": "Raqueta de control de grafito trenzado",
+      "gaugeOrWeight": "300 g sin encordar · Aro 100 in² (645 cm²)",
+      "tensionOrSpec": "Balance 320 mm · Patrón 16x19 · 23–27 kg",
+      "priceRange": "215–265 €/$",
+      "keySpecs": [
+        "Perfil fino de 22 mm",
+        "Construcción estable y conectada",
+        "Patrón 16x19 más vivo que un 16x20",
+        "Gran equilibrio entre control y spin"
+      ],
+      "pros": [
+        "Sensación sólida y tradicional en cada golpe",
+        "Algo más de spin fácil por su patrón 16x19",
+        "Muy estable frente a bolas pesadas"
+      ],
+      "cons": [
+        "Punto dulce ligeramente más compacto en la zona alta",
+        "Menos maniobrable en swings largos si prefieres 295 g"
+      ],
+      "analysis": "La Wilson Blade 100 ataca al mismo perfil de jugador que la Head Gravity MP: alguien que quiere el control de un marco fino de 22 mm sin bajar a un aro exigente de 98 pulgadas. La Blade 100 tiene un poco más de chispa por su patrón 16x19, mientras que la Gravity MP compensa sus 295 gramos con un patrón 16x20 más cerrado y una zona alta del aro claramente más generosa.",
+      "queryES": "Wilson Blade 100 raqueta tenis",
+      "queryUS": "Wilson Blade 100 tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La forma de lágrima y el punto dulce elevado de la Head Gravity MP",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas la Head Gravity MP junto a una raqueta convencional de 100 pulgadas cuadradas, notarás enseguida que su aro es más ancho en el tercio superior (a las diez y a las dos en punto). Ese diseño en lágrima busca resolver una realidad biomecánica del tenis moderno: la mayoría de golpes liftados y saques actuales no impactan en el centro geométrico exacto del tamiz, sino un par de centímetros más arriba.",
+        "Al ensanchar la parte alta y combinarla con un perfil constante de 22 mm y tecnología Auxetic, la Gravity MP ofrece un punto dulce sorprendentemente estable en la zona superior. Cuando restas un primer saque potente o aceleras una derecha en carrera contactando arriba, el marco apenas torsiona y mantiene la dirección prevista con una limpieza notable."
+      ],
+      "bullets": [
+        "Mayor tolerancia en impactos altos típicos del topspin moderno.",
+        "Perfil delgado de 22 mm que prioriza la sensibilidad sobre el rebote bruto.",
+        "Rigidez baja que filtra las vibraciones nocivas en pista dura."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Al tener un patrón 16x20 algo más denso y un marco flexible, la Gravity MP agradece tensiones medias-bajas (21–23 kg en poliéster) para abrir el punto dulce y no quedarse corta de potencia."
+      }
+    },
+    {
+      "heading": "Patrón 16x20: el puente perfecto entre control 18x20 y spin 16x19",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes virtudes de la Head Gravity MP es su patrón de encordado 16x20. Frente a los habituales 16x19, añadir una cuerda horizontal extra compacta ligeramente la malla en el centro, reduciendo el ángulo de lanzamiento y evitando que la bola salga flotando cuando golpeas plano o bloqueas un ataque rival.",
+        "Al mismo tiempo, conservar 16 cuerdas verticales permite que las principales sigan teniendo espacio para deslizar y generar topspin efectivo. En la red y en los golpes cortados (slice), ese patrón 16x20 proporciona una precisión quirúrgica y un toque seco muy superior al de las raquetas puras de potencia."
+      ]
+    },
+    {
+      "heading": "Peso de 295 g y margen de personalización para jugadores avanzados",
+      "level": 2,
+      "paragraphs": [
+        "Con 295 gramos sin encordar y un balance de 325 mm, la Head Gravity MP se sitúa en un punto dulce de peso muy interesante. De serie ya supera los 320 kg·cm² de peso de swing (swingweight) una vez encordada, lo que le da una inercia sólida al atravesar la pelota sin sentirse pesada al final de un tercer set.",
+        "Además, esos 295 gramos dejan un margen fantástico para jugadores avanzados que disfrutan personalizando su raqueta. Añadir un grip de cuero o unos pocos gramos de cinta de plomo en el puño y a las tres y nueve en punto permite llevarla fácilmente a especificaciones de torneo (310–315 g encordada) manteniendo una maniobrabilidad excelente."
+      ],
+      "bullets": [
+        "De serie: ideal para nivel intermedio-alto que busca maniobrabilidad y control.",
+        "Con 4–6 g extra en el mango: gana estabilidad en la red sin subir el swingweight.",
+        "Cordaje ideal: poliéster suave calibre 1.20–1.25 mm a 21–23 kg."
+      ]
+    },
+    {
+      "heading": "Head Gravity MP frente a Head Speed MP y Wilson Clash 100",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre Head Gravity MP y Head Speed MP suele reducirse a cuánta ayuda gratuita necesitas. Si te cuesta generar profundidad cuando defiendes desde atrás o tu swing es compacto, la Speed MP te hará la vida más fácil. Si tienes un swing fluido, aceleras bien y lo que buscas es que la pelota no se escape larga mientras cuidas tu brazo, la Gravity MP ofrece un control y un tacto superiores.",
+        "Respecto a la Wilson Clash 100, la Gravity MP es para quienes quieren comodidad articular sin renunciar a la sensación clásica de un marco estable. La Clash amortigua más, pero puede sentirse algo esponjosa en impactos fuertes; la Gravity MP mantiene la precisión intacta en partidos de ritmo alto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Head Gravity MP en Amazon",
+    "paragraphs": [
+      "Asegúrate de elegir exactamente el modelo MP (295 g, aro 100, patrón 16x20) y no confundirlo con la Gravity Pro (315 g, patrón 18x20, mucho más exigente físicamente) ni con la Gravity Team (285 g, aro 104, orientada a iniciación y nivel medio bajo). La MP es el modelo más equilibrado de toda la gama para el 80 % de los jugadores de club.",
+      "Dado que su perfil fino y patrón 16x20 no regalan potencia excesiva, te recomendamos encordarla con un co-poliéster elástico de calibre 1.20 o 1.25 mm (como Head Lynx, Yonex PolyTour Pro o Tecnifibre Black Code) entre 21 y 22,5 kg, o bien con un multifilamento firme como Head Velocity MLT a 24 kg si priorizas el máximo confort."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es la Head Gravity MP una buena raqueta para evitar dolor en el codo?",
+      "answer": "Sí, gracias a su baja rigidez (alrededor de 59–62 RA) y a la construcción Auxetic, es una de las raquetas de control más amables con el codo y el hombro, especialmente si la combinas con tensiones moderadas o un cordaje suave."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Head Gravity MP y la Gravity Pro?",
+      "answer": "La Gravity MP pesa 295 g sin encordar y tiene patrón 16x20, ofreciendo mayor maniobrabilidad y acceso al spin. La Gravity Pro sube a 315 g y patrón 18x20, exigiendo una técnica y preparación física de nivel competición."
+    },
+    {
+      "question": "¿Sirve para un jugador intermedio en progresión?",
+      "answer": "Funciona muy bien para jugadores intermedios con swing medio-largo que ya controlan los golpes básicos y buscan más precisión sin perder el perdón de un aro de 100 pulgadas. Si tu swing es muy corto, una Head Speed MP o Boom MP te dará más salida de bola."
+    },
+    {
+      "question": "¿Qué tensión de cordaje funciona mejor en la Head Gravity MP?",
+      "answer": "Para poliéster monofilamento, entre 21 y 23 kg (46–51 lbs) es el rango ideal para aprovechar su patrón 16x20 sin perder profundidad. Si montas multifilamento o tripa sintética, sube a 23–25 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "patron-encordado-16x19-vs-18x20-tenis",
+    "que-es-rigidez-ra-raqueta-tenis",
+    "tamano-cabeza-aro-raqueta-97-98-100-105"
+  ],
+  "wordCount": 1916,
+  "readTime": "10 min de lectura"
+}

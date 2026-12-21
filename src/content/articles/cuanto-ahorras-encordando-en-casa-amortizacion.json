@@ -1,0 +1,193 @@
+{
+  "id": 153,
+  "slug": "cuanto-ahorras-encordando-en-casa-amortizacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "¿Compensa comprar máquina de encordar y bobina? Cálculo de amortización",
+  "metaDescription": "Desglose financiero real comparando pagar 20–30 €/$ en tienda frente a encordar tus propias raquetas con bobinas de 200 m en casa.",
+  "primaryKeyword": "vale la pena comprar maquina encordar tenis ahorro",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma X-2",
+    "Signum Pro Poly Plasma 200m",
+    "Kirschbaum Pro Line II 200m"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Amortización y encordado propio",
+    "recommendedTension": "Ahorro de 15–22 €/$ por encordado",
+    "gaugeOrWeight": "Bobina 200 m (16–17 encordados)",
+    "playerLevel": "Jugadores frecuentes (+10 encordados/año)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí compensa si encuerdas al menos 10 a 12 veces al año. Un encordado en tienda cuesta entre 22 y 32 €/$, mientras que encordar en casa con una bobina de 200 metros reduce el coste por raqueta a solo 4–7 €/$. Una máquina básica de contrapeso (280–350 €/$) se amortiza en unos 15 a 20 encordados, es decir, en menos de un año y medio de juego regular.",
+  "products": [
+    {
+      "name": "Gamma X-2",
+      "badge": "La máquina más rápida de amortizar",
+      "bestFor": "Jugadores de club que quieren amortizar su inversión en menos de un año encordando en casa",
+      "stringOrGearType": "Encordadora manual de contrapeso (drop weight) con pinzas volantes",
+      "gaugeOrWeight": "Base compacta de aluminio / 2 puntos de sujeción",
+      "tensionOrSpec": "4–41 kg (9–90 lbs) con precisión constante",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "Sistema de contrapeso gravitacional que no requiere calibración",
+        "Incluye dos pinzas volantes metálicas y herramientas básicas",
+        "Ligera y fácil de guardar en cualquier armario o maletero",
+        "Mecanismo de carraca rotativa muy intuitivo para principiantes"
+      ],
+      "pros": [
+        "Punto de entrada más económico con calidad fiable de marca reconocida",
+        "Se amortiza en apenas 15–18 encordados frente a precios de tienda",
+        "Mantenimiento prácticamente nulo al no tener electrónica"
+      ],
+      "cons": [
+        "Sujeción de 2 puntos y pinzas volantes algo más lentas que las fijas",
+        "Un encordado completo lleva entre 40 y 55 minutos al principio"
+      ],
+      "analysis": "La Gamma X-2 es la encordadora de referencia para hacer números claros de amortización. Con un precio habitual alrededor de los 300 euros, ofrece un sistema de contrapeso con precisión real equivalente al de máquinas mucho más caras. Aunque requiere algo más de paciencia que una máquina de pinzas fijas y seis puntos, permite a cualquier jugador habitual empezar a encordar sus dos raquetas en casa con calidad profesional y recuperar el dinero invertido en la primera bobina y media.",
+      "queryES": "Gamma X-2 maquina encordar tenis",
+      "queryUS": "Gamma X-2 tennis stringing machine"
+    },
+    {
+      "name": "Signum Pro Poly Plasma 200m",
+      "badge": "Bobina de alto rendimiento y bajo coste",
+      "bestFor": "Jugadores que buscan máxima retención de tensión a coste mínimo por encordado",
+      "stringOrGearType": "Bobina de 200 metros de monofilamento co-poliéster",
+      "gaugeOrWeight": "1.23 mm / 1.28 mm (aprox. 17 sets de 11,8 m)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "75–95 €/$ (bobina 200 m)",
+      "keySpecs": [
+        "200 metros continuos que rinden para 16 o 17 raquetas completas",
+        "Coste real por encordado de unos 4,50–5,50 €/$",
+        "Mínima pérdida de tensión frente a otros poliésteres económicos",
+        "Sección redonda suave que protege los ojales al encordar"
+      ],
+      "pros": [
+        "Ahorro brutal frente a comprar sets sueltos en tienda",
+        "Muy estable en tensión durante semanas",
+        "Fácil de tejer y anudar al encordar en casa"
+      ],
+      "cons": [
+        "Menor generación de efecto extremo que un poliéster octogonal",
+        "Sensación ligeramente firme en tensiones altas"
+      ],
+      "analysis": "Comprar una bobina como la Signum Pro Poly Plasma de 200 metros es donde realmente se dispara el ahorro al encordar en casa. Mientras un set individual en tienda más la mano de obra te cuesta unos 25 euros, de esta bobina salen hasta 17 encordados por menos de 5,50 euros cada uno. Además, al ser un co-poliéster suave y muy dócil al tejer las horizontales, resulta comodísimo para quienes están aprendiendo a encordar sus propias raquetas.",
+      "queryES": "Signum Pro Poly Plasma 200m bobina tenis",
+      "queryUS": "Signum Pro Poly Plasma 200m reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Desglose financiero real: tienda física frente a encordado en casa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vas a una tienda de tenis o a la oficina de tu club a encordar una raqueta, el precio total suele oscilar entre 22 y 32 €/$ (unos 10–15 €/$ por el set de cuerda y entre 12 y 18 €/$ por la mano de obra). Si solo juegas los domingos y encuerdas dos veces al año, gastarás unos 50–60 €/$ anuales; en ese escenario, comprar una máquina no tiene sentido financiero.",
+        "Sin embargo, en cuanto juegas dos o tres veces por semana y cuidas la salud de tu brazo renovando tu poliéster cada 12–15 horas, fácilmente encuerdas entre 12 y 20 veces al año. Eso supone un gasto anual de 300 a 550 €/$. Al comprar una bobina de 200 metros (que rinde para 16 o 17 raquetas usando 11,5–12 metros por marco), el coste real de la cuerda cae a entre 4,50 y 7 €/$ por encordado, y la mano de obra pasa a ser cero."
+      ],
+      "callout": {
+        "label": "Ahorro invisible: jugar siempre con cuerda viva",
+        "text": "Más allá del dinero, la mayor ventaja de tener máquina en casa es que dejas de estirar un poliéster muerto durante meses por pereza de pagar 28 €/$ en tienda. Cortas y reencuerdas a tiempo, cuidando tu codo y jugando mucho mejor."
+      }
+    },
+    {
+      "heading": "Cálculo de amortización según el tipo de máquina y frecuencia",
+      "level": 2,
+      "paragraphs": [
+        "El tiempo que tardas en recuperar la inversión depende directamente de la máquina que elijas. Una máquina básica de contrapeso y dos puntos como la Gamma X-2 cuesta alrededor de 300 €/$. Si ahorras unos 19 €/$ netos en cada encordado frente al precio medio de tienda (25 €/$ en tienda menos 6 €/$ de tu bobina), en el encordado número 16 la máquina ya se ha pagado sola.",
+        "Si prefieres dar el salto a una máquina de contrapeso con 6 puntos de sujeción y pinzas fijas (como una Gamma Progression II 602FC de unos 600 €/$), el punto de equilibrio se sitúa en torno a los 31–32 encordados. Para un jugador de competición o alguien que encuerda también a dos o tres compañeros de club, sigue amortizándose en año y medio."
+      ],
+      "table": {
+        "caption": "Simulación de ahorro y amortización en 2 años (con bobina de 90 €/$ = 16 encordados)",
+        "headers": [
+          "Frecuencia de encordado",
+          "Gasto en tienda (25 €/$)",
+          "Coste en casa con Gamma X-2 (300 €/$)",
+          "Balance tras 2 años"
+        ],
+        "rows": [
+          [
+            "4 encordados / año (8 total)",
+            "200 €/$",
+            "300 + 45 = 345 €/$",
+            "-145 €/$ (no compensa aún)"
+          ],
+          [
+            "10 encordados / año (20 total)",
+            "500 €/$",
+            "300 + 112 = 412 €/$",
+            "+88 €/$ de ahorro neto"
+          ],
+          [
+            "16 encordados / año (32 total)",
+            "800 €/$",
+            "300 + 180 = 480 €/$",
+            "+320 €/$ de ahorro neto"
+          ],
+          [
+            "24 encordados / año (48 total)",
+            "1.200 €/$",
+            "300 + 270 = 570 €/$",
+            "+630 €/$ de ahorro neto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El valor del tiempo y la libertad de experimentar con híbridos",
+      "level": 2,
+      "paragraphs": [
+        "Para que el cálculo sea honesto también hay que contar tu tiempo. Los primeros tres encordados en casa te llevarán entre 60 y 75 minutos mientras memorizas el patrón y los nudos Parnell. Con algo de práctica, una persona habitual tarda entre 30 y 40 minutos con una máquina de pinzas fijas, o unos 45 minutos con pinzas volantes.",
+        "A cambio, ganas independencia total: si rompes una cuerda el viernes por la noche y tienes partido de liga el sábado a las 9:00, la tienes lista en menos de una hora. Además, tener dos bobinas distintas en casa te permite montar encordados híbridos personalizados y probar variaciones de 0,5 kg en tu tensión sin depender del criterio o la prisa de terceros."
+      ],
+      "bullets": [
+        "Valor de reventa: las máquinas de marcas reconocidas mantienen muy bien su precio de segunda mano.",
+        "Si encuerdas a 2 o 3 amigos cobrando solo 10 €/$ por trabajo, amortizas la máquina en pocos meses.",
+        "Ahorras también viajes en coche y esperas de varios días sin tu raqueta principal."
+      ]
+    },
+    {
+      "heading": "¿Cuándo NO compensa comprar una máquina de encordar?",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una encordadora no es recomendable si juegas menos de una vez por semana con un multifilamento o tripa sintética que apenas rompes en todo el año, ni si vives en un piso muy pequeño donde no tienes espacio estable para montarla. Tampoco compensa si te estresan los trabajos manuales minuciosos y prefieres dedicar tu tiempo libre a otras cosas.",
+        "En ese caso, una alternativa intermedia muy inteligente es comprar tú mismo la bobina de 200 metros o varios sets en oferta por internet y llevar tu propia cuerda al encordador del club pagando únicamente la mano de obra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos encordados salen realmente de una bobina de 200 metros?",
+      "answer": "En la mayoría de raquetas actuales de aro 98 o 100 con patrón 16x19, necesitas entre 11,5 y 12 metros de cuerda por raqueta. Por tanto, de una bobina de 200 metros salen entre 16 y 17 encordados completos, dependiendo de lo ajustado que cortes los extremos para los nudos."
+    },
+    {
+      "question": "¿Caducan las bobinas de cordaje si tardo dos años en gastarlas?",
+      "answer": "Los monofilamentos de poliéster y el Synthetic Gut no caducan en plazos de 2 a 4 años si guardas la bobina en su bolsa o caja original, en un lugar seco y lejos de la luz solar directa o fuentes de calor. Solo la tripa natural y algunos multifilamentos muy antiguos pueden resecarse tras muchos años."
+    },
+    {
+      "question": "¿Es difícil aprender a encordar una raqueta en casa sin romper nada?",
+      "answer": "No es difícil, pero exige método y paciencia en tus primeras tres raquetas. Siguiendo reglas básicas —como alternar las verticales desde el centro, tejer las horizontales de arriba hacia abajo y respetar los agujeros correctos de tu raqueta— cualquier jugador puede lograr encordados consistentes en una sola tarde de práctica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "mejores-cestos-tubos-recogepelotas-tenis",
+    "slinger-bag-lanzapelotas-analisis-opiniones",
+    "como-encordar-raqueta-tenis-en-casa-paso-a-paso"
+  ],
+  "wordCount": 1437,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,193 @@
+{
+  "id": 320,
+  "slug": "como-probar-raqueta-tenis-antes-decidir-compra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Checklist en pista para evaluar una raqueta nueva en 45 minutos",
+  "metaDescription": "Qué golpes testar (devolución de saque, revés defensivo, volea baja y segundo saque) para no dejarte engañar por 10 minutos de peloteo fácil.",
+  "primaryKeyword": "como probar raqueta tenis test checklist",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Clash 100",
+    "Head Speed MP",
+    "Babolat Pure Drive 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Protocolo de prueba en pista (45 min)",
+    "recommendedTension": "Evaluar con cordaje fresco conocido",
+    "gaugeOrWeight": "Comparar siempre frente a tu marco actual",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no dejarte engañar por diez minutos de peloteo cómodo en el centro de la pista, prueba la raqueta nueva durante 45 minutos con un protocolo fijo: devolución de primeros saques, revés defensivo en carrera, volea baja y segundo saque con efecto. Alterna cada 10 minutos con tu raqueta actual para notar las diferencias reales.",
+  "products": [
+    {
+      "name": "Head Speed MP (300 g / 100 sq in)",
+      "badge": "Referencia equilibrada",
+      "bestFor": "Jugadores intermedios y avanzados que buscan un punto de comparación neutro",
+      "stringOrGearType": "Raqueta de grafito polivalente 16x19",
+      "gaugeOrWeight": "300 g sin encordar / balance 320 mm / aro 100",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "210–250 €/$",
+      "keySpecs": [
+        "Tamiz de 100 pulgadas cuadradas con perfil de 23 mm constante",
+        "Patrón abierto 16x19 equilibrado entre control y efecto",
+        "Peso de 300 g sin encordar y rigidez media cómoda (RA ~60–62)",
+        "Construcción Auxetic que suaviza el impacto en golpes descentrados"
+      ],
+      "pros": [
+        "No tiene puntos débiles marcados en ningún golpe del test",
+        "Sirve como vara de medir perfecta para saber si prefieres más potencia o más control",
+        "Muy estable al bloquear devoluciones rápidas"
+      ],
+      "cons": [
+        "No regala tanta potencia gratuita como una Babolat Pure Drive",
+        "Requiere acelerar el brazo para sacar su mejor rendimiento"
+      ],
+      "analysis": "Cuando alguien quiere probar varias raquetas de test, la Head Speed MP es el mejor punto de referencia neutro para calibrar sensaciones. Con 300 gramos sin encordar, aro 100 y rigidez moderada, no enmascara tus errores con una salida de bola extrema ni exige la precisión milimétrica de un marco de 97 pulgadas. Al evaluarla durante los 45 minutos del checklist, te revela de inmediato qué dirección debes tomar: si te falta profundidad en el revés defensivo, sabrás que necesitas un marco más potente como Pure Drive; si la bola se te escapa en peloteos planos, te orientarás hacia perfiles más finos de control.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racket"
+    },
+    {
+      "name": "Wilson Clash 100 (295 g / Ultra flexible)",
+      "badge": "Test de confort",
+      "bestFor": "Jugadores con molestias de codo o que buscan máxima manejabilidad",
+      "stringOrGearType": "Raqueta de grafito de baja rigidez (RA ~55–57)",
+      "gaugeOrWeight": "295 g sin encordar / balance 310 mm / aro 100",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "195–240 €/$",
+      "keySpecs": [
+        "Rigidez muy baja (~55–57 RA) que protege muñeca, codo y hombro",
+        "Balance muy maniobrable hacia el puño (310 mm sin encordar)",
+        "Patrón 16x19 con buena salida y facilidad para generar topspin",
+        "Diseño de marco pensado para flexión vertical y torsional"
+      ],
+      "pros": [
+        "Sensación de confort sobresaliente incluso en bolas descentradas",
+        "Muy rápida de mover en voleas de reflejo y devoluciones",
+        "Fácil de acelerar en el segundo saque con efecto"
+      ],
+      "cons": [
+        "Menor estabilidad frente a bolas muy pesadas que marcos más rígidos",
+        "El tacto flexible puede resultar algo desconectado para pegadores planos"
+      ],
+      "analysis": "Probar la Wilson Clash 100 en tu sesión de evaluación te permite comprobar en pocos minutos cómo reacciona tu brazo ante un marco de baja rigidez y balance retrasado hacia el puño. En la fase de peloteo suave puede sorprender por su tacto elástico y cómodo, pero el verdadero test llega al minuto 25 cuando bloqueas primeros saques rápidos o voleas bajas: ahí notarás si esa flexión extra te da seguridad y cero vibraciones en el codo, o si prefieres la respuesta más seca y firme de una raqueta clásica de competición.",
+      "queryES": "Wilson Clash 100 raqueta tenis",
+      "queryUS": "Wilson Clash 100 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los primeros 10 minutos de peloteo casi siempre engañan",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las raquetas nuevas parecen maravillosas durante los primeros diez minutos de peloteo amistoso al centro de la pista. Tu compañero te pasa bolas cómodas a media altura, estás descansado, golpeas en tu zona ideal y la novedad te hace prestar más atención al movimiento de pies.",
+        "El problema llega en un partido real al final del segundo set: cuando te sacan abierto al revés, cuando tienes que bloquear un resto rápido sin tiempo para armar o cuando la muñeca empieza a fatigarse. Un buen test en pista debe replicar precisamente esas situaciones incómodas en 45 minutos."
+      ],
+      "table": {
+        "caption": "Protocolo de evaluación en pista de 45 minutos (alternando con tu raqueta actual)",
+        "headers": [
+          "Bloque de tiempo",
+          "Situación de juego a probar",
+          "Qué debes observar en la raqueta"
+        ],
+        "rows": [
+          [
+            "Minutos 0 – 10",
+            "Peloteo cruzado de derecha y revés a ritmo medio",
+            "Altura natural del golpe sobre la red y comodidad de puño"
+          ],
+          [
+            "Minutos 10 – 20",
+            "Resto de primeros saques y bolas rápidas al cuerpo",
+            "Estabilidad torsional (si el marco gira o tiembla al bloquear)"
+          ],
+          [
+            "Minutos 20 – 30",
+            "Defensa en carrera (revés cortado y derecha forzada)",
+            "Profundidad gratuita cuando llegas tarde y sin apoyo firme"
+          ],
+          [
+            "Minutos 30 – 38",
+            "Voleas bajas, medias voleas y remate",
+            "Maniobrabilidad en muñeca y control de toque corto"
+          ],
+          [
+            "Minutos 38 – 45",
+            "Primer saque plano y segundo saque con kick/slice",
+            "Velocidad de cabeza arriba y margen de seguridad en el cuadro"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Controla las variables ocultas: cordaje, tensión y talla de puño",
+      "level": 2,
+      "paragraphs": [
+        "Antes de juzgar una raqueta de prueba, mira qué cordaje lleva montado y en qué estado se encuentra. Muchas raquetas demo de tienda llevan un poliéster gastado hace meses que se siente como una tabla, o un multifilamento a 26 kg que mata toda la potencia. A veces descartas un marco excelente solo porque la cuerda estaba muerta.",
+        "Comprueba también que la talla de puño (L2, L3) coincida con la tuya y coloca un overgrip limpio encima si es necesario. Jugar con un mango demasiado fino o demasiado grueso altera la presión de la mano y puede provocar molestias en el antebrazo que achacarás injustamente a la rigidez del marco."
+      ],
+      "callout": {
+        "label": "Regla de oro del test",
+        "text": "Nunca pruebes más de dos raquetas nuevas en la misma sesión de 45 minutos, y lleva siempre tu raqueta habitual en el bolso para hacer comparaciones A/B cada 10 minutos."
+      }
+    },
+    {
+      "heading": "Los 4 golpes críticos que deciden si la raqueta es para ti",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes poco tiempo, concéntrate en cuatro pruebas de estrés. Primero, pide a tu compañero que te saque fuerte al cuerpo o abierto: una raqueta demasiado ligera o inestable vibrará y dejará la bola corta en el cuadro de saque. Segundo, defiende tres bolas seguidas desplazándote lateralmente: comprueba si logras pasarla profunda solo con el bloque del cuerpo.",
+        "Tercero, baja a volear bolas por debajo de la cinta de la red; ahí descubrirás si el balance hacia la cabeza te retrasa la muñeca. Por último, ejecuta diez segundos saques buscando altura y efecto: si la bola se queda en la red con facilidad o sientes el hombro cargado tras dos juegos al servicio, el swingweight de esa raqueta es excesivo para tu ritmo actual."
+      ],
+      "bullets": [
+        "¿Notas vibración seca en el codo al impactar descentrado? Descarta ese marco o baja rigidez.",
+        "¿La pelota vuela un metro larga sin que cambies tu swing? Necesitas patrón más cerrado o marco menos potente.",
+        "¿Te sientes cansado en el antebrazo al minuto 40? Busca 10–15 g menos o balance más al puño."
+      ]
+    },
+    {
+      "heading": "Decisión final tras bajar de la pista",
+      "level": 2,
+      "paragraphs": [
+        "Anota tus sensaciones en el móvil nada más terminar los 45 minutos, antes de que el entusiasmo del estreno borre los detalles. Si una raqueta te dio una derecha espectacular pero fallaste cuatro de cada diez restos y dos segundos saques por falta de control, esa raqueta te hará perder partidos cuando haya presión en el marcador.",
+        "La raqueta ganadora rara vez es la que te da el golpe ganador más vistoso del entrenamiento, sino la que te permite jugar tu peor tenis con mayor margen de seguridad y sin fatiga en el brazo al final del encuentro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días o sesiones debería probar una raqueta antes de comprarla?",
+      "answer": "Lo ideal es probarla en al menos dos sesiones distintas de 45 a 60 minutos, si es posible con un par de días de descanso entre medias. En la primera sesión evalúas sensaciones iniciales y en la segunda compruebas si la fatiga o el deslumbramiento inicial se mantienen."
+    },
+    {
+      "question": "¿Influye mucho el cordaje que trae la raqueta de prueba?",
+      "answer": "Influye enormemente, hasta un 40% de la sensación final. Si la raqueta demo tiene un poliéster muy viejo o desgastado, sonará seca y perderá salida de bola; tenlo en cuenta antes de descartar el marco."
+    },
+    {
+      "question": "¿Es mejor probar una raqueta en partido o en peloteo dirigido?",
+      "answer": "Lo mejor es combinar ambos: 30 minutos de ejercicios dirigidos (resto, defensa, volea y saque) seguidos de un tie-break o set corto a puntos reales para ver cómo responde bajo presión y cansancio."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "wilson-pro-staff-97-analisis",
+    "wilson-ultra-100-analisis",
+    "wilson-pro-staff-precision-xl-110-analisis"
+  ],
+  "wordCount": 1372,
+  "readTime": "7 min de lectura"
+}

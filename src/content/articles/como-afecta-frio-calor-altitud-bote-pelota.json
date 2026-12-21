@@ -1,0 +1,191 @@
+{
+  "id": 127,
+  "slug": "como-afecta-frio-calor-altitud-bote-pelota",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cómo afectan el frío, el calor y la altitud al bote de la pelota de tenis",
+  "metaDescription": "Por qué en ciudades altas (>1.200 m) la pelota vuela más rápido y existen versiones High Altitude, y qué ocurre bajo 10 °C en invierno.",
+  "primaryKeyword": "como afecta frio calor altitud pelota tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head Tour",
+    "Wilson US Open",
+    "Pascal Box 3B"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Física de la pelota",
+    "recommendedTension": "Ajustar ±1–2 kg según clima",
+    "gaugeOrWeight": "Presión 12–14 PSI (nivel del mar)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El frío por debajo de 10 °C reduce la presión interna del gas y endurece el caucho, haciendo que la pelota bote mucho menos y se sienta pesada. El calor intenso aumenta la presión interna y acelera el rebote. En altitud superior a 1.200 metros, la menor presión atmosférica y densidad del aire hacen que la pelota vuele más rápido y bote más alto, requiriendo versiones High Altitude.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Head Tour",
+      "badge": "Pelota viva para clima frío o pistas lentas",
+      "bestFor": "Jugadores que entrenan en invierno o en tierra batida y necesitan una bola con buena salida",
+      "stringOrGearType": "Pelota presurizada de competición (tecnología Encore)",
+      "gaugeOrWeight": "57,5 g aprox. / Bote de 4 pelotas",
+      "tensionOrSpec": "Homologación ITF Tipo 2",
+      "priceRange": "7–9 €/$ (bote de 4)",
+      "keySpecs": [
+        "Núcleo formulado para conservar bote vivo durante más horas",
+        "Fieltro SmartOptik de alta visibilidad en días nublados",
+        "Respuesta ágil cuando baja la temperatura ambiente",
+        "Apta para pista dura y tierra batida"
+      ],
+      "pros": [
+        "No se vuelve excesivamente pesada en mañanas frías",
+        "Excelente visibilidad con luz artificial o cielo gris",
+        "Buen tacto y velocidad media-alta"
+      ],
+      "cons": [
+        "En pleno verano con calor extremo puede resultar algo rápida"
+      ],
+      "analysis": "Cuando las temperaturas caen por debajo de los 10 °C, elegir una pelota con buena respuesta elástica marca la diferencia entre disfrutar del partido o sentir que golpeas una piedra. La Head Tour mantiene un bote alegre y consistente incluso en pistas exteriores frías.",
+      "queryES": "Head Tour bote pelotas tenis",
+      "queryUS": "Head Tour tennis balls"
+    },
+    {
+      "name": "Pascal Box 3B",
+      "badge": "Control de presión frente a cambios de clima",
+      "bestFor": "Tenistas que quieren conservar la presión exacta (PSI) entre partidos y evitar que la pelota muera",
+      "stringOrGearType": "Presurizador manual con bomba y manómetro de precisión",
+      "gaugeOrWeight": "Capacidad para 3 pelotas",
+      "tensionOrSpec": "Presión ajustable hasta 22–24 PSI",
+      "priceRange": "45–55 €/$",
+      "keySpecs": [
+        "Manómetro calibrado con zonas de presión para tenis",
+        "Bomba incluida para alcanzar los PSI exactos tras cada partido",
+        "Junta tórica hermética de alta durabilidad",
+        "Evita que el gas escape por los poros del caucho entre sesiones"
+      ],
+      "pros": [
+        "Triplica o cuadruplica la vida útil del bote de pelotas",
+        "Permite llegar al partido siguiente con el bote vivo incluso en invierno",
+        "Amortización rápida si juegas todas las semanas"
+      ],
+      "cons": [
+        "No repara fieltro gastado ni caucho agrietado"
+      ],
+      "analysis": "En invierno, una pelota que duerme en el raquetero dentro del coche pierde presión y elasticidad a toda velocidad. Guardar tus bolas en un presurizador con manómetro como el Pascal Box 3B te permite mantenerlas presurizadas a temperatura de casa y alargar su bote reglamentario partido tras partido.",
+      "queryES": "Pascal Box 3B presurizador pelotas tenis",
+      "queryUS": "Pascal Box 3B tennis ball pressurizer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla de comportamiento de la pelota según temperatura y altitud",
+      "level": 2,
+      "paragraphs": [
+        "Una pelota de tenis presurizada funciona básicamente como un pequeño recipiente elástico lleno de gas (aire o nitrógeno) a unos 12–14 PSI por encima de la presión atmosférica al nivel del mar. Según la ley de los gases ideales, cualquier variación térmica o de presión exterior altera de inmediato tanto su rebote contra el suelo como su trayectoria en el aire.",
+        "En esta tabla tienes el resumen de cómo cambia el juego y qué pequeños ajustes de material te ayudan a adaptarte."
+      ],
+      "table": {
+        "caption": "Efecto del clima y la altitud en la pelota de tenis y ajuste recomendado",
+        "headers": [
+          "Condición ambiental",
+          "Efecto en la pelota",
+          "Sensación en pista",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "Frío (< 10 °C)",
+            "Baja la presión interna y se endurece el caucho",
+            "Bote muy bajo, bola pesada y lenta",
+            "Bajar 1–2 kg al cordaje y usar pelota viva (ej. Head Tour)"
+          ],
+          [
+            "Templado (18 – 24 °C)",
+            "Condiciones estándar de prueba ITF (20 °C)",
+            "Bote equilibrado y trayectoria predecible",
+            "Tensión habitual y pelota Tipo 2 estándar"
+          ],
+          [
+            "Calor extremo (> 30 °C)",
+            "Sube la presión interna y se ablanda el caucho",
+            "Bote alto, salida rápida y bola difícil de controlar",
+            "Subir 1 kg al cordaje y guardar botes lejos del sol"
+          ],
+          [
+            "Altitud (> 1.200 m)",
+            "Menor presión atmosférica y menor resistencia del aire",
+            "La bola vuela mucho más rápido y bota más alto",
+            "Usar pelotas High Altitude y subir 1–2 kg de tensión"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué ocurre bajo 10 °C: por qué el frío mata el bote y endurece el impacto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando juegas en una mañana de invierno a 5 °C, ocurren dos fenómenos simultáneos en tu contra. En primer lugar, el gas encerrado en la pelota se contrae y pierde presión manométrica respecto al verano. En segundo lugar, el polímero de caucho de la carcasa se vuelve mucho menos elástico y absorbe peor la energía al deformarse contra el suelo.",
+        "El resultado es una pelota que rebota varios centímetros por debajo del estándar ITF y transmite un golpeo seco hacia la raqueta, especialmente si además llevas un cordaje de poliéster rígido que también se endurece con el frío. Guardar las pelotas en casa (nunca en el maletero del coche durante la noche) y bajar 1 o 2 kg la tensión del cordaje en invierno marca una diferencia enorme."
+      ],
+      "callout": {
+        "label": "Consejo de invierno",
+        "text": "Si entrenas por debajo de 8 °C, mete el bote nuevo en el bolsillo o en una bolsa térmica dentro de casa antes de salir hacia el club: empezar el partido con la pelota a 20 °C evita que se sienta como una piedra en los primeros juegos."
+      }
+    },
+    {
+      "heading": "Calor intenso (>30 °C) y humedad: cuándo se descontrola la bola",
+      "level": 2,
+      "paragraphs": [
+        "Con temperaturas superiores a 30 °C en verano, el gas interior se expande aumentando la presión relativa dentro de la pelota y el caucho se vuelve más flexible. Esto provoca que la bola salga despedida con mayor velocidad de la raqueta y bote más alto sobre el cemento caliente, favoreciendo a los pegadores y reduciendo el margen de error si tu cordaje está flojo.",
+        "La humedad relativa también juega un papel clave: un aire húmedo es ligeramente menos denso que el aire seco (el vapor de agua pesa menos que el nitrógeno y el oxígeno), pero el problema real en pista es cuando la humedad moja el fieltro o la tierra batida. Un fieltro húmedo gana peso rápidamente, pierde aerodinámica y vuelve la pelota mucho más pesada para el hombro."
+      ]
+    },
+    {
+      "heading": "Por qué en altitud (>1.200 m) la pelota vuela más y existen bolas High Altitude",
+      "level": 2,
+      "paragraphs": [
+        "Quien viaja desde la costa para jugar en ciudades situadas por encima de los 1.200 metros —como Madrid en sus zonas altas o especialmente Bogotá, Ciudad de México, Quito o La Paz— nota de inmediato que la pelota parece no frenarse nunca y se marcha larga con facilidad.",
+        "Esto sucede por dos razones físicas: al haber menor presión atmosférica exterior, la presión relativa dentro de una pelota normal es mayor (bota más alto), y al ser el aire menos denso, ofrece menos resistencia aerodinámica (drag) al vuelo y reduce la eficacia del efecto Magnus del liftado. Por eso, la ITF homologa pelotas High Altitude con menor presión interna o menor bote base para devolver el juego a un ritmo controlable."
+      ],
+      "bullets": [
+        "A partir de 1.200 metros de altitud es recomendable usar pelotas específicas High Altitude (como Wilson US Open High Altitude o Head Tour High Altitude).",
+        "Si juegas en altura con pelotas normales, sube entre 1 y 2 kg la tensión de tu cordaje para compensar la falta de frenado del aire."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las pelotas guardadas en el maletero del coche botan mal?",
+      "answer": "El maletero sufre cambios térmicos extremos. En invierno, el frío contrae el gas y endurece el caucho; en verano, el calor excesivo acelera la pérdida de presión a través de los poros de la goma y degrada los adhesivos del fieltro."
+    },
+    {
+      "question": "¿A partir de qué altitud es obligatorio o recomendable usar pelotas High Altitude?",
+      "answer": "La normativa ITF define la categoría de gran altitud a partir de los 1.219 metros (4.000 pies) sobre el nivel del mar. En ciudades entre 1.000 y 1.500 metros ya se nota bastante la diferencia, y por encima de 1.500 metros resultan casi imprescindibles."
+    },
+    {
+      "question": "¿Ayuda un presurizador si juego en invierno con frío?",
+      "answer": "Sí, ayuda a que las pelotas no pierdan presión entre partidos y lleguen al siguiente entrenamiento con sus PSI completos. Eso sí, el presurizador no evita que el caucho se enfríe mientras juegas al aire libre a 5 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "reglamento-itf-peso-tamano-bote-pelota-tenis",
+    "mejores-presurizadores-pelotas-tenis",
+    "head-tour-xt-pelotas-analisis"
+  ],
+  "wordCount": 1312,
+  "readTime": "7 min de lectura"
+}

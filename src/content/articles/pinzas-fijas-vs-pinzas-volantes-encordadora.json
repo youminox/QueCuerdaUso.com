@@ -1,0 +1,193 @@
+{
+  "id": 166,
+  "slug": "pinzas-fijas-vs-pinzas-volantes-encordadora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Pinzas fijas vs pinzas volantes (floating clamps): precisión y ajuste",
+  "metaDescription": "Cómo se comportan ambos sistemas al sujetar poliéster fino o multifilamento, cómo regular su presión y evitar marcar las cuerdas.",
+  "primaryKeyword": "pinzas fijas vs pinzas volantes encordadora tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma Progression II 602FC",
+    "Gamma X-2",
+    "Gamma Floating Clamp"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Sistemas de sujeción en encordado",
+    "recommendedTension": "Calibrado para 18–28 kg sin aplastar el núcleo",
+    "gaugeOrWeight": "Compatible con calibres 1.15–1.35 mm",
+    "playerLevel": "Encordadores domésticos y de club"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pinzas fijas van ancladas a la base de la encordadora mediante raíles giratorios y ofrecen máxima estabilidad y mínima pérdida de tensión (drawback) al sujetar una sola cuerda contra el chasis. Las pinzas volantes (floating clamps) se apoyan en dos cuerdas adyacentes sin anclaje a la base, por lo que son más portátiles y económicas, aunque pierden ligeramente más tensión en los extremos y nudos.",
+  "products": [
+    {
+      "name": "Gamma Progression II 602FC",
+      "badge": "Estándar con pinzas fijas",
+      "bestFor": "Encordadores domésticos que buscan precisión constante en poliéster",
+      "stringOrGearType": "Encordadora de pesa con sujeción de 6 puntos y pinzas fijas",
+      "gaugeOrWeight": "Base metálica con 2 pinzas fijas de diamante",
+      "tensionOrSpec": "Rango 4–41 kg (9–90 lbs)",
+      "priceRange": "550–680 €/$",
+      "keySpecs": [
+        "Pinzas fijas de acción giratoria 360° con recubrimiento diamantado",
+        "Sistema de montaje de 6 puntos para proteger el aro",
+        "Tracción por peso constante (drop weight) sin descalibrarse",
+        "Base estable con bloqueo rápido de carriles"
+      ],
+      "pros": [
+        "Drawback mínimo al sujetar cada cuerda de forma independiente",
+        "Permite encordar cuerdas de inicio y nudos sin trucos complejos",
+        "Gran sujeción en calibres finos de 1.20 mm con baja presión"
+      ],
+      "cons": [
+        "Mayor peso y volumen que una máquina básica de pinzas volantes",
+        "Requiere limpieza periódica de los carriles y mordazas"
+      ],
+      "analysis": "La Gamma Progression II 602FC demuestra por qué dar el salto a pinzas fijas marca un antes y un después cuando encordas con frecuencia. Al bloquear la pinza directamente sobre el raíl de la base metálica, la cuerda tensada queda fija en el espacio sin depender de la elasticidad de la cuerda vecina. Esto se nota especialmente en las primeras y últimas verticales, así como al cerrar los nudos Parnell, donde el encordado conserva mejor los kilogramos programados. Además, sus mordazas recubiertas de polvo de diamante sujetan poliésteres lisos de 1.20 mm sin necesidad de apretar en exceso el tornillo de ajuste.",
+      "queryES": "Gamma Progression II 602FC encordadora tenis",
+      "queryUS": "Gamma Progression II 602FC stringing machine"
+    },
+    {
+      "name": "Gamma X-2",
+      "badge": "Compacta con pinzas volantes",
+      "bestFor": "Jugadores que encordan sus propias raquetas con presupuesto contenido",
+      "stringOrGearType": "Encordadora portátil de 2 puntos con pinzas volantes",
+      "gaugeOrWeight": "2 pinzas volantes incluidas",
+      "tensionOrSpec": "Rango 4–41 kg (9–90 lbs)",
+      "priceRange": "240–310 €/$",
+      "keySpecs": [
+        "Diseño ultraligero fácil de guardar en cualquier armario",
+        "Incluye dos pinzas volantes compuestas",
+        "Tensor de pesa gravitacional con embrague de trinquete",
+        "Apta para raquetas de tenis, bádminton y squash"
+      ],
+      "pros": [
+        "Precio muy accesible para amortizar en menos de 15 encordados",
+        "Sin carriles que mantener ni desajustes mecánicos de base",
+        "Ideal para llevar a torneos o segundas residencias"
+      ],
+      "cons": [
+        "Las pinzas volantes ceden algo más de tensión en los extremos",
+        "Mayor curva de aprendizaje para dominar el primer tirón"
+      ],
+      "analysis": "La Gamma X-2 es una de las puertas de entrada más fiables al encordado doméstico con pinzas volantes. Su funcionamiento se basa en sujetar juntas la cuerda ya tensada y la adyacente para mantener la tensión mientras sueltas la mordaza del tensor. Aunque presenta un ligero retroceso elástico (drawback) mayor que una base con pinzas fijas, el resultado en pista es totalmente consistente si aplicas siempre la misma rutina y ajustas bien la apertura de las mordazas. Para un jugador de club que cambia su poliéster o multifilamento cada tres semanas, permite experimentar con tensiones y calibres sin depender de horarios de tienda.",
+      "queryES": "Gamma X-2 encordadora tenis",
+      "queryUS": "Gamma X-2 tennis stringing machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia mecánica entre sujetar contra el chasis o contra otra cuerda",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia fundamental entre ambos sistemas está en el punto de apoyo. Una pinza fija está montada sobre una columna que se desliza por una placa base y se bloquea mediante una palanca o leva. Cuando cierras la pinza sobre la cuerda recién tensada y liberas el brazo tensor, toda la carga recae sobre la base metálica de la máquina, evitando que la cuerda retroceda más de uno o dos milímetros.",
+        "Una pinza volante (floating clamp), en cambio, no toca la máquina. Posee dos canales paralelos para morder simultáneamente la cuerda que acabas de tensar y su vecina ya fijada. Al soltar el tensor, la cuerda recién tensada tira ligeramente de la cuerda vecina, provocando una pequeña torsión y pérdida de tensión que se compensa en parte al tensar la siguiente línea."
+      ],
+      "bullets": [
+        "Pinza fija: imprescindible para encordado profesional, nudos limpios y patrones densos.",
+        "Pinza volante: excelente solución portátil, ligera y libre de mantenimiento de carriles.",
+        "Starting clamp: pinza auxiliar muy recomendable si trabajas con pinzas volantes."
+      ]
+    },
+    {
+      "heading": "Comparativa técnica de rendimiento en encordado",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar ambos sistemas con un mismo rollo de co-poliéster de 1.25 mm y un multifilamento de 1.30 mm, las diferencias aparecen sobre todo en la uniformidad del lecho de cuerdas cerca del marco y en la facilidad para sujetar los calibres extremos. Las pinzas fijas mantienen una separación constante entre dientes y no sufren flexión lateral.",
+        "Por su parte, las pinzas volantes modernas de aluminio con recubrimiento diamantado han mejorado mucho respecto a las antiguas de plástico, pero siguen teniendo una limitación geométrica cuando las cuerdas están muy separadas en patrones abiertos 16x18 o cerca de los ojales de la garganta."
+      ],
+      "table": {
+        "caption": "Pinzas fijas vs pinzas volantes en uso real",
+        "headers": [
+          "Criterio",
+          "Pinzas fijas (Fixed Clamps)",
+          "Pinzas volantes (Floating Clamps)"
+        ],
+        "rows": [
+          [
+            "Pérdida de tensión (drawback)",
+            "Mínima (base bloqueada al chasis)",
+            "Moderada (torsión entre 2 cuerdas)"
+          ],
+          [
+            "Facilidad en nudos y amarres",
+            "Alta (sujeta 1 sola cuerda sin apoyo)",
+            "Media (requiere pinza de inicio o puente)"
+          ],
+          [
+            "Velocidad de encordado",
+            "Rápida (una mano bloquea base y pinza)",
+            "Algo más lenta al recolocar ambas"
+          ],
+          [
+            "Portabilidad y peso",
+            "Baja (máquina pesada de banco)",
+            "Muy alta (máquinas ligeras y compactas)"
+          ],
+          [
+            "Precio de la máquina",
+            "Medio-Alto (desde ~500 €/$)",
+            "Económico (200–350 €/$)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo regular la presión de las pinzas según el tipo de cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en pinzas fijas como en volantes, el error más destructivo para un encordado es cerrar las mordazas con demasiada fuerza. Un exceso de presión aplasta la estructura interna de un multifilamento, rompe el recubrimiento exterior de la tripa sintética o deja muescas blancas en un poliéster (ghosting), creando puntos débiles donde la cuerda partirá prematuramente.",
+        "El ajuste correcto es el mínimo necesario para que la cuerda no deslice ni un milímetro cuando liberas el tensor. Para calibrarlo, tensa un trozo de cuerda sobrante a 24 kg, cierra la pinza y marca la cuerda justo a ras de la mordaza con un rotulador. Si al soltar el tensor la marca se mueve, aprieta un cuarto de vuelta la rueda de ajuste; si la cuerda queda marcada o aplanada, afloja un cuarto de vuelta."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Limpia las caras internas de las mordazas cada 10 o 15 raquetas con un cepillo de dientes y alcohol isopropílico. La acumulación de silicona y cera de las cuerdas hace que la pinza resbale y te obliga a apretar más de la cuenta."
+      }
+    },
+    {
+      "heading": "Cuándo merece la pena dar el salto a pinzas fijas",
+      "level": 2,
+      "paragraphs": [
+        "Si encordas menos de una raqueta al mes únicamente para ti, una máquina con pinzas volantes bien calibrada y una starting clamp auxiliar te ofrecerá resultados totalmente jugables y consistentes. El propio encordador aprende a compensar mentalmente el comportamiento de sus pinzas.",
+        "Sin embargo, en cuanto empiezas a encordar para compañeros de club, a trabajar con híbridos delicados de tripa natural o a buscar repetibilidad exacta de ±0,3 kg entre dos o tres raquetas de competición, las pinzas fijas justifican cada euro de inversión por rapidez, limpieza de nudos y estabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede encordar poliéster fino de 1.15 mm con pinzas volantes?",
+      "answer": "Sí, pero necesitas regular muy bien la rueda de presión para evitar que el calibre fino resbale o quede pellizcado. Además, en pinzas volantes de plástico básico conviene revisar que los dientes cierren paralelos; si no, es mejor actualizar a una pinza volante metálica con recubrimiento de diamante."
+    },
+    {
+      "question": "¿Por qué a veces la pinza fija se mueve un poco hacia atrás al soltar el tensor?",
+      "answer": "Ese ligero retroceso de 1 a 2 milímetros se llama drawback y es normal en casi todas las máquinas. Se debe a la mínima holgura mecánica del carril y a la elasticidad de la propia cuerda entre la pinza y el marco. No es un defecto grave siempre que bloquees la base con firmeza antes de soltar."
+    },
+    {
+      "question": "¿Cuántas pinzas necesito realmente para encordar una raqueta?",
+      "answer": "El estándar de trabajo es usar dos pinzas (ya sean fijas o volantes) para ir alternando de izquierda a derecha en las verticales y avanzando en las horizontales. Además, resulta muy práctico tener una pinza de inicio externa (starting clamp) para arrancar sin forzar las mordazas principales y ayudar al apretar los nudos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "como-hacer-nudo-parnell-y-starting-knot-tenis",
+    "encordado-2-nudos-vs-4-nudos-diferencias",
+    "tipos-maquinas-encordar-pesa-manivela-electronica"
+  ],
+  "wordCount": 1378,
+  "readTime": "7 min de lectura"
+}

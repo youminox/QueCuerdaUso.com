@@ -1,0 +1,203 @@
+{
+  "id": 219,
+  "slug": "calibre-125-vs-130-en-multifilamento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Multifilamento 1.25 mm vs 1.30 mm: ¿cuándo bajar calibre por más efecto?",
+  "metaDescription": "Analizamos la diferencia real en mordida de bola, salida y horas de duración entre un multifilamento Gauge 17 y uno Gauge 16.",
+  "primaryKeyword": "calibre 1.25 vs 1.30 multifilamento tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre X-One Biphase 1.24",
+    "Head Velocity MLT 1.25",
+    "Wilson NXT 17"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Comparativa de calibres multifilamento",
+    "recommendedTension": "22–25 kg (48–55 lbs)",
+    "gaugeOrWeight": "1.24–1.25 mm (17) vs 1.30 mm (16)",
+    "playerLevel": "Todos los niveles / cuidado del brazo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Bajar de un multifilamento 1.30 mm (Gauge 16) a uno de 1.25 mm (Gauge 17) aporta mayor mordida de bola, algo más de efecto liftado, mejor sensibilidad en dejadas y una salida más viva, a cambio de perder entre un 20 % y un 30 % de duración. Elige 1.25 mm si no rompes cuerdas con frecuencia o usas patrón denso 18x20; quédate en 1.30 mm si buscas resistencia y control.",
+  "products": [
+    {
+      "name": "Tecnifibre X-One Biphase 1.24",
+      "badge": "Referencia en tacto y salida (17G)",
+      "bestFor": "Jugadores con codo sensible o patrón 18x20 que buscan máxima viveza y buen agarre de bola",
+      "stringOrGearType": "Multifilamento de poliamida y poliuretano (400 % elasticidad)",
+      "gaugeOrWeight": "1.24 mm (17) / Set 12 m",
+      "tensionOrSpec": "23–25 kg (51–55 lbs)",
+      "priceRange": "18–24 €/$ (set 12 m)",
+      "keySpecs": [
+        "Tratamiento Biphasic para retrasar el deshilachado de fibras",
+        "Calibre fino 1.24 mm con gran capacidad de pocketing",
+        "Excelente retención de tensión frente a otros multifilamentos",
+        "Tacto muy cercano a la tripa natural"
+      ],
+      "pros": [
+        "Sensación insuperable de confort y absorción de vibraciones",
+        "Más fácil generar efecto y ángulos que con su versión 1.30 mm",
+        "Muy vivo en voleas y golpes defensivos"
+      ],
+      "cons": [
+        "Precio elevado por set",
+        "En patrones abiertos 16x19 con mucho topspin se deshilacha en 10–15 horas"
+      ],
+      "analysis": "Tecnifibre X-One Biphase en calibre 1.24 mm (equivalente práctico al 1.25 mm) muestra con claridad por qué muchos jugadores de patrón cerrado 18x20 o de juego de toque prefieren bajar de grosor. Al ser más fino, se hunde ligeramente más en la pelota y ofrece un contacto limpio y elástico sin necesidad de bajar la tensión al mínimo. Aunque su tratamiento Biphasic frena el desgaste prematuro, si pegas con mucho liftado en raquetas abiertas conviene tener presente que su versión de 1.30 mm aguantará bastantes más horas antes de romperse.",
+      "queryES": "Tecnifibre X-One Biphase 1.24 cordaje",
+      "queryUS": "Tecnifibre X-One Biphase 1.24 tennis string"
+    },
+    {
+      "name": "Head Velocity MLT 1.25",
+      "badge": "Multifilamento equilibrado para efecto",
+      "bestFor": "Jugadores de club que quieren confort con un plus de spin y precio contenido",
+      "stringOrGearType": "Multifilamento con recubrimiento de baja fricción",
+      "gaugeOrWeight": "1.25 mm (17) / Set 12 m",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "11–15 €/$ (set 12 m)",
+      "keySpecs": [
+        "Recubrimiento exterior liso que facilita el deslizamiento entre cuerdas",
+        "Calibre 1.25 mm que abre ligeramente el patrón",
+        "Menor potencia descontrolada que otros multifilamentos blandos",
+        "Muy buena relación duración-precio"
+      ],
+      "pros": [
+        "Permite que las cuerdas vuelvan mejor a su sitio que un 1.30 mm grueso",
+        "Confortable para antebrazo y hombro sin perder control direccional",
+        "Alternativa económica frente a multifilamentos premium"
+      ],
+      "cons": [
+        "Se siente algo más seco que un X-One Biphase o Wilson NXT",
+        "Si eres rompedor habitual, la versión 1.30 mm sigue siendo más prudente"
+      ],
+      "analysis": "Head Velocity MLT en 1.25 mm es una puerta de entrada excelente para quienes quieren probar un calibre fino sin gastar veinte euros por encordado. Gracias a su capa exterior de baja fricción, las cuerdas verticales deslizan mejor sobre las horizontales que en un multifilamento clásico sin recubrir, generando un retorno más rápido y un punto extra de efecto liftado. Frente al 1.30 mm de la misma gama, el 1.25 mm se nota más ágil en la red y menos apelmazado en raquetas de aro medio o patrón denso.",
+      "queryES": "Head Velocity MLT 1.25 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué cambia físicamente entre 1.25 mm y 1.30 mm",
+      "level": 2,
+      "paragraphs": [
+        "Cinco centésimas de milímetro pueden parecer insignificantes a simple vista, pero en un encordado completo la diferencia entre un multifilamento de 1.25 mm (Gauge 17) y uno de 1.30 mm (Gauge 16) altera tanto la aerodinámica del lecho de cuerdas como la forma en que las fibras se deforman al impactar. Un calibre más fino tiene menor sección transversal, lo que significa que bajo la misma tensión en kilogramos se estira ligeramente más al recibir la pelota.",
+        "Ese milímetro extra de deflexión y el mayor espacio libre entre cuerdas permiten que el cordaje abrace mejor el fieltro de la bola. Por eso, al bajar a 1.25 mm se percibe inmediatamente un lecho más vivo, con mayor sensación de conexión en golpes suaves, dejadas y voleas cortadas, aunque también se acorta la vida útil del recubrimiento exterior."
+      ],
+      "bullets": [
+        "1.25 mm (Gauge 17): más salida de bola, mejor mordida en efectos y tacto más fino.",
+        "1.30 mm (Gauge 16): mayor control direccional, sensación más firme y entre 20–30 % más duración.",
+        "En raquetas de patrón 18x20, el 1.25 mm evita que el encordado quede demasiado cerrado."
+      ]
+    },
+    {
+      "heading": "Efecto, control y durabilidad cara a cara",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores cambian a multifilamento por molestias de epicondilitis y temen perder todo el spin que les daba el poliéster. Aunque ningún multifilamento alcanza el deslizamiento extremo de un co-poliéster liso o perfilado, bajar de 1.30 mm a 1.25 mm ayuda a recuperar parte de esa mordida. Al quedar los huecos entre cuerdas un poco más amplios, la pelota penetra mejor y las cuerdas verticales tienen algo más de libertad para desplazarse.",
+        "La contrapartida es clara: los multifilamentos se rompen por desgaste y deshilachado de sus cientos de microfibras internas en los puntos de cruce. Con menos grosor exterior protegiendo el núcleo, un 1.25 mm empieza a mostrar pelusa antes que un 1.30 mm, especialmente si juegas en tierra batida donde el polvo abrasivo acelera la fricción."
+      ],
+      "table": {
+        "caption": "Comparativa técnica en pista: Multifilamento 1.25 mm vs 1.30 mm",
+        "headers": [
+          "Parámetro",
+          "Multifilamento 1.25 mm (17G)",
+          "Multifilamento 1.30 mm (16G)",
+          "Ganador práctico"
+        ],
+        "rows": [
+          [
+            "Mordida y efecto liftado",
+            "Superior (mayor penetración en el patrón)",
+            "Moderada",
+            "1.25 mm"
+          ],
+          [
+            "Potencia y salida fácil",
+            "Alta",
+            "Media-alta",
+            "1.25 mm"
+          ],
+          [
+            "Control en golpes planos fuertes",
+            "Bueno (exige +1 kg de tensión)",
+            "Muy bueno y predecible",
+            "1.30 mm"
+          ],
+          [
+            "Durabilidad (horas de juego)",
+            "10–20 horas aprox.",
+            "15–28 horas aprox.",
+            "1.30 mm"
+          ],
+          [
+            "Confort articular",
+            "Excelente",
+            "Excelente",
+            "Empate técnico"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo elegir 1.25 mm y cuándo mantener 1.30 mm",
+      "level": 2,
+      "paragraphs": [
+        "La decisión correcta depende tanto de tu patrón de raqueta como de tu frecuencia de rotura. Si juegas con una raqueta de control con patrón 18x20 o aro de 95–98 pulgadas, montar un multifilamento de 1.30 mm puede dejar el lecho demasiado denso y plano; en ese escenario, el 1.25 mm devuelve vida al punto dulce y facilita levantar bolas bajas.",
+        "Por el contrario, si utilizas una raqueta moderna de aro 100 con patrón abierto 16x19 o 16x18 y aceleras fuerte de derecha, el 1.25 mm se moverá en exceso y puede romperse en apenas dos semanas. En ese caso, el calibre 1.30 mm ofrece un equilibrio mucho más rentable y mantiene la tensión más estable durante más partidos."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si pasas de un multifilamento 1.30 mm a uno de 1.25 mm y notas que la pelota vuela demasiado, sube 1 kg la tensión en el siguiente encordado (por ejemplo, de 23 kg a 24 kg) para compensar la mayor elasticidad del calibre fino."
+      }
+    },
+    {
+      "heading": "El truco del híbrido si rompes el 1.25 mm demasiado pronto",
+      "level": 2,
+      "paragraphs": [
+        "Existe una solución intermedia muy eficaz para quienes adoran el tacto del multifilamento 1.25 mm pero lo rompen en pocos días: montar un encordado híbrido. Si colocas un co-poliéster liso y suave de 1.20 o 1.25 mm en las verticales y el multifilamento en las horizontales, el poliéster aporta efecto y durabilidad mientras el multifilamento suaviza el impacto.",
+        "Si tu prioridad absoluta es cuidar el codo de tenista, también puedes invertir el montaje (multifilamento 1.30 mm en verticales y poliéster muy blando y liso en horizontales) para que las cuerdas deslicen sin trabarse y sin vibraciones secas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un multifilamento 1.25 mm protege el codo igual que uno de 1.30 mm?",
+      "answer": "Sí, ambos calibres protegen muy bien el brazo frente al poliéster. De hecho, el 1.25 mm es ligeramente más elástico en el impacto inicial, aunque pierde tensión un poco antes que el 1.30 mm."
+    },
+    {
+      "question": "¿Cuánto dura aproximadamente un multifilamento 1.25 mm en horas de juego?",
+      "answer": "Para un jugador de club con swing medio en patrón 16x19 suele durar entre 12 y 20 horas reales de juego. En jugadores con mucho topspin en tierra batida puede bajar a 8–10 horas."
+    },
+    {
+      "question": "¿Se mueven más las cuerdas con calibre 1.25 mm?",
+      "answer": "Sí, conforme pasan las horas y cede el recubrimiento, un multifilamento fino tiende a desplazarse más que uno de 1.30 mm. Modelos con capa de baja fricción como Velocity MLT reducen bastante ese desplazamiento."
+    },
+    {
+      "question": "¿Qué calibre es mejor para un principiante que usa raqueta de 275 gramos?",
+      "answer": "El calibre 1.30 mm suele ser la mejor recomendación inicial: aporta más durabilidad, mayor control en golpes descentrados y no se deshilacha rápido mientras el jugador perfecciona su técnica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "mejores-cordajes-tenis-principiantes",
+    "babolat-xcel-cordaje-analisis",
+    "head-velocity-mlt-analisis-opiniones"
+  ],
+  "wordCount": 1367,
+  "readTime": "7 min de lectura"
+}

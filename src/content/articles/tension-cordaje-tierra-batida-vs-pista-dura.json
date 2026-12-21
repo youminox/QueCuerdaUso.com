@@ -1,0 +1,184 @@
+{
+  "id": 95,
+  "slug": "tension-cordaje-tierra-batida-vs-pista-dura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Tensión y cordaje ideal en tierra batida vs pista dura (cancha rápida)",
+  "metaDescription": "Ajustes prácticos en kilos, calibre y perfil de cuerda para adaptar tu raqueta al bote alto y lento de la arcilla frente a la pista rápida.",
+  "primaryKeyword": "tension cordaje tierra batida vs pista dura",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Head Lynx Tour 1.25",
+    "Babolat Team Clay"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Ajuste por superficie",
+    "recommendedTension": "20–24 kg según pista",
+    "gaugeOrWeight": "1.20–1.30 mm",
+    "playerLevel": "Intermedio y avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En tierra batida (polvo de ladrillo) conviene bajar 1–2 kg la tensión respecto a pista dura y priorizar calibres más finos o perfiles perfilados (1.20–1.25 mm) para generar más altura, peso de bola y liftado en puntos largos. En pista dura (cancha rápida), subir 1–2 kg y usar un poliéster redondo o calibre 1.25–1.30 mm aporta mayor control direccional y resistencia al impacto veloz.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Referencia en tierra batida",
+      "bestFor": "Jugadores de fondo con swing rápido que buscan máximo liftado y bola pesada en arcilla",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal con recubrimiento de silicona",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–23 kg en tierra / 22–24 kg en dura",
+      "priceRange": "13–17 €/$ (set 12 m)",
+      "keySpecs": [
+        "Perfil octogonal de 8 caras que muerde la pelota con facilidad",
+        "Recubrimiento deslizante para snapback rápido en golpes liftados",
+        "Control firme en intercambios largos de fondo"
+      ],
+      "pros": [
+        "Genera parábolas altas y botes agresivos en tierra batida",
+        "Muy predecible cuando aceleras la cabeza de la raqueta",
+        "Disponible en múltiples calibres (1.20, 1.25 y 1.30 mm)"
+      ],
+      "cons": [
+        "Pierde su toque inicial pasadas las 12–15 horas de juego intenso"
+      ],
+      "analysis": "El Babolat RPM Blast 1.25 sigue siendo un estándar en polvo de ladrillo por una razón física sencilla: sus ocho aristas y su baja fricción entre cuerdas facilitan imprimir rotaciones extra para superar la red con margen y hacer que la bola caiga dentro de la línea de fondo.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    },
+    {
+      "name": "Head Lynx Tour 1.25",
+      "badge": "Control y durabilidad en pista dura",
+      "bestFor": "Jugadores intermedios-avanzados que alternan pista rápida y arcilla buscando estabilidad",
+      "stringOrGearType": "Monofilamento co-poliéster hexagonal",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "12–15 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección hexagonal que combina buen agarre con respuesta sólida",
+        "Retención de tensión superior a poliésteres muy blandos",
+        "Menor desgaste por abrasión frente al polvo de la arcilla"
+      ],
+      "pros": [
+        "Excelente control plano y liftado en pista rápida",
+        "Aguanta más horas sin volverse incontrolable",
+        "Precio muy competitivo en set y bobina"
+      ],
+      "cons": [
+        "Tacto firme; conviene no pasarse de 23 kg en marcos rígidos"
+      ],
+      "analysis": "En cancha rápida, donde la pelota llega con menos tiempo de preparación, necesitas un cordaje que no catapulte en bloqueos. El Head Lynx Tour 1.25 aporta esa firmeza direccional en pista dura y, bajando un kilo respecto a tu referencia habitual, rinde también con soltura en tierra batida.",
+      "queryES": "Head Lynx Tour 1.25 cordaje tenis",
+      "queryUS": "Head Lynx Tour 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo cambia la física del peloteo entre arcilla y pista rápida",
+      "level": 2,
+      "paragraphs": [
+        "La superficie de juego modifica el tiempo disponible para armar el golpe, la altura del bote y el peso real de la pelota. En tierra batida, el rozamiento frena la bola tras el bote y la eleva hacia la zona del hombro, alargando los intercambios y obligando al jugador a generar su propia velocidad y efecto liftado para abrir ángulos.",
+        "En pista dura ocurre lo contrario: la pelota desliza más baja y rápida, aprovechando la inercia del rival. Aquí el reto principal no suele ser producir profundidad gratuita, sino frenar la salida de bola en restos, voleas y contragolpes para que los tiros planos no se marchen largos por la línea de fondo."
+      ]
+    },
+    {
+      "heading": "Tabla de ajuste de tensión, calibre y perfil según la superficie",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas cambiar de marca de cordaje cada fin de semana si alternas clubes, pero ajustar 1 o 2 kilos la tensión y elegir el calibre adecuado marca una diferencia clara en el margen sobre la red.",
+        "Esta guía práctica resume los ajustes habituales que aplican los encordadores de torneo cuando un mismo jugador pasa de cemento o resina a tierra batida."
+      ],
+      "table": {
+        "caption": "Ajustes recomendados de cordaje y tensión: tierra batida vs pista dura",
+        "headers": [
+          "Parámetro",
+          "Tierra batida (polvo de ladrillo)",
+          "Pista dura (cancha rápida)"
+        ],
+        "rows": [
+          [
+            "Ajuste de tensión",
+            "1 – 2 kg menos (ej. 21–22 kg)",
+            "1 – 2 kg más (ej. 23–24 kg)"
+          ],
+          [
+            "Calibre recomendado",
+            "1.20 – 1.25 mm (más mordida y altura)",
+            "1.25 – 1.30 mm (más control y vida útil)"
+          ],
+          [
+            "Perfil de cuerda",
+            "Perfilado / texturizado (octogonal, hexagonal)",
+            "Redondo o hexagonal suave"
+          ],
+          [
+            "Objetivo táctico",
+            "Profundidad fácil, parábola alta y topspin",
+            "Precisión direccional, bloqueo estable y control"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Ten en cuenta el polvo de ladrillo: las partículas finas de arcilla se incrustan en los cruces de las cuerdas y actúan como lija. Si juegas mucho en tierra, revisa las muescas de las verticales antes de que partan en mitad de un partido."
+      }
+    },
+    {
+      "heading": "El efecto de las pelotas pesadas y la humedad en tierra batida",
+      "level": 2,
+      "paragraphs": [
+        "Quien juega habitualmente en tierra batida sabe que las pelotas absorben polvo y humedad ambiental, volviéndose más pesadas conforme avanza el primer set. Si además mantienes una tensión alta (25 kg en un poliéster), mover esa bola pesada desde tres metros detrás de la línea exige un esfuerzo extra del antebrazo y del hombro.",
+        "Bajar 1,5 o 2 kilos en la máquina de encordar aumenta ligeramente el tiempo de permanencia de la pelota en el tamiz (dwell time) y ofrece ese extra de profundidad gratuita que agradeces en el tercer set cuando las piernas empiezan a pesar."
+      ],
+      "bullets": [
+        "En días fríos o húmedos de arcilla, baja 1 kg adicional respecto a tu tensión de verano.",
+        "Si usas multifilamento en pista dura, basta con subir 1 kg en tierra si notas que la bola vuela demasiado; no bajes por debajo de 22 kg con multifilamento."
+      ]
+    },
+    {
+      "heading": "Cuándo NO debes bajar tensión aunque juegues en arcilla",
+      "level": 2,
+      "paragraphs": [
+        "La regla de bajar tensión en tierra batida tiene una excepción clara: jugadores con raquetas de potencia extrema (aro 100 o 105, perfil ancho y rigidez alta) que golpean muy plano y sufren para mantener la pelota dentro de la pista. En esos casos, bajar de 23 a 20 kg puede convertir el tamiz en un trampolín difícil de domar.",
+        "Si tu juego en arcilla se basa en tiros planos y directos, mantén tu tensión habitual y busca el agarre extra simplemente pasando de un poliéster redondo a uno ligeramente perfilado de 1.25 mm, en lugar de soltar kilos de golpe."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos exactos conviene bajar al pasar de pista dura a tierra batida?",
+      "answer": "Lo habitual entre jugadores de club y competición es bajar entre 1 y 2 kg (aproximadamente 2 a 4 libras). Si encordas a 23 kg en pista dura, probar a 21,5 o 22 kg en tierra batida te dará más altura y profundidad sin perder el tacto."
+    },
+    {
+      "question": "¿Se rompe antes el cordaje en tierra batida que en pista dura?",
+      "answer": "Con frecuencia sí, especialmente en jugadores que liftan mucho. El polvo de arcilla se adhiere al fieltro de la pelota y aumenta la fricción entre las cuerdas verticales y horizontales, acelerando el desgaste por rozamiento."
+    },
+    {
+      "question": "¿Qué calibre es mejor si juego la mitad del año en cada superficie?",
+      "answer": "El calibre 1.25 mm es el punto medio más equilibrado para todo el año. Te permite jugar con suficiente efecto en tierra batida y conserva una estabilidad y durabilidad muy sólidas cuando pasas a pista dura."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "que-tension-cordaje-usar-tenis-kg-libras",
+    "tension-alta-vs-tension-baja-tenis",
+    "cada-cuanto-cambiar-cordaje-tenis"
+  ],
+  "wordCount": 1123,
+  "readTime": "6 min de lectura"
+}

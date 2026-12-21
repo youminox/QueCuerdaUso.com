@@ -1,0 +1,190 @@
+{
+  "id": 236,
+  "slug": "como-medir-balance-peso-raqueta-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Cómo medir el balance real de tu raqueta en casa con regla y báscula",
+  "metaDescription": "Método preciso en 3 minutos para comprobar tu punto de equilibrio en centímetros tras poner cordaje, overgrip o cinta de tungsteno.",
+  "primaryKeyword": "como medir balance raqueta tenis casa",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Tourna Tungsten Tape",
+    "Babolat Balancing Tape",
+    "Wilson Pro Overgrip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Medición y customización de marco",
+    "recommendedTension": "Medir siempre con cordaje y overgrip",
+    "gaugeOrWeight": "Precisión ±1 mm · Báscula ±1 g",
+    "playerLevel": "Intermedio y avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el balance real de tu raqueta en casa, colócala en equilibrio sobre el canto de una mesa o un lápiz redondo hasta que quede totalmente horizontal. Marca ese punto en el marco y mide con una cinta métrica la distancia desde la base del tapón del puño hasta la marca: ese valor en centímetros o milímetros es tu balance real encordado.",
+  "products": [
+    {
+      "name": "Tourna Tungsten Tape",
+      "badge": "Ajuste sin plomo",
+      "bestFor": "Jugadores que quieren corregir el balance o igualar dos raquetas sin usar plomo tóxico",
+      "stringOrGearType": "Cinta adhesiva de tungsteno de alta densidad",
+      "gaugeOrWeight": "Tiras precortadas de 2,5 g o rollo ajustable",
+      "tensionOrSpec": "Adhesivo de alta fijación para interior de aro o bajo el grip",
+      "priceRange": "12–16 € / $12–15 USD",
+      "keySpecs": [
+        "Fabricada en tungsteno no tóxico como alternativa segura a la cinta de plomo",
+        "Perfil fino que no molesta bajo el grip ni altera en exceso el volumen del aro",
+        "Permite añadir gramos exactos a las 3 y las 9 o a las 12 en punto",
+        "Fácil de retirar o recolocar durante pruebas en pista"
+      ],
+      "pros": [
+        "Segura de manipular con las manos sin riesgo de contaminación por plomo",
+        "Muy precisa para igualar el peso y balance de una pareja de raquetas",
+        "Se integra limpiamente entre las cuerdas o debajo del grip base"
+      ],
+      "cons": [
+        "Ligeramente menos maleable que el plomo tradicional en curvas muy cerradas",
+        "Coste por gramo algo superior al de la cinta de plomo convencional"
+      ],
+      "analysis": "Una vez que mides tus raquetas en casa y descubres que una pesa 5 gramos menos o tiene el balance 4 mm más hacia la cabeza que su pareja, necesitas ajustar esa diferencia con precisión. La cinta Tourna Tungsten Tape permite añadir masa en incrementos pequeños sin manipular plomo. Colocar 2 o 3 gramos bajo el grip base retrasa el balance hacia el puño para ganar agilidad en la red, mientras que añadirlos en las 3 y las 9 del aro aumenta la estabilidad torsional ante bolas rápidas.",
+      "queryES": "Tourna Tungsten Tape tenis",
+      "queryUS": "Tourna Lead Free Tungsten Tape tennis"
+    },
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Variable clave de peso",
+      "bestFor": "Comprobar cómo influye el overgrip en el peso y equilibrio final de tu marco",
+      "stringOrGearType": "Overgrip adherente de poliuretano y fieltro",
+      "gaugeOrWeight": "5–6 g por unidad · 0,6 mm de grosor",
+      "tensionOrSpec": "Desplaza el balance aprox. 2–3 mm hacia el puño",
+      "priceRange": "8–12 € / $9–12 USD (pack 3 unidades)",
+      "keySpecs": [
+        "Peso constante de unos 5,5 gramos una vez recortado el sobrante",
+        "Equilibra ligeramente hacia el mango (Head Light) al añadir masa en el puño",
+        "Referencia en agarre seco y tacto directo en el circuito"
+      ],
+      "pros": [
+        "Peso muy predecible para calcular tus especificaciones finales",
+        "Ayuda a compensar parte del peso que añade el cordaje en la cabeza"
+      ],
+      "cons": [
+        "El color blanco se ensucia rápido en tierra batida",
+        "Si lo superpones con demasiado solape puedes sumar 2 gramos extra"
+      ],
+      "analysis": "Muchos tenistas olvidan que un simple overgrip pesa entre 5 y 7 gramos colocados en el extremo inferior de la raqueta. Eso equivale a mover el punto de equilibrio entre 2 y 4 milímetros hacia la mano, compensando parcialmente los 15–18 gramos que suma el cordaje en la cabeza. Medir tu raqueta siempre con el Wilson Pro Overgrip ya puesto te garantiza que los datos reflejan exactamente lo que sientes al empuñarla en pista.",
+      "queryES": "Wilson Pro Overgrip pack",
+      "queryUS": "Wilson Pro Overgrip 3 pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Material necesario y preparación antes de medir",
+      "level": 2,
+      "paragraphs": [
+        "Las especificaciones impresas en el interior del corazón de una raqueta corresponden al marco desnudo (sin cordaje, sin antivibrador y sin overgrip) y están sujetas a tolerancias de fabricación de hasta ±7 gramos y ±7 milímetros. Por eso dos raquetas idénticas compradas el mismo día pueden sentirse distintas en la mano.",
+        "Para obtener una lectura útil en casa solo necesitas una báscula digital de cocina con precisión de 1 gramo, un flexómetro o regla larga de al menos 40 centímetros y un punto de apoyo estrecho, como el canto recto de una mesa o un rotulador cilíndrico apoyado en una superficie plana."
+      ],
+      "bullets": [
+        "Mide la raqueta tal y como juegas con ella: encordada, con overgrip y antivibrador.",
+        "Asegúrate de que el tapón del puño está bien asentado antes de apoyar la cinta métrica.",
+        "Realiza la medición sobre una mesa nivelada y sin corrientes de aire que alteren la báscula."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si tienes dos raquetas iguales y una se siente más cabezona que la otra, pésalas primero y mide su balance por separado antes de tocar las tensiones. Muchas veces la diferencia de sensaciones viene de una tolerancia de fábrica de 6 gramos en el aro."
+      }
+    },
+    {
+      "heading": "Paso a paso para medir peso y punto de equilibrio en 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Coloca primero la raqueta en el centro de la báscula digital apoyando el puño en un vaso ligero (tarando el vaso a cero) para que el marco no toque la mesa y distorsione el peso. Anota el peso total encordado en gramos: un marco catalogado en 300 g sin encordar suele marcar entre 318 y 324 g listo para jugar.",
+        "A continuación, apoya el corazón de la raqueta de plano sobre el canto de la mesa dejando el aro hacia fuera o apoyada sobre un lápiz redondo. Ve deslizándola milímetro a milímetro hasta encontrar el punto exacto en que se mantiene horizontal sin volcar hacia la cabeza ni hacia el mango. Mide con la regla desde la base del tapón hasta ese eje: por ejemplo, 32,8 cm equivalen a 328 mm."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar tu medida y qué cambia al añadir accesorios",
+      "level": 2,
+      "paragraphs": [
+        "Con el dato en milímetros sobre la mano, puedes saber al instante cómo ha cambiado tu raqueta respecto a la ficha técnica de fábrica y qué efecto tiene cada accesorio que añades al conjunto."
+      ],
+      "table": {
+        "caption": "Impacto aproximado de cada elemento sobre el peso y el balance final (aro 27\")",
+        "headers": [
+          "Elemento añadido",
+          "Peso aproximado",
+          "Desplazamiento del balance",
+          "Sensación en pista"
+        ],
+        "rows": [
+          [
+            "Cordaje completo (poliéster 1.25)",
+            "+16 a 18 g",
+            "+8 a +10 mm hacia la cabeza",
+            "Más inercia y estabilidad al impacto"
+          ],
+          [
+            "Overgrip estándar",
+            "+5 a 6 g",
+            "-2 a -4 mm hacia el puño",
+            "Ligero extra de maniobrabilidad"
+          ],
+          [
+            "Antivibrador pequeño",
+            "+2 a 3 g",
+            "+1 a +2 mm hacia la cabeza",
+            "Cambio inapreciable en el swing"
+          ],
+          [
+            "Cinta protectora en la punta",
+            "+3 a 5 g",
+            "+3 a +5 mm hacia la cabeza",
+            "Cabeza algo más pesada al acelerar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo conviene ajustar el balance y cómo hacerlo sin pasarse",
+      "level": 2,
+      "paragraphs": [
+        "Si tras medir descubres que tu raqueta encordada supera los 340 mm en un marco ligero y notas que llegas tarde en voleas rápidas o devoluciones de primer saque, puedes retrasar el equilibrio añadiendo 4 o 5 gramos de cinta de tungsteno bajo el grip base o dentro del tapón. Eso acerca el centro de gravedad a tu mano sin exigir más esfuerzo en la muñeca.",
+        "Por el contrario, si buscas más peso de bola desde el fondo y mayor estabilidad frente a golpes potentes, añadir apenas 2 gramos a las 3 y 2 gramos a las 9 en punto del aro eleva la resistencia a la torsión sin disparar en exceso el swingweight. Haz siempre pruebas en incrementos de 2 gramos y anota cada medición."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cambia el balance de una raqueta al encordarla?",
+      "answer": "Al añadir entre 15 y 18 gramos de cordaje en la parte superior del marco, el centro de gravedad se desplaza aproximadamente entre 8 y 10 milímetros hacia la cabeza (lo que equivale a unos 3 puntos menos Head Light)."
+    },
+    {
+      "question": "¿Qué significa que el balance sea de 32,5 cm en una raqueta de 68,5 cm?",
+      "answer": "Significa que el punto de equilibrio está a 325 mm desde la base del puño. Como la mitad geométrica de una raqueta estándar de 685 mm está en 342,5 mm, tu raqueta es claramente Head Light (unos 5 puntos hacia el mango)."
+    },
+    {
+      "question": "¿Es necesario medir el swingweight en casa si ya conozco peso y balance?",
+      "answer": "Para uso amateur no es imprescindible. Conocer el peso total y el balance en milímetros con una báscula y una regla ya te permite detectar diferencias entre dos raquetas iguales y entender si necesitas más masa en el puño o en el aro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "head-hydrosorb-pro-grip-base-analisis",
+    "babolat-syntec-pro-grip-base-analisis",
+    "overgrips-secos-manos-sudorosas-tenis"
+  ],
+  "wordCount": 1310,
+  "readTime": "7 min de lectura"
+}

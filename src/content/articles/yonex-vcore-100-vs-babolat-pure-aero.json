@@ -1,0 +1,225 @@
+{
+  "id": 302,
+  "slug": "yonex-vcore-100-vs-babolat-pure-aero",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "raquetas-de-tenis",
+  "title": "Yonex VCORE 100 vs Babolat Pure Aero: las dos reinas del topspin",
+  "metaDescription": "Enfrentamos el marco isométrico de VCORE 100 contra el perfil aerodinámico de Pure Aero en ángulo de salida, spin y facilidad de manejo.",
+  "primaryKeyword": "yonex vcore 100 vs babolat pure aero",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Yonex VCORE 100",
+    "Babolat Pure Aero 100",
+    "Head Extreme MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Raqueta de grafito orientada a topspin (aro 100)",
+    "recommendedTension": "22–25 kg (48–55 lbs)",
+    "gaugeOrWeight": "300 g sin encordar · 16x19",
+    "playerLevel": "Intermedio a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Babolat Pure Aero 100 genera el spin más pesado y explosivo gracias a su marco aerodinámico y potencia gratuita, premiando al jugador agresivo con swing rápido. La Yonex VCORE 100 ofrece un punto dulce más amplio, ángulo de lanzamiento naturalmente alto, mayor confort articular y una transición más fácil hacia golpes planos y voleas.",
+  "comparisonTable": {
+    "caption": "Especificaciones comparadas: Yonex VCORE 100 vs Babolat Pure Aero 100",
+    "headers": [
+      "Modelo",
+      "Aro / Patrón",
+      "Peso sin encordar",
+      "Rigidez (RA)",
+      "Perfil de spin"
+    ],
+    "rows": [
+      [
+        "Yonex VCORE 100",
+        "100 sq in / 16x19",
+        "300 g",
+        "~66 RA",
+        "Ángulo alto + gran maniobrabilidad"
+      ],
+      [
+        "Babolat Pure Aero 100",
+        "100 sq in / 16x19",
+        "300 g",
+        "~69 RA",
+        "Spin pesado y máxima velocidad de bola"
+      ],
+      [
+        "Head Extreme MP",
+        "100 sq in / 16x19",
+        "300 g",
+        "~66 RA",
+        "Spin fácil con tacto sólido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yonex VCORE 100",
+      "badge": "Más cómoda, maniobrable y versátil",
+      "bestFor": "Jugadores modernos que buscan topspin fácil con mayor control en golpes planos y confort",
+      "stringOrGearType": "Raqueta de tenis de grafito (aro 100)",
+      "gaugeOrWeight": "300 g sin encordar (balance 320 mm)",
+      "tensionOrSpec": "Aro 100 in² · Patrón 16x19 · ~66 RA",
+      "priceRange": "225–265 € / 245–280 $",
+      "keySpecs": [
+        "Cabeza isométrica con parte superior ensanchada para mayor agarre de bola",
+        "Canales Silicone Oil Infused Grommets que mejoran el snapback de las cuerdas",
+        "Tecnología 2G-Namd Flex Force y VDM para filtrar vibraciones",
+        "Control de calidad japonés con tolerancias de peso mínimas"
+      ],
+      "pros": [
+        "Más amable con el codo y la muñeca que la Pure Aero",
+        "Ángulo de lanzamiento alto que facilita pasar la red con seguridad",
+        "Muy manejable en defensa, resto y voleas rápidas"
+      ],
+      "cons": [
+        "Un punto menos de potencia bruta y peso de bola que la Pure Aero",
+        "El ángulo de salida alto puede requerir cerrar algo más la cara en bolas fáciles"
+      ],
+      "analysis": "La Yonex VCORE 100 se ha ganado el favor de muchos tenistas que antes sufrían con marcos de spin demasiado rígidos. Su cabeza isométrica, ensanchada ligeramente en la zona superior, ofrece un margen de error muy generoso cuando golpeas tarde o con mucha muñeca para levantar bolas bajas. Con una rigidez cercana a 66 RA y la malla antivibración VDM en el puño, resulta notablemente más cómoda y conectada que sus rivales directas. Además, cuando decides aplanar una derecha o definir en la red, la VCORE 100 responde con más precisión direccional que la media de raquetas de efecto.",
+      "queryES": "Yonex VCORE 100 raqueta tenis",
+      "queryUS": "Yonex VCORE 100 tennis racquet"
+    },
+    {
+      "name": "Babolat Pure Aero 100",
+      "badge": "La referencia absoluta en efecto pesado",
+      "bestFor": "Pegadores agresivos de fondo que cargan la bola con muchísimo topspin",
+      "stringOrGearType": "Raqueta de tenis de grafito aerodinámica",
+      "gaugeOrWeight": "300 g sin encordar (balance 320 mm)",
+      "tensionOrSpec": "Aro 100 in² · Patrón 16x19 · ~69 RA",
+      "priceRange": "220–265 € / 245–280 $",
+      "keySpecs": [
+        "Marco Aeromodular diseñado para cortar el aire a máxima velocidad",
+        "Tecnología NF2-Tech (fibras de lino) para suavizar sensaciones",
+        "Canales FSI Spin que permiten un movimiento amplio de las cuerdas",
+        "Gran estabilidad al acelerar con la muñeca desde el fondo"
+      ],
+      "pros": [
+        "Genera la bola más pesada y con mayor caída tras el bote",
+        "Potencia gratuita superior en derechas liftadas y saques con efecto",
+        "Más estable y controlada en sus últimas generaciones gracias al lino"
+      ],
+      "cons": [
+        "Menos intuitiva en golpes planos y toques delicados que la VCORE 100",
+        "Sigue siendo más exigente para el brazo si usas poliéster rígido"
+      ],
+      "analysis": "La Babolat Pure Aero es sinónimo de tenis moderno con topspin. Su perfil aerodinámico corta el aire con una velocidad que invita a acelerar la cabeza de la raqueta de abajo hacia arriba en cada golpe. Aunque en sus últimas iteraciones ha ganado control y ha suavizado ligeramente la vibración gracias a las inserciones de lino NF2-Tech, sigue siendo una máquina diseñada para hacer daño con bolas altas, pesadas y con mucha rotación sobre tierra batida o pista dura. Si tu juego se basa en dominar desde el fondo a base de efecto y ritmo, la Pure Aero conserva la corona.",
+      "queryES": "Babolat Pure Aero 100 raqueta tenis",
+      "queryUS": "Babolat Pure Aero tennis racquet"
+    },
+    {
+      "name": "Head Extreme MP",
+      "badge": "Alternativa sólida y accesible",
+      "bestFor": "Jugadores de club que buscan spin fácil con tacto Auxetic muy estable",
+      "stringOrGearType": "Raqueta de tenis de grafito (aro 100)",
+      "gaugeOrWeight": "300 g sin encordar (balance 325 mm)",
+      "tensionOrSpec": "Aro 100 in² · Patrón 16x19 · ~66 RA",
+      "priceRange": "190–235 € / 215–250 $",
+      "keySpecs": [
+        "Construcción Auxetic que aporta un impacto limpio y conectado",
+        "Spin Grommets con forma de embudo para facilitar el movimiento de cuerdas",
+        "Eje reforzado que aporta estabilidad en bloqueos",
+        "Precio habitualmente algo más bajo que Yonex y Babolat"
+      ],
+      "pros": [
+        "Muy buena combinación de spin, confort y precio",
+        "Fácil de generar profundidad sin forzar el brazo",
+        "Tacto más sólido en golpes planos que la Pure Aero"
+      ],
+      "cons": [
+        "Balance ligeramente más hacia la cabeza (325 mm)",
+        "Algo menos rápida de mover en la red que la VCORE 100"
+      ],
+      "analysis": "Head Extreme MP es la tercera gran candidata dentro del segmento de 300 gramos para topspin. Comparte la rigidez contenida de la VCORE 100 y añade la respuesta Auxetic, ofreciendo un acceso al efecto muy natural con un coste a menudo más competitivo en Amazon.",
+      "queryES": "Head Extreme MP raqueta tenis",
+      "queryUS": "Head Extreme MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ángulo de salida, velocidad de swing y peso de bola",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas comparten peso (300 g), aro (100 in²) y patrón (16x19), el modo en que generan topspin es distinto. La Yonex VCORE 100 tiene un ángulo de lanzamiento naturalmente alto: la pelota sale del encordado con arco elevado desde el primer momento, lo que ayuda muchísimo a jugadores intermedios a pasar la red con margen y mantener profundidad constante.",
+        "La Babolat Pure Aero, especialmente en su versión actual, tiene un ángulo de salida algo más contenido que en generaciones antiguas, pero compensa con una velocidad de aceleración aerodinámica superior. Cuando un jugador con buena técnica acelera el brazo, la Pure Aero imprime más revoluciones por minuto y produce una bola que cae de golpe al fondo y bota hacia arriba con violencia."
+      ],
+      "callout": {
+        "label": "Consejo de cordaje",
+        "text": "Tanto en VCORE 100 como en Pure Aero, evita calibres muy gruesos: un poliéster perfilado de 1.25 mm (como Solinco Hyper-G o Babolat RPM Blast) a 21–23 kg maximiza el snapback de sus canutillos."
+      }
+    },
+    {
+      "heading": "Confort articular y facilidad en golpes planos o voleas",
+      "level": 2,
+      "paragraphs": [
+        "La rigidez de 66 RA y la amortiguación VDM convierten a la Yonex VCORE 100 en una raqueta mucho más llevadera para codo y muñeca que la Babolat Pure Aero (~69 RA). Si juegas cuatro o cinco veces por semana con monofilamentos de poliéster, esa diferencia de 3 o 4 puntos en rigidez se nota al final de la semana.",
+        "Además, la VCORE 100 es más polivalente cuando toca cambiar de registro: al subir a la red a volear, hacer un cortado defensivo o pegar un paralelo plano, la cabeza isométrica ofrece una respuesta más limpia y predecible que el marco aerodinámico de Babolat."
+      ],
+      "bullets": [
+        "Topspin máximo y bola pesada en tierra batida: ventaja Babolat Pure Aero.",
+        "Comodidad para el brazo, maniobrabilidad y versatilidad: ventaja Yonex VCORE 100.",
+        "Si necesitas menos de 300 g: existen VCORE 100L (280 g) y Pure Aero Team (285 g)."
+      ]
+    },
+    {
+      "heading": "Comparativa rápida frente a EZONE 100 y Pure Drive",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente dudar dentro de cada marca entre sus dos líneas de 300 g. Frente a la EZONE 100, la VCORE 100 flexa ligeramente más, tiene un ángulo de salida más alto y favorece el juego liftado sobre el golpe plano.",
+        "Del mismo modo, la Pure Aero frente a la Pure Drive intercambia algo de potencia bruta y pegada directa en el saque por un marco más afilado y canutillos pensados para que las cuerdas verticales muerdan la bola y generen más efecto."
+      ]
+    },
+    {
+      "heading": "Veredicto final: cuál elegir según tu tenis",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Babolat Pure Aero 100 si juegas principalmente desde el fondo con empuñaduras semi-oeste u oeste, aceleras mucho la muñeca, buscas cargar cada pelota de topspin pesado y tienes un brazo acostumbrado a marcos firmes.",
+        "Elige la Yonex VCORE 100 si quieres acceder al topspin con facilidad sin renunciar al confort articular, valoras un punto dulce amplio en defensa y necesitas una raqueta más manejable y precisa cuando subes a cerrar puntos en la red."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu raqueta de spin en Amazon",
+    "paragraphs": [
+      "Verifica siempre en la descripción del producto que el peso indicado sea de 300 gramos (modelo estándar) y selecciona la talla de grip adecuada (L2 o L3 son las más habituales). Recuerda que las raquetas de gama competición suelen enviarse sin encordar.",
+      "Para estrenarlas con el pie derecho, monta un cordaje que potencie su carácter: Yonex PolyTour Rev o Solinco Hyper-G 1.25 en la VCORE 100, y Babolat RPM Blast 1.25 o RPM Team en la Pure Aero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más fácil de usar para un jugador intermedio: VCORE 100 o Pure Aero?",
+      "answer": "La Yonex VCORE 100 suele resultar algo más fácil y agradecida para jugadores intermedios gracias a su cabeza isométrica más amplia, mayor confort para el brazo y ángulo de salida naturalmente alto."
+    },
+    {
+      "question": "¿La Babolat Pure Aero actual sigue dando problemas de codo?",
+      "answer": "La generación actual con fibras de lino NF2-Tech es más cómoda y amortiguada que las versiones anteriores, aunque sigue siendo un marco firme. Usarla con un poliéster suave a 21–22 kg o un híbrido reduce mucho cualquier molestia."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Pure Aero 100 y la Pure Aero 98?",
+      "answer": "La Pure Aero 98 pesa 305 g, tiene un aro más pequeño (98 in²) y patrón más cerrado (16x20), ofreciendo mayor control y precisión para jugadores muy avanzados, pero con menos perdón y spin gratuito que la versión 100."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "raqueta-grafito-vs-compuesto-vs-aluminio",
+    "comprar-raqueta-encordada-vs-sin-encordar-amazon",
+    "como-detectar-fisura-marco-raqueta-carbono"
+  ],
+  "wordCount": 1528,
+  "readTime": "8 min de lectura"
+}

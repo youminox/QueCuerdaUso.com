@@ -1,0 +1,203 @@
+{
+  "id": 48,
+  "slug": "tipos-cordajes-tenis-monofilamento-multifilamento-tripa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Tipos de cordajes de tenis: monofilamento, multifilamento y tripas",
+  "metaDescription": "Guía maestra comparando las 4 familias de cuerdas de tenis en elasticidad, potencia, spin, durabilidad y protección del brazo.",
+  "primaryKeyword": "tipos de cordajes de tenis diferencias",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre X-One Biphase 1.30",
+    "Babolat RPM Blast 1.25",
+    "Prince Synthetic Gut Duraflex 16"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía de materiales",
+    "recommendedTension": "19–26 kg según familia",
+    "gaugeOrWeight": "1.20 mm a 1.35 mm",
+    "playerLevel": "Iniciación a competición"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cordajes de tenis se dividen en cuatro grandes familias: monofilamentos de poliéster (máximo control y spin para swings rápidos, pero rígidos), multifilamentos (máximo confort y buena potencia para cuidar el brazo), tripa sintética o nailon (opción económica y equilibrada para iniciación) y tripa natural (elasticidad, tacto y retención de tensión insuperables a un coste elevado).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Referencia monofilamento",
+      "bestFor": "Jugadores intermedios-avanzados con swing rápido que buscan máximo topspin",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "14–18 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección octogonal de 8 caras con recubrimiento de silicona",
+        "Gran control direccional en golpes a máxima aceleración",
+        "Alta resistencia a la rotura por abrasión"
+      ],
+      "pros": [
+        "Excelente agarre de bola para generar efecto liftado",
+        "Permite pegar fuerte manteniendo la pelota dentro de la pista",
+        "Disponible en múltiples calibres y bobinas"
+      ],
+      "cons": [
+        "Pierde elasticidad tras 12–15 horas y exige reencordado frecuente",
+        "Demasiado rígido para principiantes o brazos sensibles"
+      ],
+      "analysis": "El Babolat RPM Blast 1.25 representa a la perfección lo que ofrece un monofilamento moderno de co-poliéster: control firme, mordida para el liftado y durabilidad física. Es la familia ideal si tienes velocidad de brazo propia y rompes cuerdas con facilidad, pero conviene recordar que no regala potencia y castiga el codo si se deja montado demasiadas horas.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    },
+    {
+      "name": "Prince Synthetic Gut Duraflex 16",
+      "badge": "Tripa sintética todo terreno",
+      "bestFor": "Principiantes, jugadores ocasionales y montajes híbridos económicos",
+      "stringOrGearType": "Núcleo sólido de nailon con envoltura Duraflex",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–25 kg (51–55 lbs)",
+      "priceRange": "6–9 €/$ (set 12 m)",
+      "keySpecs": [
+        "Núcleo central de nailon rodeado de filamentos protectores",
+        "Comportamiento equilibrado entre potencia, control y confort",
+        "Excelente relación calidad-precio para uso recreativo"
+      ],
+      "pros": [
+        "Mucho más amable con el brazo que cualquier poliéster",
+        "Precio muy económico para encordar sin complicaciones",
+        "Mantiene una respuesta predecible hasta el día de la rotura"
+      ],
+      "cons": [
+        "Las cuerdas se mueven y se desalinean con el topspin",
+        "Menor capacidad de efecto que un poliéster moderno"
+      ],
+      "analysis": "La tripa sintética suele ser la gran olvidada frente al marketing del poliéster, pero sigue siendo la opción más sensata para quien empieza a jugar o pisa la pista una vez por semana. El Prince Synthetic Gut Duraflex 16 ofrece un tacto vivo, buena salida de bola y cero complicaciones articulares por menos de la mitad de precio que un multifilamento de gama alta.",
+      "queryES": "Prince Synthetic Gut Duraflex 16 cordaje tenis",
+      "queryUS": "Prince Synthetic Gut Duraflex 16 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Las 4 familias de cordajes de tenis explicadas sin rodeos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque en las tiendas veas decenas de colores, marcas y nombres comerciales, prácticamente todas las cuerdas de tenis del mercado pertenecen a una de estas cuatro arquitecturas: monofilamento de poliéster (o co-poliéster), multifilamento de poliamida, tripa sintética (nailon con núcleo sólido) y tripa natural.",
+        "Cada familia responde a un principio físico distinto. Mientras los monofilamentos están pensados para soportar golpes muy rápidos y deslizarse entre sí (snap-back) para generar efecto, los multifilamentos y la tripa natural priorizan la deformación elástica para absorber el choque y devolver energía sin castigar las articulaciones."
+      ],
+      "bullets": [
+        "Monofilamento (co-poliéster): una sola hebra extruida; firme, controlada y resistente a la rotura.",
+        "Multifilamento: cientos o miles de microfibras trenzadas en resina de poliuretano; suave, elástico y cómodo.",
+        "Tripa sintética (synthetic gut): núcleo sólido de nailon envuelto en filamentos finos; polivalente y económico.",
+        "Tripa natural: fibras de colágeno natural de origen bovino; máxima elasticidad, confort y retención de tensión."
+      ]
+    },
+    {
+      "heading": "Comparativa directa de rendimiento en pista",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una familia equivocada suele ser la causa principal de falta de profundidad o de molestias tempranas en el codo y la muñeca. Un principiante con un poliéster a 24 kg sentirá la raqueta como una tabla de madera, mientras que un pegador avanzado con multifilamento fino romperá cada cuatro horas.",
+        "La tabla inferior resume el rendimiento relativo de cada familia en los cinco criterios que realmente importan en la pista."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de las 4 familias de cordajes de tenis",
+        "headers": [
+          "Familia de cordaje",
+          "Potencia",
+          "Control y Spin",
+          "Confort brazo",
+          "Retención de tensión",
+          "Perfil ideal"
+        ],
+        "rows": [
+          [
+            "Monofilamento (Co-poliéster)",
+            "Baja – Media",
+            "Muy alto",
+            "Bajo – Medio",
+            "Baja (12–20 h útiles)",
+            "Intermedio alto / competición con swing rápido"
+          ],
+          [
+            "Multifilamento",
+            "Alta",
+            "Medio",
+            "Muy alto",
+            "Alta",
+            "Principiantes, juego plano y prevención de codo"
+          ],
+          [
+            "Tripa sintética (Nailon)",
+            "Media – Alta",
+            "Medio",
+            "Alto",
+            "Media – Alta",
+            "Iniciación, ocio y presupuestos ajustados"
+          ],
+          [
+            "Tripa natural",
+            "Muy alta",
+            "Alto (en híbrido)",
+            "Máximo",
+            "Excelente",
+            "Jugadores exigentes que buscan el mejor tacto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo elegir según tu nivel, velocidad de brazo y frecuencia",
+      "level": 2,
+      "paragraphs": [
+        "El criterio más fiable para elegir cordaje no es qué usa tu jugador profesional favorito, sino cuánta velocidad propia imprimes a la raqueta y con qué frecuencia rompes cuerdas. Si juegas una vez por semana y nunca has roto un cordaje en tu vida, montar un monofilamento de poliéster te perjudicará: perderás salida de bola y jugarás durante meses con una cuerda rígida.",
+        "En cambio, si entrenas tres o cuatro días por semana, aceleras el brazo con empuñadura semi-oeste y rompes la tripa sintética o el multifilamento en menos de diez horas, el salto a un co-poliéster liso o perfilado en calibre 1.25 mm a tensión moderada (20–23 kg) te dará el control que necesitas."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si estás en el punto intermedio —quieres algo más de control que un multifilamento, pero el poliéster completo te resulta duro— no subas la tensión del multifilamento al límite: prueba un encordado híbrido o un co-poliéster blando a 20–21 kg."
+      }
+    },
+    {
+      "heading": "Qué papel juegan el calibre y la forma de la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de cada familia existen variaciones importantes según el grosor (calibre) y la geometría exterior. Un calibre fino (1.15–1.20 mm) ofrece mayor salida de bola, más agarre y mejor sensación, pero dura menos horas. Un calibre grueso (1.30–1.35 mm) prioriza la resistencia a la rotura y la estabilidad en el impacto, aunque se siente algo más apagado.",
+        "En cuanto a la forma, solo los monofilamentos permiten perfiles poligonales (hexagonales, octogonales o retorcidos) pensados para morder el fieltro de la pelota. Los multifilamentos y la tripa natural son siempre redondos para proteger la integridad de sus fibras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor cordaje para empezar a jugar al tenis?",
+      "answer": "Una tripa sintética (synthetic gut) o un multifilamento en calibre 1.30 mm encordado entre 23 y 24 kg. Ofrecen buena salida de bola, ayudan a pasar la red con menos esfuerzo y protegen el codo mientras desarrollas la técnica."
+    },
+    {
+      "question": "¿Por qué los profesionales usan casi todos poliéster si es más duro?",
+      "answer": "Porque generan velocidades de cabeza de raqueta altísimas y necesitan una cuerda poco elástica que frene la pelota y maximice el topspin. Además, reencordan sus raquetas cada partido o cada cambio de pelotas, por lo que nunca juegan con poliéster envejecido."
+    },
+    {
+      "question": "¿Se puede mojar la tripa natural?",
+      "answer": "La humedad directa sigue siendo el punto débil de la tripa natural, aunque los recubrimientos modernos resisten mucho mejor que los de hace décadas. Evita jugar bajo lluvia con ella y guarda la raqueta en un compartimento térmico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "tecnifibre-x-one-biphase-analisis",
+    "wilson-nxt-cordaje-multifilamento-analisis",
+    "mejores-cordajes-tenis-principiantes"
+  ],
+  "wordCount": 1123,
+  "readTime": "6 min de lectura"
+}

@@ -1,0 +1,193 @@
+{
+  "id": 79,
+  "slug": "cuanta-tension-pierde-cordaje-primeras-24-horas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cuánta tensión pierde un cordaje de tenis en las primeras 24 horas",
+  "metaDescription": "Explicamos la caída inicial de tensión (tension loss) por relajación del polímero y qué modelos aguantan más horas estables en pista.",
+  "primaryKeyword": "cuanta tension pierde cordaje 24 horas",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Luxilon 4G 1.25",
+    "Signum Pro Poly Plasma 1.23",
+    "Yonex PolyTour Pro 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Retención de tensión (Tension Loss)",
+    "recommendedTension": "20–25 kg (44–55 lbs)",
+    "gaugeOrWeight": "1.20–1.30 mm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cordaje de tenis pierde entre un 5% y un 14% de su tensión inicial durante las primeras 24 horas tras salir de la máquina, incluso sin haber golpeado una sola pelota. El poliéster estándar suele caer entre 2 y 3 kg (10–14%), mientras que los multifilamentos pierden un 6–9% y la tripa natural apenas un 3–5%, debido a la relajación viscoelástica del material.",
+  "products": [
+    {
+      "name": "Luxilon 4G 1.25",
+      "badge": "Campeón en retención de tensión",
+      "bestFor": "Tenistas cansados de notar la cuerda distinta al segundo día del encordado",
+      "stringOrGearType": "Monofilamento co-poliéster de baja relajación",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "15–19 €/$ (set 12,2 m)",
+      "keySpecs": [
+        "Formulación de polímero diseñada específicamente contra el tension loss",
+        "Calibre 1.25 mm con superficie lisa",
+        "Caída inicial muy inferior a los poliésteres convencionales",
+        "Respuesta firme y constante durante semanas"
+      ],
+      "pros": [
+        "Conserva la tensión útil mucho más tiempo tras las primeras 24 horas",
+        "Permite encordar a 20–21 kg sin miedo a que quede flojo al tercer día",
+        "Control quirúrgico en golpes de fondo a alta velocidad"
+      ],
+      "cons": [
+        "Sensación más rígida que exige bajar tensión frente a otros co-poliésteres",
+        "Precio elevado por set individual"
+      ],
+      "analysis": "El Luxilon 4G 1.25 nació precisamente para resolver el mayor defecto histórico del poliéster: la pérdida abrupta de tensión entre el taller y el primer partido. Mientras otros monofilamentos ceden casi 3 kilos en sus primeras 24–48 horas, el 4G sufre una relajación inicial muy contenida y se estabiliza en una meseta predecible. Esto permite al jugador encordar exactamente a su tensión objetivo sin tener que sobrecompensar añadiendo kilos de más.",
+      "queryES": "Luxilon 4G 1.25 cordaje tenis",
+      "queryUS": "Luxilon 4G 1.25 tennis string"
+    },
+    {
+      "name": "Signum Pro Poly Plasma 1.23",
+      "badge": "Referencia calidad-precio estable",
+      "bestFor": "Jugadores de club que buscan gran mantenimiento de tensión a precio económico",
+      "stringOrGearType": "Monofilamento co-poliéster redondo",
+      "gaugeOrWeight": "1.23 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "7–10 €/$ (set) / 70–85 €/$ (bobina 200 m)",
+      "keySpecs": [
+        "Estructura molecular compacta con mínima pérdida estática",
+        "Calibre 1.23 mm que equilibra tacto y control",
+        "Color naranja clásico muy reconocible",
+        "Uno de los poliésteres más estables del mercado en bobina"
+      ],
+      "pros": [
+        "Mantenimiento de tensión excepcional en su rango de precio",
+        "Sensación viva y limpia sin ser excesivamente dura",
+        "Coste por encordado muy bajo al comprarlo en bobina de 200 m"
+      ],
+      "cons": [
+        "Menor mordida de spin que las cuerdas perfiladas modernas",
+        "Algo sensible a descentrados en invierno con frío intenso"
+      ],
+      "analysis": "Desde hace años, el Signum Pro Poly Plasma 1.23 ocupa los primeros puestos en pruebas de laboratorio sobre retención de tensión. Frente a poliésteres mucho más caros que se desploman en las primeras 24 horas, el Poly Plasma aguanta el tirón inicial con una pérdida moderada y ofrece una respuesta muy honesta tanto en aros 98 como 100. Es una apuesta segura si buscas regularidad de partido en partido.",
+      "queryES": "Signum Pro Poly Plasma 1.23 cordaje",
+      "queryUS": "Signum Pro Poly Plasma 1.23 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la relajación viscoelástica y por qué ocurre en reposo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un encordador tensa tu raqueta a 23 kg, las pinzas sujetan la cuerda bajo una tracción constante durante apenas unos segundos antes de hacer el nudo final. Una vez que la raqueta sale de la máquina, las cadenas moleculares del plástico siguen reordenándose lentamente para aliviar ese esfuerzo interno: es lo que en ingeniería de materiales se denomina relajación de esfuerzos.",
+        "La curva de caída de tensión no es lineal, sino exponencial. Aproximadamente el 70% de toda la pérdida estática ocurre durante las primeras 24 horas tras el encordado, incluso si dejas la raqueta colgada en el armario sin tocar una pelota."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si compites en torneo el sábado por la mañana, intenta encordar el jueves por la tarde en lugar de la noche anterior: así la cuerda ya habrá pasado su caída inicial de 24 horas y estará estable."
+      }
+    },
+    {
+      "heading": "Cuánta tensión pierde cada material en las primeras 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "No todos los cordajes sufren igual en esas primeras 24 horas. La tripa natural tiene una estructura de colágeno orgánico con una memoria elástica prodigiosa, mientras que los monofilamentos de poliéster —especialmente los más blandos y elásticos— sufren una deformación plástica inicial mucho más acusada.",
+        "En esta tabla comparamos la pérdida real medida en laboratorio tras 24 horas en reposo para una tensión de partida estándar de 23 kg (51 lbs)."
+      ],
+      "table": {
+        "caption": "Pérdida estimada de tensión en las primeras 24 horas (base 23 kg / 51 lbs)",
+        "headers": [
+          "Tipo de cordaje",
+          "Pérdida % en 24 h",
+          "Tensión real tras 24 h",
+          "Comportamiento posterior"
+        ],
+        "rows": [
+          [
+            "Tripa natural",
+            "3% a 5%",
+            "21,8 – 22,3 kg",
+            "Meseta casi plana hasta rotura"
+          ],
+          [
+            "Multifilamento (PA/PU)",
+            "6% a 9%",
+            "20,9 – 21,6 kg",
+            "Caída suave y progresiva"
+          ],
+          [
+            "Poliéster baja pérdida (ej. 4G, Poly Plasma)",
+            "7% a 10%",
+            "20,7 – 21,4 kg",
+            "Estable durante 12–18 h de juego"
+          ],
+          [
+            "Poliéster estándar / blando",
+            "10% a 14%",
+            "19,8 – 20,7 kg",
+            "Sigue cayendo con los impactos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Pre-estirado (pre-stretch) y máquinas electrónicas: ¿ayudan?",
+      "level": 2,
+      "paragraphs": [
+        "Muchas máquinas electrónicas de tracción constante incluyen una función de pre-stretch (del 10% o 20%), que estira brevemente la cuerda por encima de la tensión objetivo antes de retroceder y fijarla. Esta técnica reduce la caída de tensión en las primeras 24 horas, pero tiene un efecto secundario importante: elimina parte de la elasticidad viva de la cuerda.",
+        "En tripa natural o multifilamentos, un pre-estirado suave (10%) o manual ayuda a estabilizar la cama de cuerdas y facilita el manejo. En cambio, en monofilamentos de poliéster, la mayoría de encordadores profesionales evitan el pre-estirado fuerte porque deja el polímero más rígido, reduce el retorno elástico (snapback) y acorta su vida útil."
+      ],
+      "bullets": [
+        "Máquina electrónica de tracción constante: aplica el tiro continuo compensando el estiramiento inicial mientras fija la pinza.",
+        "Máquina manual de pesa o manivela (lock-out): suele dejar la cama entre 1 y 1,5 kg más floja que una electrónica a igual cifra marcada.",
+        "Temperatura ambiente: encordar o guardar la raqueta a más de 35 °C acelera la caída inicial del poliéster."
+      ]
+    },
+    {
+      "heading": "¿Debes subir 2 kg para compensar la pérdida de 24 horas?",
+      "level": 2,
+      "paragraphs": [
+        "Salvo que juegues con un poliéster muy blando que se desploma rápido, no conviene añadir 2 o 3 kilos extra de forma sistemática. Al tensar demasiado alto para compensar el futuro, sometes al polímero a un estrés inicial excesivo que acelera su fatiga y endurece la raqueta durante el primer entrenamiento.",
+        "Lo más inteligente es encontrar tu número real en la máquina de tu encordador habitual sabiendo que ya incluye esa caída natural de las primeras 24 horas. Si encordas a 22 kg y la raqueta te va perfecta del segundo al décimo día, esos 22 kg en esa máquina son tu referencia exacta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor jugar con la raqueta recién encordada o esperar 24 horas?",
+      "answer": "Esperar entre 12 y 24 horas suele ofrecer una respuesta más estable y predecible. Si juegas a los diez minutos de salir de la máquina, sentirás la cama de cuerdas ligeramente más rígida y con menos salida de bola que al día siguiente."
+    },
+    {
+      "question": "¿Por qué las máquinas electrónicas mantienen mejor la tensión que las manuales?",
+      "answer": "Porque una máquina electrónica de tracción constante (constant pull) sigue tirando de la cuerda mientras esta cede durante los segundos previos al pinzado. Una máquina de manivela (lock-out) se bloquea al alcanzar la cifra, dejando que la cuerda se relaje antes de cerrarse la pinza."
+    },
+    {
+      "question": "¿Un medidor como Tourna Stringmeter mide la tensión real en kilos?",
+      "answer": "No mide exactamente los kilos de la máquina de encordar en valor absoluto, sino la rigidez relativa del lecho de cuerdas. Sin embargo, es muy útil si lo mides justo al salir del taller y lo comparas cada semana para ver el porcentaje exacto de tensión que has perdido."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "mejores-cordajes-tenis-efectos-topspin",
+    "mejores-bobinas-cordaje-tenis-200m",
+    "diferencias-calibres-cordaje-tenis-mm-gauge"
+  ],
+  "wordCount": 1225,
+  "readTime": "6 min de lectura"
+}

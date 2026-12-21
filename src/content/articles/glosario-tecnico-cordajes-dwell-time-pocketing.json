@@ -1,0 +1,202 @@
+{
+  "id": 223,
+  "slug": "glosario-tecnico-cordajes-dwell-time-pocketing",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Glosario del cordaje: dwell time, pocketing, rigidez lb/in y retorno",
+  "metaDescription": "Aprende a interpretar los datos de laboratorio de un cordaje para elegir sin dejarte llevar por el marketing de las cajas.",
+  "primaryKeyword": "que es dwell time pocketing rigidez cordaje",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Tecnifibre X-One Biphase 1.30",
+    "Luxilon ALU Power 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Física y laboratorio de cordajes",
+    "recommendedTension": "20–25 kg (44–55 lbs)",
+    "gaugeOrWeight": "Rigidez 90–240 lb/in",
+    "playerLevel": "Intermedio, avanzado y encordadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dwell time es el tiempo que la pelota permanece en contacto con el encordado (unos 4 a 5 milisegundos); el pocketing es la profundidad con la que la bola se hunde en el lecho de cuerdas; la rigidez (lb/in) mide cuánta fuerza exige estirar el cordaje; y el retorno o snapback es la rapidez con la que las cuerdas verticales vuelven a su posición para generar efecto.",
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Co-poliéster de rigidez media-baja",
+      "bestFor": "Jugadores que buscan equilibrio entre pocketing cómodo, snapback predecible y control",
+      "stringOrGearType": "Monofilamento co-poliéster liso",
+      "gaugeOrWeight": "1.25 mm (17) / Set 12 m",
+      "tensionOrSpec": "Rigidez aprox. 180–190 lb/in (21–24 kg)",
+      "priceRange": "12–16 €/$ (set 12 m)",
+      "keySpecs": [
+        "Rigidez moderada dentro de la familia del poliéster",
+        "Superficie lisa con buen retorno (snapback) entre cruces",
+        "Sensación de pocketing notable al bajar de 23 kg",
+        "Menor pico de impacto que poliésteres rígidos de competición"
+      ],
+      "pros": [
+        "Muy fácil de leer en laboratorio y en pista: tacto homogéneo",
+        "Permite buen pocketing sin volverse incontrolable",
+        "Apto para jugadores frecuentes que cuidan el antebrazo"
+      ],
+      "cons": [
+        "No alcanza la mordida agresiva de un poliéster pentagonal o cuadrado",
+        "Tras 12–15 horas pierde algo de viveza elástica"
+      ],
+      "analysis": "Yonex PolyTour Pro 1.25 ilustra perfectamente cómo se traducen los datos de laboratorio a sensaciones reales en pista. Con una rigidez medida en torno a 180–190 lb/in, se sitúa claramente por debajo de poliésteres muy duros que superan los 220–240 lb/in. En el golpeo, esa cifra intermedia se traduce en un pocketing perceptible: sientes que la pelota se hunde lo justo en el centro del encordado antes de salir despedida, mientras su superficie lisa favorece un snapback constante sin enganchones.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "Referencia de retorno y potencia controlada",
+      "bestFor": "Jugadores avanzados con swing rápido que buscan retorno explosivo y precisión",
+      "stringOrGearType": "Monofilamento co-poliéster con aluminio",
+      "gaugeOrWeight": "1.25 mm (16L) / Set 12 m",
+      "tensionOrSpec": "Rigidez aprox. 210–225 lb/in (20–23 kg)",
+      "priceRange": "18–23 €/$ (set 12 m)",
+      "keySpecs": [
+        "Retorno energético alto cuando se acelera la cabeza de la raqueta",
+        "Excelente deslizamiento lateral (snapback) en sus primeras horas",
+        "Rigidez media-alta que exige buena velocidad de brazo",
+        "Control quirúrgico en golpes planos y liftados"
+      ],
+      "pros": [
+        "Respuesta viva y directa en golpes de alta velocidad",
+        "Sensación nítida de conexión con la pelota en el punto dulce",
+        "Muy estable en dirección bajo presión"
+      ],
+      "cons": [
+        "Pierde tensión y elasticidad relativamente rápido tras 8–10 horas",
+        "Exigente con el brazo si se encorda a tensiones altas"
+      ],
+      "analysis": "Luxilon ALU Power 1.25 es un caso de estudio en biomecánica de cordajes. Sus cifras de laboratorio muestran una rigidez firme (superior a 210 lb/in), pero a diferencia de poliésteres económicos que simplemente se sienten muertos, ALU Power combina esa firmeza con un retorno de energía y un snapback rapidísimo cuando el jugador acelera fuerte. Eso explica por qué tantos profesionales lo eligen a tensiones moderadas de 21 a 23 kg: consiguen controlar golpes rapidísimos sin que la pelota se quede clavada en la red.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje",
+      "queryUS": "Luxilon ALU Power 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Dwell time y pocketing: lo que ocurre en 4 milisegundos",
+      "level": 2,
+      "paragraphs": [
+        "En las cajas de cordajes abundan promesas vagas como 'máximo control' o 'toque profesional', pero la física del impacto se resume en magnitudes medibles. El dwell time (tiempo de permanencia) es la duración exacta del contacto entre la pelota y el encordado, que oscila entre 3.5 y 5.5 milisegundos. Aunque la diferencia entre 4.0 ms y 5.0 ms sea imperceptible para el ojo humano, el cerebro la traduce en sensación de control y en cuánto puedes acompañar o dirigir la pelota.",
+        "Estrechamente ligado aparece el pocketing (efecto bolsillo o embolsamiento), que describe cuánto se deforma hacia atrás el plano de cuerdas abrazando la pelota. Un multifilamento blando o un poliéster a baja tensión ofrece mucho pocketing y un dwell time algo mayor; un poliéster rígido a 26 kg apenas cede, reduciendo el pocketing y devolviendo un impacto más seco e inmediato."
+      ],
+      "bullets": [
+        "Mayor pocketing: más confort, sensación de control táctil y ángulo de lanzamiento ligeramente más alto.",
+        "Menor pocketing: respuesta más seca, trayectoria más plana y menor absorción de choque.",
+        "El dwell time depende sobre todo de la tensión en kg y la rigidez del cordaje, no del marketing."
+      ]
+    },
+    {
+      "heading": "Rigidez (lb/in) y retorno de energía en datos reales",
+      "level": 2,
+      "paragraphs": [
+        "La rigidez estática o dinámica de un cordaje suele expresarse en libras por pulgada (lb/in) en laboratorios independientes como Tennis Warehouse University. Mide cuánta fuerza requiere estirar la cuerda una distancia determinada. Para orientarte sin perderte: la tripa natural ronda los 80–105 lb/in, los multifilamentos se mueven entre 110 y 155 lb/in, y los monofilamentos de poliéster abarcan desde 160 lb/in (blandos) hasta más de 240 lb/in (muy duros).",
+        "Por su parte, el retorno energético (energy return) indica qué porcentaje de la energía invertida en deformar el encordado vuelve a la pelota. Curiosamente, la tripa natural y los buenos multifilamentos devuelven un porcentaje más alto (alrededor del 90–94 %) que el poliéster (alrededor del 82–88 %), razón por la cual los poliésteres permiten pegar muy fuerte sin que la pelota salga despedida fuera de línea."
+      ],
+      "table": {
+        "caption": "Valores orientativos de laboratorio según familia de cordaje",
+        "headers": [
+          "Tipo de cordaje",
+          "Rigidez típica (lb/in)",
+          "Pocketing",
+          "Retorno energético",
+          "Snapback (retorno lateral)"
+        ],
+        "rows": [
+          [
+            "Tripa natural",
+            "85–105 lb/in",
+            "Muy alto",
+            "Máximo (~93–95 %)",
+            "Medio-alto"
+          ],
+          [
+            "Multifilamento",
+            "115–155 lb/in",
+            "Alto",
+            "Alto (~90–92 %)",
+            "Bajo-medio (mayor fricción)"
+          ],
+          [
+            "Co-poliéster blando",
+            "160–190 lb/in",
+            "Medio",
+            "Medio (~85–88 %)",
+            "Alto"
+          ],
+          [
+            "Poliéster firme / perfilado",
+            "200–245 lb/in",
+            "Bajo-medio",
+            "Controlado (~82–85 %)",
+            "Muy alto (primeras horas)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Snapback: el verdadero motor del efecto liftado",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se creyó que el topspin dependía únicamente de cuerdas rugosas que 'agarraban' el fieltro. Hoy sabemos gracias a cámaras de alta velocidad que el mecanismo principal es el snapback o retorno lateral. Cuando golpeas con trayectoria ascendente, las cuerdas verticales se desplazan lateralmente sobre las horizontales acumulando energía elástica.",
+        "Justo antes de que la pelota abandone el encordado, esas cuerdas verticales regresan de golpe a su posición original, imprimiendo un par de rotación adicional sobre la bola. Para que exista un buen snapback hace falta baja fricción entre cuerdas: por eso un poliéster liso o con recubrimiento deslizante genera muchísimo efecto, mientras que un multifilamento viejo que se queda 'trabado' y torcido pierde capacidad de giro."
+      ],
+      "callout": {
+        "label": "Dato de pista",
+        "text": "Cuando terminas un peloteo y ves las cuerdas verticales completamente torcidas y fuera de su sitio, significa que el cordaje ha perdido el recubrimiento deslizante (notching) y ya no produce snapback eficiente."
+      }
+    },
+    {
+      "heading": "Cómo usar estos términos para elegir tu próximo encordado",
+      "level": 2,
+      "paragraphs": [
+        "Interpretar estas cuatro variables te evita comprar a ciegas. Si sufres molestias en el codo o sientes que la pelota rebota como contra una tabla, necesitas bajar la rigidez (buscar debajo de 175 lb/in o pasar a multifilamento) y aumentar el pocketing bajando 1 o 2 kilos la tensión.",
+        "En cambio, si tienes un swing rápido, rompes mucho y ves que tus bolas planas se marchan largas por centímetros, busca un co-poliéster en el rango de 185 a 215 lb/in con bajo coeficiente de fricción para potenciar el snapback y contener el exceso de retorno energético."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cordaje con más pocketing siempre despide más la pelota?",
+      "answer": "No siempre. Un multifilamento blando combina mucho pocketing con alto retorno energético y sí despide más. Un poliéster blando a 20 kg también ofrece buen pocketing, pero al tener menor retorno energético mantiene la pelota más controlada que un multifilamento."
+    },
+    {
+      "question": "¿El snapback funciona igual en un patrón 18x20 que en un 16x19?",
+      "answer": "En un patrón abierto 16x19 las cuerdas tienen más espacio para desplazarse lateralmente y regresar con fuerza, por lo que el snapback es más pronunciado. En un 18x20 el movimiento lateral es menor y prima el control direccional."
+    },
+    {
+      "question": "¿La rigidez lb/in cambia si encuerdo más fuerte o más flojo?",
+      "answer": "La rigidez intrínseca del material es una propiedad física fija medida bajo una carga estándar, pero la rigidez total del lecho de cuerdas (stringbed stiffness) sí sube al aumentar los kilogramos de tensión en la máquina."
+    },
+    {
+      "question": "¿Por qué algunos poliésteres perfilados pierden el efecto rápido?",
+      "answer": "Porque las aristas del perfil excavan pequeñas muescas (notching) en las cuerdas horizontales al cabo de pocas horas, aumentando la fricción e impidiendo que las verticales deslicen y hagan snapback."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "mejores-bobinas-cordaje-tenis-200m",
+    "solinco-hyper-g-analisis-opiniones",
+    "solinco-tour-bite-analisis-opiniones"
+  ],
+  "wordCount": 1332,
+  "readTime": "7 min de lectura"
+}

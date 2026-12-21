@@ -1,0 +1,191 @@
+{
+  "id": 239,
+  "slug": "cuando-cortar-cuerdas-raqueta-si-se-rompe-una",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Por qué debes cortar las cuerdas en cuanto rompa una (y cómo hacerlo)",
+  "metaDescription": "Explicamos cómo la tensión asimétrica tras una rotura puede deformar el marco de grafito y el patrón diagonal correcto de corte con alicate.",
+  "primaryKeyword": "cortar cuerdas raqueta tenis si se rompe una",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Pro's Pro Stringing Tool Kit",
+    "Babolat RPM Blast 1.25",
+    "Wilson Blade 98 16x19"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento y seguridad del marco",
+    "recommendedTension": "20–26 kg (44–57 lbs) de carga acumulada",
+    "gaugeOrWeight": "Cualquier calibre (1.15–1.35 mm)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes cortar el resto del encordado inmediatamente en cuanto se rompe una cuerda porque el marco de grafito queda sometido a una tracción asimétrica de más de 300 kg repartidos de forma desigual. Dejar la raqueta así durante días en el raquetero o el coche puede ovalar, retorcer o fisurar la cabeza. Corta siempre desde el centro hacia fuera en diagonal alternando verticales y horizontales.",
+  "products": [
+    {
+      "name": "Pro's Pro Stringing Tool Kit",
+      "badge": "Herramienta segura",
+      "bestFor": "Tenistas que quieren llevar un alicate de corte limpio en el raquetero sin dañar el marco",
+      "stringOrGearType": "Kit de alicate de corte al ras, punzón y pinza auxiliar",
+      "gaugeOrWeight": "Alicate compacto de acero templado (130 g)",
+      "tensionOrSpec": "Corte limpio para poliéster, multifilamento y kevlar",
+      "priceRange": "18–26 € / $20–28 USD",
+      "keySpecs": [
+        "Alicate de corte lateral con punta afilada para entrar entre cuerdas tensas",
+        "Mango ergonómico antideslizante para aplicar fuerza controlada sin resbalones",
+        "Incluye punzón guía para liberar canutillos obstruidos antes de llevar al taller",
+        "Tamaño compacto ideal para el bolsillo lateral de accesorios"
+      ],
+      "pros": [
+        "Corta monofilamentos de poliéster gruesos de un solo apretón sin mellar el filo",
+        "Evita usar tijeras domésticas o cúter que pueden rayar el grafito",
+        "Muy económico frente al coste de reparar un marco fisurado"
+      ],
+      "cons": [
+        "El acero requiere secarse si se guarda tras jugar con humedad",
+        "No incluye funda rígida individual para las puntas"
+      ],
+      "analysis": "Intentar cortar un cordaje roto con unas tijeras de cocina o una navaja en el vestuario es la forma más rápida de resbalar y marcar la pintura —o peor aún, el carbono— del aro interior. Un alicate de corte diagonal específico como el incluido en el Pro's Pro Stringing Tool Kit permite seccionar cada cuerda en el centro de la malla con precisión milimétrica. Al trabajar lejos de los canutillos, eliminas cualquier riesgo de dañar el marco mientras liberas la tensión de forma equilibrada.",
+      "queryES": "Pros Pro alicate corte cuerdas tenis",
+      "queryUS": "tennis string cutter pliers tool kit"
+    },
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Poliéster de alta tensión",
+      "bestFor": "Jugadores con swing rápido que rompen cuerda con frecuencia y deben cuidar su aro",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal con recubrimiento de silicona",
+      "gaugeOrWeight": "1.25 mm (calibre 17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "14–18 € / $16–20 USD (set 12 m)",
+      "keySpecs": [
+        "Perfil octogonal que muerde la pelota y acelera el desgaste por fricción interna",
+        "Respuesta firme que mantiene fuerzas elevadas sobre los canutillos",
+        "Ideal para llevar registro de horas antes de que rompa de golpe"
+      ],
+      "pros": [
+        "Excelente agarre de bola y control en golpes liftados",
+        "Corte limpio y predecible cuando llega al final de su vida útil"
+      ],
+      "cons": [
+        "Si rompe en el borde del aro tras un descentrado, genera tensión asimétrica brusca",
+        "Pierde elasticidad tras 12–15 horas de juego intenso"
+      ],
+      "analysis": "En cordajes de poliéster rígidos y perfilados como el Babolat RPM Blast 1.25, la rotura suele producirse por muesca en el centro de la malla o por cizallamiento cerca de un canutillo tras un golpe descentrado. Cuando una cuerda vertical se parte, las horizontales siguen tirando lateralmente del aro mientras el eje longitudinal queda cojo. Cortar el resto de la malla en la misma pista tras el partido protege la geometría de tu raqueta hasta que llegue a la máquina de encordar.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué ocurre físicamente en el marco cuando se parte una cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Una raqueta encordada a 23 kilos soporta en equilibrio casi 400 kilos de carga acumulada entre sus 16 cuerdas verticales y 19 horizontales. Mientras todas las cuerdas están intactas, las fuerzas longitudinales y transversales se compensan y el aro de grafito mantiene su forma ovalada original.",
+        "En el instante en que se rompe una cuerda vertical central (o varias tras un golpe fuerte en el borde), ese equilibrio desaparece de golpe. Las horizontales continúan comprimiendo el aro hacia dentro en dirección lateral sin la oposición vertical, generando un esfuerzo de torsión y cizalladura que puede deformar o microfisurar el marco si permanece días bajo esa carga."
+      ],
+      "bullets": [
+        "El riesgo es mayor en raquetas ligeras o marcos flexibles con paredes finas de carbono.",
+        "El calor dentro del maletero del coche acelera la deformación de las resinas del grafito.",
+        "Nunca entregues la raqueta al encordador con una cuerda rota y el resto tenso semanas después."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si rompes cuerda en mitad de un partido y tienes que seguir jugando con tu segunda raqueta, tómate 30 segundos en el cambio de lado o justo al terminar el encuentro para cortar la malla de la raqueta rota antes de guardarla en el raquetero."
+      }
+    },
+    {
+      "heading": "El patrón diagonal correcto paso a paso para cortar sin deformar",
+      "level": 2,
+      "paragraphs": [
+        "No basta con cortar las cuerdas de cualquier manera: si cortas todas las verticales de arriba abajo y luego todas las horizontales, durante unos segundos sometes al marco a un pico de presión lateral extremo. La regla de oro en taller es liberar la tensión de forma simétrica desde el centro hacia los bordes.",
+        "Sujeta la raqueta plana sobre tus rodillas o una mesa y utiliza un alicate de corte lateral o tijera robusta de punta corta. Empieza justo en la intersección central del punto dulce y avanza en diagonal hacia las esquinas del aro."
+      ],
+      "table": {
+        "caption": "Secuencia segura de corte frente a errores habituales que dañan el aro",
+        "headers": [
+          "Paso",
+          "Acción correcta",
+          "Qué debes evitar",
+          "Objetivo mecánico"
+        ],
+        "rows": [
+          [
+            "1",
+            "Cortar en el centro alternando 1 vertical y 1 horizontal",
+            "Cortar todas las verticales seguidas primero",
+            "Liberar ambos ejes a la vez desde el punto dulce"
+          ],
+          [
+            "2",
+            "Avanzar en diagonal hacia las 4 esquinas del aro",
+            "Cortar pegado a los canutillos del marco",
+            "Mantener la simetría y no rayar el grafito"
+          ],
+          [
+            "3",
+            "Dejar el encordado suelto o retirarlo tirando suave",
+            "Dejar nudos atascados forzando los canutillos",
+            "Facilitar el montaje limpio en la encordadora"
+          ],
+          [
+            "4",
+            "Apuntar fecha y sensaciones antes de encordar",
+            "Tirar la raqueta al fondo del bolso con restos",
+            "Recordar si quieres subir o bajar 0,5–1 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores frecuentes al retirar cuerdas que arruinan los canutillos",
+      "level": 2,
+      "paragraphs": [
+        "El error más común fuera del taller es cortar las cuerdas justo al lado del marco interior para que salgan más rápido. Al hacer fuerza con el alicate tan cerca del aro, un pequeño resbalón raya la pintura o aplasta el tubo plástico del canutillo (grommet), dejando un borde afilado que luego cortará el cordaje nuevo.",
+        "También conviene evitar el uso de cúteres o cuchillos de bolsillo: la cuerda bajo tensión salta de golpe al ceder y la hoja puede incidir directamente sobre las fibras de carbono. Si no llevas alicate en ese momento, espera a llegar a casa y hazlo con herramienta adecuada sobre una superficie estable."
+      ]
+    },
+    {
+      "heading": "¿Conviene quitar todas las cuerdas antes de llevar la raqueta al taller?",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que has cortado en diagonal y la tensión ha desaparecido por completo, puedes dejar los trozos sueltos en el aro si prefieres que el encordador vea exactamente dónde se produjo la rotura y qué patrón llevaba montado. Muchos encordadores agradecen ver si rompiste en el centro por desgaste normal o arriba cerca del marco por un golpe descentrado.",
+        "En cambio, si ya tienes claro el cordaje y la tensión que quieres repetir, retirar las cuerdas cortadas con cuidado —sin tirar con violencia de los nudos— agiliza el trabajo en tienda y mantiene limpio tu raquetero de restos de poliéster afilados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo puede pasar desde que rompe una cuerda hasta que la corto?",
+      "answer": "Lo ideal es cortarla el mismo día, en cuanto termine el partido o al llegar a casa. Dejarla unas horas no suele causar daños graves, pero dejarla varios días o semanas —especialmente expuesta al calor— sí puede deformar el aro."
+    },
+    {
+      "question": "¿Puedo cortar el cordaje con unas tijeras normales de casa?",
+      "answer": "Con un multifilamento fino es posible, pero en poliésteres de 1.25 o 1.30 mm las tijeras escolares suelen doblarse o resbalar. Es mucho más seguro usar un alicate de corte diagonal pequeño o tijeras de electricista."
+    },
+    {
+      "question": "¿Qué hago si se me rompe una cuerda de un híbrido?",
+      "answer": "El procedimiento es idéntico: aunque la cuerda rota sea el multifilamento blando y quede el poliéster entero (o viceversa), debes cortar toda la malla en diagonal desde el centro hacia fuera para dejar el marco libre de carga."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "head-hawk-touch-analisis",
+    "tecnifibre-black-code-analisis",
+    "tecnifibre-razor-soft-analisis"
+  ],
+  "wordCount": 1321,
+  "readTime": "7 min de lectura"
+}

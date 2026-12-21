@@ -1,0 +1,188 @@
+{
+  "id": 281,
+  "slug": "como-evitar-ampollas-callos-manos-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Cómo evitar ampollas y rozaduras en los dedos y la palma al jugar al tenis",
+  "metaDescription": "Causas principales (overgrip gastado, humedad, puño mal tallado) y cómo proteger zonas sensibles con tape deportivo sin perder sensibilidad.",
+  "primaryKeyword": "como evitar ampollas manos jugar tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Pro Overgrip",
+    "Tourna Grip Original XL",
+    "Yonex Super Grap AC102"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Poliuretano adherente / Tela seca",
+    "recommendedTension": "Cambio cada 3–5 partidos",
+    "gaugeOrWeight": "Espesor 0.50–0.65 mm",
+    "playerLevel": "Club, competición y verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las ampollas en el tenis aparecen por fricción repetida combinada con humedad y un puño mal tallado. Para evitarlas, sustituye el overgrip antes de que pierda su capa superficial, verifica que quede espacio para un dedo índice entre tus dedos y la palma al empuñar, usa modelos secos en verano y protege los puntos de roce con esparadrapo deportivo antes de que se levante la piel.",
+  "products": [
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Estándar adherente",
+      "bestFor": "Jugadores con sudoración moderada que buscan tacto limpio y acolchado fino",
+      "stringOrGearType": "Overgrip de fieltro con recubrimiento de poliuretano adherente (tacky)",
+      "gaugeOrWeight": "0.60 mm de espesor",
+      "tensionOrSpec": "Alta adherencia inicial, cambio cada 4–6 horas de juego",
+      "priceRange": "18–24 €/$ (pack de 12 unidades)",
+      "keySpecs": [
+        "Espesor equilibrado de 0.60 mm sin engordar en exceso el puño",
+        "Superficie lisa blanca de gran sensibilidad en voleas",
+        "Incluye cinta de remate adhesiva para el collarín",
+        "Compatible con grips base sintéticos y de cuero natural"
+      ],
+      "pros": [
+        "Reduce microdeslizamientos en golpes descentrados",
+        "Tacto suave que minimiza la abrasión en el pulgar y la base del índice",
+        "Disponible en formatos de 3, 12 y 30 unidades"
+      ],
+      "cons": [
+        "Pierde agarre cuando se satura de sudor en días muy húmedos",
+        "El color blanco se oscurece rápido en tierra batida"
+      ],
+      "analysis": "El Wilson Pro Overgrip sigue siendo la referencia en pistas rápidas y tierra batida para prevenir rozaduras por deslizamiento. Su superficie de poliuretano ofrece una fricción controlada: sujeta la mano sin resultar pegajosa en exceso ni raspar la piel como ocurre con los grips base desgastados. Al mantener un grosor de 0.60 mm, amortigua ligeramente las vibraciones de la arista del octógono del puño, especialmente en la eminencia hipotenar donde suelen formarse los callos tras saques planos. Si juegas en climas templados o con sudoración media, cambiarlo cada cuatro horas evita que el tejido se endurezca y actúe como lija sobre la palma.",
+      "queryES": "Wilson Pro Overgrip 12 unidades tenis",
+      "queryUS": "Wilson Pro Overgrip 12 pack tennis"
+    },
+    {
+      "name": "Tourna Grip Original XL",
+      "badge": "Máxima absorción",
+      "bestFor": "Manos muy sudorosas o partidos de verano con alta humedad",
+      "stringOrGearType": "Overgrip seco (dry) de tejido poroso absorbente",
+      "gaugeOrWeight": "0.62 mm (formato XL para mangos largos)",
+      "tensionOrSpec": "Mayor tracción cuanto más absorbe humedad",
+      "priceRange": "16–22 €/$ (rollo de 10 unidades)",
+      "keySpecs": [
+        "Tejido azul seco que evacua el sudor hacia el interior",
+        "No resbala cuando la palma está empapada",
+        "Largo XL ideal para revés a dos manos",
+        "Sensación firme y directa de las aristas del mango"
+      ],
+      "pros": [
+        "Evita que la raqueta gire en la mano durante saques con calor",
+        "Disminuye las ampollas por fricción húmeda en la base de los dedos",
+        "Secado rápido entre cambios de lado"
+      ],
+      "cons": [
+        "Se deshilacha más rápido que un overgrip adherente",
+        "Tacto algo áspero si tienes la piel muy seca"
+      ],
+      "analysis": "Cuando el sudor empapa la mano, un overgrip liso tradicional se convierte en una superficie resbaladiza que obliga a apretar el mango con demasiada fuerza, disparando la presión sobre los nudillos y generando ampollas en cuestión de treinta minutos. Tourna Grip Original XL resuelve ese problema mediante una estructura textil porosa que absorbe la humedad y mejora su agarre conforme avanza el set. Al no necesitar apretar tanto el puño en cada derecha liftada, la piel sufre mucha menos cizalla. Eso sí, conviene vigilar su desgaste: en cuanto veas zonas peladas cerca del tapón inferior, cámbialo de inmediato para que no irrite la palma.",
+      "queryES": "Tourna Grip Original XL 10 pack tenis",
+      "queryUS": "Tourna Grip Original XL 10 pack tennis"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué salen ampollas en la mano al jugar al tenis",
+      "level": 2,
+      "paragraphs": [
+        "Una ampolla no es otra cosa que una defensa de la piel frente a fuerzas de cizalla repetidas: las capas superficiales se separan y el espacio se llena de líquido. En tenis, esta fricción casi nunca se debe a un solo golpe, sino a cientos de impactos en los que el mango gira milímetros dentro de la mano. Cuando el overgrip está cristalizado, sucio de polvo de ladrillo o saturado de sudor, el jugador compensa inconscientemente apretando más el puño, multiplicando la presión sobre las zonas óseas de la palma y la cara interna del pulgar.",
+        "El segundo culpable habitual es una talla de puño incorrecta. Con un mango demasiado fino (por ejemplo, usar L2 cuando necesitas L3), los dedos se cierran en exceso y presionan la base de la palma; con un mango demasiado grueso, la mano no envuelve bien las aristas y la raqueta se mueve en cada resto pesado. Si además encadenas dos horas de juego tras semanas de parón sin haber formado callo progresivo, la piel blanda cede con rapidez."
+      ],
+      "bullets": [
+        "Base del pulgar y primer espacio interdigital: típico de empuñaduras extremas (Western o Semi-Western) con overgrip seco.",
+        "Zona inferior de la palma (hipotenar): roce contra el tapón (butt cap) al sacar o golpear con el mango muy abajo.",
+        "Yemas y articulaciones de los dedos anular y corazón: señal de puño pequeño o exceso de tensión muscular al impactar."
+      ]
+    },
+    {
+      "heading": "Diagnóstico de talla de puño y elección de overgrip según tu sudor",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cremas o guantes, comprueba tu talla de mango con la regla del dedo índice: empuña la raqueta con agarre Este de derecha y observa el hueco entre las yemas de los dedos y la almohadilla del pulgar. Debe caber justo el dedo índice de la otra mano sin forzar. Si queda apretado, sube un grosor añadiendo un overgrip adicional o un termorretráctil; si sobra espacio, evalúa bajar de talla en tu próxima raqueta o usar un grip base ultrafino.",
+        "La elección entre un overgrip adherente (tacky) y uno seco (dry) depende directamente del clima y de cuánto suden tus manos. En pista cubierta o invierno, un modelo adherente como Yonex Super Grap AC102 o Wilson Pro Overgrip fija la mano sin esfuerzo. En verano al aire libre, cambiar a un modelo seco y llevar muñequeras absorbentes frena el goteo desde el antebrazo hacia el mango."
+      ],
+      "table": {
+        "caption": "Relación entre síntoma en la mano, causa probable y solución técnica inmediata",
+        "headers": [
+          "Zona afectada",
+          "Causa habitual en pista",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "Base de la palma (cerca del tapón)",
+            "Giro de raqueta por sudor o tapón muy anguloso",
+            "Overgrip seco absorbente y vuelta extra suave sobre el tapón"
+          ],
+          [
+            "Cara interna del pulgar",
+            "Fricción al cambiar de empuñadura con cinta gastada",
+            "Sustituir overgrip cada 4 horas y aplicar esparadrapo preventivo"
+          ],
+          [
+            "Pliegues de dedos medio y anular",
+            "Puño L1/L2 demasiado fino que obliga a apretar",
+            "Añadir segundo overgrip o cambiar a grip base más grueso"
+          ],
+          [
+            "Centro de la palma",
+            "Piel húmeda reblandecida tras largo parón",
+            "Sesiones progresivas de 45 min y secado con toalla entre juegos"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si el tapón inferior de tu raqueta te roza la palma, no pongas cinta aislante dura: da dos vueltas finas con el propio overgrip cubriendo el borde del butt cap antes de subir en espiral hacia el corazón del marco."
+      }
+    },
+    {
+      "heading": "Cómo proteger dedos y palmas con tape deportivo sin perder tacto",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya notas un punto caliente o enrojecimiento durante el calentamiento, esperar a que termine el set garantiza una ampolla abierta. Lleva siempre en el raquetero un rollo de esparadrapo de tela rígida (zinc oxide tape) o cinta deportiva elástica cohesiva. Coloca una tira limpia rodeando el dedo afectado sin cortar la circulación, dejando libre la articulación si necesitas flexionar el nudillo, o cruza dos tiras en forma de X sobre la almohadilla de la palma antes de ponerte en pista.",
+        "Evita los apósitos hidrocoloides convencionales justo antes de jugar si vas a sudar mucho, ya que tienden a despegarse con la torsión del mango y forman pliegues aún más molestos. Resérvalos para la recuperación fuera de la cancha. Si la ampolla ya está formada pero intacta, protégela con un anillo de espuma o doble capa de esparadrapo; si se ha roto, desinfecta bien, recorta únicamente el pellejo suelto con tijeras limpias y deja que respire al terminar el partido."
+      ]
+    },
+    {
+      "heading": "Rutina de mantenimiento del agarre y cuidado de la piel entre partidos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores solo cambian el overgrip cuando se rompe, pero la capa antideslizante muere mucho antes. En climas calurosos o pistas de tierra batida, el polvo fino se mezcla con el sudor formando una pasta abrasiva. Llevar dos raquetas idénticas y alternarlas en cada descanso impar permite que el overgrip se airee y recupere parte de su tracción, alargando la vida útil del material y cuidando tu piel.",
+        "Fuera de la pista, el objetivo no es eliminar los callos por completo —un callo fino y flexible protege frente a impactos repetidos—, sino impedir que se agrieten o se vuelvan demasiado duros. Hidrata las manos por la noche con crema reparadora tras ducharte, pero nunca te pongas crema justo antes de empuñar la raqueta. Si necesitas secar las manos durante un partido de tres sets, utiliza magnesio líquido ligero o una bolsa de serrín (rosin bag) combinada con una toalla seca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar crema hidratante antes o después de jugar al tenis?",
+      "answer": "Siempre después de jugar y nunca antes de entrar a pista. Aplicar crema previa reblandece la capa córnea y vuelve la palma resbaladiza, obligándote a apretar más el mango y provocando ampollas rápidas. Tras la ducha nocturna, una crema con urea o glicerina mantiene el callo elástico sin que se agriete."
+    },
+    {
+      "question": "¿Cada cuántos partidos debo cambiar el overgrip para no hacerme rozaduras?",
+      "answer": "Como norma general, cada 3 a 5 partidos (entre 4 y 6 horas de juego intenso). Si sudas mucho o juegas en verano sobre tierra batida, conviene cambiarlo cada 2 sesiones. En cuanto notes que la superficie brilla, está rígida o la raqueta gira al restar, es momento de poner uno nuevo."
+    },
+    {
+      "question": "¿Los polvos de magnesio o el talco ayudan a evitar ampollas?",
+      "answer": "El magnesio líquido o en polvo absorbe el sudor puntual y mejora la tracción, pero abusar de él puede resecar la piel y apelmazar el overgrip. Funciona mejor aplicado en dosis pequeñas junto con muñequeras anchas y un overgrip seco tipo Tourna Grip que evacue la humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "cada-cuantos-partidos-cambiar-overgrip-tenis",
+    "overgrip-tacky-adherente-vs-dry-seco",
+    "ventajas-desventajas-grip-cuero-natural-raqueta"
+  ],
+  "wordCount": 1605,
+  "readTime": "8 min de lectura"
+}

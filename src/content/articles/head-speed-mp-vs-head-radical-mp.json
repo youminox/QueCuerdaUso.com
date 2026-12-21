@@ -1,0 +1,229 @@
+{
+  "id": 270,
+  "slug": "head-speed-mp-vs-head-radical-mp",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "raquetas-de-tenis",
+  "title": "Head Speed MP vs Head Radical MP: diferencias reales en pista",
+  "metaDescription": "¿Aro 100 polivalente (Speed MP) o aro 98 de precisión (Radical MP)? Tabla comparativa y veredicto según nivel y estilo.",
+  "primaryKeyword": "head speed mp vs head radical mp",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Speed MP",
+    "Head Radical MP",
+    "Head Gravity MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Raquetas de grafito 300 g (Auxetic)",
+    "recommendedTension": "22–25 kg (48–55 lbs)",
+    "gaugeOrWeight": "300 g sin encordar / Patrón 16x19",
+    "playerLevel": "Intermedio sólido, club competitivo y avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque ambas pesan 300 gramos sin encordar y comparten patrón 16x19, la Head Speed MP (aro 100 in²) ofrece un punto dulce más amplio, mayor potencia gratuita y facilidad defensiva, mientras que la Head Radical MP (aro 98 in²) aporta una precisión quirúrgica, ángulo de lanzamiento más bajo y un golpeo más conectado para jugadores que generan su propia velocidad.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Head Speed MP vs Head Radical MP (y alternativa Gravity MP)",
+    "headers": [
+      "Raqueta",
+      "Tamaño de aro",
+      "Peso / Balance",
+      "Patrón / Perfil",
+      "Fortaleza en pista"
+    ],
+    "rows": [
+      [
+        "Head Speed MP",
+        "100 in² (645 cm²)",
+        "300 g / 320 mm",
+        "16x19 / 23 mm constante",
+        "Polivalencia total, perdón y potencia fácil"
+      ],
+      [
+        "Head Radical MP",
+        "98 in² (630 cm²)",
+        "300 g / 320 mm",
+        "16x19 / 20-23-21 mm",
+        "Control direccional, toque y juego agresivo"
+      ],
+      [
+        "Head Gravity MP",
+        "100 in² (645 cm²)",
+        "295 g / 325 mm",
+        "16x20 / 22 mm",
+        "Punto dulce alto, tacto blando y confort"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Speed MP",
+      "badge": "La más polivalente y permisiva",
+      "bestFor": "Jugadores de club e intermedios-avanzados que buscan un equilibrio redondo entre potencia, efecto y perdón",
+      "stringOrGearType": "Raqueta de grafito Auxetic de aro 100",
+      "gaugeOrWeight": "300 g sin encordar (aprox. 318 g encordada)",
+      "tensionOrSpec": "Patrón 16x19 abierto · Rigidez ~60–62 RA",
+      "priceRange": "200–250 € / $",
+      "keySpecs": [
+        "Cabeza de 645 cm² (100 in²) con punto dulce generoso en golpes descentrados",
+        "Marco de perfil uniforme de 23 mm que equilibra estabilidad y salida",
+        "Tecnología Auxetic para un tacto más conectado y amortiguado",
+        "Fácil generación de topspin y defensa cómoda desde el fondo"
+      ],
+      "pros": [
+        "Se adapta a prácticamente cualquier estilo de juego sin puntos débiles",
+        "Ayuda en defensa cuando llegas forzado de revés o restando primeros saques",
+        "Más permisiva y cómoda para el brazo que muchas rivales de 100 in²"
+      ],
+      "cons": [
+        "Swingweight algo elevado en ediciones recientes que pide buena preparación",
+        "Un pelín menos quirúrgica en tiros planos cerca de las líneas que la Radical"
+      ],
+      "analysis": "La Head Speed MP es una de las raquetas más recomendables del mercado porque no te obliga a jugar perfecto para sacar buenos golpes. Con su aro de 100 pulgadas cuadradas, un patrón 16x19 espaciado y una rigidez moderada cercana a 60 RA, ofrece una mezcla muy natural de profundidad gratuita y control suficiente para cerrar puntos. En pista notas que la bola sale con alegría al pelotear con efecto liftado y que los bloqueos defensivos cruzan la red con facilidad. Si buscas una sola raqueta capaz de acompañarte desde nivel intermedio hasta competición regional sin castigar el codo, la Speed MP es una apuesta sumamente segura.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    },
+    {
+      "name": "Head Radical MP",
+      "badge": "Precisión y control agresivo",
+      "bestFor": "Tenistas de ataque y todo-terreno con swing completo que priorizan colocar la bola con exactitud",
+      "stringOrGearType": "Raqueta de grafito Auxetic de aro 98 y perfil variable",
+      "gaugeOrWeight": "300 g sin encordar (aprox. 317 g encordada)",
+      "tensionOrSpec": "Patrón 16x19 más cerrado en el centro · Perfil 20/23/21 mm",
+      "priceRange": "195–245 € / $",
+      "keySpecs": [
+        "Aro de 630 cm² (98 in²) que concentra la respuesta y mejora la maniobrabilidad",
+        "Cuerdas centrales ligeramente más juntas para un control direccional superior",
+        "Ángulo de lanzamiento más bajo y predecible en golpes planos y cortados",
+        "Gran estabilidad en la red para volear bolas rápidas"
+      ],
+      "pros": [
+        "Control sobresaliente cuando aceleras el brazo al 100 % sin miedo a pasarte de largo",
+        "Más ágil en el aire en intercambios rápidos de volea y restos bloqueados",
+        "Excelente conexión con la bola en dejadas y revés cortado"
+      ],
+      "cons": [
+        "Exige mejor centrado de bola y piernas activas que la Speed MP",
+        "Ofrece menos potencia gratuita en golpes defensivos fuera de posición"
+      ],
+      "analysis": "La Head Radical MP comparte exactamente el mismo peso (300 g) y balance (320 mm) que la Speed MP sobre el papel, pero en la pista se comporta como una herramienta más afilada y exigente. Su cabeza de 98 pulgadas cuadradas y la mayor densidad de cuerdas en el centro del patrón 16x19 producen una trayectoria más tensa y directa, ideal para quienes golpean plano o con liftado moderado y quieren sentir exactamente dónde va cada tiro. Además, se mueve ligeramente más rápido por el aire al sacar o volear. Si ya generas tu propia velocidad de bola y a veces sientes que las raquetas de aro 100 te despiden demasiado en momentos de tensión, la Radical MP te dará la confianza extra para atacar las líneas.",
+      "queryES": "Head Radical MP raqueta tenis",
+      "queryUS": "Head Radical MP tennis racquet"
+    },
+    {
+      "name": "Head Gravity MP",
+      "badge": "Alternativa de tacto blando",
+      "bestFor": "Jugadores que buscan un marco aún más flexible para cuidar el brazo con gran punto dulce",
+      "stringOrGearType": "Raqueta de grafito Auxetic aro 100 redondeado",
+      "gaugeOrWeight": "295 g sin encordar",
+      "tensionOrSpec": "Patrón 16x20 · Rigidez baja (~59 RA)",
+      "priceRange": "190–235 € / $",
+      "keySpecs": [
+        "Forma de aro más redondeada en la parte superior para ampliar el punto dulce",
+        "Patrón 16x20 que aporta un plus de control sobre un 16x19 tradicional",
+        "Marco muy flexible y cómodo para muñecas y codos sensibles",
+        "Peso de 295 g fácil de personalizar con algo de plomo si hace falta"
+      ],
+      "pros": [
+        "Tacto sedoso y excepcional absorción de vibraciones",
+        "Control muy noble gracias a sus 20 cuerdas horizontales",
+        "Punto dulce amplio en la zona alta del tamiz"
+      ],
+      "cons": [
+        "Menor potencia gratuita que la Speed MP en saques planos",
+        "Pide un swing fluido para sacar profundidad constante"
+      ],
+      "analysis": "Si te gusta la polivalencia de la Speed MP pero quieres un punto extra de control y un tacto todavía más suave, la Head Gravity MP es la tercera opción lógica dentro de la marca. Su cabeza en forma de lágrima redondeada sitúa el punto dulce un poco más arriba, justo donde impactan los jugadores modernos con empuñadura semi-oeste, y su patrón 16x20 frena ligeramente la salida de bola frente a la Speed. Con 295 gramos resulta muy manejable y deja margen para añadir un par de gramos de tungsteno si deseas mayor aplomo.",
+      "queryES": "Head Gravity MP raqueta tenis",
+      "queryUS": "Head Gravity MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Aro 100 vs Aro 98: qué cambia realmente cuando estás bajo presión",
+      "level": 2,
+      "paragraphs": [
+        "En un peloteo cómodo de calentamiento, la diferencia entre los 645 cm² de la Speed MP y los 630 cm² de la Radical MP puede parecer sutil. La brecha real aparece en el tercer set, cuando llevas dos horas corriendo y llegas medio paso tarde a una bola abierta de revés. En ese escenario, la Speed MP perdona mucho mejor el impacto descentrado y mantiene la bola profunda al otro lado.",
+        "Por el contrario, cuando tienes tiempo para plantar los pies y atacar una bola corta dentro de la pista, la Radical MP ofrece una precisión superior. Su aro más compacto concentra la rigidez torsional y evita el efecto trampolín excesivo, permitiéndote apuntar cerca de las líneas con total seguridad."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "En la Radical MP conviene usar calibres finos de poliéster (1.20 o 1.25 mm) a 21–23 kg para aprovechar su control sin ahogar la salida de bola; en la Speed MP puedes subir a 23–24 kg si buscas contener potencia."
+      }
+    },
+    {
+      "heading": "Potencia, spin y ángulo de lanzamiento en ambos modelos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas declaran un patrón 16x19, la distribución de las cuerdas no es idéntica. La Speed MP presenta casillas centrales algo más abiertas y un perfil constante de 23 mm, lo que genera un ángulo de lanzamiento medio-alto y facilita imprimir topspin con bola pesada y alta sobre la red.",
+        "La Radical MP cierra ligeramente las cuerdas en el punto dulce y utiliza un perfil variable (20/23/21 mm). El resultado es una trayectoria más baja y penetrante, fantástica para golpes planos, contragolpes rápidos, reveses cortados rasantes y voleas profundas."
+      ],
+      "bullets": [
+        "Speed MP: mayor parábola, más fácil pasar la bola alta y pesada desde atrás.",
+        "Radical MP: trayectoria más tensa, ideal para jugar agresivo dentro de la pista.",
+        "En el saque: la Speed MP da algo más de velocidad fácil y spin; la Radical MP destaca en colocación."
+      ]
+    },
+    {
+      "heading": "Maniobrabilidad, swingweight y fatiga en partidos largos",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que sorprende a muchos jugadores al comparar fichas técnicas es que la Speed MP suele tener un swingweight ligeramente superior al de la Radical MP (en torno a 328–330 frente a ~323–325 encordadas), a pesar de pesar ambas 300 gramos en vacío. Esto hace que la Speed se sienta muy sólida en los intercambios de fondo, pero un punto más pesada al moverla rápido en la red.",
+        "La Radical MP atraviesa el aire con mayor ligereza gracias a su aro más estrecho y menor inercia en la punta, lo que se agradece especialmente si juegas dobles con frecuencia o tienes un estilo de saque y volea."
+      ]
+    },
+    {
+      "heading": "Qué cordaje elegir para sacar el máximo partido a cada marco",
+      "level": 2,
+      "paragraphs": [
+        "En la Head Speed MP funcionan de maravilla poliésteres de control y efectos como Head Lynx Tour 1.25, Solinco Hyper-G 1.25 o Babolat RPM Blast a 22–24 kg, aprovechando el patrón abierto para morder la pelota sin perder dirección.",
+        "En la Head Radical MP es mejor no pasarse de tensión: un monofilamento suave como Head Hawk Touch 1.25 o Wilson Revolve 1.25 entre 21 y 23 kg —o incluso un híbrido con multifilamento en las horizontales— mantiene vivo el punto dulce y maximiza su tacto exquisito."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Decisión rápida: Speed MP o Radical MP según tu nivel",
+    "paragraphs": [
+      "Compra la Head Speed MP si eres un jugador intermedio en progresión o de club competitivo que busca una raqueta polivalente, generosa en defensa y capaz de ayudarte a mantener la bola profunda cuando estás cansado.",
+      "Compra la Head Radical MP si tienes técnica consolidada, aceleras bien el brazo en cada golpe, juegas agresivo buscando las líneas o subes con frecuencia a la red y valoras la precisión y maniobrabilidad por encima de la potencia gratuita."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es más difícil jugar con la Head Radical MP que con la Speed MP?",
+      "answer": "Sí, ligeramente. Su aro de 98 pulgadas cuadradas tiene un punto dulce algo más compacto y menos salida gratuita que el aro 100 de la Speed MP, por lo que exige un juego de pies más atento y centrar mejor los impactos."
+    },
+    {
+      "question": "¿Cuál de las dos es mejor para cuidar el codo?",
+      "answer": "Ambas tienen una rigidez bastante amigable (alrededor de 60–64 RA según generación) gracias a la tecnología Auxetic. No obstante, el aro más grande y el mayor perdón en descentrados de la Speed MP suelen transmitir menos vibraciones secas en días malos, aunque la Gravity MP es aún más blanda."
+    },
+    {
+      "question": "¿Sirven los mismos pesos de 300 g para un jugador principiante?",
+      "answer": "Para un principiante puro, 300 gramos sin encordar pueden resultar exigentes tras una hora de juego. Si estás empezando, es preferible valorar las versiones más ligeras (Speed MP L de 280 g o Radical Team de 280 g) antes de pasar a los 300 gramos."
+    },
+    {
+      "question": "¿Qué talla de puño (L2, L3, L4) elegir al comprar Head en Amazon?",
+      "answer": "La mayoría de hombres adultos utilizan talla L3 (4 3/8), mientras que mujeres y jugadores con manos pequeñas suelen encajar mejor en L2 (4 1/4). Recuerda que siempre puedes engrosar un puño L2 añadiendo un overgrip extra, pero no puedes adelgazar un L4."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "mejores-raquetas-yonex-ezone-vcore-percept",
+    "mejores-raquetas-tecnifibre-dunlop-comparativa",
+    "babolat-pure-drive-vs-babolat-pure-aero"
+  ],
+  "wordCount": 1771,
+  "readTime": "9 min de lectura"
+}

@@ -1,0 +1,188 @@
+{
+  "id": 228,
+  "slug": "mantenimiento-bateria-rodillos-lanzapelotas-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Mantenimiento de batería y limpieza de rodillos en una lanzapelotas",
+  "metaDescription": "Cómo retirar restos de fieltro y polvo de tierra batida de las ruedas lanzadoras y conservar la batería al máximo durante años.",
+  "primaryKeyword": "mantenimiento bateria rodillos lanzapelotas tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Slinger Bag Grand Slam Pack",
+    "Spinshot Player",
+    "Lobster Elite Two"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento de lanzapelotas",
+    "recommendedTension": "Carga 40–80 % en almacenamiento (Litio)",
+    "gaugeOrWeight": "Baterías SLA 12V o Litio-Ion",
+    "playerLevel": "Clubes, entrenadores y uso particular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener una máquina lanzapelotas en perfecto estado, limpia las ruedas lanzadoras cada 10–15 sesiones con un cepillo seco o paño ligeramente humedecido (nunca con disolventes) para retirar restos de fieltro y polvo de arcilla. En cuanto a la batería, recarga las de plomo-ácido (SLA) justo tras cada uso y guarda las de litio al 50–60 % de carga si no vas a usarlas en semanas.",
+  "products": [
+    {
+      "name": "Spinshot Player",
+      "badge": "Acceso sencillo a rodillos y batería",
+      "bestFor": "Jugadores exigentes que entrenan con programación móvil y buscan mantenimiento rápido",
+      "stringOrGearType": "Lanzapelotas programable de doble rodillo",
+      "gaugeOrWeight": "19–22 kg (según batería SLA o Litio) / 120 pelotas",
+      "tensionOrSpec": "Batería extraíble de 12V / Control por app",
+      "priceRange": "1.650–2.100 €/$",
+      "keySpecs": [
+        "Doble rodillo lanzador para topspin, plano y cortado",
+        "Jaula metálica interna accesible para limpiar pelusa y arena",
+        "Opción de batería externa o interna intercambiable",
+        "Autonomía aproximada de 2 a 3 horas por carga"
+      ],
+      "pros": [
+        "Acceso cómodo a la zona de disparo para retirar restos de fieltro",
+        "Posibilidad de sustituir la batería fácilmente al final de su vida útil",
+        "Gran consistencia de disparo cuando los rodillos están limpios"
+      ],
+      "cons": [
+        "En versiones con batería de plomo SLA el peso total supera los 21 kg",
+        "Requiere aspirar el carrusel inferior tras sesiones en tierra batida"
+      ],
+      "analysis": "La Spinshot Player muestra por qué el mantenimiento preventivo marca la precisión de una máquina de doble rodillo. Al generar tanto efecto liftado como cortado variando la velocidad relativa de sus dos ruedas, cualquier acumulación desigual de goma amarilla o polvo de tierra batida sobre uno de los rodillos altera el punto de bote en el otro lado de la red. Con una limpieza rápida cada pocas sesiones y respetando el ciclo de carga de su batería de 12V, la máquina conserva su velocidad nominal durante años.",
+      "queryES": "Spinshot Player maquina lanzapelotas tenis",
+      "queryUS": "Spinshot Player tennis ball machine"
+    },
+    {
+      "name": "Lobster Elite Two",
+      "badge": "Chasis robusto y batería de larga duración",
+      "bestFor": "Entrenadores y jugadores frecuentes que priorizan fiabilidad mecánica",
+      "stringOrGearType": "Lanzapelotas de doble rodillo con oscilación triple",
+      "gaugeOrWeight": "20 kg / Capacidad 150 pelotas",
+      "tensionOrSpec": "Autonomía 4–8 horas / Cargador inteligente",
+      "priceRange": "1.800–2.250 €/$",
+      "keySpecs": [
+        "Cargador inteligente que corta al completar la carga",
+        "Ruedas lanzadoras de alta fricción resistentes al desgaste",
+        "Carcasa rígida de polietileno fácil de aspirar",
+        "Batería de alta capacidad para jornadas largas en club"
+      ],
+      "pros": [
+        "Autonomía sobresaliente para varias sesiones sin recargar",
+        "Cargador con protección frente a sobrecargas",
+        "Construcción muy duradera frente a polvo y traslados"
+      ],
+      "cons": [
+        "No conviene dejarla descargada en el maletero tras agotar la batería",
+        "Limpiar el fondo de la tolva exige desmontar o inclinar la unidad con cuidado"
+      ],
+      "analysis": "En máquinas de alta autonomía como la Lobster Elite Two, el mayor enemigo de la batería no es el uso frecuente, sino el olvido durante los meses de invierno o vacaciones. Si utilizas una máquina con batería de plomo-ácido sellada (SLA) y la dejas descargada en un garaje frío durante dos meses, las placas se sulfatan y pierden la mitad de su capacidad de forma irreversible. Usar su cargador inteligente y realizar recargas de mantenimiento mensuales alarga enormemente la vida útil del conjunto.",
+      "queryES": "Lobster Elite Two lanzapelotas tenis",
+      "queryUS": "Lobster Elite Two tennis ball machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo limpiar los rodillos lanzadores sin dañar la goma",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que una pelota pasa entre los rodillos de la máquina, la fricción arranca microfibras de fieltro y las presiona junto con restos de goma amarilla y polvo de la pista sobre la superficie de las ruedas. Con el paso de las semanas se forma una costra lisa y brillante que reduce el agarre. El síntoma inmediato en pista es evidente: la máquina empieza a lanzar más corto, pierde efecto liftado o falla pelotas de forma aleatoria.",
+        "Para limpiarlos de forma segura, apaga siempre la máquina y desconecta la batería si es extraíble. Retira primero la pelusa suelta del conducto con una aspiradora. Después, gira manualmente los rodillos y frota la superficie con un cepillo de nailon firme o un paño ligeramente humedecido en agua tibia con una gota de jabón neutro. En rodillos muy cristalizados por goma incrustada, una lija muy fina (grano 400 o 600) pasada suavemente a mano devuelve la textura mate original, pero evita siempre disolventes químicos como acetona o aguarrás, que resecan y agrietan el poliuretano."
+      ],
+      "bullets": [
+        "Frecuencia recomendada: limpieza superficial con aspiradora cada 5 sesiones; limpieza de rodillos cada 10–15 sesiones.",
+        "Prohibido: lubricantes, sprays WD-40 sobre las ruedas lanzadoras o disolventes agresivos.",
+        "Revisa también el plato giratorio inferior para retirar trozos de ramas, piedrecitas o tapones de arcilla."
+      ]
+    },
+    {
+      "heading": "Cuidado de la batería según sea Plomo-Ácido (SLA) o Litio-Ion",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al mantener una lanzapelotas es tratar todas las baterías igual. Las máquinas tradicionales suelen montar baterías de plomo-ácido selladas (SLA de 12V), mientras que los modelos portátiles modernos (como Slinger Bag o versiones Lite/Pro actuales) emplean baterías de iones de litio. Ambas tecnologías tienen reglas de conservación opuestas en cuanto al almacenamiento.",
+        "Una batería de plomo-ácido (SLA) odia quedarse descargada: debes enchufarla nada más llegar a casa y dejarla cargada al 100 % siempre que la guardes. Si pasa semanas sin usarse, conéctala una vez al mes. Por el contrario, una batería de litio sufre si permanece meses al 100 % de carga en un sitio caluroso; si vas a parar un mes o más, lo óptimo es almacenarla entre el 40 % y el 60 % de carga en un lugar fresco y seco."
+      ],
+      "table": {
+        "caption": "Protocolo de carga y almacenamiento según tipo de batería",
+        "headers": [
+          "Tipo de batería",
+          "Tras cada entrenamiento",
+          "Parada larga (+1 mes)",
+          "Temperatura de guardado",
+          "Error fatal a evitar"
+        ],
+        "rows": [
+          [
+            "Plomo-Ácido sellada (SLA 12V)",
+            "Cargar al 100 % de inmediato",
+            "Mantener al 100 % (recarga mensual)",
+            "10 °C – 25 °C",
+            "Dejarla descargada varios días (sulfatación)"
+          ],
+          [
+            "Iones de Litio (Li-Ion)",
+            "Cargar al 80–100 % si juegas pronto",
+            "Guardar al 40–60 % de carga",
+            "15 °C – 22 °C",
+            "Dejarla al 100 % en coche al sol o descargar a 0 %"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Limpieza del carrusel, sensores y rejillas de ventilación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando entrenas en tierra batida, el polvo fino rojo no solo ensucia los rodillos: se introduce en el motor del carrusel alimentador, en las guías del oscilador lateral y en las rejillas de refrigeración de la placa electrónica. Al terminar la sesión en arcilla, inclina ligeramente la tolva vacía y da unos golpes suaves al chasis en el exterior antes de guardarla en el coche.",
+        "Una vez al mes, utiliza aire comprimido a baja presión o una aspiradora con cepillo suave para limpiar las rejillas de ventilación y el hueco bajo el plato giratorio. Si notas que la máquina tarda más en alimentar una pelota o hace un chirrido rítmico al girar el carrusel, suele haber arena acumulada bajo el disco alimentador."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Nunca dejes la lanzapelotas dentro del maletero del coche en verano tras entrenar. Superar los 45–50 °C acelera de forma drástica la degradación química de las baterías de litio y deforma el plástico de las tolvas cargadas de peso."
+      }
+    },
+    {
+      "heading": "Cuándo toca cambiar los rodillos o la batería",
+      "level": 2,
+      "paragraphs": [
+        "Con un mantenimiento correcto, una batería SLA suele ofrecer entre 250 y 400 ciclos (2 a 3 años de uso frecuente), mientras que una batería de litio supera fácilmente los 500–800 ciclos. Sabrás que la batería está agotada cuando, tras una carga completa, la máquina cae de velocidad a los veinte minutos de empezar a disparar.",
+        "Respecto a los rodillos, su vida útil suele superar las 30.000 o 50.000 pelotas lanzadas. Solo conviene sustituirlos si presentan grietas profundas, desgaste irregular en un lateral o si tras limpiarlos siguen patinando con pelotas nuevas y secas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dejar la lanzapelotas enchufada toda la semana al cargador inteligente?",
+      "answer": "En baterías SLA con cargador inteligente de mantenimiento sí puede hacerse puntualmente, aunque es más seguro desconectarla una vez alcanzado el 100 % y hacer una recarga breve cada 3 o 4 semanas. En baterías de litio nunca debe dejarse enchufada indefinidamente."
+    },
+    {
+      "question": "¿Sirve usar alcohol isopropílico para limpiar las ruedas lanzadoras?",
+      "answer": "Un paño apenas humedecido con agua y jabón neutro es la opción más segura para goma y poliuretano. El alcohol isopropílico aplicado de forma ocasional evapora rápido y retira grasa, pero si se abusa de él puede resecar ciertos compuestos de caucho."
+    },
+    {
+      "question": "¿Por qué la máquina dispara más flojo al principio cuando hace mucho frío?",
+      "answer": "Por debajo de 8 °C tanto las baterías (especialmente las de plomo y litio) entregan menos voltaje instantáneo como las pelotas están más duras. Guarda la máquina y las pelotas dentro de casa antes de ir a la pista en invierno."
+    },
+    {
+      "question": "¿Cómo sé si mi batería es de litio o de plomo-ácido?",
+      "answer": "Comprueba la etiqueta del cargador o el compartimento de la batería: las de plomo (SLA) suelen ser bloques negros pesados de 3 a 5 kg etiquetados como '12V Sealed Lead Acid / AGM', mientras que las de litio pesan menos de 1.5 kg y especifican 'Li-Ion'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "como-encordar-raqueta-tenis-en-casa-paso-a-paso",
+    "como-hacer-nudo-parnell-y-starting-knot-tenis",
+    "encordado-2-nudos-vs-4-nudos-diferencias"
+  ],
+  "wordCount": 1441,
+  "readTime": "7 min de lectura"
+}

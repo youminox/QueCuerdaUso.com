@@ -1,0 +1,269 @@
+{
+  "id": 99,
+  "slug": "head-speed-mp-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "raquetas-de-tenis",
+  "title": "Head Speed MP: análisis de la raqueta polivalente más equilibrada",
+  "metaDescription": "Evaluamos Head Speed MP (300 g · 16x19): tecnología Auxetic, balance entre control y potencia, tensión recomendada y rivales directos en Amazon.",
+  "primaryKeyword": "head speed mp analisis opiniones",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Speed MP",
+    "Wilson Clash 100",
+    "Yonex EZONE 100",
+    "Head Radical MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Grafito con tecnología Auxetic",
+    "recommendedTension": "22–26 kg (48–57 lbs)",
+    "gaugeOrWeight": "300 g sin encordar · Aro 100\"",
+    "playerLevel": "Intermedio a Competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Head Speed MP (300 g, aro 100 pulgadas cuadradas y patrón 16x19) es una de las raquetas más equilibradas del mercado para tenis moderno. Combina una manejabilidad fluida desde cualquier zona de la pista con un control notable para su tamaño de cabeza, ofreciendo potencia accesible sin perder tacto gracias a su perfil de 23 mm y construcción Auxetic.",
+  "comparisonTable": {
+    "caption": "Comparativa de Head Speed MP frente a sus rivales directos de 295–300 gramos",
+    "headers": [
+      "Modelo",
+      "Peso sin encordar",
+      "Aro y Patrón",
+      "Rigidez aprox.",
+      "Perfil de juego ideal"
+    ],
+    "rows": [
+      [
+        "Head Speed MP",
+        "300 g",
+        "100\" · 16x19",
+        "60–62 RA",
+        "Polivalente all-court con ritmo moderno"
+      ],
+      [
+        "Wilson Clash 100",
+        "295 g",
+        "100\" · 16x19",
+        "55–57 RA",
+        "Máximo confort articular y flexibilidad"
+      ],
+      [
+        "Yonex EZONE 100",
+        "300 g",
+        "100\" · 16x19",
+        "67–68 RA",
+        "Potencia fácil, punto dulce amplio y saque"
+      ],
+      [
+        "Head Radical MP",
+        "300 g",
+        "98\" · 16x19",
+        "64–65 RA",
+        "Precisión quirúrgica y mayor control direccional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Speed MP",
+      "badge": "Análisis principal",
+      "bestFor": "Tenistas intermedios y avanzados que buscan equilibrio total entre control, spin y potencia",
+      "stringOrGearType": "Raqueta de competición polivalente (Grafito / Auxetic)",
+      "gaugeOrWeight": "300 g (sin encordar) · Balance 320 mm",
+      "tensionOrSpec": "22–26 kg (48–57 lbs) · Patrón 16x19",
+      "priceRange": "190–260 € / $220–279 USD",
+      "keySpecs": [
+        "Cabeza de 100 sq in (645 cm²) con amplio margen",
+        "Perfil constante de 23 mm para respuesta uniforme",
+        "Rigidez moderada (~60–62 RA) amable con el brazo",
+        "Tecnología Auxetic en el puente para mayor feedback"
+      ],
+      "pros": [
+        "Se adapta a golpes planos, liftados, defensa y voleas sin fisuras",
+        "Tacto conectado y menos rígido que otras raquetas de aro 100",
+        "Permite personalizar peso o cordaje fácilmente conforme subes de nivel"
+      ],
+      "cons": [
+        "No regala tanta potencia gratuita como una Babolat Pure Drive o EZONE 100",
+        "Exige completar el swing para sacar bolas muy pesadas en defensa"
+      ],
+      "analysis": "La Head Speed MP ocupa un lugar privilegiado en el tenis actual porque resuelve el dilema clásico entre potencia y control sin obligarte a renunciar a ninguno. Con 300 gramos sin encordar, balance a 320 mm (7 puntos Head Light) y un marco constante de 23 mm, la raqueta atraviesa el aire con soltura y te permite acelerar la muñeca tanto en derechas liftadas como en restos rápidos al cuerpo. Lo que realmente la diferencia de otras 100 pulgadas populares es su rigidez contenida alrededor de 60–62 RA combinada con la tecnología Auxetic en el corazón del marco: cuando impactas limpio en el centro, sientes exactamente hacia dónde sale la bola, sin esa sensación hueca o excesivamente rígida de marcos más potentes. En la red ofrece estabilidad suficiente para bloquear pelotas veloces, y en el saque responde con precisión tanto en primeros planos como en segundos con efecto kick.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    },
+    {
+      "name": "Wilson Clash 100",
+      "badge": "Alternativa más confortable",
+      "bestFor": "Jugadores de club que priorizan protección de codo y hombro con buena salida de bola",
+      "stringOrGearType": "Raqueta flexible de confort (Grafito / FORTYFIVE)",
+      "gaugeOrWeight": "295 g (sin encordar) · Balance 310 mm",
+      "tensionOrSpec": "21–25 kg (46–55 lbs) · Patrón 16x19",
+      "priceRange": "180–245 € / $219–269 USD",
+      "keySpecs": [
+        "Rigidez muy baja (~55–57 RA) que absorbe vibraciones",
+        "Balance muy Head Light (310 mm) para máxima maniobrabilidad",
+        "Aro de 100 sq in con buena tolerancia en descentrados",
+        "Ideal para combinar con poliéster suave o multifilamento"
+      ],
+      "pros": [
+        "Referencia indiscutible en comodidad articular",
+        "Muy rápida de mover en voleas y duelos de reflejos en la red",
+        "Genera buena profundidad con swings medios"
+      ],
+      "cons": [
+        "Sensación algo amortiguada y menos precisa ante golpes muy fuertes del rival",
+        "Menor estabilidad torsional si juegas contra pegadores pesados"
+      ],
+      "analysis": "Si comparas la Wilson Clash 100 con la Head Speed MP, el criterio decisivo es cuánto valoras la amortiguación frente a la precisión lineal. La Clash 100 pesa 295 gramos y tiene un balance claramente hacia el puño (310 mm), lo que la hace sentirse sumamente ágil en la mano desde el primer peloteo. Su flexión torsional y vertical es única, absorbiendo casi por completo el choque del impacto si vienes de molestias en el codo o el hombro. Sin embargo, cuando el ritmo de partido sube y necesitas redirigir bolas pesadas con precisión milimétrica, la Head Speed MP transmite mayor solidez estructural y una respuesta más predecible. Para tenistas de club que juegan tres veces por semana y cuidan sus articulaciones, Clash 100 es fantástica; para quienes compiten o buscan evolucionar técnicamente hacia golpes más agresivos, Speed MP tiene mayor techo.",
+      "queryES": "Wilson Clash 100 raqueta tenis",
+      "queryUS": "Wilson Clash 100 tennis racquet"
+    },
+    {
+      "name": "Yonex EZONE 100",
+      "badge": "Rival de potencia fácil",
+      "bestFor": "Jugadores agresivos que buscan profundidad automática y saque potente",
+      "stringOrGearType": "Raqueta de potencia moderna (Cabeza Isométrica)",
+      "gaugeOrWeight": "300 g (sin encordar) · Balance 320 mm",
+      "tensionOrSpec": "20–27 kg (45–60 lbs) · Patrón 16x19",
+      "priceRange": "210–270 € / $249–279 USD",
+      "keySpecs": [
+        "Forma de cabeza Isométrica con punto dulce ampliado",
+        "Perfil ancho (hasta 26 mm) para mayor retorno de energía",
+        "Rigidez media-alta (~67–68 RA) con buena amortiguación en el mango",
+        "Excelente estabilidad en saques y restos"
+      ],
+      "pros": [
+        "Potencia gratuita superior en golpes defensivos y pelotas forzadas",
+        "Punto dulce muy generoso en la zona alta del aro",
+        "Control de calidad milimétrico en peso y balance de fábrica"
+      ],
+      "cons": [
+        "Más fácil pasarse de largo si no cierras bien el golpe con efecto",
+        "Sensación más rígida y firme que la Speed MP"
+      ],
+      "analysis": "La Yonex EZONE 100 comparte exactamente los 300 gramos y el balance de 320 mm de la Head Speed MP, pero ofrece una personalidad distinta en pista. Gracias a su cabeza Isométrica y a un perfil más ancho en la zona media del aro, la EZONE 100 despide la pelota con mayor facilidad cuando llegas forzado a la esquina o cuando buscas ganar puntos gratis con el primer saque. En cambio, la Head Speed MP tiene un perfil más fino (23 mm constantes) y un marco más flexible, lo que te da una sensación más conectada con la pelota y un plus de control cuando aceleras al máximo o ejecutas dejadas y voleas cortadas. Si tu prioridad es la potencia fácil y un punto dulce enorme, EZONE 100 destaca; si prefieres modular tú mismo la velocidad y sentir mejor el contacto, Speed MP resulta más armónica.",
+      "queryES": "Yonex EZONE 100 raqueta tenis",
+      "queryUS": "Yonex EZONE 100 tennis racquet"
+    },
+    {
+      "name": "Head Radical MP",
+      "badge": "Hermana de mayor control",
+      "bestFor": "Tenistas all-court de nivel avanzado que buscan precisión en aro 98",
+      "stringOrGearType": "Raqueta de control moderno (Grafito / Auxetic)",
+      "gaugeOrWeight": "300 g (sin encordar) · Balance 320 mm",
+      "tensionOrSpec": "22–26 kg (48–57 lbs) · Patrón 16x19",
+      "priceRange": "185–250 € / $219–269 USD",
+      "keySpecs": [
+        "Cabeza compacta de 98 sq in (630 cm²)",
+        "Patrón 16x19 con espaciado más denso en el centro",
+        "Perfil variable 20/23/21 mm para estabilidad y tacto",
+        "Mayor precisión direccional en tiros planos"
+      ],
+      "pros": [
+        "Control superior en golpes paralelos y ataques a la línea",
+        "Excelente estabilidad en voleas y bloqueos de resto",
+        "Misma base de peso (300 g) que la Speed MP"
+      ],
+      "cons": [
+        "Menor margen de error en impactos descentrados",
+        "Requiere mejor colocación de pies para generar profundidad"
+      ],
+      "analysis": "Dentro de la propia gama de Head, la duda más frecuente es elegir entre la Speed MP y la Radical MP, ya que ambas marcan 300 gramos en la báscula y usan patrón 16x19. La clave está en el tamaño del aro y el espaciado de las cuerdas: la Speed MP monta una cabeza de 100 pulgadas con un patrón más abierto que facilita el liftado y perdona mejor cuando golpeas tarde o descentrado. La Radical MP reduce el aro a 98 pulgadas y concentra más las cuerdas en la zona dulce, entregando un golpeo más preciso y tenso, ideal para jugadores con buena técnica que disfrutan atacando la red o pegando más plano. Si buscas comodidad en partidos largos y polivalencia sin exigirte al cien por cien en cada apoyo, quédate con la Speed MP.",
+      "queryES": "Head Radical MP raqueta tenis",
+      "queryUS": "Head Radical MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Especificaciones reales en pista: por qué funciona el molde de 300 g y 23 mm",
+      "level": 2,
+      "paragraphs": [
+        "El éxito continuado de la Head Speed MP no es casualidad: responde a una combinación geométrica muy difícil de igualar. Su perfil constante de 23 milímetros evita los extremos habituales de otras familias: no es tan fino y exigente como un marco clásico de 20 mm, pero tampoco tan ancho y rígido como las raquetas de potencia pura de 26 mm. Esa medida intermedia permite que el marco flexe lo justo para darte información táctil en cada impacto.",
+        "Con un swingweight que suele situarse alrededor de 323–326 puntos ya encordada, la Speed MP tiene suficiente masa en movimiento para aguantar intercambios pesados desde el fondo de la pista, sin volverse lenta al preparar el revés o al reaccionar en una volea baja. Es una raqueta que acompaña tu evolución técnica desde un nivel intermedio sólido hasta competición de club o torneos federados."
+      ],
+      "bullets": [
+        "Tamaño de cabeza 100 sq in: margen amplio para golpes liftados y defensas en carrera.",
+        "Patrón 16x19 abierto: facilita el movimiento de las cuerdas (snapback) y la generación de topspin.",
+        "Balance 320 mm sin encordar: equilibrio ágil que no sobrecarga la muñeca en partidos largos."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "En la Head Speed MP evita encordar por encima de 25 kg con poliésteres muy rígidos: aprovecharás mucho mejor su flexibilidad natural trabajando entre 22 y 23,5 kg con un co-poliéster de 1.25 mm."
+      }
+    },
+    {
+      "heading": "Mejores cordajes y tensiones para la Head Speed MP",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una raqueta tan neutra y receptiva, el cordaje que elijas define por completo el carácter final de tu Head Speed MP. Si buscas potenciar su faceta de control y efecto desde el fondo, un monofilamento hexagonal como Head Lynx Tour 1.25 a 22–23 kg encaja como un guante, conteniendo la salida de bola cuando aceleras al máximo.",
+        "Si por el contrario juegas en pista rápida, prefieres sensaciones más suaves o quieres un punto extra de velocidad gratuita en golpes defensivos, opciones como Head Hawk Touch 1.25 (22–24 kg) o un montaje híbrido con multifilamento en las transversales (por ejemplo, Lynx Tour en verticales a 22 kg y Head Velocity MLT en horizontales a 23 kg) maximizan el confort sin perder precisión."
+      ],
+      "bullets": [
+        "Para máximo control y spin: Head Lynx Tour 1.25 o Solinco Hyper-G 1.25 entre 21,5 y 23 kg.",
+        "Para tacto y sensibilidad all-court: Head Hawk Touch 1.25 o Yonex PolyTour Pro 1.25 a 22–24 kg.",
+        "Para cuidar el brazo (confort): Head Velocity MLT 1.30 o Tecnifibre X-One Biphase a 24–25 kg."
+      ]
+    },
+    {
+      "heading": "Comparativa rápida: Speed MP vs Speed Pro y Speed Team",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la familia Speed conviene no confundir las versiones. La Speed Pro sube a 310 gramos sin encordar y utiliza un patrón cerrado 18x20, lo que la convierte en una herramienta fantástica para jugadores avanzados con gran preparación física que pegan plano y buscan el máximo control, pero resulta pesada y exigente para la mayoría de tenistas de club.",
+        "En el extremo opuesto, la Speed Team baja a 285 gramos y ofrece un perfil ligeramente más ancho (25 mm), pensada para jugadores en progresión o quienes prefieren un marco más ligero y fácil de acelerar. La Speed MP de 300 gramos se mantiene en el punto dulce exacto de la gama, siendo la más recomendable para ocho de cada diez jugadores adultos."
+      ]
+    },
+    {
+      "heading": "¿Merece la pena comprar la Head Speed MP sin encordar en Amazon?",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de tiendas especializadas y vendedores oficiales dentro de Amazon, la Head Speed MP se comercializa sin encordar (unstrung), que es precisamente como conviene adquirir una raqueta de esta categoría. Los encordados básicos de fábrica suelen llevar meses tensados en almacén y utilizan nailon económico que no refleja en absoluto el rendimiento real del marco.",
+        "Antes de confirmar tu compra, verifica únicamente la talla correcta del puño (Grip L2 = 4 1/4, L3 = 4 3/8, L4 = 4 1/2) y añade un set de cordaje acorde a tu nivel para llevarla a tu encordador de confianza. Con un buen encordado adaptado a tu tensión, tendrás raqueta para varias temporadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de elegir tu Head Speed MP",
+    "paragraphs": [
+      "Comprueba tu talla de grip midiendo la distancia desde el pliegue medio de la palma hasta la punta del dedo anular, o dejando el espacio justo de un dedo índice entre las puntas de los dedos y la palma al empuñar. En España y Latinoamérica, la talla L3 (4 3/8) es la más habitual en hombres y la L2 (4 1/4) en mujeres o jugadores que prefieren añadir dos sobregrips.",
+      "Si dudas entre versiones de años recientes (Auxetic vs Auxetic 2.0), ambas mantienen la misma filosofía de molde y jugabilidad: puedes aprovechar ofertas de la generación anterior sin miedo a perder prestaciones, invirtiendo el ahorro en bobinas de cordaje o bolas de calidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Para qué nivel de jugador es recomendable la Head Speed MP?",
+      "answer": "Es ideal desde un nivel intermedio consolidado (que ya domina la técnica básica de golpes y pelotea con regularidad) hasta jugadores avanzados y de competición que buscan un marco de 300 gramos manejable, estable y fácil de personalizar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Head Speed MP y Head Speed Pro?",
+      "answer": "La Speed MP pesa 300 g sin encordar y tiene patrón 16x19, ofreciendo más facilidad para generar efecto, mayor potencia gratuita y mejor maniobrabilidad. La Speed Pro pesa 310 g y monta patrón 18x20, priorizando el control milimétrico para jugadores de nivel muy alto y gran condición física."
+    },
+    {
+      "question": "¿A qué tensión se debe encordar la Head Speed MP?",
+      "answer": "El rango recomendado por el fabricante es de 22 a 26 kg (48–57 lbs). Si montas un cordaje de poliéster, lo más recomendable es trabajar entre 21,5 y 23,5 kg; si usas multifilamento o tripa sintética, puedes subir a 24–25,5 kg."
+    },
+    {
+      "question": "¿Viene encordada la Head Speed MP al comprarla online?",
+      "answer": "Por norma general, las raquetas de gama alta de 300 gramos como la Head Speed MP se venden sin encordar y sin funda rígida, salvo promociones específicas de tienda. Revisa siempre la descripción del vendedor antes de finalizar el pedido."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "raqueta-grafito-vs-compuesto-vs-aluminio",
+    "comprar-raqueta-encordada-vs-sin-encordar-amazon",
+    "babolat-pure-aero-100-analisis"
+  ],
+  "wordCount": 2225,
+  "readTime": "11 min de lectura"
+}

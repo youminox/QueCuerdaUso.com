@@ -1,0 +1,204 @@
+{
+  "id": 87,
+  "slug": "tension-cordaje-invierno-frio-vs-verano-calor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cómo ajustar la tensión del cordaje en invierno (frío) vs verano (calor)",
+  "metaDescription": "La temperatura y la altitud endurecen la pelota y las cuerdas: cuántos kilos bajar con frío húmedo y cuánto subir en verano seco.",
+  "primaryKeyword": "tension cordaje tenis invierno frio verano",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Luxilon Element 1.25",
+    "Wilson Super Tour 9 Pack"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Ajuste estacional de tensión",
+    "recommendedTension": "-1,5 kg en frío / +1 kg en calor",
+    "gaugeOrWeight": "1.20 mm a 1.30 mm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En invierno con frío (por debajo de 12 °C) conviene bajar la tensión del cordaje entre 1 y 2 kg (2 a 4 lbs) respecto a tu ajuste habitual, ya que tanto el polímero de la cuerda como el caucho de la pelota se endurecen y pierden rebote. En verano con calor seco (por encima de 28 °C), sube entre 0,5 y 1,5 kg para compensar la mayor elasticidad y evitar que la bola vuele larga.",
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Gran opción para invierno",
+      "bestFor": "Jugadores de poliéster que buscan mantener confort y salida de bola en meses fríos",
+      "stringOrGearType": "Monofilamento poliéster de baja rigidez",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "12–16 € / $14–17 USD (set 12 m)",
+      "keySpecs": [
+        "Baja rigidez dinámica frente a poliésteres perfilados",
+        "Buena respuesta elástica a temperaturas frescas",
+        "Disponible también en calibre 1.20 mm para mayor viveza",
+        "Amable con muñeca y antebrazo en bolas pesadas"
+      ],
+      "pros": [
+        "No se vuelve una tabla cuando baja el termómetro por debajo de 10 °C",
+        "Facilita la profundidad cuando la pista está lenta y húmeda",
+        "Buena retención de tensión para entrenamientos semanales"
+      ],
+      "cons": [
+        "En pleno verano a más de 32 °C pide subir 1 kg o pasar a 1.30 mm",
+        "Menos mordida que un cordaje con aristas muy marcadas"
+      ],
+      "analysis": "Cuando llega el otoño o el invierno y juegas al aire libre con temperaturas por debajo de los 12 °C, los monofilamentos rígidos suelen volverse incómodos y exigentes para el codo. Yonex PolyTour Pro 1.25 destaca precisamente porque su compuesto mantiene una elasticidad más amable en frío. Si normalmente juegas en verano con un poliéster firme a 23 kg, probar PolyTour Pro 1.25 a 21 kg durante los meses fríos te devolverá el punto dulce amplio y la profundidad sin castigar las articulaciones.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 125 tennis string"
+    },
+    {
+      "name": "Luxilon Element 1.25",
+      "badge": "Confort térmico todo el año",
+      "bestFor": "Tenistas que alternan pistas cubiertas frías y partidos exteriores con cambios de clima",
+      "stringOrGearType": "Monofilamento suave con tecnología Multi-Mono",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "17–21 € / $19–22 USD (set 12 m)",
+      "keySpecs": [
+        "Construcción Multi-Mono de tacto cercano al multifilamento",
+        "Excelente absorción de vibraciones en impactos fríos",
+        "Superficie lisa para un retorno limpio de las cuerdas",
+        "Ideal para raquetas de rigidez media o alta"
+      ],
+      "pros": [
+        "Comodidad sobresaliente en días fríos y húmedos",
+        "Muy buen toque en dejadas y voleas cuando la pelota pesa",
+        "Menos exigente físicamente que un co-poliéster estándar"
+      ],
+      "cons": [
+        "Precio superior al de otros monofilamentos suaves",
+        "Menor durabilidad si eres un rompedor muy agresivo"
+      ],
+      "analysis": "Luxilon Element 1.25 es una solución excelente si buscas un monofilamento que no te pase factura cuando juegas temprano por la mañana en invierno. Su estructura Multi-Mono suaviza el choque inicial con la pelota fría —que en pista húmeda pesa bastante más— y mantiene un nivel de control muy superior al de un nailon convencional. Bajar un kilo en invierno con Element convierte cualquier raqueta de control en un marco sumamente dócil.",
+      "queryES": "Luxilon Element 1.25 cordaje tenis",
+      "queryUS": "Luxilon Element 125 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Física de la pista: qué ocurre con la pelota y la cuerda según la temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores achacan a un mal día propio el hecho de que la pelota no corra en enero o que todos los golpes se marchen largos en julio, cuando en realidad la física térmica está alterando todo el sistema raqueta-cordaje-pelota. En invierno, el aire frío es más denso y frena ligeramente el vuelo de la bola; al mismo tiempo, el gas presurizado del interior de la pelota pierde presión relativa y la goma se vuelve más dura, reduciendo el bote y el tiempo de contacto.",
+        "De forma paralela, las cuerdas de poliéster sufren una contracción térmica y aumentan su rigidez estructural cuando baja la temperatura. En verano ocurre exactamente lo contrario: el calor expande el gas interno de la pelota, hace la goma más reactiva y ablanda los copolímeros del encordado, acelerando el efecto trampolín y la pérdida de tensión estática."
+      ],
+      "bullets": [
+        "Frío (<12 °C): aire más denso, pelota más pesada y cuerda más rígida.",
+        "Calor (>28 °C): aire más ligero, pelota más viva y cuerda más elástica.",
+        "Altitud (>800 m): menor presión atmosférica; la bola vuela más rápido y exige subir 1–1,5 kg."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si compites en invierno al aire libre y guardas la raqueta en un ambiente frío antes de jugar, calienta 10 minutos peloteando suave antes de acelerar al 100 %: el rozamiento del impacto templa ligeramente las cuerdas y evita tirones musculares."
+      }
+    },
+    {
+      "heading": "Tabla de ajuste de tensión por temperatura y altitud",
+      "level": 2,
+      "paragraphs": [
+        "Toma como punto de partida tu tensión base habitual (por ejemplo, 23 kg en condiciones templadas de 20 °C a nivel del mar) y aplica estos ajustes orientativos en kilogramos y libras según el clima en el que vayas a competir."
+      ],
+      "table": {
+        "caption": "Ajuste recomendado de tensión respecto a tu referencia base (20 °C · nivel del mar)",
+        "headers": [
+          "Condición climática",
+          "Temperatura aprox.",
+          "Ajuste de tensión",
+          "Cambio de calibre opcional",
+          "Efecto buscado en pista"
+        ],
+        "rows": [
+          [
+            "Invierno frío / humedad alta",
+            "5 a 12 °C",
+            "-1,5 a -2 kg (-3 a -4 lbs)",
+            "Bajar a 1.20 mm o usar poliéster suave",
+            "Recuperar profundidad, confort y punto dulce"
+          ],
+          [
+            "Otoño / Primavera fresca",
+            "13 a 17 °C",
+            "-0,5 a -1 kg (-1 a -2 lbs)",
+            "Mantener calibre habitual (1.25 mm)",
+            "Compensar ligera pérdida de viveza de la bola"
+          ],
+          [
+            "Condiciones neutras",
+            "18 a 25 °C",
+            "0 kg (Tensión base)",
+            "Calibre estándar (1.25 mm)",
+            "Rendimiento de referencia equilibrado"
+          ],
+          [
+            "Verano caluroso",
+            "26 a 32 °C",
+            "+0,5 a +1 kg (+1 a +2 lbs)",
+            "Mantener 1.25 mm o subir a 1.30 mm",
+            "Controlar el vuelo extra de la pelota"
+          ],
+          [
+            "Calor extremo o altitud (>1000 m)",
+            ">33 °C o altura",
+            "+1,5 a +2 kg (+3 a +4 lbs)",
+            "Subir a 1.30 mm si rompes rápido",
+            "Evitar efecto trampolín y pérdida de control"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El error de dejar la raqueta en el maletero del coche",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la temperatura a la que juegas en pista, el mayor enemigo silencioso de tu tensión es el almacenamiento previo al partido. En verano, el interior de un maletero aparcado al sol supera fácilmente los 55 °C. A esa temperatura, un monofilamento de poliéster sufre una relajación térmica acelerada que puede hacerle perder entre 2 y 3 kilos de tensión efectiva en una sola tarde.",
+        "En invierno ocurre el problema opuesto si dejas las raquetas toda la noche en el vehículo a 0 °C: el marco y las cuerdas llegan congelados a la pista y la primera media hora de peloteo se siente como golpear con una tabla rígida. Utiliza siempre un raquetero con compartimento térmico y guarda las raquetas dentro de casa."
+      ]
+    },
+    {
+      "heading": "Cómo ajustar calibre e híbridos según la estación del año",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres variar demasiado la tensión porque te sientes cómodo con un número fijo, otra estrategia muy inteligente consiste en jugar con el calibre o el tipo de montaje según la época del año. En invierno, pasar de un poliéster de 1.25 mm a uno de 1.20 mm —o combinar tu poliéster vertical con un multifilamento en las horizontales— aporta una salida de bola más viva y protege el codo frente a bolas pesadas y húmedas.",
+        "Al llegar el verano, volver al calibre 1.25 mm o 1.30 mm completo te dará ese punto extra de control y durabilidad necesarios cuando la pelota bota alto, vuela más rápido y las pistas duras alcanzan temperaturas muy elevadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos debo bajar la tensión del cordaje en invierno?",
+      "answer": "Lo más recomendable es bajar entre 1 y 2 kg (2 a 4 libras) respecto a tu tensión de primavera o verano si juegas al aire libre por debajo de los 12 °C. Así compensas la pérdida de presión de la pelota y el endurecimiento natural del poliéster."
+    },
+    {
+      "question": "¿Por qué pierden tensión tan rápido las cuerdas en verano?",
+      "answer": "El calor elevado aumenta la fluencia (creep) de los polímeros plásticos del poliéster, haciendo que las moléculas se estiren y cedan antes bajo la carga del encordado, especialmente si la raqueta pasa horas en un coche caluroso."
+    },
+    {
+      "question": "¿Debo ajustar la tensión si juego en pista cubierta climatizada en invierno?",
+      "answer": "Si la pista cubierta mantiene una temperatura estable de entre 17 y 20 °C, no necesitas bajar los 2 kilos completos del juego exterior; bastará con mantener tu tensión base o bajar apenas 0,5 kg si notas las bolas algo frías al inicio."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "mejores-bobinas-cordaje-tenis-200m",
+    "solinco-hyper-g-analisis-opiniones",
+    "solinco-tour-bite-analisis-opiniones"
+  ],
+  "wordCount": 1350,
+  "readTime": "7 min de lectura"
+}

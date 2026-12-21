@@ -1,0 +1,197 @@
+{
+  "id": 204,
+  "slug": "como-cuidar-encordado-hibrido-alargar-vida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Cómo alargar la duración de un encordado híbrido sin perder deslizamiento",
+  "metaDescription": "Trucos prácticos de elección de cruzada lisa, protectores string savers y calibre ideal para que el poliéster no sierre el multifilamento.",
+  "primaryKeyword": "como alargar duracion encordado hibrido",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Elastocross",
+    "Yonex PolyTour Pro 1.25",
+    "Babolat Xcel 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Optimización de híbridos",
+    "recommendedTension": "Multi 24–25 kg V / Poli liso 22–23 kg H",
+    "gaugeOrWeight": "1.30 mm V + 1.25 mm H",
+    "playerLevel": "Intermedio a avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para alargar la duración de un encordado híbrido sin perder deslizamiento ni confort debes montar siempre un co-poliéster completamente liso en las cuerdas horizontales (nunca rugoso ni poligonal), elegir calibre 1.30 mm en el multifilamento o tripa de las verticales, encordar las horizontales 1,5–2 kg más flojas y colocar protectores string savers en los cruces centrales.",
+  "products": [
+    {
+      "name": "Babolat Elastocross",
+      "badge": "Protectores de cruce",
+      "bestFor": "Jugadores con híbrido o tripa natural que quieren duplicar las horas antes de romper",
+      "stringOrGearType": "Aplicador y protectores plásticos de baja fricción (string savers)",
+      "gaugeOrWeight": "Dispensador con ~60 piezas de teflón/polímero",
+      "tensionOrSpec": "Se insertan en las intersecciones del punto dulce",
+      "priceRange": "10–14 € / $10–13 USD",
+      "keySpecs": [
+        "Aíslan físicamente el contacto directo entre vertical blanda y horizontal",
+        "Reducen la fricción cruzada permitiendo un mejor deslizamiento (snapback)",
+        "Aplicador ergonómico para colocarlos en dos minutos sin herramientas",
+        "Evitan el efecto sierra prematuro en multifilamentos y tripa natural"
+      ],
+      "pros": [
+        "Pueden alargar entre un 30 % y un 50 % la vida útil de un híbrido caro",
+        "Aportan un ligero extra de firmeza y spin cuando el cordaje empieza a ceder",
+        "Muy económicos frente al coste de reencordar cada semana"
+      ],
+      "cons": [
+        "Si pones demasiados de golpe, endurecen ligeramente el tamiz",
+        "Alguno puede saltar tras impactos muy fuertes y hay que reponerlo"
+      ],
+      "analysis": "Los Babolat Elastocross son un recurso clásico de vestuario profesional que sigue funcionando igual de bien en clubes. Al interponer una pequeña pastilla de baja fricción en los 12 o 16 cruces centrales del punto dulce, impides que la cuerda horizontal de poliéster vaya limando poco a poco las fibras externas del multifilamento o la tripa natural. El resultado es doble: la cuerda tarda mucho más en deshilacharse y mantiene intacta la capacidad de deslizar y volver a su sitio.",
+      "queryES": "Babolat Elastocross protectores cuerdas tenis",
+      "queryUS": "Babolat Elastocross string savers"
+    },
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Cruzada lisa ideal",
+      "bestFor": "Usar en las horizontales de un híbrido junto a multifilamento o tripa natural",
+      "stringOrGearType": "Monofilamento co-poliéster redondo y liso de firmeza media",
+      "gaugeOrWeight": "1.25 mm (calibre 16L)",
+      "tensionOrSpec": "21,5–23 kg en horizontales de híbrido",
+      "priceRange": "12–16 € set / 115–145 € bobina 200 m",
+      "keySpecs": [
+        "Sección completamente circular sin aristas cortantes",
+        "Superficie muy suave que facilita el deslizamiento de las verticales",
+        "Tacto menos agresivo que otros poliésteres para proteger el codo",
+        "Excelente estabilidad de juego en mezcla híbrida"
+      ],
+      "pros": [
+        "No serrucha el multifilamento ni la tripa en las primeras horas",
+        "Mantiene el snapback activo para generar buen efecto liftado",
+        "Disponible en bobina para abaratar encordados frecuentes"
+      ],
+      "cons": [
+        "Conviene cortarlo si el poliéster muere aunque la vertical siga entera",
+        "En color negro puede ser algo más firme que en amarillo o grafito"
+      ],
+      "analysis": "Muchos híbridos fracasan a las tres horas por culpa de una mala elección de la cuerda horizontal. Montar un poliéster pentagonal o rugoso cruzando un multifilamento es condenar el híbrido a romperse enseguida. Yonex PolyTour Pro 1.25 es una de las mejores cruzadas lisas del mercado: su perfil redondo y su superficie pulida permiten que las verticales suaves se muevan con libertad sin sufrir abrasión lateral, manteniendo el confort articular y el control.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se rompen tan rápido algunos híbridos (el error del poliéster perfilado)",
+      "level": 2,
+      "paragraphs": [
+        "La razón número uno por la que un híbrido de multifilamento (o tripa natural) con poliéster dura menos de lo esperado es combinar una cuerda blanda en las verticales con un monofilamento perfilado, trenzado o rugoso en las horizontales. Cada vez que golpeas con topspin, la cuerda vertical se desliza lateralmente sobre la horizontal; si esa horizontal tiene cuatro, seis u ocho aristas afiladas, actúa literalmente como una lima sobre las fibras de poliamida.",
+        "En apenas tres o cuatro horas de partido, el multifilamento empieza a soltar pelusa en el punto dulce y se parte por completo mientras el poliéster horizontal sigue casi intacto. La regla básica de durabilidad en cualquier híbrido es usar exclusivamente un co-poliéster redondo y liso en las cuerdas cruzadas."
+      ],
+      "bullets": [
+        "Evita poliésteres hexagonales, octogonales o texturizados en las horizontales si buscas durabilidad.",
+        "Elige calibres de 1.30 mm en las verticales suaves frente a calibres finos de 1.20 o 1.24 mm.",
+        "No dejes una diferencia de tensión absurda entre ambos ejes: 1,5 a 2 kg es el margen ideal."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si ya ves el clásico deshilachado blanco en el centro de tu multifilamento, coloca 12 o 16 string savers justo en esos cruces antes de la siguiente sesión: ganarás varias horas extra de juego limpio."
+      }
+    },
+    {
+      "heading": "Combinaciones y ajustes de taller que multiplican las horas de uso",
+      "level": 2,
+      "paragraphs": [
+        "Además de elegir una horizontal lisa, existen pequeños ajustes al encordar y en pista que prolongan significativamente la vida útil del híbrido sin sacrificar su suavidad ni su capacidad de deslizamiento (snapback). Desde el calibre hasta el cuidado frente a la humedad, cada detalle suma horas reales de tenis.",
+        "La siguiente tabla compara el impacto práctico de cada medida sobre la duración y las sensaciones:"
+      ],
+      "table": {
+        "caption": "Estrategias para alargar la vida útil de un encordado híbrido",
+        "headers": [
+          "Ajuste técnico",
+          "Impacto en durabilidad",
+          "Efecto en deslizamiento / spin",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Horizontal de poliéster 100 % liso",
+            "+40–60 % de horas",
+            "Mejora clara del snapback",
+            "PolyTour Pro, Head Hawk o Luxilon 4G Soft"
+          ],
+          [
+            "Subir vertical suave a 1.30 mm",
+            "+25–35 % de horas",
+            "Ligeramente más control direccional",
+            "Ideal en patrones abiertos 16x19"
+          ],
+          [
+            "Protectores string savers (12–16 uds.)",
+            "+30–50 % de horas",
+            "Mantiene las cuerdas alineadas",
+            "Colocar en el centro en forma de rombo o rejilla"
+          ],
+          [
+            "Bajar horizontal 1,5–2 kg",
+            "+10–15 % de horas",
+            "Mayor movilidad sin clavar muescas",
+            "Ej. 24,5 kg Multi V / 22,5 kg Poli H"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Híbrido inverso vs híbrido clásico: cuál aguanta más sin perder confort",
+      "level": 2,
+      "paragraphs": [
+        "En el híbrido clásico (verticales suaves y horizontales de poliéster liso), obtienes el máximo confort para el codo y una sensación viva, pero la vertical blanda sufre el mayor desgaste por fricción. Si rompes ese montaje en menos de seis horas incluso con string savers, puedes probar el llamado híbrido inverso: poliéster liso y elástico en las verticales y multifilamento en las horizontales.",
+        "El híbrido inverso suele durar más frente a roturas por topspin porque la cuerda que más se mueve y se entalla es el poliéster vertical, aunque transmite un tacto algo más firme al brazo que el híbrido clásico. En ambos casos, vigila cuándo muere el poliéster."
+      ]
+    },
+    {
+      "heading": "Cuidado en pista: humedad, tierra batida y cuándo cortar el poliéster",
+      "level": 2,
+      "paragraphs": [
+        "La arena fina de la tierra batida y la humedad son enemigos silenciosos del híbrido. Los granos de arcilla se alojan en los cruces y actúan como pasta abrasiva entre el poliéster y el multifilamento. Pasar un cepillo suave en seco sobre el tamiz al terminar en tierra batida y guardar la raqueta en un raquetero térmico seco alarga la vida de la funda externa del multifilamento.",
+        "Por último, recuerda que aunque el multifilamento siga entero, el poliéster de las horizontales pierde su elasticidad a las 15–20 horas de uso. Si notas que la bola empieza a volar sin control o que sientes vibración seca en el codo, corta el híbrido entero aunque todavía no haya partido."
+      ],
+      "bullets": [
+        "No guardes un híbrido con tripa natural en ambientes húmedos sin funda térmica.",
+        "Si el multifilamento solo se deshilacha superficialmente pero no se parte, sigue siendo jugable hasta la rotura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los string savers quitan efecto o sensación al encordado híbrido?",
+      "answer": "Al contrario: cuando un multifilamento empieza a trabarse por el desgaste, colocar 12 o 16 protectores en el centro reduce la fricción entre cuerdas y ayuda a que deslicen mejor. Solo endurecen un poco el tamiz si llenas toda la raqueta con 30 o 40 piezas."
+    },
+    {
+      "question": "¿Se puede reencordar solo la cuerda que se ha roto en un híbrido?",
+      "answer": "No es aconsejable. Cuando se rompe el multifilamento vertical, el poliéster horizontal lleva ya muchas horas sometido a tensión y ha perdido su elasticidad. Además, cortar y tensar un solo eje somete al marco de grafito a fuerzas asimétricas innecesarias."
+    },
+    {
+      "question": "¿Qué diferencia de tensión pongo entre verticales de multifilamento y horizontales de poliéster?",
+      "answer": "Lo más equilibrado es encordar el poliéster horizontal entre 1,5 y 2 kg por debajo del multifilamento o tripa vertical (por ejemplo, 24,5 kg en verticales y 22,5–23 kg en horizontales). Así equilibras la rigidez de ambos materiales y proteges el marco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "wilson-nxt-cordaje-multifilamento-analisis",
+    "mejores-cordajes-tenis-principiantes",
+    "babolat-xcel-cordaje-analisis"
+  ],
+  "wordCount": 1337,
+  "readTime": "7 min de lectura"
+}

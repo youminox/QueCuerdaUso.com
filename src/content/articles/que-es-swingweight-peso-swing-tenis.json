@@ -1,0 +1,192 @@
+{
+  "id": 76,
+  "slug": "que-es-swingweight-peso-swing-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Qué es el Swingweight en tenis y por qué importa más que el peso en báscula",
+  "metaDescription": "Descubre cómo la distribución de masa hacia la cabeza multiplica la estabilidad ante bolas pesadas o ralentiza tu muñeca si es demasiado alto.",
+  "primaryKeyword": "que es swingweight raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Speed MP",
+    "Yonex EZONE 100",
+    "Tourna Tungsten Tape"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Especificación de marco (kg·cm²)",
+    "recommendedTension": "Según modelo de raqueta",
+    "gaugeOrWeight": "SW 310–335 encordada",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El swingweight (peso de swing) mide en kg·cm² la resistencia que opone una raqueta al ser acelerada en un arco desde el puño. Importa más que el peso estático en báscula porque dos raquetas de 300 g se sienten completamente distintas si una concentra su masa hacia la cabeza (swingweight alto: más estabilidad y potencia) y otra hacia el mango (swingweight bajo: más maniobrabilidad).",
+  "products": [
+    {
+      "name": "Head Speed MP",
+      "badge": "Equilibrio moderno de swingweight",
+      "bestFor": "Jugadores intermedios-avanzados que buscan estabilidad frente a bolas pesadas sin perder aceleración",
+      "stringOrGearType": "Raqueta de tenis de grafito (aro 100, 300 g sin encordar)",
+      "gaugeOrWeight": "300 g / SW ~325–330 encordada",
+      "tensionOrSpec": "Patrón 16x19, perfil 23 mm",
+      "priceRange": "200–250 €/$",
+      "keySpecs": [
+        "Cabeza de 100 sq in (645 cm²) con punto dulce amplio",
+        "Peso estático 300 g sin encordar (aprox. 316 g encordada)",
+        "Swingweight encordado en torno a 326–330 kg·cm²",
+        "Balance equilibrado a 320 mm sin encordar"
+      ],
+      "pros": [
+        "Atraviesa la pelota con solidez ante golpes rápidos del rival",
+        "Gran equilibrio entre control direccional y facilidad para liftar",
+        "No requiere añadir peso extra para competir a buen nivel"
+      ],
+      "cons": [
+        "Su swingweight algo más sólido exige buena preparación en defensa",
+        "Jugadores principiantes pueden notarla exigente tras dos horas de partido"
+      ],
+      "analysis": "La Head Speed MP ilustra a la perfección por qué no basta con mirar los gramos de la ficha técnica. Sobre el papel pesa exactamente 300 g sin encordar, igual que decenas de raquetas de su categoría, pero su swingweight encordado ronda los 328 kg·cm². Esa inercia rotacional extra le da una estabilidad notable cuando bloqueas primeros saques o intercambias golpes cruzados fuertes, evitando que el marco vibre o se gire en la mano.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    },
+    {
+      "name": "Tourna Tungsten Tape",
+      "badge": "Ajuste fino de swingweight",
+      "bestFor": "Tenistas que quieren aumentar estabilidad y potencia en una raqueta ligera sin plomo tóxico",
+      "stringOrGearType": "Tiras adhesivas de tungsteno para personalización de marco",
+      "gaugeOrWeight": "Tiras de 3 g / 0,5 g por pulgada",
+      "tensionOrSpec": "Instalación a las 3 y 9 o a las 12 en punto",
+      "priceRange": "8–12 €/$",
+      "keySpecs": [
+        "Material de tungsteno libre de plomo y seguro al tacto",
+        "Adhesivo resistente que no se despega con el sudor o la tierra",
+        "Permite subir el swingweight de 4 a 12 puntos con precisión",
+        "Fácil de retirar sin dañar la pintura del grafito"
+      ],
+      "pros": [
+        "Transforma una raqueta de 285–295 g en un marco mucho más estable",
+        "Permite probar diferentes distribuciones de masa en minutos",
+        "No contiene plomo metálico"
+      ],
+      "cons": [
+        "Añadir demasiado peso en la punta dispara el swingweight y cansa la muñeca",
+        "Requiere colocar exactamente el mismo peso a ambos lados del aro"
+      ],
+      "analysis": "Si notas que tu raqueta actual es cómoda de mover pero tiembla cuando restas saques potentes, no siempre necesitas cambiar de marco. Con unas tiras de Tourna Tungsten Tape colocadas a las 3 y las 9 en punto del aro (por ejemplo, 2 gramos a cada lado), apenas añades 4 gramos al peso total en báscula, pero elevas el swingweight en unos 8 puntos y ensanchas la estabilidad torsional frente a impactos descentrados.",
+      "queryES": "Tourna Tungsten Tape cinta peso tenis",
+      "queryUS": "Tourna Tungsten Tape tennis"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Peso estático vs. Swingweight: la analogía del martillo",
+      "level": 2,
+      "paragraphs": [
+        "Imagina sostener un martillo por el mango y darle la vuelta para sostenerlo por la cabeza metálica. En una báscula de cocina, el martillo pesa exactamente lo mismo en ambos casos, pero al agitarlo en el aire, sujetarlo por el mango resulta mucho más pesado y difícil de frenar. Esa resistencia al giro es exactamente el swingweight.",
+        "En tenis, el swingweight (expresado en kg·cm², normalmente entre 285 y 340 en raquetas encordadas) mide el momento de inercia respecto a un punto situado a 10 centímetros del tapón del puño. Por eso, añadir apenas 5 gramos en la punta de la raqueta (a las 12 en punto) aumenta mucho más la sensación de pesadez en el golpe que añadir 15 gramos dentro del mango."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Recuerda que el cordaje también suma swingweight: pasar de un calibre fino 1.20 mm a un poliéster grueso de 1.30 mm añade unos 3–4 gramos en la cabeza y sube el swingweight alrededor de 6–7 puntos."
+      }
+    },
+    {
+      "heading": "Cómo afecta un swingweight alto o bajo a tu tenis",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un swingweight adecuado a tu condición física y técnica de preparación es una de las decisiones más determinantes para evitar lesiones y ganar consistencia. Un valor demasiado bajo te hará sentir falta de peso de bola contra rivales pegadores; uno demasiado alto provocará que llegues tarde a la bola y acabes compensando con tirones de muñeca.",
+        "En general, los jugadores de club de nivel intermedio rinden mejor entre 312 y 325 kg·cm² encordados, mientras que los competidores con swings completos y buena anticipación suelen preferir entre 325 y 338 kg·cm²."
+      ],
+      "bullets": [
+        "Swingweight bajo (<310): máxima velocidad de muñeca en el saque, volea ágil y defensa rápida, pero menor estabilidad ante bolas pesadas.",
+        "Swingweight medio (312–326): el punto dulce para la mayoría de tenistas modernos de aro 100 y 300 g.",
+        "Swingweight alto (>328): bola más profunda y pesada con menos vibración en bloqueos, a costa de exigir preparación temprana."
+      ]
+    },
+    {
+      "heading": "Rangos de Swingweight recomendados según nivel y estilo",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que la mayoría de marcas publican el peso sin encordar, pero las pruebas independientes miden el swingweight con la raqueta ya encordada (que suele sumar entre 25 y 32 puntos respecto al marco desnudo). Usa esta tabla como referencia real en pista."
+      ],
+      "table": {
+        "caption": "Guía de Swingweight encordado según perfil de jugador",
+        "headers": [
+          "Perfil de jugador",
+          "Peso sin encordar típico",
+          "Swingweight encordado",
+          "Sensación predominante"
+        ],
+        "rows": [
+          [
+            "Principiante / Junior / Senior",
+            "260–280 g",
+            "285–305 kg·cm²",
+            "Muy maniobrable y fácil de acelerar"
+          ],
+          [
+            "Intermedio de club",
+            "285–300 g",
+            "310–322 kg·cm²",
+            "Equilibrio entre agilidad y firmeza"
+          ],
+          [
+            "Avanzado / Competición",
+            "300–310 g",
+            "323–335 kg·cm²",
+            "Alta estabilidad, bola pesada y control"
+          ],
+          [
+            "Circuito Pro (personalizado)",
+            "315–340+ g",
+            "340–365 kg·cm²",
+            "Inercia masiva para devolver bolas a 140 km/h"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El problema de las tolerancias de fábrica y cómo compensarlo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si compras dos unidades idénticas del mismo modelo en tienda, las tolerancias de fabricación en grafito suelen ser de ±5 a 7 gramos en peso y hasta ±10 puntos en swingweight. Si una unidad llega de fábrica con 316 de swingweight y la otra con 328, notarás que una acelera sola y la otra te frena el revés en los partidos igualados.",
+        "Si alguna vez sientes que tu raqueta cabecea demasiado, basta con añadir 5 o 10 gramos de masilla o cinta dentro del tapón o bajo el overgrip para equilibrar el balance hacia el puño (no reduce el swingweight, pero mejora la sensación de maniobrabilidad). En cambio, si sientes que se gira al restar, unos pocos gramos a las 3 y 9 en punto resuelven la falta de estabilidad sin necesidad de comprar marco nuevo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede reducir el swingweight de una raqueta si me pesa demasiado?",
+      "answer": "Es difícil reducirlo mucho porque no puedes quitar grafito del aro, pero puedes bajarlo entre 5 y 8 puntos cambiando a un cordaje más fino (de 1.30 mm a 1.20 mm) o a un multifilamento más ligero, o retirando un protector de cinta adhesiva de la cabeza."
+    },
+    {
+      "question": "¿Añadir un overgrip cambia el swingweight?",
+      "answer": "Prácticamente no. Un overgrip pesa entre 5 y 7 gramos, pero al colocarse en el puño —muy cerca del eje de rotación a 10 cm del tapón— apenas modifica el swingweight en 1 o 2 puntos, mientras que sí desplaza el balance hacia el mango y facilita el manejo."
+    },
+    {
+      "question": "¿Por qué dos raquetas de 300 gramos tienen distinto swingweight?",
+      "answer": "Por el balance y la distribución de masa en el molde. Una raqueta de 300 g con balance a 325 mm concentra más peso en la cabeza y tendrá mayor swingweight que otra de 300 g con balance a 310 mm hacia el puño."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "mejores-raquetas-codo-tenista-brazo",
+    "mejores-raquetas-tenis-ninos-junior",
+    "babolat-pure-drive-analisis-opiniones"
+  ],
+  "wordCount": 1270,
+  "readTime": "7 min de lectura"
+}

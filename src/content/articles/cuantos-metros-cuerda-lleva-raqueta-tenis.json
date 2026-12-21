@@ -1,0 +1,205 @@
+{
+  "id": 132,
+  "slug": "cuantos-metros-cuerda-lleva-raqueta-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cuántos metros de cordaje lleva una raqueta y cuántos da una bobina",
+  "metaDescription": "Cálculo exacto de metros por tamaño de aro (97 a 110\") y patrón (16x19 vs 18x20) para saber cuántas raquetas salen de una bobina de 200 m.",
+  "primaryKeyword": "cuantos metros cuerda lleva una raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Signum Pro Poly Plasma 200m",
+    "Kirschbaum Pro Line II 200m",
+    "Solinco Hyper-G 200m"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Cálculo de longitud / Bobinas 200 m",
+    "recommendedTension": "11,5–12,2 m por encordado estándar",
+    "gaugeOrWeight": "Sets 12 m / Bobinas 200 m",
+    "playerLevel": "Jugadores frecuentes y encordadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una raqueta de tenis estándar (aro de 98 a 100 pulgadas cuadradas y patrón 16x19) lleva entre 11,3 y 11,8 metros de cuerda en total (unos 6,0 m para las verticales y 5,4 m para las horizontales incluyendo margen para anudar y llegar a la pinza de tracción). En raquetas de patrón denso 18x20 o cabezas oversize (105–115\") se necesitan entre 12,0 y 12,5 metros. De una bobina estándar de 200 metros salen entre 16 y 18 encordados completos según tu marco.",
+  "products": [
+    {
+      "name": "Solinco Hyper-G 200m",
+      "badge": "Bobina más rentable",
+      "bestFor": "Jugadores de spin que reencordan cada 3–6 semanas y quieren ahorrar hasta un 40%",
+      "stringOrGearType": "Bobina de 200 m de co-poliéster cuadrado",
+      "gaugeOrWeight": "1.25 mm (16L) / 200 metros",
+      "tensionOrSpec": "Da para 17 encordados aprox. en aro 100 (16x19)",
+      "priceRange": "115–145 €/$ (bobina 200 m)",
+      "keySpecs": [
+        "200 metros continuos para cortar a medida exacta sin desperdicio",
+        "Permite montajes híbridos usando solo 6 m de poliéster por raqueta",
+        "Coste por encordado por debajo de 8 €/$ frente a 14 €/$ del set suelto",
+        "Perfil cuadrado de excelente retención de tensión"
+      ],
+      "pros": [
+        "Ahorro enorme frente a comprar sets individuales de 12 metros",
+        "Permite aprovechar hasta el último metro en híbridos (hasta 33 medias camas)",
+        "Misma calidad y frescura que el set individual si se guarda en lugar seco"
+      ],
+      "cons": [
+        "Desembolso inicial más alto si aún estás probando cordajes",
+        "Si cambias de calibre o modelo pronto te sobrará cuerda"
+      ],
+      "analysis": "Cuando ya tienes claro cuál es tu cordaje titular, pasar del set individual de 12 metros a una bobina de 200 metros como Solinco Hyper-G 200m es la decisión más inteligente para el bolsillo. Además del ahorro directo por metro, la bobina tiene una ventaja técnica que pocos aprovechan: puedes medir la cuerda exacta que pide tu raqueta (por ejemplo 11,4 metros en lugar de 12,2 m), evitando tirar 80 cm a la basura en cada encordado y sacando hasta 17 o 18 raquetas completas de un solo carrete.",
+      "queryES": "Solinco Hyper-G 200m bobina cordaje tenis",
+      "queryUS": "Solinco Hyper-G 200m tennis string reel"
+    },
+    {
+      "name": "Signum Pro Poly Plasma 200m",
+      "badge": "Bobina económica",
+      "bestFor": "Jugadores de club que buscan durabilidad y retención de tensión al mínimo coste",
+      "stringOrGearType": "Bobina de 200 m de monofilamento co-poliéster liso",
+      "gaugeOrWeight": "1.23 mm o 1.28 mm / 200 metros",
+      "tensionOrSpec": "Da para 17–18 encordados completos",
+      "priceRange": "75–95 €/$ (bobina 200 m)",
+      "keySpecs": [
+        "Una de las bobinas con mejor relación calidad-precio del mercado",
+        "Excelente mantenimiento de tensión en su categoría",
+        "Fácil de cortar y anudar en máquinas manuales o electrónicas",
+        "Elongación controlada con tacto nítido"
+      ],
+      "pros": [
+        "Coste inferior a 5,5 €/$ por encordado completo",
+        "No pierde tensión bruscamente tras las primeras horas",
+        "Ideal para encordar raquetas propias y de compañeros de club"
+      ],
+      "cons": [
+        "Menos mordida de efecto que un poliéster perfilado",
+        "El característico color naranja no combina con todas las raquetas"
+      ],
+      "analysis": "Signum Pro Poly Plasma 200m lleva años siendo la bobina favorita de encordadores de club y jugadores frecuentes con presupuesto ajustado. Por menos de lo que cuestan seis sets de marcas comerciales, obtienes 200 metros de un monofilamento fiable, con gran estabilidad de tensión y muy cómodo de manipular en la máquina porque apenas hace memoria al desenrollarlo. Si juegas tres veces por semana o haces montajes híbridos frecuentes, cada encordado te sale prácticamente al precio de un par de overgrips.",
+      "queryES": "Signum Pro Poly Plasma 200m bobina tenis",
+      "queryUS": "Signum Pro Poly Plasma 200m tennis string reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla exacta de metros según aro y patrón de encordado",
+      "level": 2,
+      "paragraphs": [
+        "La longitud necesaria para encordar una raqueta no depende solo del tamaño del tamiz en pulgadas cuadradas, sino también de la densidad del patrón (16x19 frente a 18x20), del número de puentes en el corazón de la raqueta y de la distancia que necesita tu máquina de encordar desde el marco hasta la pinza de tracción rotativa o lineal.",
+        "En la tabla siguiente recogemos las medidas reales de taller trabajando a cuatro nudos (dos trozos independientes: verticales y horizontales), incluyendo el margen necesario para llegar al tambor tensor sin quedarte corto en la última cuerda."
+      ],
+      "table": {
+        "caption": "Metros de cuerda necesarios por tipo de raqueta (encordado a 4 nudos)",
+        "headers": [
+          "Tamaño de aro y patrón",
+          "Verticales (Mains)",
+          "Horizontales (Crosses)",
+          "Total necesario",
+          "Raquetas por bobina 200 m"
+        ],
+        "rows": [
+          [
+            "95–98 in² (16x19)",
+            "5,8 m",
+            "5,2 m",
+            "11,0 m",
+            "18 raquetas"
+          ],
+          [
+            "98–100 in² (18x20)",
+            "6,2 m",
+            "5,6 m",
+            "11,8 m",
+            "16–17 raquetas"
+          ],
+          [
+            "100 in² (16x19) estándar",
+            "6,0 m",
+            "5,4 m",
+            "11,4 m",
+            "17 raquetas"
+          ],
+          [
+            "102–105 in² (16x19)",
+            "6,2 m",
+            "5,6 m",
+            "11,8 m",
+            "16–17 raquetas"
+          ],
+          [
+            "108–115 in² Oversize",
+            "6,6 m",
+            "5,9 m",
+            "12,5 m",
+            "16 raquetas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué los sets sueltos traen 12 o 12,2 metros (40 pies)",
+      "level": 2,
+      "paragraphs": [
+        "Si compras un paquete individual en Amazon verás casi siempre la cifra de 12 metros o 12,2 metros (40 feet). Los fabricantes estandarizan esa longitud para asegurar que un mismo set sirva tanto para una raqueta de competición de 95 pulgadas como para una raqueta oversize de 110 pulgadas con patrón denso, dejando además margen para el último tirón en la máquina.",
+        "Cuando encuerdas a dos nudos (un solo tramo continuo), ahorras unos 20 o 30 centímetros respecto al encordado a cuatro nudos, aunque en la mayoría de raquetas modernas —especialmente Yonex, Wilson y Babolat— las marcas recomiendan encordar a cuatro nudos para repartir mejor el estrés sobre el marco."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si usas un set de 12 m para una raqueta de aro 100 (16x19), córtalo en 6,2 m para verticales y 5,8 m para horizontales en lugar de partirlo exactamente por la mitad (6,0 + 6,0): así nunca te faltará cuerda en el último nudo."
+      }
+    },
+    {
+      "heading": "Cuántas raquetas salen de una bobina de 200 m (y en híbrido)",
+      "level": 2,
+      "paragraphs": [
+        "La matemática rápida dice que 200 metros divididos entre 12 metros equivalen a 16,6 raquetas. En la práctica, si mides con precisión para un aro de 100 pulgadas en 16x19 (11,4–11,5 m), sacarás 17 encordados completos y todavía te sobrará un retal de unos 4 o 5 metros útil para medio juego en una raqueta junior o un test de híbrido.",
+        "Si juegas con montaje híbrido —por ejemplo, poliéster en las cuerdas verticales y multifilamento en las horizontales—, una sola bobina de 200 metros de poliéster te da para 32 o 33 encordados, reduciendo drásticamente el gasto anual en cordaje."
+      ],
+      "bullets": [
+        "Bobina 200 m en cama completa (100 in² 16x19): 17 encordados.",
+        "Bobina 200 m en híbrido (solo verticales): hasta 33 encordados.",
+        "Rollos de 100 m (disponibles en algunas marcas): 8 encordados completos."
+      ]
+    },
+    {
+      "heading": "Truco para medir sin metro y no quedarse corto",
+      "level": 2,
+      "paragraphs": [
+        "Los encordadores veteranos suelen usar la propia raqueta como unidad de medida cuando cortan de una bobina: para una 16x19 estándar, cuentas 8 longitudes de raqueta para las verticales (de la punta al tapón) más 1 palmo extra si la máquina está lejos del tambor, y 7 longitudes y media para las horizontales. Este método rápido te permite trabajar en segundos sin cinta métrica.",
+        "También es muy útil apuntar con rotulador permanente dentro del corazón de tu raqueta o en una pegatina del raquetero la medida exacta que te funcionó bien (por ejemplo, 'V: 5,9 m / H: 5,3 m') para repetirla al centímetro en futuras ocasiones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un set de 12 metros alcanza para una raqueta oversize de 115 pulgadas?",
+      "answer": "Suele llegar muy justo en máquinas con pinza de tracción alejada del marco, por lo que conviene verificar si la marca ofrece sets de 12,2 m (40 pies) o pedir al encordador que use un puente de extensión (starting clamp) en el último tirón para llegar al tambor."
+    },
+    {
+      "question": "¿Caducan las bobinas de 200 metros si tardo dos años en gastarlas?",
+      "answer": "El monofilamento de poliéster aguanta perfectamente 3 a 5 años sin perder propiedades si guardas la bobina en su caja o bolsa hermética, lejos de la luz solar directa y de fuentes de calor extremo como el maletero del coche."
+    },
+    {
+      "question": "¿Por qué a veces sobra más cuerda en un lado que en otro al encordar?",
+      "answer": "Si cortas un set de 12 m exactamente por la mitad (6 m y 6 m), te sobrará bastante cuerda en las horizontales y puedes ir muy justo en las verticales de un aro 100–105. Reparte siempre 6,2 m para verticales y 5,8 m para horizontales."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "que-es-efecto-snapback-cordaje-tenis",
+    "que-tension-cordaje-usar-tenis-kg-libras"
+  ],
+  "wordCount": 1324,
+  "readTime": "7 min de lectura"
+}

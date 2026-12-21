@@ -1,0 +1,199 @@
+{
+  "id": 147,
+  "slug": "synthetic-gut-vs-multifilamento-diferencias-reales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Tripa sintética (Synthetic Gut) vs Multifilamento: diferencias reales",
+  "metaDescription": "Comparamos su construcción interna (núcleo sólido con envoltura frente a cientos de microfibras en PU) en precio, potencia y tacto.",
+  "primaryKeyword": "diferencia synthetic gut y multifilamento tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Prince Synthetic Gut Duraflex 16",
+    "Head Velocity MLT 1.30",
+    "Wilson Synthetic Gut Power 16"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Cordajes de nailon y confort",
+    "recommendedTension": "22–26 kg (48–57 lbs)",
+    "gaugeOrWeight": "1.25–1.35 mm (17–15L)",
+    "playerLevel": "Iniciación, club y brazo sensible"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia real está en su estructura interna: el Synthetic Gut tiene un núcleo central sólido de nailon rodeado por una o dos capas de filamentos finos, mientras que el multifilamento está formado por cientos o miles de microfibras trenzadas y unidas con poliuretano. El multifilamento ofrece mayor elasticidad, potencia y protección contra la epicondilitis, mientras que el Synthetic Gut cuesta la mitad y brinda una respuesta más seca y económica.",
+  "products": [
+    {
+      "name": "Prince Synthetic Gut Duraflex 16",
+      "badge": "Rey histórico del Synthetic Gut",
+      "bestFor": "Jugadores recreativos, clubes y montajes híbridos económicos que buscan tacto clásico",
+      "stringOrGearType": "Tripa sintética de núcleo sólido de nailon con envoltura Duraflex",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–26 kg (50–58 lbs)",
+      "priceRange": "5–8 €/$ (set 12 m)",
+      "keySpecs": [
+        "Núcleo central sólido que aporta firmeza y control direccional",
+        "Capa exterior Duraflex para frenar el desgaste por fricción",
+        "Respuesta nítida y predecible sin efecto trampolín excesivo",
+        "Precio muy accesible tanto en sets individuales como en bobinas"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio para encordar con frecuencia",
+        "Más nítido y firme en voleas que un multifilamento muy blando",
+        "Ideal como cuerda cruzada en híbridos económicos con poliéster"
+      ],
+      "cons": [
+        "Menor absorción de vibraciones que un multifilamento premium",
+        "Se mueve bastante tras las primeras horas de juego"
+      ],
+      "analysis": "El Prince Synthetic Gut Duraflex 16 es el estándar de oro dentro de las tripas sintéticas desde hace décadas. Frente a un nylon básico sin refuerzo, su envoltura exterior Duraflex añade un punto extra de resistencia al rozamiento y una sensación ligeramente más crujiente en el impacto. Es perfecto para jugadores que no rompen cuerdas rápido, quieren cuidar su brazo más que con un poliéster, pero no desean gastar 20 euros por encordado ni perder control en golpes planos.",
+      "queryES": "Prince Synthetic Gut Duraflex 16 cordaje",
+      "queryUS": "Prince Synthetic Gut Duraflex 16 tennis string"
+    },
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Multifilamento con control y confort",
+      "bestFor": "Jugadores con molestias en el codo que buscan confort de multifilamento sin descontrol",
+      "stringOrGearType": "Multifilamento de microfibras de poliamida con recubrimiento de baja fricción",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Construcción multifilamento de alta elasticidad y absorción de choque",
+        "Recubrimiento exterior liso que facilita el snap-back",
+        "Menor potencia descontrolada que otros multifilamentos clásicos",
+        "Muy amable con el codo y el hombro en sesiones largas"
+      ],
+      "pros": [
+        "Protege eficazmente contra la epicondilitis a un precio contenido",
+        "Se desliza mejor que la mayoría de multifilamentos, generando buen efecto",
+        "Mantiene la tensión de forma muy estable"
+      ],
+      "cons": [
+        "Se deshilacha progresivamente antes de romper, algo normal en su categoría",
+        "Menos tacto explosivo que un Tecnifibre X-One Biphase"
+      ],
+      "analysis": "El Head Velocity MLT 1.30 es el puente perfecto para quien quiere dar el salto desde un Synthetic Gut hacia un multifilamento de verdad sin pagar precios de gama alta ni sufrir falta de control. Sus cientos de microfibras absorben las vibraciones dañinas mucho mejor que un núcleo sólido de tripa sintética, mientras su recubrimiento exterior reduce la fricción entre cuerdas y evita que el encordado quede descolocado tras cada peloteo.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Construcción interna: núcleo sólido frente a microfibras trenzadas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos cordajes están fabricados principalmente con polímeros de nailon (poliamida) y suelen agruparse bajo la etiqueta general de cuerdas cómodas, su arquitectura interna es completamente distinta. Un Synthetic Gut (tripa sintética) se construye alrededor de un único núcleo central sólido y relativamente grueso, envuelto por una o varias capas exteriores de filamentos finos que aportan algo de elasticidad y protección.",
+        "Por el contrario, un cordaje multifilamento carece de ese núcleo central rígido. En su lugar, está compuesto por cientos o incluso más de mil microfibras ultrafinas trenzadas entre sí y bañadas en una resina elástica de poliuretano (PU), imitando la estructura natural de los tendones con los que se fabrica la tripa natural. Esta diferencia de diseño explica por qué se comportan de forma tan distinta al golpear la pelota."
+      ],
+      "callout": {
+        "label": "Regla rápida para tu brazo",
+        "text": "Si sufres epicondilitis (codo de tenista) o dolores en el hombro, el multifilamento siempre ofrece un grado superior de amortiguación que el Synthetic Gut gracias a la ausencia de un núcleo central sólido."
+      }
+    },
+    {
+      "heading": "Comparativa real en pista: potencia, confort, control y precio",
+      "level": 2,
+      "paragraphs": [
+        "En la pista, el núcleo sólido del Synthetic Gut produce una respuesta más firme, nítida y algo más seca. Ofrece un buen equilibrio general, pero tiene menos elasticidad dinámica que un multifilamento. Por eso, cuando golpeas descentrado, transmite un poco más de vibración hacia la mano, aunque sigue siendo muchísimo más cómodo que cualquier monofilamento de poliéster.",
+        "El multifilamento, gracias a su matriz de microfibras en poliuretano, se deforma con mayor suavidad en el impacto, aumentando el tiempo de contacto con la pelota (dwell time). Esto se traduce en más potencia gratuita, un tacto más acolchado y menos estrés articular, a cambio de un precio entre dos y tres veces superior al del Synthetic Gut."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre Synthetic Gut y Multifilamento",
+        "headers": [
+          "Criterio",
+          "Synthetic Gut (Tripa Sintética)",
+          "Multifilamento",
+          "¿Cuál gana?"
+        ],
+        "rows": [
+          [
+            "Estructura interna",
+            "Núcleo sólido + envoltura fina",
+            "Cientos de microfibras + resina PU",
+            "Multifilamento en elasticidad"
+          ],
+          [
+            "Confort y protección codo",
+            "Bueno (nivel intermedio)",
+            "Excelente (cercano a tripa natural)",
+            "Multifilamento"
+          ],
+          [
+            "Potencia gratuita",
+            "Media",
+            "Alta",
+            "Multifilamento"
+          ],
+          [
+            "Precio por set (12 m)",
+            "4–8 €/$",
+            "11–24 €/$",
+            "Synthetic Gut"
+          ],
+          [
+            "Tacto en volea y plano",
+            "Más firme y directo",
+            "Más blando y amortiguado",
+            "Depende del gusto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Durabilidad, deshilachado y comportamiento en encordados híbridos",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto que suele sorprender a quienes prueban un multifilamento por primera vez es su desgaste visual: tras varias horas de juego, la capa protectora exterior se gasta y las microfibras comienzan a deshilacharse, dando un aspecto peludo a las cuerdas antes de romperse. En el Synthetic Gut, en cambio, la cuerda se va marcando por muescas en los cruces hasta que parte de forma más limpia.",
+        "Ambos tipos funcionan muy bien como cuerda cruzada en un encordado híbrido combinado con poliéster en las verticales. Sin embargo, si buscas suavizar un poliéster a bajo coste, el Synthetic Gut aguanta mejor la fricción contra una cuerda vertical dura sin deshilacharse tan rápido; mientras que si buscas el máximo confort posible en el híbrido, el multifilamento marca la diferencia."
+      ],
+      "bullets": [
+        "Si rompes cuerda cada 10 horas, un multifilamento caro saldrá poco rentable: prueba calibres de 1.30 mm.",
+        "Para jugadores de iniciación que encuerdan 1 o 2 veces al año, el Synthetic Gut es la compra más lógica.",
+        "En raquetas muy ligeras (< 275 g), el multifilamento compensa la falta de masa ayudando a dar profundidad."
+      ]
+    },
+    {
+      "heading": "¿Cuál deberías elegir según tu perfil de jugador?",
+      "level": 2,
+      "paragraphs": [
+        "Elige Synthetic Gut si estás empezando a jugar al tenis, si eres un jugador de club sin molestias en el brazo que busca un cordaje fiable y económico, o si encuerdas raquetas juveniles donde el niño aún no genera suficiente velocidad de brazo como para necesitar poliéster. También es una opción inteligente si quieres probar un híbrido por primera vez gastando poco.",
+        "Elige multifilamento si tienes antecedentes de codo de tenista, dolor de muñeca o sobrecarga en el hombro, si juegas con una raqueta rígida de aro 100 y quieres suavizar el impacto, o si priorizas la sensibilidad y el tacto en la red por encima del presupuesto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Synthetic Gut pierde la tensión más rápido que el multifilamento?",
+      "answer": "Suelen perder tensión a un ritmo parecido en las primeras horas, aunque los multifilamentos modernos con resinas de poliuretano de alta calidad (como Head Velocity MLT o Tecnifibre X-One) mantienen mejor su elasticidad útil hasta el momento de la rotura frente a un Synthetic Gut básico."
+    },
+    {
+      "question": "¿Qué tensión usar al pasar de Synthetic Gut a multifilamento?",
+      "answer": "Como el multifilamento suele ser más elástico y despide más la pelota, conviene subir entre 1 y 1,5 kg (2–3 lbs) la tensión respecto a lo que usabas en Synthetic Gut si notas que la bola se te escapa larga, manteniéndote normalmente entre 23 y 25 kg."
+    },
+    {
+      "question": "¿Sirve el Synthetic Gut para jugadores que pegan con mucho topspin?",
+      "answer": "No es su punto fuerte. Al ser una cuerda más blanda que el poliéster, las verticales tienden a quedarse desplazadas tras los golpes con efecto en lugar de volver rápido a su sitio (snap-back). Si pegas con mucho liftado y rompes rápido, te convendrá pasar a un híbrido o a un poliéster suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "babolat-touch-vs-tripa-natural-analisis",
+    "encordado-hibrido-tenis-como-funciona-mains-crosses",
+    "hibrido-clasico-vs-hibrido-invertido-federer"
+  ],
+  "wordCount": 1329,
+  "readTime": "7 min de lectura"
+}

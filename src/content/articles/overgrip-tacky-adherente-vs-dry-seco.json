@@ -1,0 +1,193 @@
+{
+  "id": 159,
+  "slug": "overgrip-tacky-adherente-vs-dry-seco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Overgrip tacky (adherente) vs dry (seco absorbente): cuál elegir",
+  "metaDescription": "Comparamos ambos compuestos en humedad ambiental, verano caluroso, invierno seco y facilidad para cambiar de empuñadura rápido en pista.",
+  "primaryKeyword": "diferencia overgrip tacky adherente y seco dry",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Pro Overgrip",
+    "Tourna Grip Original XL",
+    "Yonex Super Grap AC102"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Comparativa de compuestos para overgrip de tenis",
+    "recommendedTension": "Grosor estándar 0,45–0,60 mm",
+    "gaugeOrWeight": "Tacky (poliuretano) vs Dry (fieltro/microfibra)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El overgrip tacky (adherente) utiliza una capa lisa de poliuretano ligeramente pegajosa ideal para manos secas o sudoración moderada y climas templados o fríos. El overgrip dry (seco absorbente) emplea una superficie textil porosa de tacto aterciopelado que absorbe grandes cantidades de sudor sin volverse resbaladizo, siendo la mejor elección en verano húmedo o para cambios rápidos de empuñadura.",
+  "products": [
+    {
+      "name": "Yonex Super Grap AC102",
+      "badge": "Referencia Tacky",
+      "bestFor": "Manos secas o sudoración moderada que buscan agarre firme y acolchado",
+      "stringOrGearType": "Overgrip adherente (tacky) de poliuretano",
+      "gaugeOrWeight": "0,60 mm x 25 mm x 1.200 mm",
+      "tensionOrSpec": "Largo extra de 1.200 mm válido para cualquier talla de puño",
+      "priceRange": "7–9 €/$ (pack 3) | ~50 €/$ (bote 30)",
+      "keySpecs": [
+        "Superficie lisa ligeramente pegajosa que fija la mano sin apretar de más",
+        "Buena absorción inicial gracias a su poliuretano japonés de poro fino",
+        "Grosor de 0,60 mm que amortigua vibraciones en golpes descentrados",
+        "Disponible en blanco (máximo agarre) y amplia gama de colores"
+      ],
+      "pros": [
+        "Conserva la adherencia durante más partidos que otros tacky populares",
+        "Longitud generosa para puños L3, L4 o revés a dos manos"
+      ],
+      "cons": [
+        "Si se empapa por completo en agosto, pierde tracción de golpe",
+        "Atrae algo de polvo de tierra batida en los primeros juegos"
+      ],
+      "analysis": "El Yonex Super Grap AC102 encarna todas las virtudes del overgrip tacky bien fabricado. Cuando juegas en invierno, en zonas secas o tienes unas manos que no sudan en exceso, ese punto de pegajosidad controlada evita que la raqueta gire en bloqueos de resto o remates altos, permitiéndote sostener el mango con la mano relajada.",
+      "queryES": "Yonex Super Grap AC102 overgrip",
+      "queryUS": "Yonex Super Grap AC102 overgrip"
+    },
+    {
+      "name": "Tourna Grip Original XL",
+      "badge": "Referencia Dry",
+      "bestFor": "Jugadores con sudoración abundante, verano caluroso o climas húmedos",
+      "stringOrGearType": "Overgrip seco (dry) de tela absorbente sin recubrimiento pegajoso",
+      "gaugeOrWeight": "0,45 mm x 29 mm x 990 mm (XL)",
+      "tensionOrSpec": "Color azul característico que mejora agarre al humedecerse",
+      "priceRange": "7–10 €/$ (pack 3) | ~38 €/$ (pack 30)",
+      "keySpecs": [
+        "El overgrip seco más icónico del circuito ATP y WTA",
+        "Cuanto más sudor absorbe, más seguro se siente en la palma",
+        "Tacto completamente seco que facilita girar la raqueta entre golpes",
+        "Versión XL imprescindible para cubrir puños modernos estándar"
+      ],
+      "pros": [
+        "Imbatible cuando juegas a 30 grados con humedad alta",
+        "No engorda casi el puño (0,45 mm) y mantiene vivas las aristas del octógono"
+      ],
+      "cons": [
+        "Se deshilacha y desgasta mucho más rápido que un tacky de poliuretano",
+        "En manos muy secas e invierno puede resultar algo resbaladizo al inicio"
+      ],
+      "analysis": "El famoso Tourna Grip azul es el rey absoluto de los overgrips dry. A diferencia del poliuretano liso que acaba patinando cuando se forma una película de agua entre tu palma y el mango, su tejido de fibra abierta absorbe la humedad hacia el interior y genera fricción seca. Su único peaje es la durabilidad física: tras dos o tres horas intensas empieza a pelarse, por lo que conviene comprarlo en packs grandes.",
+      "queryES": "Tourna Grip Original XL overgrip",
+      "queryUS": "Tourna Grip Original XL overgrip"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona cada material: poliuretano adherente vs tejido poroso seco",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un overgrip tacky y un overgrip dry no es solo una cuestión de gustos; responde a la química de su capa exterior. Los modelos tacky (como Yonex Super Grap o Wilson Pro) están fabricados con una base de fieltro no tejido recubierta por una lámina continua de poliuretano tratado. Esa película superficial ofrece una alta fricción estática en seco: en cuanto apoyas los dedos, la raqueta queda fijada sin esfuerzo.",
+        "Por el contrario, los overgrips dry (como Tourna Grip o Wilson Pro Sensation en su variante seca, o Head Xtreme Soft en acabado mate) prescinden de esa película brillante o la microperforan en extremo, dejando expuesta una textura textil aterciopelada o de gamuza sintética. Su objetivo no es pegarse a la piel seca, sino actuar como una esponja rápida que evacua el sudor."
+      ],
+      "bullets": [
+        "Tacky: tacto ligeramente gomoso, mayor amortiguación (0,55–0,60 mm) y larga duración física.",
+        "Dry: tacto de tela seca o ante, perfil más fino (0,45–0,55 mm) y máxima evacuación de humedad."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa: comportamiento según clima, sudoración y empuñadura",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tenistas cambian de opinión respecto a su overgrip favorito entre enero y julio sin darse cuenta de que el culpable es el termómetro. La tabla siguiente resume cómo responde cada tipo de compuesto ante los escenarios reales de pista."
+      ],
+      "table": {
+        "caption": "Comparativa práctica entre overgrip tacky (adherente) y dry (seco)",
+        "headers": [
+          "Factor en pista",
+          "Overgrip Tacky (Adherente)",
+          "Overgrip Dry (Seco absorbente)"
+        ],
+        "rows": [
+          [
+            "Verano caluroso / alta humedad",
+            "Puede volverse resbaladizo al saturarse",
+            "Excelente: agarra mejor cuando absorbe sudor"
+          ],
+          [
+            "Invierno frío / manos secas",
+            "Excelente: agarre seguro desde el primer golpe",
+            "Algo resbaladizo hasta que la mano entra en calor"
+          ],
+          [
+            "Cambio rápido de empuñadura",
+            "Frena ligeramente el giro entre derecha y volea",
+            "Muy fluido para alternar continental y liftada"
+          ],
+          [
+            "Durabilidad del material",
+            "Alta (4 a 6 partidos sin romperse)",
+            "Media-baja (1 a 3 partidos antes de pelarse)"
+          ],
+          [
+            "Efecto en talla del puño",
+            "Engorda ~1,5 mm (casi media talla)",
+            "Engorda ~1,0 mm (respeta más las aristas)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Influencia en la facilidad para cambiar de empuñadura y evitar lesiones",
+      "level": 2,
+      "paragraphs": [
+        "Si eres un jugador de todo-pista que sube con frecuencia a la red, ejecuta dejadas o alterna una empuñadura semi-oeste de derecha con una continental de volea y revés cortado, la fricción del overgrip influye en la fluidez de tu mano no dominante al girar el cuello de la raqueta. Un overgrip excesivamente pegajoso puede trabar ese giro rápido; un modelo dry o un tacky suave permite deslizar los dedos con precisión.",
+        "Al mismo tiempo, jugar con el overgrip equivocado para tu nivel de sudoración tiene consecuencias directas en el antebrazo. Si tu mano suda mucho y usas un tacky saturado, apretarás inconscientemente el puño con un 30 % más de fuerza para que la raqueta no salga volando en el saque, sobrecargando los tendones flexores y extensores del codo."
+      ],
+      "callout": {
+        "label": "Estrategia estacional",
+        "text": "No te cases con un único overgrip todo el año: usa Yonex Super Grap o Wilson Pro de octubre a mayo si juegas en clima templado o frío, y ten un pack de Tourna Grip XL en el raquetero para los meses de julio y agosto."
+      }
+    },
+    {
+      "heading": "El truco híbrido: cómo combinar grip base y overgrip según tu talla L2 o L3",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda que el overgrip nunca trabaja solo; su grosor y tacto se suman al del grip base instalado directamente sobre el marco. Si tienes un puño L3 que te queda ligeramente grande y quieres pasarte a un overgrip tacky de 0,60 mm, puedes sustituir el grip base original por uno más fino (como un Tourna Pro Thin o un Babolat Syntec Team) para compensar el aumento de diámetro.",
+        "Del mismo modo, si te encantan las sensaciones secas del Tourna Grip pero notas el mango demasiado duro porque mide solo 0,45 mm, instala debajo un grip base acolchado o solapa ligeramente más las vueltas del overgrip en la base del tapón para ganar comodidad sin perder absorción."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un overgrip tacky y uno dry?",
+      "answer": "El overgrip tacky tiene una superficie lisa de poliuretano ligeramente pegajosa pensada para manos secas o sudoración moderada. El overgrip dry tiene un acabado textil seco y poroso que absorbe gran cantidad de sudor sin resbalar, siendo superior en verano y climas húmedos."
+    },
+    {
+      "question": "¿Por qué el Tourna Grip azul dura menos que el Yonex Super Grap?",
+      "answer": "Porque el Tourna Grip prescinde de la capa protectora de poliuretano liso para dejar expuestas sus fibras absorbentes. Al tener menor protección superficial frente a la fricción de la palma y el polvo de la pista, se deshilacha antes tras dos o tres partidos intensos."
+    },
+    {
+      "question": "¿Se puede poner un overgrip directamente sobre el plástico del mango sin grip base?",
+      "answer": "No es recomendable. El overgrip mide entre 0,45 y 0,60 mm y está pensado para ir encima de un grip base de reemplazo de 1,5 a 2 mm. Ponerlo directo sobre la espuma o grafito del mango transmite demasiadas vibraciones y puede dañar la mano."
+    },
+    {
+      "question": "¿Qué overgrip engorda menos la talla del puño (L2 o L3)?",
+      "answer": "Los overgrips secos finos como el Tourna Grip (0,45 mm) o los modelos ultrafinos de 0,40 mm engordan menos el puño (alrededor de 1 mm de perímetro) que un overgrip tacky acolchado de 0,60 mm como el Yonex Super Grap o el Wilson Pro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "como-poner-overgrip-tenis-paso-a-paso",
+    "como-saber-talla-grip-puno-raqueta-tenis",
+    "cuanto-engorda-overgrip-como-agrandar-puno"
+  ],
+  "wordCount": 1336,
+  "readTime": "7 min de lectura"
+}

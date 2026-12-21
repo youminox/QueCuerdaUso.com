@@ -1,0 +1,193 @@
+{
+  "id": 287,
+  "slug": "reves-cortado-slice-influencia-cordaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cómo influye el cordaje y la tensión en un revés cortado (slice) profundo",
+  "metaDescription": "Analizamos por qué la fricción de la cuerda y una tensión equilibrada permiten mantener la pelota baja y mordida en el golpe cortado.",
+  "primaryKeyword": "cordaje tenis mejorar reves cortado slice",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Head Hawk Touch 1.25",
+    "Luxilon ALU Power 1.25",
+    "Wilson Blade 98 16x19"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Co-poliéster de control / Perfil redondo o suave",
+    "recommendedTension": "22–24.5 kg (48–54 lbs)",
+    "gaugeOrWeight": "Calibre 1.20–1.25 mm",
+    "playerLevel": "Intermedio y avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un revés cortado (slice) profundo y rasante depende de controlar el ángulo de salida sin que la pelota flote larga. Un co-poliéster de calibre medio-fino (1.20–1.25 mm) encordado a tensión equilibrada (22–24 kg) ofrece el equilibrio ideal entre mordida sobre el fieltro y respuesta lineal, evitando el efecto trampolín de las tensiones bajas que levanta demasiado el slice.",
+  "products": [
+    {
+      "name": "Head Hawk Touch 1.25",
+      "badge": "Toque y precisión en slice",
+      "bestFor": "Jugadores que alternan revés cortado defensivo con aproximaciones a la red",
+      "stringOrGearType": "Monofilamento co-poliéster redondo de baja potencia",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "13–17 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección circular lisa que favorece un contacto limpio y predecible",
+        "Elasticidad controlada para sentir la bola en el tamiz",
+        "Excelente estabilidad direccional en golpes rasantes",
+        "Buen mantenimiento de tensión dentro de los poliésteres"
+      ],
+      "pros": [
+        "Permite dirigir el slice bajo y profundo sin que se escape largo",
+        "Tacto menos metálico que otros poliésteres de control",
+        "Muy fiable en dejadas y bloqueos de resto"
+      ],
+      "cons": [
+        "No genera tanta potencia gratuita en golpes de fondo",
+        "Menor rotación extrema en topspin que un poliéster hexagonal"
+      ],
+      "analysis": "Head Hawk Touch 1.25 es una elección sobresaliente para quien construye puntos con el revés cortado. A diferencia de los poliésteres muy rígidos con aristas afiladas que a veces enganchan la pelota de forma irregular al deslizar la raqueta de arriba abajo, su perfil redondo entrega una salida muy lineal. En la práctica, eso se traduce en un slice que pasa cerca de la cinta y patina al botar, porque puedes acelerar la muñeca sin miedo a que el cordaje despida hacia arriba. Si juegas con un patrón 16x19 o 18x20 y buscas confianza para atacar la línea con el cortado, es uno de los cordajes más agradecidos.",
+      "queryES": "Head Hawk Touch 1.25 cordaje tenis",
+      "queryUS": "Head Hawk Touch 1.25 tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "Mordida y peso de bola",
+      "bestFor": "Tenistas de brazo rápido que buscan un slice agresivo y penetrante",
+      "stringOrGearType": "Monofilamento co-poliéster con fibras de aluminio",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21.5–23.5 kg (47–52 lbs)",
+      "priceRange": "20–26 €/$ (set 12 m)",
+      "keySpecs": [
+        "Respuesta nítida y rápida en el impacto",
+        "Gran capacidad de agarre sobre el fieltro en cortes rápidos",
+        "Estándar histórico en raquetas de control",
+        "Excelente precisión en cambios de ritmo"
+      ],
+      "pros": [
+        "Produce un slice con mucha rotación trasera y trayectoria tensa",
+        "Permite absorber bolas pesadas del rival y devolverlas bajas",
+        "Gran conexión entre mano y pelota durante sus primeras horas"
+      ],
+      "cons": [
+        "Pierde su frescura inicial tras 8–10 horas de juego intenso",
+        "Exige técnica firme para no resultar exigente en el brazo"
+      ],
+      "analysis": "Cuando un jugador necesita que su revés cortado no solo sea defensivo, sino que viaje con peso hacia los pies del rival, Luxilon ALU Power 1.25 sigue marcando la pauta. Aunque su perfil es redondo, la composición de su co-poliéster genera una fricción instantánea contra el fieltro cuando pasas la raqueta por debajo de la pelota. El resultado es un backspin muy vivo que frena ligeramente tras el bote o sale disparado hacia abajo en pista dura. Eso sí, conviene no encordarlo demasiado alto ni alargar sus horas de uso cuando ya está muerto, porque al perder elasticidad el slice tiende a quedarse corto en mitad de pista.",
+      "queryES": "Luxilon ALU Power 1.25 tenis",
+      "queryUS": "Luxilon ALU Power 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Física del revés cortado: ángulo de salida y efecto backspin",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que en una derecha liftada buscas que la pelota suba con margen sobre la red y caiga de golpe gracias al topspin, en el revés cortado (slice) el objetivo es casi el opuesto: quieres que la bola cruce la red rasante, mantenga una trayectoria tensa y pierda altura tras el bote. Aquí el ángulo de lanzamiento (launch angle) del encordado manda sobre todo lo demás.",
+        "Si el cordaje despide demasiado pronto o tiene un ángulo de salida muy alto —algo frecuente en multifilamentos blandos a baja tensión—, la pelota sale flotando hacia arriba cada vez que intentas cortar una bola rápida del rival. En cambio, un cordaje con respuesta más firme retiene el plano de impacto bajo control y permite cepillar la parte posterior-inferior de la pelota para imprimirle rotación inversa (backspin)."
+      ]
+    },
+    {
+      "heading": "Cómo afecta la tensión y el calibre al control del slice",
+      "level": 2,
+      "paragraphs": [
+        "La tensión es el ajuste más determinante para evitar que el cortado flote. Si encordas a 19–20 kg buscando potencia fácil en tu derecha, es muy probable que al bloquear un resto o ejecutar un slice defensivo sientas falta de precisión vertical: el efecto trampolín eleva la trayectoria y deja la pelota a media altura, perfecta para que el oponente ataque.",
+        "Subir a un rango equilibrado entre 22 y 24 kg (48–53 lbs) en co-poliéster compacta ligeramente la cama de cuerdas. Combinado con un calibre de 1.25 mm (o 1.20 mm en patrones cerrados 18x20), consigues suficiente mordida sobre el fieltro sin perder la capacidad de lanzar la pelota profunda hasta el último metro de la cancha."
+      ],
+      "table": {
+        "caption": "Comportamiento del revés cortado según tensión, calibre y tipo de cordaje",
+        "headers": [
+          "Configuración",
+          "Trayectoria del slice",
+          "Mordida / Backspin",
+          "Riesgo principal"
+        ],
+        "rows": [
+          [
+            "Poliéster 1.25 mm a 22–24 kg",
+            "Baja, tensa y profunda",
+            "Alta y muy controlable",
+            "Exige acompañar bien el golpe para no dejarlo en la red"
+          ],
+          [
+            "Poliéster 1.20 mm a 21–22 kg",
+            "Media-baja con buena salida",
+            "Muy alta en cortes rápidos",
+            "Puede flotar si el rival pega muy plano y duro"
+          ],
+          [
+            "Poliéster texturizado 1.25 mm a 23 kg",
+            "Media, con caída rápida",
+            "Máxima rotación trasera",
+            "Menor linealidad si engancha desigual en restos"
+          ],
+          [
+            "Multifilamento 1.30 mm a 23–25 kg",
+            "Más alta y amortiguada",
+            "Media (dependiente de la técnica)",
+            "Tendencia a flotar si baja de tensión"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si tu revés cortado se queda sistemáticamente en la cinta de la red, baja 1 kg la tensión de las cuerdas horizontales respecto a las verticales o pasa de calibre 1.30 mm a 1.25 mm para ganar algo de salida de bola."
+      }
+    },
+    {
+      "heading": "Cuerda lisa vs texturizada: ¿cuál muerde mejor el golpe cortado?",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que un cordaje rugoso o hexagonal siempre produce mejor slice que uno redondo. En realidad, en el golpe cortado la velocidad de la cabeza de la raqueta suele ser algo menor que en un latigazo de topspin, y el impacto busca mantener la cara ligeramente abierta mientras atraviesa la pelota hacia delante.",
+        "Los poliésteres de perfil redondo y tacto suave (como Head Hawk Touch o Luxilon ALU Power) ofrecen un deslizamiento más predecible y constante en todo el tamiz, facilitando ese slice largo y cuchillo que patina en pista rápida. Los cordajes muy perfilados (cuadrados o pentagonales) pueden aportar un extra de frenado en tierra batida cuando cortas bolas altas, pero requieren una muñeca firme para que la pelota no salga con trayectoria errática."
+      ]
+    },
+    {
+      "heading": "Patrón de encordado y raqueta: el complemento del cordaje",
+      "level": 2,
+      "paragraphs": [
+        "El cordaje no trabaja aislado: su comportamiento en el slice depende del patrón de la raqueta. Un patrón cerrado 18x20 (como en una Wilson Blade 98 18x20 o Head Prestige) ya aporta un ángulo de salida naturalmente bajo, por lo que admite tensiones más moderadas (21–22.5 kg) y calibres finos de 1.20 mm para que el cortado mantenga profundidad sin esfuerzo.",
+        "Por el contrario, en raquetas de patrón abierto 16x19 orientadas al liftado (como Babolat Pure Aero o Yonex VCORE 100), la separación entre cuerdas eleva el ángulo de lanzamiento. En esos marcos, encordar un par de kilos por encima del mínimo habitual o elegir un co-poliéster más firme ayuda a domar el slice y evitar que se convierta en un globo fácil de volear."
+      ],
+      "bullets": [
+        "En patrón 18x20: prioriza calibre 1.20–1.25 mm y tensión de 21 a 23 kg.",
+        "En patrón 16x19 abierto: sube a 23–24.5 kg con un co-poliéster de control.",
+        "Revisa el estado de la cuerda: un poliéster muerto hace que el slice pierda profundidad y bote alto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi revés cortado flota demasiado y se va largo?",
+      "answer": "Suele deberse a una combinación de raqueta muy abierta en el impacto y un encordado con demasiada salida de bola o tensión baja. Probar un co-poliéster de control en 1.25 mm subiendo 1 o 1,5 kg la tensión suele bajar inmediatamente la trayectoria del slice."
+    },
+    {
+      "question": "¿Es mejor un híbrido o poliéster completo para jugar mucho slice?",
+      "answer": "Un poliéster completo de rigidez media ofrece la respuesta más predecible y rasante para el slice. Sin embargo, un híbrido de poliéster liso en verticales y tripa natural o multifilamento firme en horizontales aporta un toque excelente en dejadas cortadas sin perder control direccional."
+    },
+    {
+      "question": "¿Qué calibre ayuda más en el revés cortado, 1.20 mm o 1.30 mm?",
+      "answer": "El calibre 1.25 mm es el punto dulce para la mayoría de jugadores: muerde bien el fieltro y mantiene la bola baja. El 1.20 mm aporta más sensibilidad y mordida en patrones 18x20, mientras que el 1.30 mm solo conviene si rompes muy rápido o buscas bajar aún más la salida en raquetas muy potentes."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "mejores-cordajes-babolat-comparativa",
+    "mejores-cordajes-luxilon-comparativa",
+    "mejores-cordajes-solinco-comparativa"
+  ],
+  "wordCount": 1437,
+  "readTime": "7 min de lectura"
+}

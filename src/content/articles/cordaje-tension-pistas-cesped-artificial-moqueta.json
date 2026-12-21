@@ -1,0 +1,187 @@
+{
+  "id": 319,
+  "slug": "cordaje-tension-pistas-cesped-artificial-moqueta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Qué cordaje, pelotas y tensión usar en pistas de césped artificial o moqueta",
+  "metaDescription": "Ajustes específicos para las rápidas pistas de hierba sintética con arena muy comunes en clubes residenciales y urbanizaciones.",
+  "primaryKeyword": "cordaje tension pistas cesped artificial moqueta",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Dunlop Fort All Court",
+    "Asics Gel-Resolution 9"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Configuración para hierba sintética / moqueta",
+    "recommendedTension": "22–24 kg (48–53 lbs)",
+    "gaugeOrWeight": "Poliéster elástico 1.25 mm / Pelota viva",
+    "playerLevel": "Jugadores de club y urbanización"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En pistas de césped artificial con arena o moqueta, la pelota desliza rápido y bota bajo, dejando menos tiempo para armar el golpe. Conviene usar un poliéster cómodo de 1.25 mm o un híbrido a tensión media-baja (21–23 kg) para ganar profundidad rápida sin forzar el brazo, junto a pelotas de bote vivo como Dunlop Fort y suela mixta o espiga.",
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25 mm (Set 12 m)",
+      "badge": "Poliéster versátil",
+      "bestFor": "Jugadores de moqueta y césped artificial que buscan respuesta limpia sin rigidez",
+      "stringOrGearType": "Monofilamento co-poliéster liso de tacto medio-blando",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–23.5 kg (46–52 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección redonda lisa con excelente salida en impactos rápidos",
+        "Rigidez moderada que perdona impactos tardíos sobre botes bajos",
+        "Mantiene la tensión mejor que la media de poliésteres blandos",
+        "Calibre 1.25 mm ideal para generar cortados rasos y pasantes"
+      ],
+      "pros": [
+        "Muy cómodo cuando te sorprende una bola rápida y bajas la raqueta tarde",
+        "Control sólido para bloquear devoluciones y voleas en pista rápida",
+        "Gran durabilidad frente a la arena fina que suele adherirse al fieltro"
+      ],
+      "cons": [
+        "No muerde tanto la bola como un poliéster octogonal rugoso",
+        "Requiere un swing al menos medio para sacar partido al poliéster"
+      ],
+      "analysis": "En las pistas de hierba sintética con carga de arena, el bote bajo y rápido suele pillar al jugador con menos tiempo de preparación que en tierra batida. El Yonex PolyTour Pro 1.25 mm funciona especialmente bien en esta superficie porque su elasticidad controlada y su sección redonda ofrecen una respuesta limpia incluso cuando tienes que bloquear un golpe a la altura de la rodilla sin margen para un swing amplio. A diferencia de los poliésteres ultra rígidos, no castiga la muñeca en devoluciones rápidas y mantiene una trayectoria predecible tanto en golpes cortados (que en moqueta hacen muchísimo daño) como en subidas a la red.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Dunlop Fort All Court (Bote 4 pelotas)",
+      "badge": "Referencia en moqueta",
+      "bestFor": "Partidos en césped artificial donde las pelotas blandas mueren tras el bote",
+      "stringOrGearType": "Pelota presurizada con núcleo HD y fieltro Fluoro Cloth",
+      "gaugeOrWeight": "Bote metálico presurizado de 4 unidades",
+      "tensionOrSpec": "Bote firme y consistente en superficies blandas",
+      "priceRange": "7–9 €/$ (bote 4)",
+      "keySpecs": [
+        "Núcleo Dunlop HD de goma de alta densidad y bote enérgico",
+        "Fieltro Fluoro Cloth de gran visibilidad bajo focos de urbanización",
+        "Bote metálico con sellado fiable de larga duración",
+        "Resistencia superior a la humedad del césped sintético"
+      ],
+      "pros": [
+        "Compensa la absorción del bote que produce la moqueta mullida",
+        "Muy visible en pistas verdes con poca iluminación artificial",
+        "Mantiene una trayectoria estable con golpes cortados y planos"
+      ],
+      "cons": [
+        "Se siente ligeramente más dura que una Head Tour en los primeros juegos",
+        "El fieltro puede coger arena si la pista está recién recebeda"
+      ],
+      "analysis": "Quien juega habitualmente en pistas de césped artificial sabe que muchas pelotas pensadas para tierra batida quedan demasiado bajas y lentas sobre la fibra sintética acolchada. La Dunlop Fort All Court es un clásico en este tipo de clubes porque su núcleo firme conserva un rebote vivo tras tocar el suelo, evitando que cada bola cortada se quede muerta a ras de suelo. Además, su fieltro amarillo intenso destaca con claridad sobre el verde oscuro de la moqueta y resiste bien la humedad nocturna o del rocío de primera hora, sin apelmazarse tan rápido como otras pelotas más peludas.",
+      "queryES": "Dunlop Fort All Court bote 4 pelotas tenis",
+      "queryUS": "Dunlop Fort All Court tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se comporta la pelota en césped artificial con arena y moqueta",
+      "level": 2,
+      "paragraphs": [
+        "Las pistas de hierba sintética (césped artificial con arena de sílice) y las de moqueta sin arena, muy extendidas en clubes residenciales, colegios y urbanizaciones, tienen una física particular. Al impactar contra la superficie, la pelota desliza hacia delante perdiendo muy poca velocidad horizontal, pero la base acolchada absorbe parte del rebote vertical. El resultado es un bote bajo, rápido y raso.",
+        "Esto premia los golpes planos, los slices bajos, el saque abierto y el juego agresivo hacia la red, mientras penaliza a quien intenta defender tres metros por detrás de la línea de fondo con globos o topspin alto que no sube igual que en tierra batida."
+      ],
+      "table": {
+        "caption": "Ajustes recomendados según el estado de la pista de césped artificial",
+        "headers": [
+          "Estado de la pista",
+          "Cordaje ideal",
+          "Tensión orientativa",
+          "Calzado recomendado"
+        ],
+        "rows": [
+          [
+            "Césped con mucha arena (deslizante)",
+            "Poliéster liso 1.25 mm o híbrido",
+            "21.5 – 23 kg (47–51 lbs)",
+            "Suela Clay (espiga) para no patinar"
+          ],
+          [
+            "Césped gastado / poca arena (muy rápido)",
+            "Híbrido o multifilamento 1.30 mm",
+            "22.5 – 24 kg (50–53 lbs)",
+            "Suela All Court o mixta (omni)"
+          ],
+          [
+            "Moqueta interior sin arena",
+            "Poliéster elástico o multifilamento",
+            "22 – 23.5 kg (48–52 lbs)",
+            "Suela lisa de moqueta o All Court suave"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué cordaje y tensión elegir para controlar el bote bajo",
+      "level": 2,
+      "paragraphs": [
+        "Como el bote en césped artificial es más bajo y rápido, dispones de menos tiempo para completar un swing largo desde abajo. Si montas un poliéster muy rígido a 25 o 26 kg, notarás que cuando llegas forzado a una bola baja no tienes palanca para pasarla profunda al otro lado.",
+        "Por eso, la recomendación práctica es bajar entre 1 y 1.5 kg respecto a tu tensión habitual de tierra batida. Situar un poliéster cómodo de 1.25 mm entre 21.5 y 23 kg —o pasar a un montaje híbrido con multifilamento en las horizontales— amplía el punto dulce en golpes bloqueados y te ayuda a levantar las bolas por debajo de la cintura con menos esfuerzo."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "En hierba sintética la arena abrasiva desgasta menos el cordaje que la tierra batida, pero se mete entre las cuerdas y acelera la pérdida de elasticidad. Si juegas dos veces por semana, renueva el poliéster cada 2 o 3 meses."
+      }
+    },
+    {
+      "heading": "Pelotas y zapatillas: los otros dos factores decisivos",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una pelota adecuada cambia el partido por completo. Las pelotas de fieltro muy grueso diseñadas para tierra batida tienden a frenarse y a pesar demasiado cuando cogen arena fina o humedad matinal. Una pelota All Court de núcleo vivo (como Dunlop Fort o Wilson US Open Extra Duty) mantiene un rebote más limpio y legible.",
+        "En cuanto a las zapatillas, nunca juegues en césped artificial con arena usando suela completamente lisa, ya que resbalarás en cada arranque. Si la pista tiene bastante arena superficial, una suela de espiga (Clay) ofrece la mejor tracción; si tiene poca arena y está muy compactada, una suela mixta u Omni con pequeños tacos evita que se clave en exceso y protege tus rodillas."
+      ],
+      "bullets": [
+        "Evita suelas de running: el césped artificial con arena exige apoyo lateral firme.",
+        "Lleva un overgrip seco si juegas al aire libre con humedad o rocío nocturno.",
+        "Aprovecha el golpe cortado (slice): en moqueta y césped sintético patina y obliga al rival a flexionar mucho."
+      ]
+    },
+    {
+      "heading": "Táctica rápida para sacarle partido a tu configuración",
+      "level": 2,
+      "paragraphs": [
+        "Con un cordaje ligeramente más elástico y tensión media-baja, no intentes ganar los puntos a base de peloteos interminables levantando la bola con mucho ángulo. En césped artificial, la prioridad es quitar tiempo al rival: resta un paso dentro de la pista bloqueando hacia los pies, varía con saques cortados al cuerpo y busca cerrar en la red en cuanto dejes una bola profunda.",
+        "Si además juegas con una raqueta de patrón 16x19 y calibre 1.25 mm, conservarás suficiente efecto para que tus golpes pasantes caigan dentro de la línea de fondo sin perder la facilidad para defender bolas rasas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo usar más o menos tensión en césped artificial que en tierra batida?",
+      "answer": "Conviene usar entre 1 y 1.5 kg menos tensión que en tierra batida. Como la pelota bota más baja y rápida, una tensión ligeramente más baja (21.5–23 kg) te da mayor punto dulce y profundidad fácil cuando llegas justo de tiempo."
+    },
+    {
+      "question": "¿Qué zapatillas son mejores para pistas de hierba sintética con arena?",
+      "answer": "Si la pista tiene abundante arena en superficie, la suela de espiga (Clay) es la que mejor agarra y permite deslizar con control. Si la pista está muy desgastada y casi sin arena, es preferible una suela All Court o mixta tipo Omni."
+    },
+    {
+      "question": "¿Qué pelotas botan mejor en pistas de moqueta o césped sintético?",
+      "answer": "Las pelotas All Court de núcleo firme y bote vivo, como Dunlop Fort All Court o Head Tour, funcionan mejor porque compensan la amortiguación de la moqueta y mantienen un rebote consistente sin quedarse demasiado bajas."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "que-tension-cordaje-usar-tenis-kg-libras",
+    "tension-alta-vs-tension-baja-tenis",
+    "cada-cuanto-cambiar-cordaje-tenis"
+  ],
+  "wordCount": 1358,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,188 @@
+{
+  "id": 262,
+  "slug": "corregir-bolas-largas-ajustando-cordaje-tension",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Si tus bolas se van largas: cuánto ajustar tensión y cordaje antes de cambiar raqueta",
+  "metaDescription": "Diagnóstico práctico para ganar control direccional y mayor margen sobre la red mediante ajustes de 1–2 kg y perfil de cuerda.",
+  "primaryKeyword": "como evitar bolas largas tenis cordaje tension",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Head Lynx Tour 1.25",
+    "Babolat RPM Blast 1.25",
+    "Yonex PolyTour Pro 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Ajuste de control y tensión en pista",
+    "recommendedTension": "Subida progresiva de +1 a +2 kg (2–4 lbs)",
+    "gaugeOrWeight": "1.25–1.30 mm (co-poliéster control)",
+    "playerLevel": "Intermedio a avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Cuando tus golpes se marchan largos por detrás de la línea de fondo con frecuencia, rara vez necesitas cambiar de raqueta de inmediato. En la mayoría de los casos basta con subir la tensión entre 1 y 2 kg (2–4 lbs), pasar de un calibre fino (1.20 mm) a 1.25 o 1.30 mm, o cambiar de un multifilamento elástico a un monofilamento de co-poliéster con perfil hexagonal u octogonal para añadir caída por topspin.",
+  "products": [
+    {
+      "name": "Head Lynx Tour 1.25",
+      "badge": "Control y caída rápida",
+      "bestFor": "Jugadores con swing amplio cuyas bolas planas o semi-liftadas se escapan largas",
+      "stringOrGearType": "Monofilamento co-poliéster hexagonal de control",
+      "gaugeOrWeight": "1.25 mm (17) · Set 12 m",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "11–15 € / $13–16 USD",
+      "keySpecs": [
+        "Sección hexagonal de 6 aristas para morder la pelota y generar caída",
+        "Respuesta firme y baja potencia gratuita en golpes planos",
+        "Estabilidad de tensión superior a la media en su rango",
+        "Disponible en 1.25 mm y 1.30 mm para ajustar aún más el control"
+      ],
+      "pros": [
+        "Recorta de inmediato el exceso de salida de bola en marcos potentes",
+        "Permite acelerar el brazo con confianza sin miedo a pasarse de fondo",
+        "Mantiene muy bien la geometría del tamiz tras varias sesiones"
+      ],
+      "cons": [
+        "Exige buena velocidad de swing; en golpes pasivos la bola queda corta",
+        "Tacto seco que puede resultar firme si lo tensas por encima de 25 kg"
+      ],
+      "analysis": "Head Lynx Tour 1.25 es una de las soluciones más directas cuando una raqueta de aro 100 te dispara la bola más allá de la línea de fondo. Su co-poliéster de dureza media-alta reduce el efecto trampolín del encordado y, gracias a sus seis aristas, imprime suficiente rotación para que la trayectoria caiga dentro del último metro de pista. Si vienes de un multifilamento o de un poliéster blando, notarás un control direccional inmediato sin necesidad de subir a tensiones extremas.",
+      "queryES": "Head Lynx Tour 1.25 cordaje tenis",
+      "queryUS": "Head Lynx Tour 17 tennis string"
+    },
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Topspin para meter la bola",
+      "bestFor": "Tenistas que buscan mayor margen sobre la red y caída parabólica pronunciada",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal",
+      "gaugeOrWeight": "1.25 mm (17) · Set 12 m",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "14–18 € / $18–21 USD",
+      "keySpecs": [
+        "Perfil octogonal de 8 caras que maximiza el agarre sobre el fieltro",
+        "Recubrimiento de silicona para facilitar el snapback de las cuerdas",
+        "Control firme en impactos rápidos desde el fondo",
+        "Compatible con calibres 1.30 mm para mayor contención"
+      ],
+      "pros": [
+        "Convierte bolas largas y planas en trayectorias curvas que caen dentro",
+        "Excelente mordida en derechas y reveses liftados agresivos",
+        "Gran seguridad psicológica para soltar el brazo en puntos importantes"
+      ],
+      "cons": [
+        "Pierde su respuesta elástica inicial tras unas 10–12 horas de juego",
+        "Más exigente para el codo que un poliéster blando si se usa muy tenso"
+      ],
+      "analysis": "Cuando el problema de las bolas largas se debe a un ángulo de lanzamiento alto con poco efecto, Babolat RPM Blast 1.25 ayuda a cerrar la parábola gracias al rápido retorno de sus cuerdas verticales. El recubrimiento exterior permite que la cuerda se desplace y regrese con violencia, generando más revoluciones por minuto y haciendo que la pelota baje con fuerza antes de la línea de fondo.",
+      "queryES": "Babolat RPM Blast 1.25 set",
+      "queryUS": "Babolat RPM Blast 17 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diagnóstico rápido: por qué se te escapan las bolas largas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de culpar al marco o comprar una raqueta nueva de 250 euros, conviene identificar si tus bolas se van largas por exceso de potencia del tamiz o por pérdida de tensión acumulada. Un cordaje de poliéster convencional pierde entre un 15 % y un 25 % de su tensión útil en las primeras quince horas de juego; cuando el tamiz se vuelve elástico e impreciso, la pelota permanece más milisegundos en las cuerdas y sale despedida con un ángulo más alto.",
+        "También influye el tipo de cuerda que montas actualmente. Si juegas con un multifilamento o tripa sintética a baja tensión en una raqueta potente (como una Pure Drive o EZONE 100), la suma de perfil grueso del marco y cuerda elástica multiplica el efecto trampolín en cuanto golpeas cerca del centro."
+      ],
+      "bullets": [
+        "Si las bolas empezaron a irse largas de repente tras varias semanas: el cordaje está muerto y ha perdido tensión.",
+        "Si se van largas desde el primer día con cuerda nueva: necesitas más tensión, mayor calibre o un poliéster de control.",
+        "Si se van largas solo al acelerar con fuerza: falta rotación (topspin) o el perfil de cuerda es demasiado elástico."
+      ]
+    },
+    {
+      "heading": "Cuántos kilos subir (y qué pasa si te pasas de tensión)",
+      "level": 2,
+      "paragraphs": [
+        "El ajuste correcto casi siempre se mueve en saltos pequeños de 1 a 2 kg (2 a 4 libras), nunca de golpe en 4 o 5 kg. Subir de 22 kg a 23,5 kg en un mismo cordaje reduce la deformación del tamiz en el impacto, acorta la distancia de vuelo en torno a medio metro y mejora el control direccional sin anular la salida de bola.",
+        "Pasarse de tensión (por ejemplo, subir a 27–28 kg con un poliéster rígido) suele ser contraproducente: el cordaje pierde elasticidad, el punto dulce se encoge drásticamente y el jugador acaba forzando todavía más el hombro y la muñeca para lograr profundidad, lo que abre la puerta a molestias en el codo."
+      ],
+      "table": {
+        "caption": "Guía de ajuste progresivo para corregir bolas largas",
+        "headers": [
+          "Síntoma en pista",
+          "Ajuste de tensión",
+          "Cambio de cuerda / calibre"
+        ],
+        "rows": [
+          [
+            "Bolas largas tras 15+ horas de juego",
+            "Mantener tensión habitual",
+            "Cortar y reencordar con cuerda fresca"
+          ],
+          [
+            "Falta 0,5–1 m de control con poliéster",
+            "Subir +1,5 kg (3 lbs)",
+            "Pasar de 1.20 mm a 1.25 mm"
+          ],
+          [
+            "Exceso de potencia con multifilamento",
+            "Probar híbrido a 23/22 kg",
+            "Poliéster en verticales + multi en horizontales"
+          ],
+          [
+            "Trayectoria muy plana sin caída",
+            "Mantener o subir +1 kg",
+            "Cambiar a poliéster perfilado (hexagonal/octogonal)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Calibre y perfil de la cuerda: herramientas más eficaces que subir kilos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores solo piensan en subir la tensión cuando en realidad cambiar el calibre de 1.20 mm a 1.25 mm o 1.30 mm ofrece un control más estable y agradable para el brazo. Una cuerda más gruesa ocupa mayor volumen entre los nudos, reduce el movimiento excesivo de las intersecciones y disminuye de forma natural la potencia gratuita del tamiz.",
+        "Del mismo modo, pasar de un monofilamento redondo y elástico (como Yonex PolyTour Pro) a un cordaje perfilado de control (como Head Lynx Tour o Solinco Tour Bite) añade fricción controlada sobre el fieltro de la pelota. Esa mordida extra transforma un golpe plano que aterrizaría medio metro fuera en una bola con curva descendente dentro de la pista."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si tienes una encordadora en casa o trabajas con tu encordador de confianza, cambia solo una variable cada vez (primero +1,5 kg o primero calibre 1.30 mm) para saber con exactitud qué ha corregido tu profundidad."
+      }
+    },
+    {
+      "heading": "Cuándo el problema sí está en la técnica o en el marco",
+      "level": 2,
+      "paragraphs": [
+        "Ningún cordaje compensa un impacto sistemático con la cara de la raqueta abierta mirando hacia arriba o una falta de terminación por encima del hombro. Si tras subir 2 kg y montar un co-poliéster de control de 1.25 mm tus bolas siguen volando un metro más allá de la línea, revisa tu empuñadura y asegúrate de cerrar ligeramente la muñeca antes del contacto.",
+        "Solo si juegas con una raqueta de iniciación muy ligera (260–275 g), cabeza gigante (105–110 in²) y balance Head Heavy, llegará un punto en que tu velocidad de swing supere la capacidad de contención del marco; en ese escenario sí estará justificado dar el salto a un aro 98–100 de 295–305 gramos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos debo subir si mis bolas se van largas por poco?",
+      "answer": "Empieza subiendo entre 1 y 1,5 kg (2 a 3 lbs) sobre tu tensión habitual. Es un margen suficiente para recortar la profundidad entre 40 y 80 centímetros sin volver el tamiz excesivamente rígido."
+    },
+    {
+      "question": "¿Es mejor subir la tensión en las cuerdas verticales o en todo el tamiz?",
+      "answer": "Para reducir potencia global conviene subir ambos sentidos por igual (+1,5 kg). Subir solo las horizontales 1 kg más que las verticales también ayuda a cerrar el ángulo de salida en golpes muy liftados."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre usar 1.25 mm y 1.30 mm para controlar la bola?",
+      "answer": "El calibre 1.30 mm ofrece una cama de cuerdas más firme, menor efecto trampolín y mayor retención de tensión a lo largo de las semanas, aunque sacrifica un poco de efecto y sensación viva frente al 1.25 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "mantenimiento-bateria-rodillos-lanzapelotas-tenis",
+    "empunaduras-este-semi-oeste-oeste-y-cordaje",
+    "mejores-maquinas-lanzapelotas-tenis"
+  ],
+  "wordCount": 1371,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,203 @@
+{
+  "id": 215,
+  "slug": "que-significan-numeros-1-2-3-4-pelotas-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Qué significan los números (1, 2, 3, 4) impresos en las pelotas de tenis",
+  "metaDescription": "Desmentimos mitos populares sobre dureza o peso y explicamos la función real de la numeración en clubes y torneos con pistas contiguas.",
+  "primaryKeyword": "que significan numeros pelotas de tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Wilson US Open",
+    "Head Tour",
+    "Dunlop Fort All Court"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Reglamento y marcado de pelotas",
+    "recommendedTension": "Presión interna estándar ITF",
+    "gaugeOrWeight": "56.0–59.4 g / 65.4–68.6 mm",
+    "playerLevel": "Todos los niveles y competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los números 1, 2, 3 o 4 impresos debajo del logotipo en una pelota de tenis no indican dureza, peso, velocidad ni presión distinta. Su única función es identificar las pelotas de tu bote para no confundirlas con las de jugadores de pistas contiguas en clubes y torneos. Todas las pelotas de un mismo modelo cumplen idénticas especificaciones ITF.",
+  "products": [
+    {
+      "name": "Wilson US Open Extra Duty",
+      "badge": "Numeración clásica 1 al 4 en cajón",
+      "bestFor": "Jugadores de pista dura que entrenan o compiten en clubes con pistas juntas",
+      "stringOrGearType": "Pelota presurizada de fieltro Tex/Tech",
+      "gaugeOrWeight": "Estándar ITF (bote de 3 o 4 pelotas)",
+      "tensionOrSpec": "Bote vivo y fieltro de alta visibilidad",
+      "priceRange": "7–9 €/$ (bote) / 115–140 €/$ (cajón)",
+      "keySpecs": [
+        "Fieltro de lana natural y sintética de alta resistencia",
+        "Numeración del 1 al 4 por botes dentro del mismo cajón",
+        "Pelota oficial de pistas rápidas de competición",
+        "Excelente consistencia de bote durante el primer partido"
+      ],
+      "pros": [
+        "Impresión nítida del número que tarda muchas horas en borrarse",
+        "Bote predecible y rápida adaptación en pista dura",
+        "Fácil diferenciación en torneos de club con varias pistas paralelas"
+      ],
+      "cons": [
+        "En pistas muy abrasivas el fieltro se ahueca rápido si hay mucho liftado",
+        "No está pensada para tierra batida húmeda"
+      ],
+      "analysis": "Wilson US Open es uno de los mejores ejemplos de cómo funciona la numeración en la práctica real de un club. Cuando compras un cajón de 18 o 24 botes, los tubos vienen repartidos con distintos dígitos (del 1 al 4) para que, si abres el bote número 2 en la pista central y tus vecinos abren el número 4 en la pista de al lado, nadie pierda tiempo discutiendo de quién es la bola que cruzó la red divisoria. Todas comparten exactamente el mismo núcleo de goma, presión interna y gramaje de fieltro.",
+      "queryES": "Wilson US Open pelotas tenis",
+      "queryUS": "Wilson US Open tennis balls"
+    },
+    {
+      "name": "Dunlop Fort All Court",
+      "badge": "Máxima durabilidad y número legible",
+      "bestFor": "Jugadores polivalentes de club que alternan tierra batida y pista rápida",
+      "stringOrGearType": "Pelota presurizada núcleo HD Core",
+      "gaugeOrWeight": "Estándar ITF (bote de 3 o 4 unidades)",
+      "tensionOrSpec": "Núcleo HD de larga retención de presión",
+      "priceRange": "7–9 €/$ (bote)",
+      "keySpecs": [
+        "Núcleo HD Core para mantener el bote más partidos",
+        "Fieltro Fluoro Cloth de alta visibilidad",
+        "Aprobada por la ITF para todo tipo de superficies",
+        "Numeración clara bajo el logotipo Dunlop"
+      ],
+      "pros": [
+        "Mantiene la presión interna más tiempo que muchas rivales",
+        "Tacto sólido y muy noble en el golpeo",
+        "Versátil tanto en arcilla seca como en cemento poroso"
+      ],
+      "cons": [
+        "Recién sacada del bote se percibe algo más pesada que una pelota rápida de torneo",
+        "El precio por bote suele ser ligeramente superior al de gamas de entrenamiento"
+      ],
+      "analysis": "Dunlop Fort All Court demuestra que, independientemente de si tu bote lleva el número 1 o el número 3, lo que marca el rendimiento es la tecnología del núcleo y el tipo de fieltro. Su goma HD Core conserva una compresión muy estable durante varios sets, y la tinta negra de su logotipo y dígito resiste bien el roce con la arcilla. Para partidos de liga por equipos donde cuatro pistas juegan simultáneamente, asignar un número distinto a cada enfrentamiento evita confusiones constantes.",
+      "queryES": "Dunlop Fort All Court pelotas tenis",
+      "queryUS": "Dunlop Fort All Court tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El origen real del 1, 2, 3 y 4 en las pelotas de tenis",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier jugador habitual ha escuchado alguna vez en el vestuario que las pelotas con el número 1 botan más alto o que las del número 4 son más pesadas para tierra batida. Es uno de los mitos más extendidos del tenis de club y carece por completo de base técnica. Todas las pelotas dentro de un mismo modelo y lote pasan por la misma línea de vulcanizado, reciben la misma carga de presión interna (alrededor de 12–14 psi sobre la presión atmosférica) y utilizan idéntico fieltro.",
+        "La razón de esos cuatro dígitos es puramente logística. En clubes y torneos es habitual tener cuatro o seis pistas paralelas separadas apenas por una malla baja o sin red divisoria. Si una pelota se escapa hacia la pista vecina durante un intercambio, el número impreso permite devolverla al instante sin mezclar bolas nuevas de un partido oficial con pelotas gastadas de una clase particular."
+      ],
+      "bullets": [
+        "Mismo peso reglamentario ITF: entre 56.0 y 59.4 gramos sin importar el número.",
+        "Mismo diámetro: entre 65.41 y 68.58 mm.",
+        "Misma deformación y bote: entre 135 y 147 cm al caer desde 254 cm sobre superficie rígida."
+      ]
+    },
+    {
+      "heading": "Qué datos SÍ indican velocidad, presión o superficie en el bote",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres saber si una pelota es más rápida, más pesada o específica para una superficie, no mires el dígito suelto debajo de la marca: mira la etiqueta técnica del bote. Los fabricantes utilizan nomenclaturas estandarizadas aprobadas por la Federación Internacional de Tenis (ITF) para clasificar el comportamiento real de la pelota en pista. Ahí es donde aparece la diferencia entre jugar en cemento rápido o en polvo de ladrillo.",
+        "Además, en torneos de altitud (por encima de 1.219 metros sobre el nivel del mar, como en ciudades de montaña), sí existen pelotas específicas denominadas High Altitude, con menor presión interna para compensar la menor densidad del aire. Ese dato siempre viene indicado en el envase, jamás codificado en el número del 1 al 4."
+      ],
+      "table": {
+        "caption": "Cómo leer las indicaciones reales de un bote de pelotas",
+        "headers": [
+          "Marcaje en bote o pelota",
+          "Significado real",
+          "¿Afecta al bote o peso?",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Número 1, 2, 3 o 4",
+            "Identificador visual entre pistas",
+            "No, son idénticas",
+            "Evitar mezclar pelotas en clubes"
+          ],
+          [
+            "Extra Duty / Hard Court",
+            "Fieltro más denso y grueso",
+            "Sí (más resistente a abrasión)",
+            "Pista dura de cemento o resina"
+          ],
+          [
+            "Regular Duty / Clay",
+            "Fieltro más fino y compacto",
+            "Sí (absorbe menos arcilla/humedad)",
+            "Tierra batida y pista cubierta"
+          ],
+          [
+            "ITF Type 1 / Type 2 / Type 3",
+            "Velocidad oficial (rápida, media, lenta)",
+            "Sí (núcleo y tamaño ligeramente distintos)",
+            "Según velocidad de pista"
+          ],
+          [
+            "High Altitude",
+            "Menor presión interna",
+            "Sí (evita bote descontrolado)",
+            "Pistas a más de 1.219 m de altitud"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué a veces un bote trae todas iguales y otras veces mezcladas",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de la marca y del mercado, existen dos formas de empaquetar las pelotas dentro del tubo. En muchos cajones de competición (como ocurre habitualmente en torneos ATP, WTA o ligas de club), cada tubo contiene tres o cuatro pelotas con exactamente el mismo número: todo el bote lleva el 1, el siguiente el 2, el tercero el 3 y el cuarto el 4. Así, cuando el juez de silla o los jugadores abren un bote nuevo, todas las bolas de ese partido comparten dígito.",
+        "En cambio, en botes individuales de venta minorista en grandes superficies o ciertos packs promocionales, algunas marcas mezclan números distintos dentro del mismo tubo para que dos amigos que comparten pista puedan diferenciar sus bolas de entrenamiento o saque. Ninguna de las dos prácticas altera el rendimiento en pista."
+      ],
+      "callout": {
+        "label": "Consejo práctico en pista",
+        "text": "Antes de empezar un partido de liga o torneo social, pregunta a la pista de al lado qué número están usando o marca con un rotulador permanente una pequeña inicial junto al dígito si ambos botes coinciden en el mismo número."
+      }
+    },
+    {
+      "heading": "Otros símbolos que verás en la pelota: ITF, puntos de colores y Stage",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los números del 1 al 4, existen otros códigos visuales que sí modifican el comportamiento de la pelota. Las pelotas de iniciación infantil y escolar del programa Tennis 10s incorporan un punto de color o diseño bicolor: rojo (Stage 3, 75 % más lenta), naranja (Stage 2, 50 % más lenta) y verde (Stage 1, 25 % más lenta y ligeramente más blanda que la amarilla estándar).",
+        "Por último, el sello 'ITF Approved' certifica que el lote ha superado pruebas de laboratorio en rebote, redondez, compresión hacia adelante y compresión de retorno. Si buscas consistencia real para tus partidos o entrenamientos, prioriza pelotas con homologación ITF y elige fieltro Extra Duty o Clay según tu superficie habitual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las pelotas con el número 1 son más rápidas o duras que las del número 4?",
+      "answer": "No. Todas las pelotas de un mismo modelo salen de la misma fabricación con idéntico peso, presión y dureza. El número solo sirve para identificar las pelotas de cada pista cuando hay varios partidos simultáneos."
+    },
+    {
+      "question": "¿Por qué algunas pelotas de tenis llevan números del 5 al 8?",
+      "answer": "Algunas marcas fabrican series con números más altos (5, 6, 7, 8) en cajones especiales pensados para grandes clubes o academias con muchas pistas contiguas, ampliando las combinaciones para que no se repitan dígitos entre pistas vecinas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una pelota ITF Type 1 y Type 2?",
+      "answer": "Ahí sí cambia el rendimiento: la Type 1 es más rápida y firme (pensada para pistas muy lentas), mientras que la Type 2 es la pelota estándar de velocidad media utilizada en la gran mayoría de torneos y clubes."
+    },
+    {
+      "question": "¿Importa el número si uso las pelotas en un tubo presurizador?",
+      "answer": "No afecta en absoluto al presurizado. Lo único importante al meterlas en un tubo presurizador es hacerlo justo al terminar el partido, antes de que pierdan presión, y evitar mezclar pelotas nuevas con otras muy gastadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "cuantas-pelotas-necesitas-cesto-saque-lanzapelotas",
+    "mejores-presurizadores-pelotas-tenis",
+    "head-tour-xt-pelotas-analisis"
+  ],
+  "wordCount": 1485,
+  "readTime": "8 min de lectura"
+}

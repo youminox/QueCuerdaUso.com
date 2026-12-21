@@ -1,0 +1,197 @@
+{
+  "id": 217,
+  "slug": "zapatillas-tenis-fascitis-plantar-tendon-aquiles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-de-tenis",
+  "title": "Qué buscar en zapatillas de tenis si sufres fascitis plantar o dolor de talón",
+  "metaDescription": "Importancia del drop adecuado (8–10 mm), estabilidad de arco medial y amortiguación de talón para descargar la fascia en pista dura.",
+  "primaryKeyword": "zapatillas tenis fascitis plantar dolor talon",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "zapatillas tenis clay espiga",
+    "suela all court",
+    "estabilidad lateral"
+  ],
+  "amazonBrandsModels": [
+    "Asics Gel-Resolution 9",
+    "Wilson Rush Pro 4.0",
+    "New Balance Fresh Foam X CT-Rally"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Calzado técnico y biomecánica",
+    "recommendedTension": "Drop 8–10 mm + soporte torsional",
+    "gaugeOrWeight": "Chasis estable (370–420 g aprox.)",
+    "playerLevel": "Jugadores con sobrecarga plantar o de Aquiles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si sufres fascitis plantar o dolor en el tendón de Aquiles jugando al tenis, busca zapatillas con un drop de 8 a 10 mm que descargue la tensión posterior, un chasis rígido en el mediopié que impida que el arco se hunda en los apoyos laterales y buena amortiguación bajo el talón. Evita suelas excesivamente planas, desgastadas o blandas sin soporte torsional.",
+  "products": [
+    {
+      "name": "Asics Gel-Resolution 9",
+      "badge": "Soporte de arco y talón referente",
+      "bestFor": "Jugadores con fascitis plantar o dolor de talón que necesitan estabilidad máxima en pista dura",
+      "stringOrGearType": "Zapatilla de tenis de estabilidad y amortiguación",
+      "gaugeOrWeight": "Aprox. 410 g (talla 42.5 EU) / Drop ~10 mm",
+      "tensionOrSpec": "Chasis Dynawall + cápsula Gel en talón y antepié",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Pieza lateral y medial Dynawall que frena la pronación excesiva",
+        "Amortiguación Gel trasera combinada con mediasuela FlyteFoam",
+        "Contrafuerte de talón firme que sujeta el calcáneo sin rozar",
+        "Disponible en suela All Court y Clay espiga"
+      ],
+      "pros": [
+        "Evita el colapso del arco plantar en frenadas laterales bruscas",
+        "Absorbe impactos repetidos de saque y caídas sobre cemento",
+        "Drop tradicional cercano a 10 mm que alivia el tendón de Aquiles"
+      ],
+      "cons": [
+        "Algo más pesada y estructurada que zapatillas minimalistas de velocidad",
+        "Horma media-estrecha en puntera para pies muy anchos"
+      ],
+      "analysis": "La Asics Gel-Resolution 9 destaca precisamente en los tres puntos críticos que protegen la fascia plantar y el tendón de Aquiles. En primer lugar, su estructura Dynawall abraza el mediopié e impide que el puente se aplane al cambiar de dirección, reduciendo el estiramiento brusco de la fascia. En segundo lugar, mantiene un talón ligeramente elevado respecto al antepié (entorno a 10 mm de drop), lo que disminuye la carga excéntrica sobre el Aquiles en arrancadas. Por último, la combinación de FlyteFoam y Gel absorbe el golpe del talón tras saltar en el saque.",
+      "queryES": "Asics Gel-Resolution 9 zapatillas tenis",
+      "queryUS": "Asics Gel-Resolution 9 tennis shoes"
+    },
+    {
+      "name": "New Balance Fresh Foam X CT-Rally",
+      "badge": "Máxima amortiguación bajo el calcáneo",
+      "bestFor": "Jugadores con talalgia o pies ligeramente anchos que priorizan suavidad de impacto",
+      "stringOrGearType": "Zapatilla de tenis amortiguada de pista dura",
+      "gaugeOrWeight": "Aprox. 415 g / Mediasuela Fresh Foam X",
+      "tensionOrSpec": "Talón moldeado 3D + mediasuela de alta absorción",
+      "priceRange": "130–160 €/$",
+      "keySpecs": [
+        "Espuma Fresh Foam X de gran capacidad de absorción en el talón",
+        "Talonera anatómica acolchada que abraza el tendón de Aquiles",
+        "Base ancha en antepié para repartir presiones plantares",
+        "Vástago interno anti-torsión en la zona del arco"
+      ],
+      "pros": [
+        "Sensación muy confortable bajo el talón desde el primer partido",
+        "Espacio generoso si necesitas introducir plantillas ortopédicas",
+        "Excelente tracción y durabilidad en pistas de resina"
+      ],
+      "cons": [
+        "Sensación algo más alta respecto al suelo que modelos de perfil bajo",
+        "Menos ágil que zapatillas ligeras de torneo"
+      ],
+      "analysis": "Cuando el dolor principal se concentra en la inserción del talón o utilizas plantillas personalizadas recetadas por un podólogo, la New Balance Fresh Foam X CT-Rally resulta especialmente agradecida. Su mediasuela Fresh Foam X ofrece una recepción más dulce que los compuestos duros tradicionales sin sacrificar la estabilidad lateral gracias a su chasis amplio y refuerzo en el mediopié. Además, la cuna trasera envuelve el talón con firmeza y ofrece volumen interior suficiente para alojar una plantilla deportiva sin oprimir el empeine.",
+      "queryES": "New Balance Fresh Foam X CT-Rally tenis",
+      "queryUS": "New Balance Fresh Foam X CT-Rally tennis shoes"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el tenis castiga tanto la fascia plantar y el Aquiles",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la carrera continua en línea recta, el tenis somete al pie a cientos de micro-frenadas laterales, saltos verticales en el servicio y arrancadas explosivas desde posición de espera sobre las punteras. En pista dura de cemento o resina, cada apoyo devuelve una fuerza de reacción elevada directamente al calcáneo. Si la zapatilla no controla la torsión del arco, el puente del pie se hunde milímetros hacia adentro en cada paso lateral y tira de la fascia plantar como una cuerda tensa.",
+        "El tendón de Aquiles sufre un estrés paralelo: al bajar del salto del saque o al frenar hacia atrás en un globo, el talón desciende de golpe mientras el gemelo se contrae. Un calzado demasiado plano (drop de 0 a 4 mm) o con la mediasuela vencida aumenta el recorrido de estiramiento del tendón y multiplica la inflamación en la zona posterior."
+      ],
+      "bullets": [
+        "Prueba de torsión: intenta retorcer la zapatilla como una bayeta; si se dobla fácil por el centro, no protege tu fascia.",
+        "Prueba de flexión: debe doblar únicamente por la zona de los dedos, nunca por el puente.",
+        "Contrafuerte trasero: al apretar el talón con los dedos, la copa trasera debe mantenerse firme."
+      ]
+    },
+    {
+      "heading": "Los cuatro pilares técnicos que debe cumplir tu zapatilla",
+      "level": 2,
+      "paragraphs": [
+        "Para elegir con criterio en tienda sin guiarte solo por la estética o por lo blanda que parece la plantilla al probarla en casa, revisa cuatro parámetros concretos. El primero es el drop (la diferencia de altura entre el talón y el antepié). En tenis, un drop de 8 a 10 mm es el punto dulce para descargar el tendón de Aquiles y reducir la tracción sobre la fascia plantar.",
+        "El segundo es el vástago o puente rígido de TPU en el mediopié, encargado de sostener el arco. El tercero es una mediasuela con amortiguación elástica pero no excesivamente blanda —una espuma tipo zapatilla de running provoca inestabilidad lateral y esguinces—. Por último, la horma y la profundidad del talón deben permitir añadir una talonera de descarga o plantilla podológica si fuera necesario."
+      ],
+      "table": {
+        "caption": "Características recomendadas frente a características a evitar",
+        "headers": [
+          "Elemento de la zapatilla",
+          "Ideal para fascitis / Aquiles",
+          "Qué debes evitar",
+          "Motivo biomecánico"
+        ],
+        "rows": [
+          [
+            "Drop (talón-antepié)",
+            "8 a 10 mm",
+            "Drop muy bajo (0–4 mm)",
+            "Reduce tensión excéntrica en el Aquiles"
+          ],
+          [
+            "Rigidez en el arco",
+            "Puente TPU firme anti-torsión",
+            "Suela blanda que dobla por la mitad",
+            "Evita el hundimiento de la fascia plantar"
+          ],
+          [
+            "Mediasuela trasera",
+            "Amortiguación firme y progresiva",
+            "Goma muy dura o espuma inestable",
+            "Absorbe impactos de saque sin perder apoyo"
+          ],
+          [
+            "Contrafuerte de talón",
+            "Firme con cuello acolchado",
+            "Talón blando o collarín rígido que roza",
+            "Estabiliza el calcáneo sin irritar el tendón"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo cambiar de zapatillas y cómo usar plantillas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas fascitis aparecen cuando el jugador estira la vida útil de sus zapatillas más allá de lo razonable porque la suela exterior todavía tiene dibujo. La espuma EVA de la mediasuela se compacta mucho antes que el caucho de la suela: tras 60 a 80 horas de tenis intenso en pista dura, pierde buena parte de su capacidad de absorción y el talón se hunde más de lo debido, alterando el drop original.",
+        "Si utilizas plantillas deportivas a medida, llévalas siempre a probar las zapatillas nuevas y extrae la plantilla de fábrica antes de colocar la tuya. Jamás pongas una plantilla ortopédica encima de la original, porque elevarás demasiado el pie y perderás sujeción en el talón."
+      ],
+      "callout": {
+        "label": "Nota de pista",
+        "text": "Si juegas principalmente en pista dura y sufres dolor matutino en el talón al dar los primeros pasos del día, combina zapatillas estables con calcetines técnicos acolchados en talón y metatarso; añaden un extra de confort sin restar ajuste."
+      }
+    },
+    {
+      "heading": "Errores comunes al comprar calzado para dolor de talón",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es comprar zapatillas ultraligeras de competición pensando que pesar menos equivale a sufrir menos. Las zapatillas muy ligeras suelen recortar goma en la mediasuela, bajar el perfil del talón y eliminar refuerzos de torsión en el puente, dejando a la fascia plantar trabajando sin red.",
+        "Otro fallo frecuente es usar zapatillas de running para jugar al tenis. Aunque parezcan comodísimas en el talón, su altura excesiva y su falta de refuerzos laterales hacen que el pie se desborde en los desplazamientos laterales, forzando tanto la fascia como los ligamentos del tobillo. Invierte siempre en calzado específico de tenis adaptado a tu superficie."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor jugar en tierra batida si tengo fascitis plantar?",
+      "answer": "Sí, en general la tierra batida permite deslizar suavemente en las frenadas y tiene menor impacto vertical que el cemento o la resina. Aun así, necesitas zapatillas de espiga con buen soporte de arco y contrafuerte firme."
+    },
+    {
+      "question": "¿Sirven las taloneras de silicona dentro de las zapatillas de tenis?",
+      "answer": "Pueden aliviar temporalmente al elevar el talón 4 o 5 mm y amortiguar el impacto, descargando el Aquiles. Sin embargo, si la zapatilla está hundida por el puente o muy desgastada, la talonera por sí sola no corregirá la inestabilidad."
+    },
+    {
+      "question": "¿Debo elegir zapatillas de horma ancha si tengo dolor plantar?",
+      "answer": "Solo si tu pie es ancho o si usas plantillas ortopédicas voluminosas. Lo importante es que los dedos puedan expandirse en el apoyo sin quedar comprimidos, mientras el mediopié y el talón quedan bien sujetos sin deslizar."
+    },
+    {
+      "question": "¿Cada cuántas horas de juego conviene renovar las zapatillas si sufro del talón?",
+      "answer": "En pista dura, lo recomendable es renovarlas cada 60–90 horas de partido o cada 6 meses de uso frecuente, aunque la puntera todavía no esté agujereada, porque la espuma de amortiguación pierde respuesta antes que la suela."
+    }
+  ],
+  "relatedSlugs": [
+    "asics-gel-resolution-9-analisis",
+    "asics-court-ff-3-analisis",
+    "mejores-zapatillas-tenis-pista-dura-all-court",
+    "asics-gel-dedicate-8-analisis"
+  ],
+  "wordCount": 1445,
+  "readTime": "7 min de lectura"
+}

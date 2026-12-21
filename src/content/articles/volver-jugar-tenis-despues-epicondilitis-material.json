@@ -1,0 +1,198 @@
+{
+  "id": 253,
+  "slug": "volver-jugar-tenis-despues-epicondilitis-material",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Checklist de equipamiento para volver al tenis tras una epicondilitis",
+  "metaDescription": "Guía paso a paso de revisión de marco, cordaje, tensión, talla de puño y pelotas frescas antes de retomar tus partidos.",
+  "primaryKeyword": "volver jugar tenis despues codo tenista equipamiento",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Clash 100",
+    "Tecnifibre X-One Biphase 1.30",
+    "Pascal Box 3B"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Retorno seguro y protección articular",
+    "recommendedTension": "22–24 kg en multifilamento / tripa",
+    "gaugeOrWeight": "Marco RA ≤ 64 · Calibre 1.30 mm",
+    "playerLevel": "Jugadores en recuperación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de volver a la pista tras una epicondilitis (codo de tenista), revisa cinco puntos de tu material: sustituye el poliéster rígido por un multifilamento elástico o tripa natural de 1.30 mm a tensión moderada (22–24 kg), comprueba que tu raqueta no tenga una rigidez extrema (RA > 67) ni sea demasiado ligera y cabezona, ajusta el grosor del puño para evitar apretar de más y juega siempre con pelotas frescas.",
+  "products": [
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Máximo confort de cordaje",
+      "bestFor": "Tenistas que retoman el juego tras epicondilitis y buscan absorción similar a la tripa natural",
+      "stringOrGearType": "Multifilamento premium de poliuretano y fibras Elastoméricas",
+      "gaugeOrWeight": "1.30 mm (calibre 16)",
+      "tensionOrSpec": "23–25 kg (50–55 lbs) recomendados",
+      "priceRange": "18–22 € / $20–24 USD (set 12 m)",
+      "keySpecs": [
+        "Alto porcentaje de poliuretano amortiguador (hasta 40 %) para filtrar vibraciones",
+        "Calibre 1.30 mm que aporta masa y estabilidad sin rigidez",
+        "Salida de bola fácil para no forzar el antebrazo en golpes defensivos",
+        "Excelente tacto en voleas, dejadas y reveses cortados"
+      ],
+      "pros": [
+        "Considerado uno de los multifilamentos más cómodos y protectores del mercado",
+        "Permite jugar sin dolor manteniendo buena sensación de pelota",
+        "Mantiene la elasticidad hasta la rotura sin volverse 'muerto' como el poliéster"
+      ],
+      "cons": [
+        "Precio elevado frente a multifilamentos básicos",
+        "Deshilachado visible en el centro si pegas con mucho spin"
+      ],
+      "analysis": "Volver a pista con el mismo cordaje de poliéster que llevabas antes de lesionarte —especialmente si llevaba meses montado y había perdido toda elasticidad— es la receta más directa para recaer. El Tecnifibre X-One Biphase 1.30 actúa como un amortiguador real dentro del aro: sus fibras unidas con poliuretano absorben el choque de alta frecuencia en los impactos descentrados y devuelven potencia sin exigir un latigazo brusco del codo.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    },
+    {
+      "name": "Wilson Clash 100",
+      "badge": "Marco amigable para codo",
+      "bestFor": "Jugadores en recuperación cuyo marco actual es demasiado rígido (RA > 68) o ligero y cabezón",
+      "stringOrGearType": "Raqueta de grafito de baja rigidez y alta flexibilidad torsional",
+      "gaugeOrWeight": "295 g sin encordar · Balance 310 mm (HL)",
+      "tensionOrSpec": "Rigidez ~55–57 RA · Patrón 16x19",
+      "priceRange": "195–245 € / $229–259 USD",
+      "keySpecs": [
+        "Rigidez estática muy baja (~55–57 RA) que flexiona de forma controlada al impacto",
+        "Balance claramente Head Light (310 mm) para moverla con facilidad sin cargar el codo",
+        "Aro de 100 pulgadas con punto dulce amplio en bloqueos y restos",
+        "Estabilidad torsional sorprendente pese a su flexibilidad"
+      ],
+      "pros": [
+        "Filtra el impacto seco incluso cuando llegas algo tarde al golpe",
+        "Ayuda a generar profundidad con swings medios y relajados",
+        "Referencia habitual en recomendaciones de fisioterapeutas deportivos"
+      ],
+      "cons": [
+        "Sensación más amortiguada y menos nítida que una raqueta clásica rígida",
+        "Con cordajes excesivamente flojos puede resultar algo viva de más"
+      ],
+      "analysis": "Si tu lesión coincidió con el uso de una raqueta muy rígida (68–72 RA) o un modelo ultraligero de 265 g con el peso en la punta, cambiar solo las cuerdas puede quedarse corto. La Wilson Clash 100 combina una rigidez excepcionalmente baja con un balance muy retrasado hacia el puño (310 mm sin encordar). Esto permite que el marco absorba parte de la energía del choque mientras la mano maneja la raqueta con soltura en los reveses y voleas.",
+      "queryES": "Wilson Clash 100 raqueta tenis",
+      "queryUS": "Wilson Clash 100 tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no debes volver a pista con tu equipo tal como lo dejaste",
+      "level": 2,
+      "paragraphs": [
+        "Tras superar la fase aguda de una epicondilitis lateral con reposo relativo y readaptación de los tendones extensores del antebrazo, el mayor error al pisar de nuevo la pista es empuñar exactamente la misma raqueta, con el mismo cordaje viejo de hace seis meses y un overgrip endurecido.",
+        "Un cordaje de poliéster que ha pasado meses parado en el raquetero está completamente muerto: ha perdido su poca elasticidad inicial y transmite cada impacto descentrado directo al epicóndilo. Tu regreso requiere una puesta a punto integral de los cinco elementos que conectan la pelota con tu brazo."
+      ],
+      "bullets": [
+        "Corta cualquier poliéster que tenga más de 15 horas de uso o más de 2 meses montado.",
+        "Empieza con sesiones cortas de 30–40 minutos de peloteo controlado, evitando partidos a 3 sets el primer día.",
+        "Recuerda que el material reduce la carga, pero también debes revisar la técnica del revés y el punto de impacto adelantado."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Muchos jugadores en recuperación bajan demasiado la tensión del multifilamento (19–20 kg) por miedo al dolor. Si queda demasiado flojo, perderás control y acabarás frenando el swing con la muñeca; mantente entre 22 y 24 kg para un retorno seguro."
+      }
+    },
+    {
+      "heading": "Checklist de los 5 puntos críticos antes del primer peloteo",
+      "level": 2,
+      "paragraphs": [
+        "Repasa esta lista de verificación completa antes de reservar pista. Cumplir los cinco apartados reduce drásticamente el riesgo de sobrecargar de nuevo la inserción tendinosa del codo."
+      ],
+      "table": {
+        "caption": "Verificación de equipamiento para retorno seguro tras epicondilitis",
+        "headers": [
+          "Elemento del equipo",
+          "Señal de alerta (cambiar)",
+          "Configuración recomendada al volver",
+          "Por qué protege el codo"
+        ],
+        "rows": [
+          [
+            "1. Cordaje",
+            "Poliéster rígido o encordado viejo > 2 meses",
+            "Multifilamento 1.30 mm o tripa natural",
+            "Absorbe vibración y aumenta el tiempo de contacto"
+          ],
+          [
+            "2. Tensión",
+            "> 25 kg en cualquier material",
+            "22–24 kg en multifilamento (aro 100\")",
+            "Amplía el punto dulce sin perder control"
+          ],
+          [
+            "3. Raqueta (marco)",
+            "RA > 67 o peso < 275 g Head Heavy",
+            "290–305 g · Balance HL (≤ 325 mm) · RA ≤ 64",
+            "Más masa estable con menor vibración torsional"
+          ],
+          [
+            "4. Puño y overgrip",
+            "Puño muy fino o grip resbaladizo",
+            "Talla justa (dedo de margen) + overgrip nuevo",
+            "Evita apretar el mango en exceso al impactar"
+          ],
+          [
+            "5. Pelotas",
+            "Botes viejos, blandos o húmedos",
+            "Pelotas frescas a 13–14 PSI (o presurizadas)",
+            "Evita impactos pesados que exigen forzar el brazo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El detalle olvidado: talla de puño y adherencia del overgrip",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un overgrip está gastado o el puño es una talla más pequeña de la que corresponde a tu mano, el cerebro detecta que la raqueta puede girar al impactar y ordena a los músculos del antebrazo apretar el mango con fuerza excesiva antes del golpeo. Esa contracción mantenida fatiga los extensores de la muñeca exactamente en la zona lesionada.",
+        "Antes de volver a jugar, coloca un overgrip adherente fresco y comprueba la regla del dedo índice: al sujetar tu empuñadura habitual, debe caber cómodamente el dedo índice de la otra mano entre la yema de tus dedos y la base del pulgar. Si no cabe, puedes subir medio tamaño colocando un overgrip ligeramente más grueso o una funda termorretráctil fina."
+      ]
+    },
+    {
+      "heading": "Por qué las pelotas frescas forman parte del botiquín de recuperación",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve invertir en un buen multifilamento y una raqueta flexible si luego entrenas con un carro de pelotas muertas o con un bote blando que ha perdido la presión hace meses. Una pelota despresurizada o cargada de humedad obliga a acelerar más el antebrazo para pasar la red y transmite un golpe seco al encordado.",
+        "Durante las primeras semanas de readaptación, juega exclusivamente con pelotas nuevas o mantenidas en presurizador a 14 PSI, y evita pelotear con lluvia o en pistas muy pesadas hasta que tu codo tolere sesiones completas sin molestias al día siguiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un híbrido de poliéster suave y multifilamento al volver de una epicondilitis?",
+      "answer": "En las primeras semanas tras la lesión es más prudente usar un multifilamento completo o tripa natural al 100 %. Una vez que lleves uno o dos meses jugando sin ningún dolor ni rigidez matutina, puedes valorar un híbrido suave con multifilamento en las cuerdas principales."
+    },
+    {
+      "question": "¿Un antivibrador en las cuerdas cura o previene el codo de tenista?",
+      "answer": "No. El antivibrador solo filtra la vibración acústica de alta frecuencia de las cuerdas (el sonido agudo), pero no elimina el choque estructural que viaja por el marco hasta el codo. Lo que realmente protege el tendón es el tipo de cordaje, la tensión adecuada, la flexibilidad de la raqueta y una técnica limpia."
+    },
+    {
+      "question": "¿Qué hago si mi raqueta pesa 265 gramos y es ligera, es mejor para el codo?",
+      "answer": "No necesariamente. Muchas raquetas muy ligeras (260–275 g) tienen el balance hacia la cabeza y poca masa para frenar bolas rápidas, lo que genera más torsión y vibración en el brazo ante rivales que pegan fuerte. Para adultos, un peso de 285–300 g con balance Head Light suele ser más estable y protector."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "wilson-nxt-cordaje-multifilamento-analisis",
+    "mejores-cordajes-tenis-principiantes",
+    "babolat-xcel-cordaje-analisis"
+  ],
+  "wordCount": 1334,
+  "readTime": "7 min de lectura"
+}

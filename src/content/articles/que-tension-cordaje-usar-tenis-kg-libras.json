@@ -1,0 +1,191 @@
+{
+  "id": 35,
+  "slug": "que-tension-cordaje-usar-tenis-kg-libras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Qué tensión de cordaje usar en tenis según nivel (tabla kg y lbs)",
+  "metaDescription": "Guía técnica con tabla de tensiones en kilos y libras según nivel, tamaño de aro y tipo de cuerda para equilibrar potencia, control y salud del brazo.",
+  "primaryKeyword": "que tension de cordaje usar en tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Yonex PolyTour Pro 1.25",
+    "Head Velocity MLT 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía técnica de encordado",
+    "recommendedTension": "20–26 kg (44–57 lbs)",
+    "gaugeOrWeight": "Aros 97–105 in²",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tensión ideal depende sobre todo del material de la cuerda y la velocidad de tu swing: para monofilamentos de poliéster el punto dulce actual oscila entre 21 y 23 kg (46–51 lbs), mientras que para multifilamentos o tripa sintética conviene subir a 23–25 kg (51–55 lbs). A menor tensión obtienes más potencia, punto dulce y confort; a mayor tensión ganas control en golpes rápidos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Poliéster ideal para 21–23 kg",
+      "bestFor": "Jugadores que prueban tensiones medias-bajas en co-poliéster",
+      "stringOrGearType": "Monofilamento co-poliéster redondo",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Respuesta elástica muy predecible a bajas tensiones",
+        "Reduce vibraciones en impactos descentrados",
+        "Estabilidad notable durante las primeras 10–12 horas"
+      ],
+      "pros": [
+        "Mantiene muy bien el control incluso encordado a 21 kg",
+        "Cuidado articular superior al de poliésteres muy rígidos",
+        "Gran relación calidad-precio"
+      ],
+      "cons": [
+        "Algo menos de efecto mordida que un poliéster cuadrado"
+      ],
+      "analysis": "Si quieres comprobar en pista cuánto mejora el punto dulce al bajar un par de kilos respecto a los antiguos estándares de 25 kg, el Yonex PolyTour Pro 1.25 es el banco de pruebas perfecto. Encordado entre 21 y 23 kg (46–51 lbs) en una raqueta de 100 pulgadas cuadradas, ofrece una profundidad muy fácil sin perder la referencia de dónde va a botar la bola.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Multifilamento ideal para 23–25 kg",
+      "bestFor": "Jugadores de club o con molestias en codo y muñeca",
+      "stringOrGearType": "Multifilamento de poliamida",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–25 kg (51–55 lbs)",
+      "priceRange": "10–13 €/$ (set 12 m)",
+      "keySpecs": [
+        "Núcleo elástico de alta absorción de impactos",
+        "Recubrimiento exterior de baja fricción",
+        "Salida de bola fácil en swings cortos"
+      ],
+      "pros": [
+        "Permite subir a 24–25 kg sin endurecer el impacto",
+        "Muy confortable en voleas y bloqueos",
+        "Precio muy contenido"
+      ],
+      "cons": [
+        "Menos control extremo en swings muy rápidos que un poliéster"
+      ],
+      "analysis": "Los multifilamentos necesitan un par de kilos adicionales frente al poliéster para evitar que la pelota salga despedida sin control. El Head Velocity MLT 1.30 trabaja en su punto óptimo entre 23 y 25 kg (51–55 lbs), ofreciendo una respuesta viva, cómoda para las articulaciones y con un control sorprendente para su categoría.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla de tensiones recomendadas en kilos y libras según nivel y cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se repitió la norma fija de encordar a 25 o 26 kilos sin distinguir materiales. Sin embargo, los monofilamentos de co-poliéster modernos tienen una rigidez mucho mayor que la tripa sintética clásica, por lo que encordarlos demasiado altos aplana el punto dulce y multiplica la carga sobre el epicóndilo.",
+        "La siguiente tabla resume los rangos reales de trabajo para una raqueta estándar de 98 a 100 pulgadas cuadradas, distinguiendo entre co-poliéster y multifilamento o tripa sintética tanto en kilogramos como en libras."
+      ],
+      "table": {
+        "caption": "Rangos de tensión recomendados en kg y lbs por nivel y tipo de cordaje",
+        "headers": [
+          "Nivel de juego",
+          "Velocidad de swing",
+          "Co-poliéster (kg / lbs)",
+          "Multifilamento / Tripa sintética (kg / lbs)"
+        ],
+        "rows": [
+          [
+            "Iniciación",
+            "Lento / corto",
+            "No recomendado (o 19–20 kg / 42–44 lbs)",
+            "22–24 kg (48–53 lbs)"
+          ],
+          [
+            "Intermedio club",
+            "Medio",
+            "20,5–22,5 kg (45–50 lbs)",
+            "23–25 kg (51–55 lbs)"
+          ],
+          [
+            "Intermedio-avanzado",
+            "Medio-rápido",
+            "21,5–23,5 kg (47–52 lbs)",
+            "24–26 kg (53–57 lbs)"
+          ],
+          [
+            "Competición",
+            "Muy rápido / amplio",
+            "22–24,5 kg (48–54 lbs)",
+            "25–27 kg (55–60 lbs)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si dudas entre dos tensiones, elige siempre la más baja. Un kilo menos amplía la zona dulce, facilita la profundidad en defensa y reduce drásticamente las vibraciones que llegan al antebrazo."
+      }
+    },
+    {
+      "heading": "Cómo afecta la tensión a la potencia, el control y el efecto",
+      "level": 2,
+      "paragraphs": [
+        "El mecanismo físico es directo: una cuerda encordada a menor tensión se deforma más al recibir el impacto de la pelota y devuelve mayor energía elástica en forma de efecto trampolín, generando más velocidad de salida y un ángulo de lanzamiento más alto. Esto ayuda enormemente cuando llegas forzado en carrera o tienes un swing compacto.",
+        "Por el contrario, subir la tensión endurece el tamiz y reduce el tiempo de contacto, lo que proporciona una sensación más nítida y evita que la pelota vuele larga cuando aceleras el brazo al máximo. En cuanto al topspin, tensiones medias-bajas en poliéster suelen facilitar un mayor desplazamiento lateral de las cuerdas (snapback), ayudando a imprimir más rotación."
+      ]
+    },
+    {
+      "heading": "Ajustes según tamaño de aro, patrón de cuerdas y clima",
+      "level": 2,
+      "paragraphs": [
+        "No todas las raquetas reaccionan igual ante el mismo número en la báscula. En un aro compacto de 97 o 98 pulgadas cuadradas, las cuerdas son más cortas y el tamiz ya ofrece control natural, por lo que conviene bajar entre 0,5 y 1 kg respecto a un aro de 100 pulgadas. Lo mismo ocurre en patrones cerrados 18x20 frente a patrones abiertos 16x19.",
+        "También influye el entorno de juego. En invierno, en pista dura o a nivel del mar la pelota pesa más y el polímero se vuelve algo más rígido: restar 1 kg te devolverá la viveza perdida. En verano con calor intenso o jugando en altitud, donde la bola vuela mucho más rápido, sumar 1 kg extra te ayudará a mantener los golpes dentro de las líneas."
+      ],
+      "bullets": [
+        "Aro 97–98 in² o patrón 18x20: baja 0,5–1 kg respecto a tu referencia en 100 in².",
+        "Aro 102–105 in²: sube 1 kg para contener el exceso de potencia.",
+        "Clima frío (< 12 °C): baja 1 kg para proteger el brazo y ganar profundidad.",
+        "Montaje híbrido o 2–4 nudos: puedes encordar las horizontales 1 kg más flojas que las verticales para ampliar el punto dulce."
+      ]
+    },
+    {
+      "heading": "Señales claras de que llevas una tensión incorrecta",
+      "level": 2,
+      "paragraphs": [
+        "Tu propio juego en pista te dará el diagnóstico en dos o tres sets. Si tus golpes limpios se quedan cortos en el cuadro de saque o sientes un impacto metálico y seco en el codo cada vez que golpeas ligeramente fuera del centro, llevas demasiada tensión o una cuerda demasiado rígida para tu nivel.",
+        "Si por el contrario notas que tus derechas de ataque con buen spin se marchan medio metro largas de forma sistemática aunque cierres bien la muñeca, es momento de subir 1 o 1,5 kg en tu próximo encordado o pasar a un calibre ligeramente más grueso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor encordar a 22 kg o a 24 kg con poliéster?",
+      "answer": "Para la mayoría de jugadores intermedios y avanzados de club, 22 kg (48,5 lbs) ofrece mejor punto dulce, más topspin y mayor comodidad articular que 24 kg. Reserva los 24 kg solo si tienes un swing muy rápido y necesitas frenar una raqueta muy potente."
+    },
+    {
+      "question": "¿A cuánto equivalen 23 kilos en libras?",
+      "answer": "23 kilogramos equivalen aproximadamente a 50,7 libras (se redondea habitualmente a 51 lbs). Para convertir kilos a libras de forma rápida, multiplica los kilos por 2,205."
+    },
+    {
+      "question": "¿Conviene poner menos tensión en las cuerdas horizontales?",
+      "answer": "Sí, encordar las cuerdas cruzadas 1 kg más flojas que las verticales (por ejemplo, 22/21 kg) es una práctica habitual en el circuito que amplía el punto dulce vertical de la raqueta y facilita el retorno elástico de las cuerdas principales."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "tension-alta-vs-tension-baja-tenis",
+    "luxilon-alu-power-analisis-opiniones",
+    "mejores-cordajes-tenis-calidad-precio"
+  ],
+  "wordCount": 1140,
+  "readTime": "6 min de lectura"
+}

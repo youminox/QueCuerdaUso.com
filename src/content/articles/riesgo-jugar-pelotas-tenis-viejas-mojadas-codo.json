@@ -1,0 +1,193 @@
+{
+  "id": 140,
+  "slug": "riesgo-jugar-pelotas-tenis-viejas-mojadas-codo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Por qué jugar con pelotas viejas o mojadas sobrecarga el codo y el hombro",
+  "metaDescription": "El agua multiplica el peso del fieltro y una pelota despresurizada obliga a golpear más fuerte, acelerando tendinitis y desgaste del encordado.",
+  "primaryKeyword": "jugar pelotas tenis viejas mojadas lesion codo",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Pascal Box 3B",
+    "Babolat Team Clay",
+    "Tecnifibre X-One Biphase 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Pelotas, presión ITF y biomecánica",
+    "recommendedTension": "Bajar 1–2 kg si juegas con frío",
+    "gaugeOrWeight": "56–59,4 g (peso oficial ITF)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Jugar con pelotas mojadas o sin presión sobrecarga el codo y el hombro porque altera drásticamente la física del impacto. Una pelota empapada puede aumentar su peso entre un 25 % y un 40 %, generando un choque seco en el brazo, mientras que una pelota vieja y blanda obliga a acelerar el swing de forma forzada para lograr profundidad.",
+  "products": [
+    {
+      "name": "Pascal Box 3B",
+      "badge": "Presurizador de precisión",
+      "bestFor": "Jugadores semanales que quieren mantener la presión oficial de sus pelotas y proteger su brazo",
+      "stringOrGearType": "Presurizador manual con manómetro y bomba de aire incluida",
+      "gaugeOrWeight": "Capacidad para 3 pelotas / Presión hasta 35 PSI",
+      "tensionOrSpec": "Mantiene presión reglamentaria ITF entre partidos",
+      "priceRange": "45–55 €/$",
+      "keySpecs": [
+        "Manómetro integrado codificado por colores según deporte",
+        "Bomba de inflado manual incluida sin necesidad de compresor",
+        "Junta tórica de alta estanqueidad para evitar fugas",
+        "Fabricación resistente para llevar en el raquetero"
+      ],
+      "pros": [
+        "Mantiene el bote vivo y la dureza original durante semanas",
+        "Evita jugar con pelotas blandas que fatigan el hombro",
+        "Se amortiza en pocos meses al reducir la compra de botes nuevos"
+      ],
+      "cons": [
+        "No regenera el fieltro desgastado en pista dura abrasiva",
+        "Requiere bombear aire tras cada sesión de juego"
+      ],
+      "analysis": "El Pascal Box 3B es una herramienta preventiva tan útil para tu codo como un buen cordaje. A diferencia de los tubos simples que solo conservan la presión residual por cierre mecánico, este sistema permite inyectar aire hasta superar la presión interna de la pelota (en torno a 14–16 PSI efectivos en la cámara). De este modo, impide que el gas escape a través de la goma entre partidos. Mantener la pelota con su rebote vivo evita ese gesto inconsciente de forzar la muñeca y el antebrazo para compensar una bola muerta.",
+      "queryES": "Pascal Box 3B presurizador pelotas tenis",
+      "queryUS": "Pascal Box 3B tennis ball pressurizer"
+    },
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Máxima absorción de vibración",
+      "bestFor": "Jugadores con molestias en codo u hombro que buscan el máximo confort",
+      "stringOrGearType": "Cordaje multifilamento de poliuretano y fibras de poliamida",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "18–23 €/$ (set 12 m)",
+      "keySpecs": [
+        "400 % de elasticidad en matriz de poliuretano",
+        "Tecnología Biphasic que mejora la durabilidad del multifilamento",
+        "Calibre 1.30 mm que aporta amortiguación extra",
+        "Sensación muy cercana a la tripa natural"
+      ],
+      "pros": [
+        "Absorbe el impacto seco de pelotas pesadas o pistas húmedas",
+        "Potencia gratuita que evita forzar el swing",
+        "Excelente tacto en voleas y dejadas"
+      ],
+      "cons": [
+        "Precio elevado frente a un poliéster básico",
+        "Menor durabilidad si pegas con mucho liftado"
+      ],
+      "analysis": "Si juegas con frecuencia en invierno o en pistas húmedas de tierra batida (polvo de ladrillo), el Tecnifibre X-One Biphase 1.30 actúa como un amortiguador de primer nivel para tus tendones. Cuando la pelota absorbe humedad y pesa más, un monofilamento rígido transmite toda esa masa directamente al epicóndilo. Este multifilamento, gracias a su núcleo elástico bañado en poliuretano, deforma más tiempo en el impacto y suaviza el pico de fuerza que llega al brazo.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje tenis",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El peligro silencioso de la pelota mojada: masa extra y choque seco",
+      "level": 2,
+      "paragraphs": [
+        "Una pelota de tenis reglamentaria pesa entre 56 y 59,4 gramos según la normativa de la ITF. Sin embargo, su fieltro exterior de lana y nailon actúa como una esponja en cuanto entra en contacto con el rocío de la mañana, charcos en pista dura o tierra batida húmeda. Al empaparse, la pelota puede alcanzar fácilmente los 75 u 80 gramos, además de acumular arena o polvo de ladrillo adherido a las fibras.",
+        "Desde el punto de vista biomecánico, golpear un proyectil un 35 % más pesado a la misma velocidad exige un esfuerzo de desaceleración mucho mayor en los extensores de la muñeca y en el manguito rotador del hombro. Además, el agua vuelve la pelota inelástica en el contacto con las cuerdas, generando una vibración seca y pesada que dispara el riesgo de epicondilitis (codo de tenista) en apenas una hora de partido."
+      ],
+      "callout": {
+        "label": "Regla de prevención",
+        "text": "Si las pelotas han absorbido agua y notas que el sonido del impacto se vuelve sordo y pesado, detén el partido o cambia de bote. Ningún ahorro de 6 euros compensa tres meses de rehabilitación por tendinitis."
+      }
+    },
+    {
+      "heading": "Por qué las pelotas viejas y despresurizadas destrozan la técnica",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la pelota mojada, que lesiona por exceso de masa, la pelota vieja y sin presión lesiona por sobrecompensación muscular. Cuando una pelota pierde su presión interna (alrededor de 14 PSI sobre la atmosférica), su bote cae drásticamente y apenas sale despedida del encordado. Inconscientemente, el jugador percibe que sus golpes se quedan cortos en el cuadro de saque.",
+        "Para compensar esa falta de salida de bola, empiezas a dar latigazos más bruscos con la muñeca, a tensar en exceso el antebrazo y a forzar la rotación del hombro en cada saque. A largo plazo, este gesto forzado no solo rompe la fluidez técnica, sino que sobrecarga el tendón supraespinoso y la inserción del codo."
+      ],
+      "table": {
+        "caption": "Impacto biomecánico según el estado de la pelota de tenis",
+        "headers": [
+          "Estado de la pelota",
+          "Peso aproximado",
+          "Comportamiento en pista",
+          "Riesgo principal de lesión"
+        ],
+        "rows": [
+          [
+            "Nueva y seca (ITF)",
+            "56–59,4 g",
+            "Bote vivo y salida limpia",
+            "Mínimo con técnica adecuada"
+          ],
+          [
+            "Vieja / despresurizada",
+            "54–57 g (sin presión)",
+            "Bote bajo y bola muerta",
+            "Sobrecarga de hombro y muñeca por forzar swing"
+          ],
+          [
+            "Mojada / con barro",
+            "70–85 g",
+            "Vuelo lento e impacto pesado",
+            "Epicondilitis y rotura prematura de cuerdas"
+          ],
+          [
+            "Sin fieltro (calva)",
+            "< 54 g",
+            "Vuelo errático y muy rápido",
+            "Falta de control y gestos bruscos de ajuste"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Daño colateral en el encordado y en la raqueta",
+      "level": 2,
+      "paragraphs": [
+        "El brazo no es el único que sufre cuando juegas con pelotas en mal estado. Una pelota húmeda y cargada de arena de tierra batida actúa como una lija abrasiva sobre el encordado, acelerando el desgaste superficial y provocando roturas prematuras, especialmente en cordajes de tripa natural o multifilamentos delicados.",
+        "Además, la humedad penetra en las microfisuras del recubrimiento de las cuerdas y en el núcleo de nailon, haciéndolas perder tensión más rápido y volviendo el encordado rígido e impredecible. Si te ves obligado a jugar en condiciones de humedad alta o frío, conviene usar cuerdas más elásticas o bajar entre 1 y 2 kg la tensión habitual."
+      ],
+      "bullets": [
+        "Seca las pelotas ligeramente húmedas al llegar a casa y nunca las guardes mojadas dentro de un bote cerrado.",
+        "Si juegas con temperaturas por debajo de 10 °C, la goma de la pelota se endurece: baja 1,5 kg tu tensión.",
+        "Renueva el bote de pelotas cada 3 o 4 partidos intensos si no utilizas presurizador."
+      ]
+    },
+    {
+      "heading": "Cómo alargar la vida útil de tus pelotas sin arriesgar tu brazo",
+      "level": 2,
+      "paragraphs": [
+        "La solución más inteligente para jugadores habituales es combinar un buen almacenamiento con el criterio clínico de saber cuándo jubilar un bote. Si juegas en pista dura, el fieltro se desgasta rápido y las pelotas se vuelven demasiado ligeras y rápidas; en ese caso, conviene cambiarlas cuando pierdan el dibujo y el pelo exterior.",
+        "Si juegas en tierra batida, donde el fieltro aguanta más pero la presión se escapa igual con los días, utilizar un presurizador como el Pascal Box te permite mantener el bote vivo durante cinco o seis partidos manteniendo intacta la seguridad articular. Cuando la pelota ya no recupere su dureza al apretarla con los dedos, pásala al cesto de entrenamiento para saques suaves o ejercicios de control."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden secar las pelotas de tenis mojadas y seguir usándolas?",
+      "answer": "Si solo se mojaron superficialmente con rocío, déjalas secar al aire libre lejos de radiadores o del sol directo. Si se empaparon por completo en un charco, la goma interna y el adhesivo del fieltro suelen perder elasticidad de forma irreversible, por lo que es mejor descartarlas para partidos."
+    },
+    {
+      "question": "¿Cuántos partidos dura un bote de pelotas antes de ser malo para el codo?",
+      "answer": "En condiciones normales sin presurizador, un bote presurizado mantiene su rendimiento óptimo entre 2 y 4 partidos (unas 4 a 6 horas de juego). A partir de la tercera semana abierto, aunque no se haya usado mucho, la pérdida de presión ya afecta al rebote y obliga a golpear más fuerte."
+    },
+    {
+      "question": "¿Las pelotas sin presión son buenas para el codo?",
+      "answer": "No para jugadores con historial de molestias. Las pelotas sin presión tienen una pared de goma más gruesa y dura para rebotar sin aire comprimido, lo que genera un impacto más seco en el momento del golpeo. Son ideales para máquinas lanzapelotas o clases de iniciación, pero menos cómodas para partidos exigentes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "pelotas-all-court-vs-clay-vs-hard-extra-duty",
+    "pelotas-presurizadas-vs-sin-presion-diferencias",
+    "reglamento-itf-peso-tamano-bote-pelota-tenis"
+  ],
+  "wordCount": 1381,
+  "readTime": "7 min de lectura"
+}

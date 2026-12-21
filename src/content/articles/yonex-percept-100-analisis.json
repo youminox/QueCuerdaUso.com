@@ -1,0 +1,269 @@
+{
+  "id": 129,
+  "slug": "yonex-percept-100-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "raquetas-de-tenis",
+  "title": "Yonex Percept 100: análisis de precisión flexible y respuesta limpia",
+  "metaDescription": "Revisamos Yonex Percept 100 (sucesora de VCORE Pro): filtro Servo Filter contra vibraciones, control direccional y cordajes recomendados.",
+  "primaryKeyword": "yonex percept 100 analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Yonex Percept 100",
+    "Wilson Blade 98 16x19",
+    "Head Gravity MP",
+    "Head Speed MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Raqueta de control moderno (2G-Namd Flex Force + Servo Filter)",
+    "recommendedTension": "21–24 kg (46–53 lbs)",
+    "gaugeOrWeight": "300 g sin encordar / Aro 100 sq in (645 cm²)",
+    "playerLevel": "Intermedio avanzado a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Yonex Percept 100, sucesora directa de la gama VCORE Pro, combina un aro generoso de 100 pulgadas con una flexión suave y el nuevo Servo Filter en el corazón para ofrecer control direccional sin rigidez. Es la opción ideal para jugadores técnicos que buscan precisión y tacto en voleas o dejadas sin renunciar al perdón de un marco de 300 gramos.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Yonex Percept 100 frente a sus principales rivales de control moderno",
+    "headers": [
+      "Modelo",
+      "Aro",
+      "Peso sin encordar",
+      "Perfil de marco",
+      "Patrón",
+      "Sensación principal"
+    ],
+    "rows": [
+      [
+        "Yonex Percept 100",
+        "100 sq in",
+        "300 g",
+        "23 mm plano",
+        "16x19",
+        "Flexible, limpia y muy predecible"
+      ],
+      [
+        "Wilson Blade 98 16x19",
+        "98 sq in",
+        "305 g",
+        "20.6 mm plano",
+        "16x19",
+        "Control quirúrgico y tacto conectado"
+      ],
+      [
+        "Head Gravity MP",
+        "100 sq in",
+        "295 g",
+        "22 mm plano",
+        "16x20",
+        "Blanda, estable y con gran punto dulce"
+      ],
+      [
+        "Head Speed MP",
+        "100 sq in",
+        "300 g",
+        "23 mm plano",
+        "16x19",
+        "Polivalente con un punto extra de potencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yonex Percept 100",
+      "badge": "Mejor control en aro 100",
+      "bestFor": "Jugadores con swing completo que priorizan precisión, tacto limpio y comodidad articular",
+      "stringOrGearType": "Raqueta de control moderno (Servo Filter + 2G-Namd Flex Force)",
+      "gaugeOrWeight": "300 g / 645 cm² (100 sq in) / Perfil 23 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) con poliéster suave 1.25 mm",
+      "priceRange": "220–270 € / $ (sin encordar)",
+      "keySpecs": [
+        "Lámina Servo Filter en el corazón que filtra vibraciones nocivas",
+        "Perfil constante de 23 mm con respuesta lineal de control",
+        "Cabeza isométrica que amplía la tolerancia frente a un aro 98",
+        "Sistema Lock Booster en ojales para mayor firmeza de impacto"
+      ],
+      "pros": [
+        "Precisión excelente en tiros planos, paralelos y cambios de dirección",
+        "Tacto sumamente limpio y amortiguado sin perder información de la bola",
+        "Más tolerante en defensa que una raqueta tradicional de 98 pulgadas"
+      ],
+      "cons": [
+        "No regala profundidad gratuita como una EZONE 100",
+        "Exige completar bien el golpe cuando juegas contra rivales pasivos"
+      ],
+      "analysis": "La Yonex Percept 100 refina la herencia de la antigua VCORE Pro 100 manteniendo un perfil constante de 23 mm y añadiendo dos mejoras clave: una cara del aro ligeramente más rígida para evitar que la bola se quede muerta en bloqueos y el sistema Servo Filter en la garganta, una película elástica intercalada entre capas de grafito que absorbe vibraciones de alta frecuencia sin apagar la conexión con el cordaje. En pista se percibe como una raqueta honesta y sumamente predecible: donde apuntas con la muñeca, allí va la pelota. A diferencia de la EZONE 100, aquí no hay efecto trampolín inesperado en restos rápidos; a cambio, en voleas, dejadas y golpes de aproximación ofrece una sensibilidad de primer nivel con el extra de margen de un aro isométrico de 100 pulgadas.",
+      "queryES": "Yonex Percept 100 300g raqueta tenis",
+      "queryUS": "Yonex Percept 100 tennis racquet"
+    },
+    {
+      "name": "Wilson Blade 98 16x19",
+      "badge": "Referencia de precisión 98",
+      "bestFor": "Tenistas avanzados con técnica depurada que buscan máximo control y sensaciones clásicas",
+      "stringOrGearType": "Raqueta de control clásico (FORTYFIVE° + StableFeel)",
+      "gaugeOrWeight": "305 g / 632 cm² (98 sq in) / Perfil 20.6 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "215–265 € / $",
+      "keySpecs": [
+        "Perfil fino de 20.6 mm para mínima resistencia al aire",
+        "Aro de 98 pulgadas con punto dulce más compacto",
+        "Swingweight cercano a 326–330 kg·cm² muy sólido",
+        "Tacto clásico conectado muy apreciado en competición"
+      ],
+      "pros": [
+        "Control quirúrgico al atacar la línea con máxima velocidad",
+        "Estabilidad superior en intercambios de alta intensidad",
+        "Excelente en revés a una mano y golpes planos"
+      ],
+      "cons": [
+        "Más exigente físicamente y menos permisiva en defensa que la Percept 100",
+        "Sus 305 g y mayor swingweight fatigan antes en partidos largos"
+      ],
+      "analysis": "La Wilson Blade 98 16x19 es el espejo tradicional frente a la Yonex Percept 100. La Blade ofrece un punto más de conexión clásica y precisión límite gracias a su aro de 98 pulgadas y su perfil fino de 20.6 mm. Sin embargo, cuando el partido se complica, llegas forzado o necesitas un golpe defensivo rápido, la Percept 100 te regala un punto dulce isométrico más amplio y mayor maniobrabilidad con menos desgaste físico.",
+      "queryES": "Wilson Blade 98 16x19 305g raqueta tenis",
+      "queryUS": "Wilson Blade 98 16x19 tennis racquet"
+    },
+    {
+      "name": "Head Gravity MP",
+      "badge": "Aro redondo muy blando",
+      "bestFor": "Jugadores agresivos que buscan un marco flexible y un patrón 16x20 muy estable",
+      "stringOrGearType": "Raqueta de control flexible (Auxetic)",
+      "gaugeOrWeight": "295 g / 645 cm² (100 sq in) / Perfil 22 mm",
+      "tensionOrSpec": "21–23.5 kg (46–52 lbs)",
+      "priceRange": "200–250 € / $",
+      "keySpecs": [
+        "Patrón 16x20 que aporta control extra en la zona central",
+        "Cabeza en forma de lágrima con punto dulce elevado",
+        "Rigidez muy baja (~59–61 RA) suave para el brazo",
+        "Swingweight contenido con buena estabilidad torsional"
+      ],
+      "pros": [
+        "Tacto sumamente acolchado y gran control en golpes largos",
+        "Patrón 16x20 muy fiable para quienes rompen cuerda rápido",
+        "Buena maniobrabilidad con 295 g sin encordar"
+      ],
+      "cons": [
+        "Menor salida de bola en el saque que la Percept 100",
+        "El patrón más cerrado reduce ligeramente el ángulo de lanzamiento"
+      ],
+      "analysis": "La Head Gravity MP comparte con la Yonex Percept 100 la búsqueda de un aro de 100 pulgadas orientado al control y al tacto suave. La Gravity MP es aún más flexible y su patrón 16x20 frena un poco más la bola, resultando ideal para swings amplios que golpean muy limpio. La Percept 100, con su patrón 16x19 y perfil de 23 mm, entrega un poco más de chispa en el servicio y mayor facilidad para levantar bolas liftadas desde atrás.",
+      "queryES": "Head Gravity MP 295g raqueta tenis",
+      "queryUS": "Head Gravity MP tennis racquet"
+    },
+    {
+      "name": "Head Speed MP",
+      "badge": "Más potencia gratuita",
+      "bestFor": "Jugadores polivalentes que necesitan un equilibrio neutro entre control y velocidad fácil",
+      "stringOrGearType": "Raqueta polivalente moderna (Auxetic)",
+      "gaugeOrWeight": "300 g / 645 cm² (100 sq in) / Perfil 23 mm",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "205–255 € / $",
+      "keySpecs": [
+        "Perfil de 23 mm con respuesta algo más viva que Percept 100",
+        "Swingweight medio-alto para mantener masa en el impacto",
+        "Patrón 16x19 abierto en el centro",
+        "Gran polivalencia en todas las zonas de la pista"
+      ],
+      "pros": [
+        "Ayuda algo más en golpes defensivos y peloteos lentos",
+        "Muy estable en restos bloqueados",
+        "Fácil adaptación para todo tipo de empuñaduras"
+      ],
+      "cons": [
+        "Sensación algo menos refinada y quirúrgica que la Percept 100",
+        "Swingweight ligeramente menos ágil en red"
+      ],
+      "analysis": "Frente a la Head Speed MP, la Yonex Percept 100 se siente más nítida, algo más rápida en la muñeca y ligeramente más enfocada al control puro. La Speed MP ofrece un punto extra de potencia fácil cuando no puedes armar el golpe por completo, mientras que la Percept 100 recompensa más la colocación precisa y el juego de toque cerca de la red.",
+      "queryES": "Head Speed MP 300g raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "De VCORE Pro a Yonex Percept 100: qué cambia realmente",
+      "level": 2,
+      "paragraphs": [
+        "El cambio de nombre de VCORE Pro a Percept responde a una actualización estructural pensada para dar mayor claridad en la gama de Yonex. La Percept 100 conserva la geometría de perfil constante de 23 mm y el peso de 300 gramos sin encordar, pero refuerza ligeramente la estabilidad de la cara superior del aro e introduce el Servo Filter en la zona del puente.",
+        "En la pista, esa evolución se percibe como una respuesta más nítida y sólida en el momento del impacto. Las versiones anteriores a veces podían sentirse ligeramente apagadas cuando golpeabas cerca del marco; la Percept 100 mantiene el confort flexible que protege el brazo, pero transmite exactamente en qué parte del tamiz has tocado la pelota, mejorando la confianza en dejadas, voleas cortadas y paralelos ajustados."
+      ],
+      "bullets": [
+        "Servo Filter: reduce vibraciones molestas conservando la retroalimentación limpia.",
+        "Lock Booster: ojales optimizados para un contacto firme del cordaje con el marco.",
+        "Cabeza isométrica de 100 pulgadas con mayor margen de error que una 98."
+      ]
+    },
+    {
+      "heading": "Sensaciones en pista: fondo, red y servicio",
+      "level": 2,
+      "paragraphs": [
+        "Desde el fondo de la pista, la Yonex Percept 100 premia a quien acelera con un swing fluido y completo. No tiene la potencia gratuita de una EZONE 100 ni el ángulo de lanzamiento alto de una VCORE 100; su trayectoria es media, penetrante y muy fácil de regular en profundidad. Si disfrutas cambiando el ritmo con revés cortado profundo y atacando bolas a media altura hacia las esquinas, el control direccional es sobresaliente.",
+        "En la red y en el saque muestra una maniobrabilidad muy equilibrada. Con 300 gramos sin encordar y un balance contenido de 320 mm, se mueve rápido en voleas reflejo y ofrece una estabilidad sorprendente para no ser un marco pesado de 310 o 320 gramos. En el servicio, permite colocar primeros saques muy precisos a la T o abiertos, aunque exige técnica limpia para generar velocidad máxima."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Al ser una raqueta orientada al control con perfil de 23 mm, evita tensiones altas por encima de 24 kg. Montar un poliéster suave o de potencia media entre 21 y 23 kg (46–51 lbs) aporta la profundidad necesaria sin perder precisión."
+      }
+    },
+    {
+      "heading": "Mejores cordajes y tensiones para la Yonex Percept 100",
+      "level": 2,
+      "paragraphs": [
+        "Para sacar el máximo partido a la Yonex Percept 100 conviene elegir un cordaje que complemente su control con algo de salida de bola o tacto vivo. Yonex PolyTour Pro 1.25 mm entre 21.5 y 23 kg es la combinación más equilibrada para jugadores de club avanzados: conserva la limpieza del golpeo y aporta una profundidad muy fiable.",
+        "Si quieres un punto extra de velocidad y chispa en golpes planos, Babolat RPM Power 1.25 mm o Yonex PolyTour Fire 1.25 mm a 22 kg despiertan el tamiz sin descontrolar la pelota. Para jugadores que priorizan el cuidado del codo o buscan máxima sensibilidad en pista cubierta, un híbrido con multifilamento en las cuerdas transversales (o un multifilamento firme como Tecnifibre Triax 1.28 mm a 23.5 kg) convierte la raqueta en un guante."
+      ]
+    },
+    {
+      "heading": "Percept 100 vs Percept 100D vs Percept 97: cuál encaja contigo",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la línea Percept, la versión estándar de 100 pulgadas, 300 gramos y patrón 16x19 es la puerta de entrada más versátil y jugable para el 85 % de los tenistas de club. La Percept 100D sube a 305 gramos y adopta un patrón 18x19 más denso, pensada para pegadores planos que buscan aún más control y menor ángulo de lanzamiento.",
+        "Por su parte, la Percept 97 (310 g) ya entra en el terreno de las raquetas de competición pura: exige piernas rápidas, centrado constante y mucha aceleración propia. Si quieres la estética y la filosofía de control limpio de la serie sin sufrir cuando el ritmo del partido te obliga a defender, la Percept 100 es la elección más inteligente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: perfil de jugador ideal para la Yonex Percept 100",
+    "paragraphs": [
+      "Compra la Yonex Percept 100 si sientes que las raquetas de potencia modernas (tipo Pure Drive o EZONE 100) te despiden demasiado cuando aceleras fuerte, pero tampoco quieres asumir la exigencia física y el punto dulce reducido de un aro de 97 o 98 pulgadas de 310 gramos.",
+      "Elige tu talla habitual de puño (L2 o L3 en la mayoría de adultos) recordando que el grip base sintético de Yonex tiene aristas bien definidas que facilitan cambiar de empuñadura con rapidez entre derecha, cortado y volea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Yonex Percept 100 reemplaza a la Yonex VCORE Pro 100?",
+      "answer": "Sí, la gama Percept sustituye directamente a la antigua serie VCORE Pro. Mantiene las especificaciones base de 300 gramos, aro 100 y perfil de 23 mm, incorporando el nuevo Servo Filter para filtrar vibraciones y mejorar la estabilidad del aro."
+    },
+    {
+      "question": "¿Es una raqueta adecuada para jugadores intermedios?",
+      "answer": "Es recomendable para intermedios avanzados que ya tienen un swing fluido y completo. Si eres intermedio en progresión con golpe corto que necesita ayuda extra para pasar la bola al fondo, la Yonex EZONE 100 te resultará más fácil."
+    },
+    {
+      "question": "¿Qué tensión de cordaje funciona mejor en la Yonex Percept 100?",
+      "answer": "Con monofilamento de poliéster de 1.25 mm, el rango ideal está entre 21 y 23.5 kg (46 a 52 lbs). Bajar un kilo respecto a marcos más rígidos te ayudará a ganar profundidad fácil manteniendo su excelente control."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Yonex Percept 100 y Percept 100D?",
+      "answer": "La Percept 100 pesa 300 gramos y lleva patrón 16x19, ofreciendo más efecto y potencia accesible. La Percept 100D pesa 305 gramos y monta un patrón más cerrado 18x19, orientado a máximo control en golpes planos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "head-tis6-analisis-opiniones",
+    "yonex-ezone-100-analisis-opiniones",
+    "yonex-vcore-100-analisis"
+  ],
+  "wordCount": 1942,
+  "readTime": "10 min de lectura"
+}

@@ -1,0 +1,197 @@
+{
+  "id": 41,
+  "slug": "como-encordar-raqueta-tenis-en-casa-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Cómo encordar una raqueta de tenis en casa paso a paso (guía práctica)",
+  "metaDescription": "Tutorial completo desde la fijación de los 6 puntos, el reparto de verticales desde el centro, el tejido de cruzadas y el remate de nudos.",
+  "primaryKeyword": "como encordar raqueta tenis en casa paso a paso",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma X-2",
+    "Gamma Progression II 602FC",
+    "Signum Pro Poly Plasma 200m"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía de encordado doméstico",
+    "recommendedTension": "18 – 26 kg (40 – 57 lbs) según cordaje",
+    "gaugeOrWeight": "11,5 – 12,2 m de cuerda por raqueta",
+    "playerLevel": "Jugadores que encuerdan en casa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para encordar una raqueta de tenis en casa paso a paso, fíjala de forma simétrica en los soportes de la máquina sin apretar en exceso, mide unos 6 metros para las cuerdas verticales y ténsalas alternando izquierda y derecha desde el centro. Remata con nudo Parnell, inicia las cruzadas desde la cabeza hacia el cuello tejiendo uno arriba y uno abajo, y sella el último nudo.",
+  "products": [
+    {
+      "name": "Gamma Progression II 602FC",
+      "badge": "Estabilidad 6 puntos",
+      "bestFor": "Encordadores domésticos que buscan sujeción de 6 puntos y pinzas fijas",
+      "stringOrGearType": "Máquina de encordar manual de pesa basculante (drop-weight)",
+      "gaugeOrWeight": "6 puntos de montaje / pinzas fijas giratorias",
+      "tensionOrSpec": "Rango 4 – 41 kg (9 – 90 lbs) tensión constante real",
+      "priceRange": "550–680 €/$",
+      "keySpecs": [
+        "Sistema de montaje de 6 puntos que evita deformaciones del aro",
+        "Pinzas fijas de diamante con base de bloqueo rápido",
+        "Mecanismo de pesa basculante con embrague de trinquete",
+        "No requiere calibración eléctrica ni mantenimiento complejo"
+      ],
+      "pros": [
+        "Excelente sujeción del marco incluso en tensiones altas",
+        "Pinzas fijas mucho más rápidas y suaves con la cuerda que las volantes",
+        "Precisión de tensión constante muy fiable"
+      ],
+      "cons": [
+        "Más pesada y voluminosa que una Gamma X-2 de 2 puntos",
+        "El encordado con pesa basculante lleva unos 40–50 minutos al principio"
+      ],
+      "analysis": "La Gamma Progression II 602FC representa el punto dulce para quien quiere encordar sus propias raquetas en casa con acabado de tienda profesional. Su chasis con seis puntos de apoyo distribuye la presión de las cuerdas verticales por todo el perímetro del aro, impidiendo que la cabeza se achate o se ensanche durante el proceso. Además, incorporar pinzas fijas de acero recubierto de polvo de diamante reduce drásticamente el deslizamiento de los monofilamentos y ahorra minutos valiosos en cada sesión frente a las pinzas volantes. Gracias al sistema de pesa basculante con embrague, cada tirón aplica la tensión exacta sin depender de calibraciones electrónicas, amortizándose en apenas quince o veinte encordados.",
+      "queryES": "Gamma Progression II 602FC maquina encordar",
+      "queryUS": "Gamma Progression II 602FC stringing machine"
+    },
+    {
+      "name": "Signum Pro Poly Plasma 200m",
+      "badge": "Bobina económica",
+      "bestFor": "Practicar encordados en casa con un poliéster suave y estable",
+      "stringOrGearType": "Monofilamento co-poliéster liso de alta retención",
+      "gaugeOrWeight": "1,23 mm (17) / Bobina 200 m (~17 sets)",
+      "tensionOrSpec": "Recomendado 21 – 24 kg (46 – 53 lbs)",
+      "priceRange": "70–90 €/$ (bobina 200 m)",
+      "keySpecs": [
+        "Bobina de 200 metros válida para unos 16–18 encordados completos",
+        "Superficie lisa muy fácil de tejer en las cuerdas cruzadas",
+        "Gran mantenimiento de tensión frente a poliésteres convencionales",
+        "Coste por raqueta inferior a 5 €/$, ideal para aprender"
+      ],
+      "pros": [
+        "No se retuerce ni forma memoria excesiva al sacarlo de la bobina",
+        "Tejido rápido y limpio sin quemar las cuerdas verticales",
+        "Excelente relación rendimiento-precio para entrenar"
+      ],
+      "cons": [
+        "Menos mordida de spin que un cordaje pentagonal o rugoso",
+        "Color naranja muy llamativo que no combina con todos los marcos"
+      ],
+      "analysis": "Cuando empiezas a encordar en casa, elegir una bobina de 200 metros con buena manejabilidad evita frustraciones innecesarias. El Signum Pro Poly Plasma en galga 1.23 mm es un clásico absoluto para aprender: su perfil completamente redondo y liso se desliza con suavidad al tejer las cruzadas, reduciendo la fricción contra las verticales y evitando muescas prematuras. Además, mantiene muy bien la tensión inicial tras las primeras horas en pista y resulta notablemente más amable para los dedos que los poliésteres rígidos de aristas afiladas. Con un coste por encordado por debajo de cinco euros, permite practicar nudos, calibrar tus kilos favoritos y renovar el cordaje a tiempo sin mirar el bolsillo.",
+      "queryES": "Signum Pro Poly Plasma 200m tenis",
+      "queryUS": "Signum Pro Poly Plasma 200m reel"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Preparación previa: corte de la raqueta, inspección de ojales y montaje",
+      "level": 2,
+      "paragraphs": [
+        "Antes de montar la raqueta en la máquina, si todavía tiene el cordaje viejo roto o vencido, debes cortarlo inmediatamente en sentido diagonal desde el centro hacia los bordes (una vertical, una cruzada, alternando en X) para liberar la tensión de manera simétrica y evitar que el marco sufra torsiones bruscas. Revisa todos los ojales (grommets) de plástico, especialmente los de las 12 y los puntos de nudo; si alguno está partido y deja al descubierto el grafito vivo del aro, coloca un trozo de tubo protector de teflón o cambia el juego de ojales.",
+        "Consulta el patrón de encordado oficial de tu modelo (por ejemplo 16x19 o 18x20) y anota dónde empiezan y saltan las verticales y en qué ojal se atan los nudos. Coloca la raqueta en la base de la máquina centrando las torres de las 6 y las 12 horas. Ajusta primero los soportes centrales hasta que toquen el marco con firmeza sin forzarlo, y luego cierra los cuatro soportes laterales (en máquinas de 6 puntos) solo hasta hacer contacto firme, nunca apretando hasta deformar el aro."
+      ],
+      "bullets": [
+        "Corta siempre el cordaje viejo en diagonal desde el centro hacia fuera.",
+        "Verifica si el patrón es de 16x19, 16x20 o 18x20 y qué ojales se saltan (skip holes).",
+        "Aprieta los soportes laterales con dos dedos: firmeza sin aplastar el grafito."
+      ]
+    },
+    {
+      "heading": "Medición de la cuerda y tensado simétrico de las verticales",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a encordar a cuatro nudos (dos piezas, el método más seguro y versátil en casa), corta unos 6,1 metros para las verticales y 5,5 metros para las cruzadas (consulta la tabla inferior según el tamaño de cabeza). Pasa ambos extremos de la cuerda de verticales por los dos ojales centrales del puente o de la cabeza —dependiendo de si las verticales terminan arriba o abajo— e iguala las dos puntas tirando hasta que queden simétricas.",
+        "Fija una de las dos cuerdas centrales con una pinza inicial (starting clamp) o con la primera pinza fija junto al aro y tensa la cuerda central contraria. A partir de aquí, la regla de oro es trabajar de forma alterna: tensa dos o tres verticales del lado izquierdo, luego dos o tres del lado derecho, sin adelantarte nunca más de tres cuerdas respecto al lado opuesto para que el aro no se tuerza. Al llegar al último ojal lateral, pasa por el ojal de remate designado y cierra con un nudo Parnell."
+      ],
+      "table": {
+        "caption": "Longitud orientativa de cuerda según cabeza y patrón (encordado 4 nudos)",
+        "headers": [
+          "Tamaño de cabeza / Patrón",
+          "Longitud Verticales",
+          "Longitud Cruzadas",
+          "Total aproximado"
+        ],
+        "rows": [
+          [
+            "95–98 sq in (16x19)",
+            "5,8 m (19 ft)",
+            "5,2 m (17 ft)",
+            "11,0 m"
+          ],
+          [
+            "98 sq in (18x20)",
+            "6,1 m (20 ft)",
+            "5,5 m (18 ft)",
+            "11,6 m"
+          ],
+          [
+            "100 sq in (16x19)",
+            "6,1 m (20 ft)",
+            "5,3 m (17,5 ft)",
+            "11,4 m"
+          ],
+          [
+            "105–110 sq in (Oversize)",
+            "6,4 m (21 ft)",
+            "5,8 m (19 ft)",
+            "12,2 m"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tejido de las cruzadas de arriba hacia abajo sin quemar la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Con las verticales ya terminadas y anudadas, inicia las cruzadas siempre desde la cabeza (las 12) hacia el cuello (las 6). Este sentido evita concentrar una presión peligrosa en la parte superior del aro, más delgada que la garganta. Realiza un nudo de inicio (starting knot o nudo abultado) en el ojal superior indicado por el fabricante, o bien utiliza una pinza inicial exterior para tensar la primera cruzada y anudar después.",
+        "Teje cada cruzada pasando alternativamente por encima y por debajo de las verticales (uno arriba, uno abajo). Para no generar surcos por fricción (notching) ni quemar los multifilamentos, tira de la cuerda dibujando un arco amplio hacia arriba y hacia abajo mientras la pasas entre las verticales, nunca tirando en línea recta sobre el mismo punto. Mantén siempre la regla de ir una cruzada por delante al tejer: deja tejida la siguiente línea antes de tensar la actual para reducir el rozamiento a la mitad."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Antes de accionar el tensor en cada cruzada, empuja suavemente la cuerda hacia arriba y hacia abajo con los dedos para enderezar la curva de fricción; así conseguirás una tensión homogénea en todo el tamiz y evitarás que la última cruzada pierda kilos."
+      }
+    },
+    {
+      "heading": "Remate final, revisión de errores de tejido y retirada de la máquina",
+      "level": 2,
+      "paragraphs": [
+        "Al llegar a la última cruzada junto al corazón de la raqueta, muchos encordadores añaden entre 1 y 2 kilos extra en el último tirón para compensar la pequeña pérdida de tensión inevitable al atar el nudo final. Remata con un nudo Parnell firme en el ojal de salida, corta el sobrante dejando una cola limpia de 6 a 8 milímetros para que no se deshaga ni arañe al agarrar la raqueta, y comprueba visualmente todo el tamiz antes de soltar los soportes.",
+        "Revisa fila por fila que no exista ningún error de tejido (dos cuerdas seguidas por arriba o por abajo, conocidos como misweaves). Si detectas un fallo justo antes de haber cortado los nudos, aún estás a tiempo de deshacer un par de cruzadas; si ya has cortado, tocará convivir con él si está en el borde o repetir el trabajo si queda en el centro. Por último, libera primero las pinzas si alguna quedaba sujeta y después afloja los soportes laterales y centrales de forma simultánea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo se tarda en encordar una raqueta en casa?",
+      "answer": "En tus primeros cinco encordados es normal tardar entre 60 y 90 minutos mientras te familiarizas con las pinzas, los nudos y el tejido. Con algo de práctica, en una máquina de pesa basculante se tarda unos 35–45 minutos, y en una de manivela o electrónica unos 20–30 minutos."
+    },
+    {
+      "question": "¿Debo poner la misma tensión en las verticales y en las cruzadas?",
+      "answer": "No es obligatorio. Con poliésteres modernos, muchos encordadores bajan 1 kilo (o 2 libras) las cruzadas respecto a las verticales (por ejemplo, 23/22 kg) para ampliar el punto dulce, suavizar el impacto y facilitar el movimiento libre de las cuerdas principales."
+    },
+    {
+      "question": "¿Qué pasa si me equivoco al tejer una cruzada y dejo dos cuerdas iguales seguidas?",
+      "answer": "Un error de tejido (misweave) en las dos primeras o últimas filas apenas afecta al rendimiento, aunque visualmente se note. Sin embargo, si ocurre en el centro del tamiz altera el comportamiento del spin y la respuesta de la bola, por lo que conviene corregirlo antes de anudar."
+    },
+    {
+      "question": "¿Es mejor encordar a 2 nudos o a 4 nudos cuando estás empezando?",
+      "answer": "Siempre a 4 nudos (dos piezas independientes). Es mucho más fácil de medir, reduce el riesgo de quedarte corto de cuerda al final, te permite empezar las cruzadas desde arriba sin técnicas avanzadas (Around the World) y cumple la garantía de marcas como Yonex."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "tipos-maquinas-encordar-pesa-manivela-electronica",
+    "mejores-maquinas-lanzapelotas-tenis",
+    "mejores-cestos-tubos-recogepelotas-tenis"
+  ],
+  "wordCount": 1686,
+  "readTime": "9 min de lectura"
+}

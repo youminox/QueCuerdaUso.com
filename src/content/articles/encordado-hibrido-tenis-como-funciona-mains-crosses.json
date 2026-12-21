@@ -1,0 +1,191 @@
+{
+  "id": 45,
+  "slug": "encordado-hibrido-tenis-como-funciona-mains-crosses",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Encordado híbrido en tenis: qué cuerda poner en verticales y horizontales",
+  "metaDescription": "Aprende por qué las cuerdas verticales dominan el 80% de las sensaciones y cómo combinar poliéster con multifilamento o tripa sintética.",
+  "primaryKeyword": "encordado hibrido tenis verticales horizontales",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Head Velocity MLT 1.30",
+    "Babolat RPM Blast + Touch VS"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Encordado híbrido (2 cuerdas)",
+    "recommendedTension": "20–24 kg (44–53 lbs)",
+    "gaugeOrWeight": "1.25 mm + 1.30 mm",
+    "playerLevel": "Intermedio a avanzado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un encordado híbrido, las cuerdas verticales (mains) determinan aproximadamente el 75–80 % de la respuesta, el control, el efecto y la durabilidad, mientras que las horizontales (crosses) modulan la suavidad, la salida de bola y el deslizamiento (snap-back). La combinación más habitual coloca poliéster en las verticales para control y multifilamento o tripa sintética en las horizontales para ganar confort.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Vertical de control y confort",
+      "bestFor": "Jugadores que buscan un poliéster redondo y amable para montar en verticales",
+      "stringOrGearType": "Monofilamento co-poliéster redondo",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs) en mains",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Perfil liso que no sierra rápidamente el multifilamento horizontal",
+        "Rigidez moderada que evita impactos secos en golpes descentrados",
+        "Excelente estabilidad de tensión durante las primeras 15 horas"
+      ],
+      "pros": [
+        "Prolonga la vida útil del cordaje horizontal frente a poliésteres rugosos",
+        "Aporta control predecible sin exigir un swing excesivamente rápido",
+        "Muy fácil de combinar con cualquier multifilamento de 1.30 mm"
+      ],
+      "cons": [
+        "Menor mordida extrema que un monofilamento hexagonal o octogonal"
+      ],
+      "analysis": "Cuando montas un híbrido con poliéster en las verticales, el mayor enemigo de la durabilidad es un perfil con aristas muy afiladas que corte las horizontales en cuatro horas. El Yonex PolyTour Pro 1.25 es uno de los mejores socios para híbridos porque su sección redonda y su tacto elástico permiten que el multifilamento o la tripa sintética de las cruzadas duren más partidos sin perder el snap-back característico del poliéster.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Horizontal suave y deslizante",
+      "bestFor": "Jugadores que montan multifilamento en las horizontales para suavizar el tamiz",
+      "stringOrGearType": "Multifilamento de poliamida recubierto",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs) en crosses",
+      "keySpecs": [
+        "Recubrimiento exterior de baja fricción que favorece el deslizamiento",
+        "Alta absorción de vibraciones de alta frecuencia en el brazo",
+        "Calibre 1.30 mm más resistente al roce de las cuerdas verticales"
+      ],
+      "pros": [
+        "Suaviza de inmediato un tamiz dominado por poliéster",
+        "Mantiene una potencia controlada sin efecto trampolín excesivo",
+        "Precio muy competitivo para encordar híbridos de forma regular"
+      ],
+      "cons": [
+        "Tiende a deshilacharse si se combina con poliésteres muy rugosos"
+      ],
+      "analysis": "No todos los multifilamentos funcionan bien como cuerda cruzada en un híbrido: algunos tienen un recubrimiento tan pegajoso que bloquean las verticales a la segunda hora de juego. El Head Velocity MLT 1.30 destaca precisamente por su superficie lisa y su respuesta más firme dentro de los multifilamentos, permitiendo que el poliéster vertical se deslice y regrese a su sitio tras cada impacto con topspin.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las cuerdas verticales mandan en el tamiz",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista mecánico, las cuerdas verticales (mains) son más largas que las horizontales (crosses) y sufren la mayor parte de la deflexión longitudinal cuando impactas la pelota con liftado o cortado. Al golpear con topspin, la pelota arrastra las verticales hacia arriba y luego estas vuelven con violencia a su posición original, un fenómeno conocido como snap-back que genera la rotación de la bola.",
+        "Por esa razón, el material que coloques en las verticales define alrededor del 75 % al 80 % de la personalidad del encordado: si pones poliéster, tendrás control direccional, menor potencia gratuita y capacidad de acelerar el brazo sin que la pelota se vaya larga. Las horizontales actúan como carriles de apoyo y como amortiguador del conjunto, suavizando el choque contra el marco y modulando cuánto tiempo permanece la pelota en el cordaje."
+      ],
+      "bullets": [
+        "Verticales (mains): gobiernan la durabilidad ante rotura, el control, el agarre de efecto y la rigidez principal.",
+        "Horizontales (crosses): regulan la comodidad en el impacto, la profundidad de bola y el coeficiente de fricción para el snap-back.",
+        "Calibres distintos: es habitual montar 1.25 mm en poliéster vertical y 1.30 mm en multifilamento horizontal para equilibrar desgaste."
+      ]
+    },
+    {
+      "heading": "Configuraciones híbridas según tu objetivo en pista",
+      "level": 2,
+      "paragraphs": [
+        "Elegir qué cuerda va en cada sentido depende de qué carencia quieres corregir en tu raqueta actual. Un jugador que ya usa poliéster completo pero siente el antebrazo cargado al terminar un partido a tres sets necesita suavizar el impacto sin perder su margen de seguridad con el liftado. En cambio, quien juega con multifilamento completo y rompe cada seis horas busca añadir firmeza y resistencia.",
+        "La siguiente tabla resume las tres combinaciones más eficaces que montamos a diario en el taller de encordado, con sus rangos de tensión orientativos en kilogramos y libras."
+      ],
+      "table": {
+        "caption": "Comparativa práctica de montajes híbridos según perfil de jugador",
+        "headers": [
+          "Tipo de montaje",
+          "Cuerda vertical (Mains)",
+          "Cuerda horizontal (Crosses)",
+          "Diferencia de tensión recomendada",
+          "Resultado en pista"
+        ],
+        "rows": [
+          [
+            "Híbrido clásico (control + confort)",
+            "Co-poliéster liso 1.25 mm",
+            "Multifilamento o tripa sintética 1.30 mm",
+            "Horizontales +1 a +1,5 kg sobre verticales",
+            "Control de poliéster con impacto más dulce y mayor punto dulce"
+          ],
+          [
+            "Híbrido invertido (potencia + efecto)",
+            "Tripa natural o multifilamento 1.30 mm",
+            "Co-poliéster liso 1.20–1.25 mm",
+            "Verticales +1,5 a +2 kg sobre horizontales",
+            "Máxima salida de bola, tacto exquisito y excelente snap-back"
+          ],
+          [
+            "Híbrido todo poliéster (ajuste fino)",
+            "Poliéster perfilado 1.25 mm",
+            "Poliéster redondo y suave 1.20–1.25 mm",
+            "Horizontales -1 kg respecto a verticales",
+            "Mordida de bola agresiva con mejor deslizamiento que un set único"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo ajustar la tensión entre verticales y horizontales",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al encargar un híbrido es pedir exactamente la misma tensión en ambos materiales cuando tienen elasticidades opuestas. Si montas un poliéster en las verticales a 22 kg y un multifilamento en las horizontales también a 22 kg, el multifilamento se estirará mucho más y perderá firmeza relativa, generando un tamiz algo descompensado.",
+        "La regla práctica de encordador consiste en compensar la diferencia de rigidez: cuando el poliéster va en las verticales y el multifilamento o tripa sintética en las horizontales, conviene subir entre 1 y 1,5 kg (2 a 3 lbs) en las horizontales. Así mantienes el marco estable, evitas que la raqueta se deforme en exceso y logras una respuesta uniforme en todo el plano de cuerdas."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Evita combinar un poliéster con aristas muy agresivas (cuadrado o pentagonal afilado) en las verticales con un multifilamento blando en las horizontales. Las aristas actúan como una sierra y pueden partir las cruzadas en apenas tres o cuatro horas de peloteo intenso."
+      }
+    },
+    {
+      "heading": "Errores comunes al pasarse al encordado híbrido",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es creer que un híbrido convierte una cuerda muerta en eterna. Aunque las horizontales sean de multifilamento o tripa sintética, el poliéster de las verticales sigue perdiendo su elasticidad útil entre las 15 y las 20 horas de juego. Si sigues jugando con él durante meses porque ninguna cuerda se ha partido, el impacto volverá a endurecerse.",
+        "El segundo fallo habitual es encordar de golpe las dos mitades con tensiones extremas para imitar a jugadores profesionales. Si vienes de un poliéster completo a 21 kg y pruebas un híbrido clásico, mantén tus verticales a 21 kg y sube solo las horizontales a 22,5 kg. De ese modo podrás evaluar con precisión cuánto confort y salida de bola extra has ganado respecto a tu configuración anterior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta montar un encordado híbrido frente a uno normal?",
+      "answer": "Al utilizar medio set de cada bobina o comprar un paquete híbrido específico, el coste suele situarse entre el precio del poliéster y el del multifilamento, normalmente entre 12 y 18 euros por el material (algo más si usas tripa natural). Además, de dos sets individuales distintos salen exactamente dos raquetas encordadas."
+    },
+    {
+      "question": "¿Se puede guardar la otra mitad de los sets para el siguiente encordado?",
+      "answer": "Sí, es lo habitual. Cada paquete estándar trae 12 metros de cuerda y la mayoría de raquetas necesitan entre 5,5 y 6,2 metros para las verticales y entre 5 y 5,5 metros para las horizontales. Guarda los sobrantes en su bolsa cerrada lejos del calor y la humedad directa."
+    },
+    {
+      "question": "¿Qué cuerda se rompe antes en un híbrido de poliéster y multifilamento?",
+      "answer": "En más del 80 % de los casos se rompe primero el multifilamento horizontal, porque la fricción constante de la cuerda vertical de poliéster va desgastando sus fibras hasta cortarlas. Si quieres alargar su vida, elige un poliéster redondo de superficie lisa."
+    },
+    {
+      "question": "¿Ayuda el encordado híbrido a aliviar molestias en el codo?",
+      "answer": "Sí, reduce notablemente el pico de choque en comparación con un monofilamento completo, sobre todo si usas multifilamento o tripa en las horizontales a tensión moderada. No obstante, si ya padeces epicondilitis aguda, es preferible pasar temporalmente a un multifilamento completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "hibrido-clasico-vs-hibrido-invertido-federer",
+    "que-cordaje-tension-usar-epicondilitis-codo-tenista",
+    "tipos-cordajes-tenis-monofilamento-multifilamento-tripa"
+  ],
+  "wordCount": 1375,
+  "readTime": "7 min de lectura"
+}

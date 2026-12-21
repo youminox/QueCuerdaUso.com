@@ -1,0 +1,195 @@
+{
+  "id": 213,
+  "slug": "que-pelotas-usar-en-maquina-lanzapelotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Qué pelotas usar en una lanzapelotas (y por qué las viejas atascan)",
+  "metaDescription": "Cómo influye el diámetro, el fieltro y la humedad en los rodillos lanzadores y por qué las pelotas sin presión de calidad evitan atascos.",
+  "primaryKeyword": "que pelotas usar maquina lanzapelotas tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Tretorn Micro X",
+    "Slinger Bag Grand Slam Pack",
+    "Spinshot Lite"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Pelotas para máquina lanzapelotas",
+    "recommendedTension": "Velocidad constante y bote uniforme",
+    "gaugeOrWeight": "Sin presión / microcelda (56.7–58.5 g)",
+    "playerLevel": "Entrenamiento individual y clubes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores pelotas para una máquina lanzapelotas son las pelotas sin presión de alta gama o de microceldas (como las Tretorn Micro X), ya que mantienen su firmeza y diámetro uniforme durante meses sin deshincharse. Usar pelotas presurizadas viejas o muy peladas provoca atascos en el carrusel y disparos irregulares porque los rodillos patinan al no poder comprimirlas de forma homogénea.",
+  "products": [
+    {
+      "name": "Tretorn Micro X",
+      "badge": "Estándar de oro para lanzapelotas",
+      "bestFor": "Jugadores con máquina lanzapelotas que buscan bote homogéneo y cero atascos",
+      "stringOrGearType": "Pelota con núcleo relleno de 700 millones de microceldas",
+      "gaugeOrWeight": "56.7–58.5 g / Diámetro 65.4–68.6 mm",
+      "tensionOrSpec": "Bote constante sin pérdida de presión interna",
+      "priceRange": "110–145 €/$ (cubo o caja de 72 unidades)",
+      "keySpecs": [
+        "Tecnología sin aire presurizado: nunca se deshincha almacenada",
+        "Fieltro resistente diseñado para soportar fricción de rodillos",
+        "Tacto intermedio entre pelota presurizada y sin presión clásica",
+        "Aprobada por la ITF para entrenamiento y competición"
+      ],
+      "pros": [
+        "Elimina las diferencias de bote entre unas pelotas y otras en la tolva",
+        "No se ablanda con el paso de los meses dentro de la máquina",
+        "Menor vibración en la raqueta que las pelotas sin presión baratas"
+      ],
+      "cons": [
+        "Inversión inicial superior a un cajón presurizado económico",
+        "A temperaturas muy frías (bajo 5 °C) se sienten algo más firmes"
+      ],
+      "analysis": "Las Tretorn Micro X resuelven el mayor quebradero de cabeza de cualquier propietario de máquina lanzapelotas: la inconsistencia. Mientras un lote mezclado de pelotas presurizadas viejas combina bolas blandas con otras aún firmes —haciendo que la máquina lance una bola a la línea de fondo y la siguiente a la red—, las Micro X rellenas de microceldas mantienen exactamente la misma compresión durante toda la vida útil del fieltro. Además, su superficie aguanta bien el agarre abrasivo de las ruedas lanzadoras sin soltar pelusa excesiva que ensucie el eje del motor.",
+      "queryES": "Tretorn Micro X pelotas tenis cubo 72",
+      "queryUS": "Tretorn Micro X tennis balls 72 bucket"
+    },
+    {
+      "name": "Slinger Bag Grand Slam Pack",
+      "badge": "Lanzapelotas portátil con tolva",
+      "bestFor": "Jugadores de club que entrenan solos con pelotas sin presión",
+      "stringOrGearType": "Máquina lanzapelotas portátil con oscilador",
+      "gaugeOrWeight": "15 kg / Capacidad 144 pelotas",
+      "tensionOrSpec": "Velocidad 16–73 km/h con topspin integrado",
+      "priceRange": "850–1.050 €/$",
+      "keySpecs": [
+        "Tolva superior para hasta 144 pelotas",
+        "Rodillo único de gran diámetro con efecto liftado marcado",
+        "Batería extraíble de litio para sesiones de 3 horas",
+        "Fácil transporte con ruedas tipo trolley"
+      ],
+      "pros": [
+        "Muy tolerante si se utilizan pelotas homogéneas y limpias",
+        "Incluye tubo recogepelotas y base osciladora en el pack",
+        "Ideal para automatizar series de derecha, revés y volea"
+      ],
+      "cons": [
+        "Las pelotas mojadas o muy blandas reducen la velocidad de salida en el rodillo",
+        "No permite lanzar bolas totalmente planas sin efecto liftado"
+      ],
+      "analysis": "En máquinas portátiles de rodillo único como la Slinger Bag, la elección de la pelota determina por completo la calidad de la sesión. Al lanzar mediante fricción directa con efecto liftado, si mezclas pelotas presurizadas gastadas con bolas nuevas, la diferencia en la altura sobre la red puede superar el metro. Cargar la tolva con 72 o 144 unidades idénticas sin presión o de microceldas garantiza que cada repetición llegue a la misma zona de golpeo, permitiéndote ajustar el ritmo de pies sin sorpresas.",
+      "queryES": "Slinger Bag lanzapelotas tenis",
+      "queryUS": "Slinger Bag tennis ball launcher"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las pelotas viejas atascan y disparan mal",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tenistas compran una lanzapelotas y la cargan con los restos de botes viejos acumulados durante dos años en el maletero. Al cabo de diez minutos aparecen dos fallos clásicos: pelotas que se quedan trabadas en el plato giratorio inferior y disparos erráticos que caen en la red o salen volando por encima de la valla. La razón es mecánica. Cuando una pelota presurizada pierde su gas interno, su pared de goma cede con facilidad ante el peso de las bolas superiores o frente al agarre de los rodillos.",
+        "Los rodillos de una lanzapelotas están calibrados con una separación fija para comprimir la pelota un porcentaje exacto y proyectarla por fricción. Una pelota blanda se aplasta en exceso, reduce su superficie de contacto efectivo y sale sin fuerza. En el extremo opuesto, una pelota muy vieja con el fieltro completamente hinchado o húmedo aumenta su diámetro aparente y puede quedar bloqueada en el conducto de alimentación."
+      ],
+      "bullets": [
+        "Nunca mezcles pelotas de distinto desgaste o marcas diferentes en la misma tolva.",
+        "Retira de inmediato cualquier pelota abollada, rajada o con el fieltro despegado.",
+        "Evita pelotas mojadas: el agua hace patinar los rodillos y ensucia el mecanismo."
+      ]
+    },
+    {
+      "heading": "Pelotas presurizadas vs. sin presión vs. microceldas en tolva",
+      "level": 2,
+      "paragraphs": [
+        "Para entrenar con máquina existen tres familias de pelotas, y su comportamiento a medio plazo es radicalmente distinto. Las pelotas presurizadas estándar (las de bote hermético de partido) ofrecen el tacto más vivo durante las primeras dos semanas, pero en cuanto pasan veinte días al aire libre dentro de la bolsa pierden presión y empiezan a botar bajo, obligándote a renovar decenas de bolas con frecuencia.",
+        "Las pelotas sin presión tradicionales obtienen su rebote gracias a una pared de goma más gruesa. Son prácticamente eternas, pero muchas opciones baratas resultan duras para el codo y golpean con un sonido seco poco natural. Por eso, las pelotas de microceldas o las sin presión de gama alta se han convertido en la opción preferida para tolvas de 70 a 150 bolas: mantienen un bote estable durante meses sin castigar tanto el brazo."
+      ],
+      "table": {
+        "caption": "Comparativa de tipos de pelota en máquina lanzapelotas",
+        "headers": [
+          "Tipo de pelota",
+          "Duración de bote útil",
+          "Regularidad en rodillos",
+          "Confort en brazo",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Presurizada estándar (de partido)",
+            "2–3 semanas fuera del bote",
+            "Baja tras perder presión",
+            "Muy alto",
+            "Solo si las usas con presurizador entre sesiones"
+          ],
+          [
+            "Sin presión económica",
+            "6–12 meses",
+            "Alta",
+            "Medio-bajo (más pesada al impacto)",
+            "Aceptable para trabajo técnico puntual"
+          ],
+          [
+            "Microceldas / Sin presión gama alta",
+            "6–12 meses",
+            "Muy alta",
+            "Alto-medio",
+            "Opción óptima para carga completa de tolva"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuidado del fieltro y rotación del lote",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando pelotas sin presión de calidad, la fricción continua contra los rodillos de goma o poliuretano va desgastando el fieltro de forma progresiva. Si entrenas sobre pista dura abrasiva, el fieltro se pule antes y la pelota tiende a deslizar más en la salida; en tierra batida, el polvo rojo se incrusta en la lana y endurece la superficie.",
+        "Una práctica muy útil consiste en no llenar la máquina con pelotas completamente nuevas mezcladas con pelotas de cien horas. Mantén un lote homogéneo de 72 a 100 unidades que roten juntas. Cuando termines la sesión, sacude la cesta o deja secar al aire las pelotas si la pista tenía rocío matinal antes de guardarlas en la tolva cerrada."
+      ],
+      "callout": {
+        "label": "Nota técnica",
+        "text": "Si entrenas en pista dura con máquina y usas pelotas sin presión, evita encordados de poliéster rígido a tensiones altas (más de 24 kg). La pared más firme de estas pelotas sumada a un cordaje duro multiplica la fatiga en muñeca y codo."
+      }
+    },
+    {
+      "heading": "Cuántas pelotas comprar para entrenar sin parar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchas máquinas admiten entre 110 y 150 pelotas, no siempre necesitas llenar la tolva hasta arriba para sacar partido al entrenamiento. Para sesiones individuales intensas de 45 a 60 minutos, un cubo de 72 pelotas suele ser la cifra más equilibrada: te permite ejecutar series largas de seis a ocho minutos seguidos antes de recoger, sin cargar con un peso excesivo al transportar las bolsas.",
+        "Si compartes la máquina con un compañero o haces ejercicios específicos de volea y remate con alta cadencia de disparo, subir a 100 o 120 unidades reduce los parones de recogida. Lo verdaderamente decisivo es que todas pertenezcan al mismo lote y modelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pelotas de presión normales si las guardo en tubos presurizadores?",
+      "answer": "Sí, pero resulta poco práctico para 70 o 100 pelotas porque necesitarías múltiples presurizadores grandes y perderías tiempo abriéndolos antes de cada entrenamiento. Para cargas grandes de máquina, las pelotas sin presión o de microceldas son mucho más cómodas."
+    },
+    {
+      "question": "¿Las pelotas sin presión estropean la raqueta o rompen más cuerdas?",
+      "answer": "No rompen el marco, aunque al tener la goma más gruesa generan una sensación de impacto ligeramente más firme que una pelota presurizada nueva. Usar un cordaje elástico o bajar un kilo la tensión compensa perfectamente esa diferencia."
+    },
+    {
+      "question": "¿Por qué la máquina lanza pelotas seguidas o falla una de cada cinco?",
+      "answer": "Casi siempre se debe a pelotas con distinto tamaño por desgaste del fieltro, humedad acumulada o un lote mezclado de bolas blandas y duras. Limpiar los rodillos y unificar el lote suele resolver el problema al instante."
+    },
+    {
+      "question": "¿Sirven las pelotas de punto verde o naranja en una lanzapelotas estándar?",
+      "answer": "La mayoría de máquinas de rodillos están calibradas para el diámetro estándar de pelota amarilla (65.4–68.6 mm). Las pelotas de punto naranja o rojo pueden tener distinto bote o compresión y alterar la trayectoria, salvo que el fabricante indique compatibilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "spinshot-player-lanzapelotas-analisis",
+    "spinshot-lite-lanzapelotas-analisis",
+    "lobster-elite-two-lanzapelotas-analisis"
+  ],
+  "wordCount": 1422,
+  "readTime": "7 min de lectura"
+}

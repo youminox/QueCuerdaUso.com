@@ -1,0 +1,229 @@
+{
+  "id": 276,
+  "slug": "head-tour-vs-wilson-us-open-pelotas",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Head Tour vs Wilson US Open: ¿qué pelota dura más y bota mejor?",
+  "metaDescription": "Enfrentamos los dos botes premium más vendidos en Amazon en velocidad de vuelo, desgaste del fieltro tras 2 sets y respuesta en pista dura y tierra.",
+  "primaryKeyword": "head tour vs wilson us open pelotas",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head Tour",
+    "Wilson US Open Extra Duty",
+    "Dunlop Fort All Court"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Comparativa de pelotas presurizadas premium ITF",
+    "recommendedTension": "Presión interna ~14 PSI",
+    "gaugeOrWeight": "Peso ITF 56,0–59,4 g / Bote 3 o 4 unidades",
+    "playerLevel": "Club competitivo, liga y torneo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En pista dura abrasiva, la Wilson US Open Extra Duty dura más tiempo sin pelarse y ofrece un bote más pesado, estable y predecible tras dos sets intensos. La Head Tour es más rápida, ligera al impacto y económica comprando por cajón, brillando en partidos veloces o pistas rápidas donde buscas salida alegre desde el primer juego.",
+  "comparisonTable": {
+    "caption": "Duelo directo: Head Tour vs Wilson US Open Extra Duty (y alternativa Dunlop Fort)",
+    "headers": [
+      "Pelota",
+      "Velocidad de vuelo",
+      "Resistencia del fieltro",
+      "Retención de presión",
+      "Superficie ideal"
+    ],
+    "rows": [
+      [
+        "Head Tour",
+        "Rápida y viva",
+        "Media-alta (se esponja algo antes)",
+        "Buena (2–3 sets competitivos)",
+        "Pista dura rápida, moqueta e indoor"
+      ],
+      [
+        "Wilson US Open Extra Duty",
+        "Media-alta y pesada",
+        "Muy alta (fieltro tejido denso)",
+        "Muy buena (3–4 sets exigentes)",
+        "Pista dura exterior abrasiva (cemento/resina)"
+      ],
+      [
+        "Dunlop Fort All Court",
+        "Media clásica",
+        "Alta y uniforme",
+        "Excelente (referencia en club)",
+        "Tierra batida y todas las pistas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Tour",
+      "badge": "Más rápida y económica en cajón",
+      "bestFor": "Jugadores de club que buscan una pelota alegre, visible y con gran precio por cajón",
+      "stringOrGearType": "Pelota presurizada de competición con núcleo Encore",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas (homologada ITF)",
+      "tensionOrSpec": "Fieltro SmartOptik de alta visibilidad",
+      "priceRange": "6,50–9,00 € / $ (bote) · Cajón 18–24 botes muy competitivo",
+      "keySpecs": [
+        "Respuesta viva e inmediata nada más abrir el bote",
+        "Fieltro amarillo brillante muy fácil de seguir al anochecer",
+        "Bote alto y dinámico que favorece a sacadores y pegadores",
+        "Excelente relación calidad-precio en cajas de 18 o 24 botes"
+      ],
+      "pros": [
+        "Más rápida y ligera al impacto en los primeros juegos",
+        "Visibilidad superior en pistas con iluminación justa",
+        "Ahorro notable frente a Wilson US Open si compras por cajón"
+      ],
+      "cons": [
+        "Tras el segundo set en cemento rugoso pierde presión antes que la US Open",
+        "En tierra batida húmeda puede resultar algo ligera si no se usa la versión XT"
+      ],
+      "analysis": "La Head Tour es la pelota más habitual en las ligas sociales de club gracias a su equilibrio entre viveza y coste. Nada más abrir el bote transmite una sensación eléctrica: el saque corre con facilidad, los intercambios son rápidos y su fieltro SmartOptik destaca especialmente cuando juegas bajo focos artificiales. En pistas de cemento o resina poco abrasivas mantiene un comportamiento muy noble durante dos o tres sets. Sin embargo, cuando se enfrenta a pegadores fuertes en pistas duras muy ásperas, su fieltro tiende a esponjarse un poco antes que el de la Wilson US Open y la caída de presión a partir de la segunda hora de partido se vuelve más perceptible si no la guardas luego en un presurizador.",
+      "queryES": "Head Tour pelotas tenis bote cajon",
+      "queryUS": "Head Tour tennis balls case"
+    },
+    {
+      "name": "Wilson US Open Extra Duty",
+      "badge": "Ganadora en duración y control",
+      "bestFor": "Tenistas de pista dura que priorizan consistencia de bote y máxima vida útil del fieltro",
+      "stringOrGearType": "Pelota oficial Grand Slam con fieltro tejido Extra Duty",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas (homologada ITF)",
+      "tensionOrSpec": "Fieltro Tex/Tech de alta densidad para superficies duras",
+      "priceRange": "7,50–10,50 € / $ (bote)",
+      "keySpecs": [
+        "Fieltro Extra Duty tejido para resistir el desgaste del asfalto y resina",
+        "Sensación sólida y pesada en el cordaje que favorece el control",
+        "Mantiene la redondez y la altura del bote tras sets largos",
+        "Referencia indiscutible en torneos de pista rápida"
+      ],
+      "pros": [
+        "Aguanta más juegos con el fieltro compacto sin quedarse calva",
+        "Bote muy consistente y predecible incluso en el tercer set",
+        "Ofrece mayor control direccional a jugadores que pegan muy duro"
+      ],
+      "cons": [
+        "Precio por bote y por cajón más elevado que Head Tour",
+        "La versión Extra Duty no es recomendable para tierra batida húmeda"
+      ],
+      "analysis": "La Wilson US Open Extra Duty es la ganadora técnica si tu prioridad es que la pelota aguante al máximo nivel en pista dura. Su fieltro tejido es más denso y resistente que el de la Head Tour, lo que impide que se deshilache o pierda peso rápidamente al rozar contra el cemento poroso. En el impacto se siente un punto más pesada y firme sobre el cordaje, algo que los jugadores con raquetas potentes (como Pure Drive o Ezone) agradecen muchísimo porque aporta un extra de control cuando aceleran el brazo. Aunque cuesta un poco más por bote, su mayor longevidad en pista rápida compensa la diferencia en partidos largos de tres sets.",
+      "queryES": "Wilson US Open Extra Duty pelotas tenis",
+      "queryUS": "Wilson US Open Extra Duty tennis balls"
+    },
+    {
+      "name": "Dunlop Fort All Court",
+      "badge": "Alternativa reina en tierra batida",
+      "bestFor": "Jugadores que alternan pista dura y tierra batida y buscan la máxima retención de presión",
+      "stringOrGearType": "Pelota presurizada HD Core con fieltro Fluoro Cloth",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas",
+      "tensionOrSpec": "Núcleo HD Core de alta retención de PSI",
+      "priceRange": "7,50–10,00 € / $ (bote)",
+      "keySpecs": [
+        "Retención de presión líder entre los botes clásicos de club",
+        "Comportamiento muy equilibrado tanto en arcilla como en cemento",
+        "Tacto clásico cómodo que no sobrecarga el brazo",
+        "Excelente respuesta al reutilizarse en presurizadores"
+      ],
+      "pros": [
+        "Mantiene el bote vivo durante más sesiones consecutivas",
+        "Mucho más polivalente que la US Open Extra Duty si pisas tierra batida",
+        "Desgaste muy progresivo y predecible"
+      ],
+      "cons": [
+        "Algo menos rápida y explosiva que la Head Tour al principio",
+        "En cemento muy abrasivo el fieltro dura un poco menos que el Extra Duty"
+      ],
+      "analysis": "Si juegas la mitad de tus partidos en tierra batida y la otra mitad en pista dura, ni la Head Tour ni la Wilson US Open Extra Duty son tan redondas como la Dunlop Fort All Court. Su núcleo HD Core retiene los ~14 PSI internos de forma excepcional, permitiendo jugar un partido hoy y volver a sacarla en buena forma días después, especialmente si utilizas presurizador. No tiene la velocidad inicial de la Head Tour ni la coraza Extra Duty de la US Open en asfalto extremo, pero en polivalencia y tacto clásico sigue siendo una apuesta infalible.",
+      "queryES": "Dunlop Fort All Court pelotas tenis",
+      "queryUS": "Dunlop Fort All Court tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Velocidad de vuelo y altura de bote: la sensación en los primeros juegos",
+      "level": 2,
+      "paragraphs": [
+        "Nada más abrir ambos botes, la diferencia de carácter es inmediata. La Head Tour sale más viva del tamiz, con un sonido ligeramente más agudo y una velocidad de desplazamiento superior en pistas de resina o cemento rápido. Favorece los puntos cortos, los saques directos y a jugadores que buscan ritmo alto sin tener que generar toda la fuerza desde cero.",
+        "La Wilson US Open Extra Duty se siente más compacta y pesada contra las cuerdas durante los primeros veinte minutos. Esa densidad extra estabiliza el vuelo frente a rachas de viento y aporta una sensación de control superior cuando golpeas plano o con mucho topspin."
+      ],
+      "callout": {
+        "label": "Consejo de equipamiento",
+        "text": "Si juegas en pistas duras a más de 1.000 metros de altitud o en días muy calurosos, la Wilson US Open ayuda a contener el exceso de bote mejor que la Head Tour."
+      }
+    },
+    {
+      "heading": "Desgaste del fieltro tras dos sets: por qué el Extra Duty marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "En superficies duras exteriores de cemento poroso, el fieltro sufre una abrasión constante en cada impacto y frenada. La Head Tour tiende a abrir ligeramente el pelo del fieltro tras el primer set: esto aumenta la resistencia al aire (ralentizando la bola en el segundo set) y acaba dejando zonas más lisas en el tercero.",
+        "La Wilson US Open Extra Duty utiliza un tejido mucho más apretado que se desgasta de manera uniforme sin soltar tanto pelillo suelto. Al llegar al tercer set, la pelota sigue manteniendo un peso aerodinámico estable y un bote franco, sin esos botes bajos y resbaladizos que aparecen en pelotas más blandas."
+      ],
+      "bullets": [
+        "En pista dura abrasiva: Wilson US Open Extra Duty dura claramente más en buenas condiciones.",
+        "En tierra batida: evita la Extra Duty (usa Wilson US Open Regular Duty o Dunlop Fort).",
+        "Con presurizador entre partidos: ambas duplican su vida útil de presión, aunque la US Open conserva mejor el fieltro."
+      ]
+    },
+    {
+      "heading": "Comportamiento en tierra batida vs pista dura",
+      "level": 2,
+      "paragraphs": [
+        "Aquí conviene no equivocarse al hacer clic en Amazon. La Wilson US Open Extra Duty está diseñada exclusivamente para pista dura; si la llevas a tierra batida húmeda, su fieltro grueso atrapará arcilla en diez minutos y parecerá una piedra pesada. Para tierra necesitarías la variante Regular Duty (etiqueta roja/azul según edición) o ir directamente a Wilson Roland Garros Clay.",
+        "La Head Tour, al tener un fieltro intermedio All Court, se defiende mejor que la Extra Duty si ocasionalmente juegas en tierra batida seca, aunque su terreno natural sigue siendo la pista rápida."
+      ]
+    },
+    {
+      "heading": "Precio por cajón y ahorro real para el jugador semanal",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas dos o tres partidos por semana, el coste de las pelotas a final de año supera fácilmente al de tus encordados. En Amazon España y USA, el cajón de 18 o 24 botes de Head Tour suele encontrarse entre un 15 % y un 25 % más barato que el equivalente de Wilson US Open.",
+        "Por tanto, si en tu club las pistas son de resina suave o moqueta —donde el fieltro sufre menos—, la Head Tour en cajón ofrece un ahorro muy atractivo; si juegas en cemento rugoso municipal donde cada bote sufre mucho, pagar ese extra por la Wilson US Open merece la pena porque no tendrás que abrir bote nuevo tan pronto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿Head Tour o Wilson US Open?",
+    "paragraphs": [
+      "Elige Wilson US Open Extra Duty si juegas en pista dura exterior y buscas la pelota que mejor conserva el fieltro, el peso y la estabilidad del bote durante partidos largos de tres sets.",
+      "Elige Head Tour si priorizas una pelota rápida, viva y con gran visibilidad nocturna, juegas en pistas rápidas o moqueta poco abrasiva, o quieres ahorrar comprando cajones de 18–24 botes sin bajar a gamas económicas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de las dos pelotas bota más alto?",
+      "answer": "Al abrir el bote, la Head Tour suele ofrecer un bote ligeramente más vivo y rápido. Sin embargo, a partir del segundo set de juego intenso en pista dura, la Wilson US Open conserva mejor su altura de rebote porque pierde presión y fieltro más despacio."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Wilson US Open Extra Duty y Regular Duty?",
+      "answer": "La Extra Duty lleva un fieltro más grueso y esponjoso diseñado para resistir la abrasión del cemento y resina en pista dura. La Regular Duty tiene un fieltro más fino y compacto pensado para tierra batida e indoor, donde no hace falta tanta resistencia al roce."
+    },
+    {
+      "question": "¿Es lo mismo Head Tour que Head Tour XT?",
+      "answer": "No exactamente. La Head Tour XT incorpora tecnología Impact (EN)Core pensada para ofrecer algo más de control y durabilidad en climas cálidos o pistas muy rápidas, mientras que la Head Tour estándar es ligeramente más viva y rápida desde el primer golpe."
+    },
+    {
+      "question": "¿Merece la pena usar un presurizador con estas pelotas?",
+      "answer": "Sí, muchísimo. Tanto la Head Tour como la Wilson US Open mantienen un fieltro aprovechable cuando pierden presión interna; si las guardas en un presurizador a 14–16 PSI tras el partido, puedes jugar 3 o 4 partidos más con un bote casi idéntico al del primer día."
+    }
+  ],
+  "relatedSlugs": [
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "head-tour-xt-pelotas-analisis",
+    "wilson-us-open-pelotas-analisis",
+    "dunlop-fort-all-court-analisis"
+  ],
+  "wordCount": 1748,
+  "readTime": "9 min de lectura"
+}

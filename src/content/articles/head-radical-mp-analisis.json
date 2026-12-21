@@ -1,0 +1,269 @@
+{
+  "id": 103,
+  "slug": "head-radical-mp-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "raquetas-de-tenis",
+  "title": "Head Radical MP: análisis de precisión all-court y patrón 16x19",
+  "metaDescription": "Todo sobre Head Radical MP (300 g · aro 98\"): control predecible en toda la pista, mejores cordajes Head Lynx/Hawk y comparativa con Blade 98.",
+  "primaryKeyword": "head radical mp analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Radical MP",
+    "Head Speed MP",
+    "Wilson Blade 98 16x19",
+    "Babolat Pure Strike 98"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Grafito Auxetic · Aro 98\"",
+    "recommendedTension": "22–26 kg (48–57 lbs)",
+    "gaugeOrWeight": "300 g sin encordar · 16x19",
+    "playerLevel": "Intermedio avanzado / Competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Head Radical MP (300 g, aro de 98 pulgadas cuadradas y patrón 16x19) es una raqueta all-court diseñada para jugadores que buscan control predecible, estabilidad en toda la pista y buena capacidad de ataque sin llegar a la exigencia extrema de un marco Pro. Frente a la Speed MP, ofrece mayor precisión direccional y un golpeo más tenso.",
+  "comparisonTable": {
+    "caption": "Comparativa de Head Radical MP frente a sus rivales directos de aro 98\" y 100\"",
+    "headers": [
+      "Modelo",
+      "Peso sin encordar",
+      "Aro y Patrón",
+      "Perfil del marco",
+      "Carácter en pista"
+    ],
+    "rows": [
+      [
+        "Head Radical MP",
+        "300 g",
+        "98\" · 16x19",
+        "20 / 23 / 21,5 mm",
+        "Precisión all-court y respuesta nítida"
+      ],
+      [
+        "Head Speed MP",
+        "300 g",
+        "100\" · 16x19",
+        "23 mm constante",
+        "Polivalencia con mayor margen y spin"
+      ],
+      [
+        "Wilson Blade 98 16x19",
+        "305 g",
+        "98\" · 16x19",
+        "20,6 mm constante",
+        "Tacto clásico flexible y conexión máxima"
+      ],
+      [
+        "Babolat Pure Strike 98",
+        "305 g",
+        "98\" · 16x19",
+        "21 / 23 / 21 mm",
+        "Control firme con salida más viva y rápida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Radical MP",
+      "badge": "Análisis principal",
+      "bestFor": "Tenistas all-court de nivel intermedio-alto o competición que buscan precisión con buen acceso al efecto",
+      "stringOrGearType": "Raqueta de control moderno (Grafito / Auxetic)",
+      "gaugeOrWeight": "300 g (sin encordar) · Balance 320 mm",
+      "tensionOrSpec": "22–26 kg (48–57 lbs) · Patrón 16x19",
+      "priceRange": "185–250 € / $219–269 USD",
+      "keySpecs": [
+        "Cabeza de 98 sq in (630 cm²) con patrón variable 16x19",
+        "Perfil variable 20/23/21,5 mm para equilibrar estabilidad y tacto",
+        "Tecnología Auxetic y ojales Sound Grommets",
+        "Peso contenido de 300 g fácil de mover en defensa"
+      ],
+      "pros": [
+        "Control quirúrgico al atacar la línea o cambiar de dirección",
+        "Muy estable en la red y al bloquear restos rápidos",
+        "Más ágil y manejable que otras 98\" de 305 g"
+      ],
+      "cons": [
+        "Menor potencia gratuita que una raqueta de aro 100\"",
+        "Exige centrar bien la bola cuando juegas muy atrasado"
+      ],
+      "analysis": "La Head Radical MP representa el equilibrio moderno dentro de la categoría de control. Al reducir el tamaño del aro a 98 pulgadas cuadradas y concentrar ligeramente las cuerdas centrales del patrón 16x19, consigue una precisión excelente cuando aceleras para cerrar el punto con un paralelo o cuando cambias de dirección un golpe cruzado. A diferencia de las antiguas raquetas de control de 315 o 320 gramos, sus 300 gramos sin encordar y su balance de 320 mm la hacen sorprendentemente ágil en el juego de pies, en el saque y en las voleas rápidas cerca de la cinta. Su perfil variable (20/23/21,5 mm) evita que el aro se retuerza ante bolas pesadas sin sacrificar la sensibilidad en dejadas y cortados. Es una compañera extraordinaria para jugadores completos que disfrutan construyendo el punto desde el fondo y subiendo a definir a la red.",
+      "queryES": "Head Radical MP raqueta tenis",
+      "queryUS": "Head Radical MP tennis racquet"
+    },
+    {
+      "name": "Head Speed MP",
+      "badge": "Alternativa más tolerante",
+      "bestFor": "Jugadores que prefieren un aro 100 más permisivo y mayor facilidad de liftado",
+      "stringOrGearType": "Raqueta polivalente (Grafito / Auxetic)",
+      "gaugeOrWeight": "300 g (sin encordar) · Balance 320 mm",
+      "tensionOrSpec": "22–26 kg (48–57 lbs) · Patrón 16x19",
+      "priceRange": "190–260 € / $220–279 USD",
+      "keySpecs": [
+        "Cabeza de 100 sq in (645 cm²) con punto dulce amplio",
+        "Patrón 16x19 más abierto para mayor spin",
+        "Perfil constante de 23 mm",
+        "Rigidez ligeramente inferior (~60–62 RA)"
+      ],
+      "pros": [
+        "Perdona mucho mejor los golpes descentrados en defensa",
+        "Genera profundidad y arco sobre la red con menos esfuerzo",
+        "Tacto algo más suave en impactos fuera del centro"
+      ],
+      "cons": [
+        "Menos precisa que la Radical MP en tiros planos al límite",
+        "Sensación algo menos compacta al volear pelotas muy veloces"
+      ],
+      "analysis": "Poner frente a frente la Head Radical MP y la Head Speed MP es el paso lógico para cualquiera que busque una raqueta Head de 300 gramos. Aunque comparten peso y balance en la ficha técnica, en pista se comportan de manera claramente distinta. La Speed MP, con su aro de 100 pulgadas y espaciado de cuerdas más abierto, te ayuda a levantar la bola con topspin y te saca de apuros cuando llegas forzado a las esquinas. La Radical MP exige un impacto más limpio y centrado, pero te recompensa con un control direccional superior, un ángulo de salida más bajo y una respuesta más firme cuando decides pegar plano hacia las líneas. Si juegas torneos desde el fondo con mucho efecto, Speed MP suele ser más cómoda; si te gusta variar alturas, entrar en pista y volear, Radical MP brilla.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    },
+    {
+      "name": "Wilson Blade 98 16x19",
+      "badge": "Rival clásico de tacto",
+      "bestFor": "Tenistas avanzados que buscan máxima conexión y flexibilidad en el impacto",
+      "stringOrGearType": "Raqueta de control flexible (Grafito / FORTYFIVE)",
+      "gaugeOrWeight": "305 g (sin encordar) · Balance 320 mm",
+      "tensionOrSpec": "22–27 kg (50–60 lbs) · Patrón 16x19",
+      "priceRange": "210–270 € / $249–279 USD",
+      "keySpecs": [
+        "Aro de 98 sq in con perfil fino constante de 20,6 mm",
+        "Mayor flexibilidad estructural para sentir la bola",
+        "305 g sin encordar con swingweight algo más alto",
+        "Estabilidad sobresaliente en impactos pesados"
+      ],
+      "pros": [
+        "Sensación de conexión y tacto difícil de superar",
+        "Muy estable contra pegadores de ritmo alto",
+        "Gran control en dejadas y golpes planos"
+      ],
+      "cons": [
+        "Más exigente físicamente en partidos largos que la Radical MP",
+        "Menor potencia gratuita en golpes defensivos"
+      ],
+      "analysis": "La Wilson Blade 98 16x19 es probablemente la competidora histórica más directa de la Head Radical MP. Con 305 gramos y un perfil fino de 20,6 mm, la Blade se siente más flexible y clásica en el impacto, envolviendo la pelota durante una fracción de segundo extra para darte un feedback exquisito. Sin embargo, esa suavidad y sus 5 gramos adicionales (que suelen traducirse en un swingweight un poco más alto) la hacen ligeramente más pesada de mover tras dos horas de partido intenso. La Head Radical MP responde de forma algo más nítida y viva, te ayuda un poco más en el saque y resulta más manejable cuando necesitas defender rápido con la muñeca. Quienes priorizan tacto tradicional suelen elegir Blade; quienes buscan control moderno y agilidad prefieren Radical MP.",
+      "queryES": "Wilson Blade 98 16x19 raqueta tenis",
+      "queryUS": "Wilson Blade 98 16x19 tennis racquet"
+    },
+    {
+      "name": "Babolat Pure Strike 98",
+      "badge": "Rival de pegada firme",
+      "bestFor": "Jugadores agresivos que pegan rápido y buscan precisión con salida viva",
+      "stringOrGearType": "Raqueta de control agresivo (Grafito)",
+      "gaugeOrWeight": "305 g (sin encordar) · Balance 320 mm",
+      "tensionOrSpec": "23–27 kg (50–59 lbs) · Patrón 16x19",
+      "priceRange": "200–265 € / $249–269 USD",
+      "keySpecs": [
+        "Aro de 98 sq in con tecnología Control Frame",
+        "Respuesta más firme y reactiva que la Radical MP",
+        "Muy potente en primeros saques planos",
+        "Disponible en versiones 16x19 y 18x20"
+      ],
+      "pros": [
+        "Gran velocidad de bola manteniendo el aro de 98 pulgadas",
+        "Excelente pegada en golpes ofensivos dentro de pista",
+        "Buen acceso al efecto en patrón 16x19"
+      ],
+      "cons": [
+        "Sensación más rígida y exigente para el codo",
+        "Menos dócil en golpes de toque fino que la Radical MP"
+      ],
+      "analysis": "La Babolat Pure Strike 98 16x19 comparte la vocación ofensiva de la Head Radical MP, pero apuesta por una sensación más firme y explosiva. Cuando golpeas dentro de la pista con la Pure Strike, la bola sale del encordado con un punto extra de velocidad y un sonido seco muy característico. El peaje de esa viveza es una rigidez percibida mayor que puede cansar antes la muñeca o el codo si utilizas poliésteres tensos. La Head Radical MP ofrece un equilibrio más amable: su respuesta es firme y precisa, pero filtra mejor las vibraciones y te da un tacto más natural en la red o en golpes cortados de defensa.",
+      "queryES": "Babolat Pure Strike 98 raqueta tenis",
+      "queryUS": "Babolat Pure Strike 98 tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el aro 98\" de la Head Radical MP sigue siendo un estándar all-court",
+      "level": 2,
+      "paragraphs": [
+        "La línea Radical siempre ha estado asociada a jugadores completos que no se limitan a pasar bolas desde tres metros detrás de la línea de fondo. En la versión MP actual, Head ha mantenido el aro de 98 pulgadas cuadradas combinándolo con un patrón 16x19 que concentra las cuerdas en la zona de impacto principal y se abre ligeramente hacia los extremos del marco.",
+        "Esta arquitectura logra que la raqueta no se sienta errática cuando pegas plano ni excesivamente cerrada cuando necesitas levantar una bola con topspin. Con 300 gramos sin encordar y un balance equilibrado a 320 mm, la Radical MP permite acelerar con soltura en el saque, preparar rápido en restos agresivos y mantener firme la cara de la raqueta en voleas bajas."
+      ],
+      "bullets": [
+        "Control predecible: la bola aterriza exactamente donde apunta tu terminación.",
+        "Perfil variable 20/23/21,5 mm: aporta estabilidad en la zona media sin engrosar el corazón.",
+        "Manejabilidad: más fácil de mover en partidos largos que los modelos de 305–315 g."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Al tener un patrón 16x19 algo más denso en el centro del aro 98\", evita subir la tensión por encima de 24 kg con monofilamentos de poliéster: entre 21,5 y 23 kg conseguirás un punto dulce mucho más vivo y generoso."
+      }
+    },
+    {
+      "heading": "Qué cordaje montar en la Head Radical MP: Head Lynx Tour vs Hawk Touch",
+      "level": 2,
+      "paragraphs": [
+        "La elección del cordaje en una raqueta de aro 98\" como la Head Radical MP es determinante para ajustar su potencia natural. Si tu juego se basa en el ritmo desde el fondo, buscas maximizar el agarre de la pelota y quieres contener el vuelo en golpes muy acelerados, Head Lynx Tour 1.25 a 21,5–23 kg es la combinación más equilibrada dentro de la marca.",
+        "Si por el contrario prefieres potenciar el tacto en la red, los golpes cortados y una sensación más conectada en tiros planos, Head Hawk Touch 1.25 (o incluso 1.20 mm a 22 kg) encaja a la perfección. Para jugadores que buscan un extra de confort articular o salida de bola sin perder la precisión del marco, un híbrido de Hawk Touch en verticales con un multifilamento como Head Velocity MLT en horizontales resulta sobresaliente."
+      ],
+      "bullets": [
+        "Máximo control y efecto: Head Lynx Tour 1.25 a 21,5–23 kg.",
+        "Tacto all-court y sensibilidad: Head Hawk Touch 1.20/1.25 a 21,5–23 kg.",
+        "Confort y salida de bola: Head Velocity MLT 1.30 a 24–25 kg o montaje híbrido."
+      ]
+    },
+    {
+      "heading": "Diferencias entre Head Radical MP y Head Radical Pro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre la Radical MP (300 g) y la Radical Pro (315 g). Aunque comparten el tamaño de cabeza de 98 pulgadas y el patrón 16x19, la diferencia de 15 gramos en la báscula cambia por completo la exigencia física del marco. La Radical Pro ofrece una masa superior para absorber bolas rapidísimas y devolver tiros muy pesados, pero requiere una técnica depurada y gran fuerza de brazo para mantener la velocidad de swing durante dos horas.",
+        "La Radical MP ofrece el 90 % de esa estabilidad y precisión en un paquete mucho más accesible, rápido en la red y fácil de personalizar con un poco de cinta de plomo si en el futuro deseas añadir peso en las posiciones 3 y 9 del aro o en el puño."
+      ]
+    },
+    {
+      "heading": "¿Es la Head Radical MP adecuada para jugadores intermedios?",
+      "level": 2,
+      "paragraphs": [
+        "Si llevas un par de años jugando con regularidad, tienes un swing fluido de longitud media-larga y buscas dar el salto desde una raqueta ligera o muy potente hacia un marco que premie la precisión, la Head Radical MP es una de las puertas de entrada más amables al segmento de las 98 pulgadas. Sus 300 gramos no abruman y el patrón 16x19 ayuda a mantener el margen sobre la red.",
+        "No obstante, si tu swing es compacto, te cuesta generar velocidad propia desde el fondo o golpeas con frecuencia fuera del centro del aro cuando te presionan, una raqueta de 100 pulgadas como la Head Speed MP o la Wilson Clash 100 te dará mayor tolerancia y profundidad automática."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones finales antes de comprar la Head Radical MP",
+    "paragraphs": [
+      "Al igual que ocurre con la mayoría de raquetas de competición en Amazon, la Head Radical MP se entrega habitualmente sin encordar. Revisa la descripción del vendedor para confirmarlo y aprovecha para elegir un cordaje acorde a tu brazo y estilo de juego, evitando tensiones excesivas que cierren el punto dulce del aro 98.",
+      "Presta especial atención a la talla de puño (L2 o L3 son las más comunes en adultos) y considera usar un sobregrip fino y adherente desde el primer día para proteger el grip original y mantener intacto el bisel del mango al cambiar de empuñadura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Head Radical MP y Head Speed MP?",
+      "answer": "Ambas pesan 300 g sin encordar y tienen patrón 16x19, pero la Radical MP tiene aro de 98 pulgadas cuadradas con un encordado más denso en el centro para mayor control y precisión. La Speed MP tiene aro de 100 pulgadas, ofreciendo más potencia gratuita, spin y tolerancia en descentrados."
+    },
+    {
+      "question": "¿Qué tensión de cordaje es recomendable en la Head Radical MP?",
+      "answer": "El rango oficial es de 22 a 26 kg (48–57 lbs). Con cordajes monofilamento de poliéster se recomienda encordar entre 21,5 y 23,5 kg para no perder profundidad ni sobrecargar el brazo; con multifilamentos se puede subir a 24–25,5 kg."
+    },
+    {
+      "question": "¿Pesa demasiado la Head Radical MP para partidos largos?",
+      "answer": "Con 300 g sin encordar y un balance de 320 mm (7 puntos Head Light), resulta muy manejable para adultos con técnica intermedia o avanzada. Es bastante más ligera de mover que modelos de 305–315 g como la Radical Pro."
+    },
+    {
+      "question": "¿Qué calibre de cuerda va mejor en el aro 98\" de la Radical MP?",
+      "answer": "El calibre 1.25 mm es el más equilibrado para la mayoría de jugadores. Si no sueles romper cuerdas y buscas un punto dulce más abierto y sensible, el calibre 1.20 mm funciona de maravilla en este marco."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "que-es-swingweight-peso-swing-tenis",
+    "balance-raqueta-head-light-vs-head-heavy",
+    "tabla-medidas-raquetas-tenis-ninos-edad-estatura"
+  ],
+  "wordCount": 2165,
+  "readTime": "11 min de lectura"
+}

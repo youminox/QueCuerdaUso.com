@@ -1,0 +1,199 @@
+{
+  "id": 179,
+  "slug": "como-leer-especificaciones-cuello-raqueta-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Cómo leer las especificaciones impresas en el cuello de tu raqueta",
+  "metaDescription": "Guía visual para interpretar peso unstrung, head size en cm²/sq in, balance HL, patrón 16x19 y rango de tensión del fabricante.",
+  "primaryKeyword": "como leer especificaciones cuello raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Speed MP",
+    "Wilson Clash 100",
+    "Babolat Pure Aero 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Lectura de fichas técnicas en marco",
+    "recommendedTension": "Rango impreso habitual: 22–26 kg",
+    "gaugeOrWeight": "Peso unstrung 270–315 g / Aro 630–645 cm²",
+    "playerLevel": "Principiante, intermedio y avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las especificaciones impresas en el interior del cuello de una raqueta indican sus datos de fábrica sin encordar: tamaño de cabeza (en cm² o sq in), peso (unstrung en gramos), punto de equilibrio (en mm o puntos HL/HH), patrón de encordado (por ejemplo 16x19), longitud y el rango de tensión recomendado por el fabricante en kg y lbs.",
+  "products": [
+    {
+      "name": "Head Speed MP",
+      "badge": "Ficha técnica equilibrada",
+      "bestFor": "Jugadores intermedios y avanzados que buscan versatilidad 100/300",
+      "stringOrGearType": "Raqueta polivalente de grafito con patrón 16x19",
+      "gaugeOrWeight": "300 g sin encordar / Aro 645 cm² (100 sq in)",
+      "tensionOrSpec": "Balance 320 mm (7 pts HL) / Tensión 22–26 kg",
+      "priceRange": "200–250 €/$",
+      "keySpecs": [
+        "Peso unstrung de 300 g (unos 316 g encordada)",
+        "Cabeza estándar de 645 cm² / 100 sq in",
+        "Balance de 320 mm hacia el mango",
+        "Patrón 16x19 con perfil constante de 23 mm"
+      ],
+      "pros": [
+        "Valores de referencia ideales para comparar cualquier otra raqueta",
+        "Equilibrio real entre control, potencia y facilidad de giro",
+        "Muy tolerante tanto con poliéster suave como con multifilamento"
+      ],
+      "cons": [
+        "Requiere técnica media para mover 300 g durante partidos largos",
+        "Menor efecto extremo que marcos perfilados específicos de spin"
+      ],
+      "analysis": "La Head Speed MP es el ejemplo perfecto para aprender a interpretar los números del cuello de una raqueta moderna. Sus 300 gramos sin encordar, combinados con un aro de 645 cm² (100 pulgadas cuadradas), un balance de 320 mm y un patrón 16x19 constituyen el estándar polivalente actual del tenis de club y competición. Cuando ves esas cifras impresas en el interior de la garganta, sabes al instante que al encordarla subirá unos 15–17 gramos y el balance se desplazará hacia los 330 mm, ofreciendo una mezcla muy noble de estabilidad y maniobrabilidad.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racket"
+    },
+    {
+      "name": "Babolat Pure Aero 100",
+      "badge": "Estándar de efecto y potencia",
+      "bestFor": "Jugadores de fondo con swing rápido que buscan máximo topspin",
+      "stringOrGearType": "Raqueta aerodinámica de grafito orientada a spin",
+      "gaugeOrWeight": "300 g sin encordar / Aro 645 cm² (100 sq in)",
+      "tensionOrSpec": "Balance 320 mm / Rigidez ~69 RA / Tensión 23–27 kg",
+      "priceRange": "215–265 €/$",
+      "keySpecs": [
+        "Peso unstrung 300 g con sección aerodinámica variable",
+        "Patrón 16x19 espaciado para mayor movimiento de cuerdas",
+        "Rango recomendado de tensión 23–27 kg (50–59 lbs)",
+        "Longitud estándar de 685 mm (27 pulgadas)"
+      ],
+      "pros": [
+        "Gran facilidad para generar altura y rotación sobre la red",
+        "Excelente estabilidad en intercambios rápidos de fondo",
+        "Especificaciones claras y fáciles de adaptar con poliéster 1.25 mm"
+      ],
+      "cons": [
+        "Su rigidez elevada exige no pasarse de tensión en poliéster",
+        "Menos intuitiva para golpes muy planos que un aro 98"
+      ],
+      "analysis": "La Babolat Pure Aero 100 muestra por qué no basta con leer solo el peso y el tamaño de cabeza en el cuello. Aunque comparte sobre el papel los 300 g, los 645 cm² y el balance de 320 mm con la Head Speed MP, su perfil de marco más ancho y una rigidez estructural superior cambian por completo la respuesta en pista. Además, su rango impreso de 23–27 kg refleja la normativa clásica del fabricante, aunque la mayoría de jugadores actuales la encordan con poliéster entre 21 y 24 kg para cuidar el confort sin perder control.",
+      "queryES": "Babolat Pure Aero 100 raqueta tenis",
+      "queryUS": "Babolat Pure Aero 100 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Peso unstrung vs peso encordada y tamaño del aro (Head Size)",
+      "level": 2,
+      "paragraphs": [
+        "El primer dato que suele aparecer en el cuello es el peso sin encordar (unstrung), expresado en gramos y onzas. Es fundamental saber que un cordaje añade entre 15 y 18 gramos adicionales, un overgrip suma unos 5 gramos y un antivibrador otros 3 gramos. Por tanto, una raqueta que marca 300 g pesará alrededor de 322 g lista para saltar a pista.",
+        "Justo al lado verás el tamaño de cabeza o tamiz (Head Size), indicado en centímetros cuadrados (cm²) y pulgadas cuadradas (sq in). Un aro de 630 cm² (98 sq in) prioriza el control y la precisión en manos avanzadas, mientras que 645 cm² (100 sq in) ofrece el equilibrio ideal entre punto dulce amplio y manejabilidad."
+      ],
+      "bullets": [
+        "260–280 g sin encordar: ideal para iniciación, jóvenes o jugadores ocasionales.",
+        "285–300 g sin encordar: rango estándar para nivel intermedio y avanzado de club.",
+        "305–320 g sin encordar: marcos exigentes de competición para swings amplios."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el balance (mm y puntos HL / HH)",
+      "level": 2,
+      "paragraphs": [
+        "El balance indica dónde está el centro de gravedad de la raqueta sin encordar medido desde la base del tapón del mango. Dado que una raqueta estándar mide 685 mm (27 pulgadas), su punto medio geométrico exacto está en 342,5 mm (34,25 cm).",
+        "Si el número impreso es inferior a 342 mm —por ejemplo 320 mm—, el peso está concentrado hacia la mano y se denomina Head Light (HL). Cada octavo de pulgada (~3,17 mm) por debajo del centro equivale a 1 punto HL. Un marco de 320 mm es aproximadamente 7 puntos HL, lo que aporta rapidez en la volea y menor fatiga en la muñeca."
+      ],
+      "table": {
+        "caption": "Diccionario rápido de las cifras impresas en el cuello de una raqueta",
+        "headers": [
+          "Dato en el cuello",
+          "Ejemplo habitual",
+          "Qué significa en pista",
+          "Referencia práctica"
+        ],
+        "rows": [
+          [
+            "Weight / Peso",
+            "300 g / 10.6 oz",
+            "Peso de fábrica sin cuerdas ni overgrip",
+            "Sumar +15–17 g al encordar"
+          ],
+          [
+            "Head Size / Tamiz",
+            "645 cm² / 100 sq in",
+            "Superficie útil del encordado",
+            "98 = control / 100 = polivalente"
+          ],
+          [
+            "Balance",
+            "320 mm / 7 pts HL",
+            "Distancia del equilibrio desde el tapón",
+            "< 330 mm = ágil hacia la mano"
+          ],
+          [
+            "String Pattern",
+            "16x19 o 18x20",
+            "Cuerdas verticales x horizontales",
+            "16x19 = spin / 18x20 = control"
+          ],
+          [
+            "Rec. Tension",
+            "22–26 kg / 48–57 lbs",
+            "Rango seguro estructural del marco",
+            "Con poliéster suele bajarse 1–2 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Patrón de encordado, perfil (Beam) y longitud del marco",
+      "level": 2,
+      "paragraphs": [
+        "El patrón de encordado se expresa con dos cifras, como 16x19 o 18x20. La primera indica el número de cuerdas verticales (mains) y la segunda las horizontales (crosses). Un patrón abierto como 16x19 deja más espacio entre cuerdas para que se muevan y generen efecto liftado; un patrón denso 18x20 ofrece un lecho más firme, plano y duradero.",
+        "También puedes encontrar el perfil del marco (Beam Width, por ejemplo 23-26-22 mm) y la longitud (27 in / 685 mm). Perfiles más anchos aportan mayor rigidez y potencia gratuita, mientras que perfiles finos de 20–21 mm dan prioridad al tacto clásico."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "El rango de tensión impreso en el cuello está pensado históricamente para tripa sintética o multifilamento. Si montas un monofilamento de co-poliéster moderno, es completamente normal y recomendable encordar en la parte baja de ese rango o incluso 1 kg por debajo."
+      }
+    },
+    {
+      "heading": "Qué especificaciones importantes NO suelen aparecer en el cuello",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la etiqueta del cuello resume muy bien la geometría básica, hay dos parámetros críticos que casi ninguna marca imprime en el marco: el índice de rigidez (RA) y el peso dinámico o inercia (swingweight).",
+        "Dos raquetas de 300 g y 320 mm de balance pueden sentirse completamente distintas si una tiene un swingweight de 315 y la otra de 332, o si una flexa a 58 RA y la otra a 70 RA. Por eso conviene consultar siempre la ficha completa encordada antes de elegir marco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo encordar por debajo del mínimo impreso en el cuello de la raqueta?",
+      "answer": "Sí, encordar 1 o 2 kg por debajo del mínimo recomendado no daña en absoluto la estructura del marco y es una práctica habitual con cordajes de poliéster modernos para ganar confort y salida de bola. Lo que sí debes evitar por seguridad estructural es superar la tensión máxima indicada."
+    },
+    {
+      "question": "¿Por qué algunas raquetas marcan el balance en centímetros y otras en puntos HL?",
+      "answer": "Depende de la convención de cada marca: los fabricantes europeos suelen usar milímetros o centímetros desde el tapón (ej. 32,0 cm), mientras que el mercado estadounidense prefiere puntos HL (Head Light) o HH (Head Heavy) respecto al centro de los 68,5 cm."
+    },
+    {
+      "question": "¿Dónde aparece impresa la talla del puño (L2, L3, L4)?",
+      "answer": "La talla del mango no suele ir grabada en el cuello, sino en una pegatina o grabado en el propio tapón inferior del mango (butt cap), acompañada de la medida en pulgadas (por ejemplo, 4 1/4 para L2 o 4 3/8 para L3)."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "babolat-pure-strike-analisis",
+    "babolat-boost-aero-drive-analisis",
+    "wilson-blade-98-analisis"
+  ],
+  "wordCount": 1333,
+  "readTime": "7 min de lectura"
+}

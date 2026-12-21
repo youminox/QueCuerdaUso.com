@@ -1,0 +1,199 @@
+{
+  "id": 164,
+  "slug": "como-emparejar-dos-raquetas-iguales-matching",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Cómo emparejar dos raquetas iguales (matching) por peso y balance",
+  "metaDescription": "Por qué dos unidades del mismo modelo pueden variar ±7 gramos de fábrica y cómo igualarlas en casa con báscula y cinta de tungsteno.",
+  "primaryKeyword": "como emparejar dos raquetas tenis matching",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Tourna Tungsten Tape",
+    "Yonex EZONE 100",
+    "Babolat Balancing Tape"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Customización y matching de marcos",
+    "recommendedTension": "Tolerancia objetivo ≤ 1 g y ≤ 1 mm",
+    "gaugeOrWeight": "Cinta de tungsteno o plomo + báscula 0,1 g",
+    "playerLevel": "Intermedio avanzado, club y torneo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Emparejar dos raquetas iguales (matching) consiste en medir el peso exacto y el punto de equilibrio de ambas unidades sin encordar y añadir gramos estratégicos en la más ligera o descompensada hasta igualarlas. Con una báscula digital de 0,1 g, una regla métrica y cinta de tungsteno adhesiva, puedes dejar tus dos marcos dentro de 1 gramo y 1 milímetro de diferencia.",
+  "products": [
+    {
+      "name": "Tourna Tungsten Tape",
+      "badge": "Sin plomo tóxico",
+      "bestFor": "Ajustar peso y balance en el aro o bajo el grip de forma segura",
+      "stringOrGearType": "Cinta adhesiva de tungsteno de alta densidad",
+      "gaugeOrWeight": "Tiras de 0,25 pulgadas / ~0,5 g por pulgada",
+      "tensionOrSpec": "Adhesivo acrílico de alta fijación",
+      "priceRange": "12–16 €/$ (rollo o tiras)",
+      "keySpecs": [
+        "Material libre de plomo y seguro al tacto",
+        "Densidad uniforme para cálculos precisos",
+        "Fácil de cortar con tijeras convencionales",
+        "Se oculta limpiamente bajo el grip o en el interior del aro"
+      ],
+      "pros": [
+        "Permite ajustes milimétricos de 0,5 en 0,5 gramos",
+        "No mancha las manos al manipular el mango",
+        "Se retira sin dañar la pintura del grafito"
+      ],
+      "cons": [
+        "Ligeramente más gruesa que la cinta de plomo tradicional",
+        "Algo más cara por gramo añadido"
+      ],
+      "analysis": "Tourna Tungsten Tape es la alternativa más limpia y práctica para realizar el matching en casa sin manipular plomo metálico. Gracias a su densidad estable, cada centímetro cortado aporta una masa predecible, lo que acelera el proceso de igualar dos marcos de 300 gramos. Si necesitas añadir masa a las 3 y las 9 del aro para igualar la inercia, la cinta se adapta bien al perfil interior sin interferir con los ojales del cordaje. En el mango, basta con retirar el grip base o levantar la tapita del butt cap para colocar las tiras exactas y recuperar la sensación idéntica entre tu raqueta titular y la de reserva.",
+      "queryES": "Tourna Tungsten Tape cinta peso raqueta tenis",
+      "queryUS": "Tourna Tungsten Tape tennis racket"
+    },
+    {
+      "name": "Babolat Balancing Tape",
+      "badge": "Tiras precortadas rápidas",
+      "bestFor": "Jugadores que buscan calibración sencilla en el aro sin cortar rollos",
+      "stringOrGearType": "Tiras de plomo adhesivo calibradas",
+      "gaugeOrWeight": "Paquete de 3 tiras de 5 g cada una",
+      "tensionOrSpec": "Adhesivo específico para marco de grafito",
+      "priceRange": "7–10 €/$ (blíster)",
+      "keySpecs": [
+        "Tiras flexibles con peso exacto marcado",
+        "Perfil fino que pasa desapercibido en el marco",
+        "Divisibles por la mitad para ajustes de 2,5 g",
+        "Compatibles con cualquier marca de raqueta"
+      ],
+      "pros": [
+        "Muy fácil de calcular sin báscula compleja",
+        "Perfil ultradelgado que no altera la estética",
+        "Excelente adherencia frente a vibraciones"
+      ],
+      "cons": [
+        "Menor flexibilidad para ajustes de 0,5 g que un rollo continuo",
+        "Conviene lavarse las manos tras instalarlo por su contenido en plomo"
+      ],
+      "analysis": "Babolat Balancing Tape resuelve de forma directa el problema clásico de dos raquetas de la misma serie que llegan de tienda con 4 o 5 gramos de desfase. Al venir en tiras flexibles de bajo espesor, se moldean con facilidad tanto en las 12 del aro como en la garganta o debajo del grip sintético. Es especialmente útil cuando una de tus raquetas tiene el balance más hacia la cabeza y quieres igualar ambas añadiendo 2,5 gramos en la zona media del aro de la unidad más ligera. Su adhesivo resiste bien el calor del raquetero y los roces habituales en pista dura o tierra batida.",
+      "queryES": "Babolat Balancing Tape cinta plomo tenis",
+      "queryUS": "Babolat Balancing Tape lead tape tennis"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué dos raquetas idénticas nunca salen iguales de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mayoría de fabricantes de prestigio aplican controles de calidad estrictos, el moldeado de láminas de grafito, resina epoxi y espuma interna admite tolerancias industriales. Lo habitual en marcos comerciales de serie es encontrar desviaciones de hasta ±7 gramos en el peso y de ±5 a 7 milímetros en el punto de equilibrio (balance) entre dos unidades compradas el mismo día.",
+        "Cuando cambias de raqueta en mitad de un partido porque has roto cuerda o por exceso de sudor, una diferencia de 6 gramos con el balance desplazado 6 mm hacia la cabeza modifica notablemente el swingweight (peso dinámico). El resultado suele ser bolas que se quedan cortas en la red o se marchan largas por falta de sincronización en el timing."
+      ],
+      "bullets": [
+        "Peso estático: diferencia tolerable en competición amateur ≤ 1,5 gramos.",
+        "Balance (equilibrio): diferencia recomendable ≤ 1,5 milímetros desde la base del mango.",
+        "Swingweight: el objetivo real es que ambas se sientan igual al acelerar la cabeza.",
+        "Grip y overgrip: verifica siempre que ambas llevan el mismo overgrip nuevo antes de medir."
+      ]
+    },
+    {
+      "heading": "Herramientas necesarias y protocolo de medición en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer un matching fiable no necesitas una máquina profesional de diagnóstico si empiezas por las dos variables básicas: masa total y centro de gravedad. Coloca ambas raquetas en exactamente las mismas condiciones, idealmente sin encordar (o ambas recién encordadas con el mismo cordaje, tensión y calibre) y con idéntico overgrip y antivibrador.",
+        "Mide el peso en una báscula digital de cocina o precisión con resolución de 0,1 gramos. Después, apoya cada raqueta en el canto de una regla triangular o en el borde de una mesa hasta encontrar el punto exacto donde queda en equilibrio horizontal. Mide la distancia en milímetros desde la base del tapón del mango hasta ese punto de apoyo."
+      ],
+      "table": {
+        "caption": "Ejemplo práctico de matching entre dos raquetas de 300 g nominales",
+        "headers": [
+          "Parámetro medido",
+          "Raqueta A (referencia)",
+          "Raqueta B (original)",
+          "Ajuste aplicado a B",
+          "Resultado final B"
+        ],
+        "rows": [
+          [
+            "Peso sin encordar",
+            "301,2 g",
+            "296,8 g",
+            "+4,4 g en total",
+            "301,2 g"
+          ],
+          [
+            "Balance desde base",
+            "320 mm",
+            "317 mm",
+            "Distribuir masa en aro y mango",
+            "320 mm"
+          ],
+          [
+            "Aro (12 h o 3/9 h)",
+            "Sin añadido",
+            "0 g",
+            "+2,4 g a las 3 y 9 en punto",
+            "Iguala inercia lateral"
+          ],
+          [
+            "Mango (bajo grip)",
+            "Sin añadido",
+            "0 g",
+            "+2,0 g a 5 cm del tapón",
+            "Mantiene balance en 320 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Dónde colocar el peso para igualar peso y balance a la vez",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro del matching es igualar siempre hacia arriba: toma como referencia la raqueta más pesada o la que tenga el balance más alto, y añade masa a la otra. Si solo necesitas subir peso sin mover el punto de equilibrio actual, coloca la cinta justo en el punto de balance (alrededor de los 32 cm desde el tapón, en el corazón de la raqueta).",
+        "Si además la raqueta ligera tiene el balance más hacia el mango (head light), sitúa el peso en la parte superior del aro (a las 12 en punto para subir mucho el swingweight, o repartido a las 3 y las 9 para ganar estabilidad torsional). Por el contrario, si necesitas bajar el balance hacia la mano, añade la masa bajo el grip base o dentro del tapón del mango."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Antes de pegar la cinta de tungsteno de forma definitiva, fíjala provisionalmente con un trozo de cinta de pintor y pesa de nuevo la raqueta. Así evitas despegar y desperdiciar tiras si te pasas por medio gramo."
+      }
+    },
+    {
+      "heading": "Errores frecuentes al emparejar marcos en casa",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es intentar emparejar dos raquetas cuando una lleva un cordaje poliéster de 1.25 mm y la otra un multifilamento de 1.30 mm, o cuando una tiene un protector de marco desgastado tras meses de uso en pista dura. Un protector nuevo puede pesar entre 2 y 3 gramos más que uno raspado.",
+        "También es habitual añadir todo el peso en las 12 del aro sin calcular el impacto sobre el swingweight. Incluso 3 gramos en la punta equivalen a casi 9 puntos extra de inercia dinámica, lo que puede hacer que una raqueta se sienta mucho más pesada de mover que su hermana aunque en la báscula marquen exactamente 300 gramos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene pedir las raquetas emparejadas en tienda o hacerlo en casa?",
+      "answer": "Si compras dos unidades nuevas a la vez y la tienda ofrece servicio de matching con máquina RDC (como Babolat RDC o Prince PTC), merece mucho la pena porque miden también el swingweight exacto. Si ya tienes las raquetas en casa, puedes igualar peso y balance con gran precisión usando báscula digital y cinta de tungsteno."
+    },
+    {
+      "question": "¿Cuánto peso extra se nota realmente al jugar?",
+      "answer": "La mayoría de jugadores intermedios empieza a notar diferencias claras a partir de 3 o 4 gramos en el peso estático, pero en la cabeza del aro apenas 2 gramos ya se perciben al acelerar la derecha o el servicio. Mantener ambas raquetas dentro de 1 gramo y 1 milímetro garantiza transiciones imperceptibles."
+    },
+    {
+      "question": "¿Puedo usar masilla o silicona dentro del mango en lugar de cinta?",
+      "answer": "Sí, la silicona y la masilla tipo Blu-Tack dentro de las cámaras del mango son métodos habituales para añadir peso en el puño sin engrosar el grip. La ventaja de la masilla frente a la silicona es que resulta completamente reversible y permite reajustar gramos exactos en cualquier momento."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "mejores-raquetas-tenis-nivel-intermedio",
+    "mejores-raquetas-tenis-principiantes",
+    "wilson-clash-100-analisis-opiniones"
+  ],
+  "wordCount": 1412,
+  "readTime": "7 min de lectura"
+}

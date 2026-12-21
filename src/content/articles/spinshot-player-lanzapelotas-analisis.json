@@ -1,0 +1,266 @@
+{
+  "id": 173,
+  "slug": "spinshot-player-lanzapelotas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Spinshot Player: análisis de la lanzapelotas programable por app",
+  "metaDescription": "Análisis técnico de Spinshot Player: chasis metálico, control por móvil de velocidad, efecto topspin/slice, altura y drills personalizados en pista.",
+  "primaryKeyword": "spinshot player lanzapelotas analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Spinshot Player",
+    "Spinshot Plus-2",
+    "Lobster Elite Two",
+    "Slinger Bag"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Lanzapelotas programable con app Wi-Fi",
+    "recommendedTension": "Velocidad 30–110 km/h (topspin y slice)",
+    "gaugeOrWeight": "22 kg chasis metálico / 120 pelotas",
+    "playerLevel": "Intermedio, competición y entrenadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Spinshot Player es una de las máquinas lanzapelotas más completas del mercado para entrenar en solitario gracias a su chasis de aluminio con recubrimiento en polvo, capacidad para 120 bolas y programación de hasta 6 tiros secuenciales por ejercicio desde la app Drill Maker en el móvil. Frente a alternativas como la Slinger Bag, ofrece oscilación horizontal y vertical real, además de variación de altura y efecto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Spinshot Player frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso / Chasis",
+      "Oscilación",
+      "Control App",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Spinshot Player",
+        "120 pelotas",
+        "22 kg (metal)",
+        "Horizontal y vertical",
+        "Sí (Wi-Fi Drill Maker)",
+        "Drills tácticos personalizados"
+      ],
+      [
+        "Spinshot Plus-2",
+        "120 pelotas",
+        "22 kg (metal)",
+        "Horizontal y vertical",
+        "Sí (básica + panel)",
+        "Clubes con presupuesto ajustado"
+      ],
+      [
+        "Lobster Elite Two",
+        "150 pelotas",
+        "20 kg (polímero)",
+        "Triple (2 líneas + aleatoria)",
+        "Opcional (mando/app aparte)",
+        "Sesiones largas sin recoger"
+      ],
+      [
+        "Slinger Bag",
+        "144 pelotas",
+        "15 kg (trolley textil)",
+        "Horizontal (base externa)",
+        "No (mando RF simple)",
+        "Transporte ligero en maletero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Spinshot Player",
+      "badge": "Elección del análisis",
+      "bestFor": "Jugadores de club, competidores y entrenadores que buscan secuencias programables",
+      "stringOrGearType": "Lanzapelotas eléctrica de doble rueda con oscilación interna",
+      "gaugeOrWeight": "22 kg con batería / 120 pelotas",
+      "tensionOrSpec": "30–110 km/h | Intervalo 2–10 s | Topspin y Slice",
+      "priceRange": "1.650–1.950 € / $",
+      "keySpecs": [
+        "App Drill Maker vía Wi-Fi directo sin necesidad de internet en pista",
+        "12 programas personalizables de hasta 6 disparos consecutivos cada uno",
+        "Batería de litio extraíble con autonomía real de 2 a 3 horas",
+        "Ruedas de lanzamiento de alto agarre con ajuste independiente de efecto"
+      ],
+      "pros": [
+        "Oscilación interna invisible que impide anticipar la dirección del tiro",
+        "Chasis metálico muy robusto frente a impactos accidentales de pelotas",
+        "Control total de altura, velocidad, intervalo y dirección en cada bola"
+      ],
+      "cons": [
+        "Precio elevado respecto a modelos básicos de una sola rueda",
+        "Sus 22 kg requieren rampa o algo de fuerza para subirla al maletero"
+      ],
+      "analysis": "En pista, la Spinshot Player marca la diferencia por la precisión de sus motores paso a paso. Al estar las ruedas de lanzamiento y el mecanismo de oscilación completamente ocultos tras la carcasa frontal, el jugador no puede leer hacia dónde saldrá la siguiente bola hasta que abandona la boca de salida, lo que entrena de verdad la lectura y el split-step. Con la aplicación gratuita en iOS o Android puedes diseñar patrones muy realistas: por ejemplo, dos derechas cruzadas profundas, un revés paralelo corto para obligarte a subir a la red y un globo defensivo para rematar. La velocidad máxima de 110 km/h y la capacidad de generar slice pesado o topspin alto permiten simular bolas de competición. Es aconsejable usar pelotas sin presión de calidad o pelotas presurizadas homogéneas para que el paso entre las dos ruedas sea constante.",
+      "queryES": "Spinshot Player maquina lanzapelotas tenis",
+      "queryUS": "Spinshot Player tennis ball machine"
+    },
+    {
+      "name": "Spinshot Plus-2",
+      "badge": "Alternativa económica",
+      "bestFor": "Tenistas que buscan oscilación aleatoria y 2 líneas sin programación compleja",
+      "stringOrGearType": "Lanzapelotas eléctrica de doble rueda con panel LCD",
+      "gaugeOrWeight": "22 kg con batería / 120 pelotas",
+      "tensionOrSpec": "30–110 km/h | Modos preestablecidos + app remota",
+      "priceRange": "1.350–1.550 € / $",
+      "keySpecs": [
+        "Mismo chasis metálico y ruedas de lanzamiento que la Player",
+        "Modos de 2 líneas (estrecho, medio, ancho) y oscilación aleatoria",
+        "Control remoto desde teléfono mediante aplicación gratuita",
+        "Batería de 12V recargable de fácil sustitución"
+      ],
+      "pros": [
+        "Ahorro notable manteniendo la misma mecánica de lanzamiento fiable",
+        "Panel físico muy intuitivo para configurar en segundos sin usar el móvil"
+      ],
+      "cons": [
+        "No permite encadenar 6 golpes distintos con distinta velocidad y altura",
+        "Menor flexibilidad táctica para simulaciones de puntos reales"
+      ],
+      "analysis": "La Spinshot Plus-2 comparte la arquitectura mecánica, el peso y la calidad de construcción de la Player, pero simplifica la electrónica interna. En lugar de ofrecer una matriz libre de seis golpes independientes por ejercicio, trabaja con parámetros globales de velocidad, efecto, altura y frecuencia aplicados a patrones fijos de dos líneas o aleatorios. En sesiones de rodaje físico o repetición pura de derecha y revés funciona de maravilla y responde con gran fiabilidad incluso en pistas de tierra batida con polvo en suspensión. Resulta una compra muy sensata si sabes que vas a entrenar series largas de consistencia o juego de pies lateral y no necesitas programar secuencias de aproximación y volea.",
+      "queryES": "Spinshot Plus 2 lanzapelotas tenis",
+      "queryUS": "Spinshot Plus 2 tennis ball machine"
+    },
+    {
+      "name": "Lobster Elite Two",
+      "badge": "Gran capacidad",
+      "bestFor": "Entrenadores y clubes que priorizan autonomía de tolva (150 bolas)",
+      "stringOrGearType": "Lanzapelotas de doble rueda con triple oscilación",
+      "gaugeOrWeight": "20 kg / 150 pelotas",
+      "tensionOrSpec": "32–128 km/h | Elevación hasta 50 grados",
+      "priceRange": "1.750–2.100 € / $",
+      "keySpecs": [
+        "Tolva de 150 pelotas con diseño reversible para transporte compacto",
+        "Triple oscilación (horizontal, vertical y aleatoria combinada)",
+        "Elevación de hasta 50 grados ideal para practicar smash",
+        "Velocidad punta superior de hasta 128 km/h"
+      ],
+      "pros": [
+        "Mayor capacidad de pelotas y mayor ángulo para globos altos",
+        "Chasis de polímero resistente que ahorra 2 kg frente al acero"
+      ],
+      "cons": [
+        "El control remoto por móvil o mando suele venderse como accesorio aparte",
+        "Carcasa plástica algo más sonora al resonar en pistas cubiertas"
+      ],
+      "analysis": "Lobster es un clásico en pistas estadounidenses y europeas, y su modelo Elite Two compite cuerpo a cuerpo con la Spinshot Player. Su punto fuerte evidente es la tolva de 150 pelotas y una elevación que alcanza los 50 grados, lo que facilita entrenar remates profundos sin tener que forzar la inclinación manual de la máquina. Además, puede superar los 120 km/h en bolas planas, un plus para jugadores avanzados que practican restos rápidos. Sin embargo, para equiparar la conectividad de serie que trae la Spinshot Player tendrás que sumar el coste del receptor remoto o del módulo inalámbrico, lo que encarece la inversión final.",
+      "queryES": "Lobster Elite Two maquina lanzapelotas tenis",
+      "queryUS": "Lobster Elite Two tennis ball machine"
+    },
+    {
+      "name": "Slinger Bag",
+      "badge": "Máxima portabilidad",
+      "bestFor": "Jugadores recreativos que suben escaleras o viajan en transporte público",
+      "stringOrGearType": "Lanzapelotas portátil integrada en bolsa con ruedas",
+      "gaugeOrWeight": "15 kg / 144 pelotas",
+      "tensionOrSpec": "16–73 km/h | Topspin elevado de serie",
+      "priceRange": "850–1.050 € / $",
+      "keySpecs": [
+        "Formato trolley con bolsillos para raquetas, toalla y botella",
+        "Peso ligero de 15 kg con batería de litio integrada",
+        "Incluye plataforma osciladora externa en la mayoría de packs",
+        "Tubo recogepelotas telescópico incluido en el conjunto"
+      ],
+      "pros": [
+        "La más fácil de transportar, guardar en un armario y cargar en el coche",
+        "Precio muy inferior al de las máquinas de doble rueda"
+      ],
+      "cons": [
+        "Al usar una sola rueda genera siempre bastante topspin, sin opción de slice",
+        "Velocidad máxima limitada (73 km/h) y oscilación externa visible"
+      ],
+      "analysis": "La Slinger Bag revolucionó el mercado doméstico gracias a un diseño ingenioso en forma de maleta con ruedas que guarda hasta 144 pelotas y espacio para tus raquetas. Si vives en un piso sin ascensor o entrenas en pistas públicas donde debes caminar varios minutos desde el aparcamiento, su ligereza es imbatible. Ahora bien, conviene conocer sus límites mecánicos frente a la Spinshot Player: al lanzar mediante una única rueda, la Slinger imprime mucho efecto liftado en cada tiro y no puede lanzar bolas planas ni cortadas, además de que su base osciladora gira todo el cuerpo de la bolsa, delatando la dirección antes del disparo.",
+      "queryES": "Slinger Bag lanzapelotas tenis",
+      "queryUS": "Slinger Bag tennis ball machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Arquitectura mecánica y calidad de construcción en pista",
+      "level": 2,
+      "paragraphs": [
+        "Cuando inviertes más de mil quinientos euros en una máquina lanzapelotas, la durabilidad del chasis y la accesibilidad interna marcan la diferencia a medio plazo. La Spinshot Player abandona los plásticos huecos y apuesta por una estructura metálica sellada con pintura electrostática que soporta sin pestañear pelotazos directos a alta velocidad, caídas leves en el maletero y la exposición continua al sol o a la humedad matinal.",
+        "En su interior aloja un sistema de doble rueda contrarrotatoria. Este detalle técnico es fundamental: al poder regular de forma independiente la velocidad de giro de la rueda superior y de la inferior, la máquina puede entregar desde bolas totalmente planas hasta un topspin pesado que salta por encima del hombro o un slice bajo que patina en pista rápida. Todo el conjunto motriz queda oculto tras la abertura frontal, evitando que anticipes el ángulo de tiro."
+      ],
+      "bullets": [
+        "Tolva superior abatible con capacidad real para 120 pelotas estándar o sin presión.",
+        "Asa telescópica integrada y ruedas traseras anchas que ruedan bien sobre tierra batida.",
+        "Acceso lateral rápido a la batería de litio para cargarla fuera de la máquina en casa."
+      ]
+    },
+    {
+      "heading": "Cómo funciona la app Drill Maker y los 12 ejercicios programables",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero elemento diferenciador de la Spinshot Player frente a máquinas tradicionales es su conectividad Wi-Fi propia. No necesitas cobertura 4G ni conexión a internet en el club: la propia lanzapelotas crea una red local a la que conectas tu smartphone en diez segundos. Desde la aplicación Drill Maker gestionas cada parámetro sin agacharte ni interrumpir el ritmo cardíaco entre series.",
+        "Dispones de 12 bancos de memoria editables, y cada uno admite hasta seis disparos secuenciales completamente distintos. Puedes configurar la posición horizontal en cinco zonas de la pista, la altura de paso sobre la red, la velocidad de salida, el nivel de efecto y el intervalo en segundos entre una bola y la siguiente. Esta precisión permite trabajar transiciones reales de partido, como defender un tiro profundo al revés y atacar inmediatamente una bola corta al centro."
+      ],
+      "callout": {
+        "label": "Consejo de entrenador",
+        "text": "Si entrenas solo en pista dura o tierra batida, programa intervalos de 2,5 segundos para series intensas de pies y sube a 4 segundos cuando practiques subidas a la red con recuperación completa."
+      }
+    },
+    {
+      "heading": "Autonomía de batería, mantenimiento y tipo de pelota recomendada",
+      "level": 2,
+      "paragraphs": [
+        "La versión estándar equipada con batería de litio ofrece entre dos y tres horas de uso continuo antes de notar una caída de voltaje en las ruedas. Al ser un cartucho extraíble, puedes dejar la máquina en el trastero o en el maletero y subir únicamente la batería de poco más de dos kilos para recargarla en un enchufe doméstico.",
+        "Respecto a las pelotas, el desgaste del fieltro afecta directamente a la regularidad del lanzamiento. Si utilizas pelotas presurizadas mezcladas de distintos botes y edades, las más blandas saldrán más cortas y las nuevas volarán más largas. Para exprimir la precisión de la Spinshot Player conviene llenar la tolva con un cajón homogéneo de pelotas sin presión de buena elasticidad o presurizadas mantenidas en buen estado, y cepillar cada mes el polvo acumulado en las ruedas lanzadoras."
+      ]
+    },
+    {
+      "heading": "Cuándo compensa frente a entrenar con encordadora propia o sparring",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores que ya cuidan su material —incluso quienes tienen encordadora en casa y compran bobinas de 200 metros para ahorrar— se plantean si una lanzapelotas amortiza su coste. Si pagas clases particulares semanales para corregir la mecánica de un golpe concreto, treinta sesiones individuales igualan el precio de la máquina. La Spinshot Player te da volumen de repeticiones ilimitado: en cuarenta y cinco minutos puedes golpear más de cuatrocientas derechas limpias sin perder tiempo recogiendo tras cada diez bolas.",
+        "Eso sí, conviene ser realista: una máquina no sustituye la lectura táctica de un rival humano ni el bote irregular de un partido. Su valor óptimo aparece cuando la combinas con partidos semanales, utilizándola dos días por semana para automatizar el punto de impacto, ajustar la altura de la empuñadura y pulir desplazamientos laterales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de elegir tu lanzapelotas",
+    "paragraphs": [
+      "Antes de decidirte por la Spinshot Player u otro modelo de la comparativa, evalúa tres factores logísticos: dónde la vas a guardar, cómo la transportarás hasta la pista y si tu club permite su uso en horas valle. Sus 22 kg resultan manejables sobre ruedas, pero levantarla a pulso cada día requiere tener un maletero con boca de carga baja o usar una pequeña rampa plegable.",
+      "También debes elegir entre batería interna convencional o batería de litio externa. Aunque la opción de litio encarece ligeramente el conjunto inicial, reduce casi tres kilos el peso total, duplica los ciclos de vida útil y evita que la batería se sulfate si pasas un invierno entero sin pisar la pista por lluvia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Spinshot Player necesita internet en la pista para funcionar con el móvil?",
+      "answer": "No. La máquina genera su propia red Wi-Fi local de corto alcance. Solo tienes que conectar tu teléfono Android o iPhone a esa red y abrir la aplicación Drill Maker para enviar los ejercicios, modificar velocidades o pausar el lanzamiento a distancia."
+    },
+    {
+      "question": "¿Cuántas pelotas caben realmente y qué tipo es mejor usar?",
+      "answer": "La tolva superior admite alrededor de 120 pelotas de tenis estándar. Para mantener una trayectoria estable entre sesiones, lo más recomendable es usar pelotas sin presión de buena calidad como las Tretorn Micro X o un lote uniforme de pelotas presurizadas del mismo modelo y desgaste."
+    },
+    {
+      "question": "¿Se puede usar la Spinshot Player en pistas de tierra batida?",
+      "answer": "Sí, sus ruedas de transporte ruedan bien sobre tierra batida y el mecanismo interno está protegido. No obstante, tras entrenar en polvo de ladrillo conviene pasar un paño seco por el sensor óptico de alimentación y limpiar periódicamente el polvo adherido a las ruedas de lanzamiento."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Spinshot Player y la Spinshot Plus-2?",
+      "answer": "Ambas comparten chasis metálico, batería, tolva y ruedas de doble efecto. La diferencia radica en la electrónica: la Plus-2 trabaja con modos fijos de oscilación aleatoria o dos líneas, mientras que la Player permite programar 12 ejercicios con hasta seis tiros totalmente distintos en cada secuencia."
+    }
+  ],
+  "relatedSlugs": [
+    "como-encordar-raqueta-tenis-en-casa-paso-a-paso",
+    "errores-fatales-encordar-raqueta-deformar-marco",
+    "cuanto-ahorras-encordando-en-casa-amortizacion",
+    "pinzas-fijas-vs-pinzas-volantes-encordadora"
+  ],
+  "wordCount": 2135,
+  "readTime": "11 min de lectura"
+}

@@ -1,0 +1,269 @@
+{
+  "id": 124,
+  "slug": "yonex-vcore-100-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "raquetas-de-tenis",
+  "title": "Yonex VCORE 100: análisis de efecto liftado, maniobrabilidad y control",
+  "metaDescription": "Análisis completo de Yonex VCORE 100 (300 g): tecnología Silicone Oil Infused Grommets para snapback extremo y comparativa directa con Pure Aero.",
+  "primaryKeyword": "yonex vcore 100 analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Yonex VCORE 100",
+    "Babolat Pure Aero 100",
+    "Head Extreme MP",
+    "Yonex EZONE 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Raqueta de spin (grafito HM + 2G-Namd Flex Force)",
+    "recommendedTension": "21–24 kg (46–53 lbs)",
+    "gaugeOrWeight": "300 g sin encordar / Aro 100 sq in (645 cm²)",
+    "playerLevel": "Intermedio a avanzado con juego liftado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Yonex VCORE 100 es una de las mejores raquetas de efecto liftado del circuito amateur y de competición gracias a su cabeza isométrica y a los ojales con aceite de silicona que maximizan el snapback del cordaje. Frente a la Babolat Pure Aero, ofrece un tacto más amortiguado y ligeramente más control en tiros planos sin perder altura ni peso de topspin.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Yonex VCORE 100 frente a sus rivales de efecto y potencia en 100 pulgadas",
+    "headers": [
+      "Modelo",
+      "Peso sin encordar",
+      "Rigidez (RA)",
+      "Patrón",
+      "Ángulo lanzamiento",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Yonex VCORE 100",
+        "300 g",
+        "66 RA",
+        "16x19",
+        "Alto",
+        "Liftado pesado con buen tacto y maniobrabilidad"
+      ],
+      [
+        "Babolat Pure Aero 100",
+        "300 g",
+        "69 RA",
+        "16x19",
+        "Alto",
+        "Máximo spin bruto y ritmo agresivo de fondo"
+      ],
+      [
+        "Head Extreme MP",
+        "300 g",
+        "64–66 RA",
+        "16x19",
+        "Medio-Alto",
+        "Spin accesible con sensación firme y sólida"
+      ],
+      [
+        "Yonex EZONE 100",
+        "300 g",
+        "67 RA",
+        "16x19",
+        "Medio",
+        "Potencia fácil y trayectoria más penetrante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yonex VCORE 100",
+      "badge": "Mejor spin con confort",
+      "bestFor": "Jugadores de fondo que construyen el punto con topspin alto y ángulos abiertos",
+      "stringOrGearType": "Raqueta de efectos (2G-Namd Flex Force + Silicone Oil Grommets)",
+      "gaugeOrWeight": "300 g / 645 cm² (100 sq in) / Balance 320 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) con poliéster hexagonal o redondo 1.25 mm",
+      "priceRange": "215–265 € / $ (sin encordar)",
+      "keySpecs": [
+        "Ojales con infusión de aceite de silicona para mayor movimiento de cuerdas",
+        "Cabeza isométrica ensanchada en la zona superior de impacto",
+        "Tecnología VDM en el mango para filtrar vibraciones secas",
+        "Aro fino-medio (25.3 / 25.3 / 22 mm) muy rápido en el aire"
+      ],
+      "pros": [
+        "Genera efecto liftado con enorme facilidad incluso en swings medios",
+        "Tacto más suave y conectado que la mayoría de raquetas de spin",
+        "Muy rápida de mover en defensas bajas y passing shots"
+      ],
+      "cons": [
+        "El ángulo de lanzamiento alto requiere ajustar la altura al pegar plano",
+        "Algo menos estable en voleas bloqueadas que un marco de control clásico"
+      ],
+      "analysis": "Desde los primeros peloteos en tierra batida o pista dura, la Yonex VCORE 100 deja claro cuál es su territorio: acelerar la cabeza de la raqueta de abajo hacia arriba para levantar bolas pesadas que botan alto y obligan al rival a retroceder. La tecnología Silicone Oil Infused Grommets permite que las cuerdas principales se desplacen y regresen a su sitio con menos fricción, multiplicando la rotación natural de la pelota. Frente a generaciones anteriores, el marco se siente más estable y menos hueco en el impacto gracias al grafito Flex Force y a la malla VDM. Es una raqueta divertidísima para abrir ángulos cortos desde media pista y muy agradecida en segundos servicios con efecto kick.",
+      "queryES": "Yonex VCORE 100 300g raqueta tenis",
+      "queryUS": "Yonex VCORE 100 tennis racquet"
+    },
+    {
+      "name": "Babolat Pure Aero 100",
+      "badge": "Referencia absoluta en spin",
+      "bestFor": "Pegadores físicos de fondo con swing muy rápido que buscan máxima pesadez de bola",
+      "stringOrGearType": "Raqueta aerodinámica de spin (NF²-Tech + FSI Spin)",
+      "gaugeOrWeight": "300 g / 645 cm² (100 sq in) / Balance 320 mm",
+      "tensionOrSpec": "22–24.5 kg (48–54 lbs) con poliéster octogonal",
+      "priceRange": "215–260 € / $",
+      "keySpecs": [
+        "Aro Aeromodular optimizado para cortar el aire a máxima velocidad",
+        "Patrón FSI Spin con espaciado específico para efecto",
+        "Inserciones de lino NF²-Tech para amortiguación natural",
+        "Rigidez cercana a 69 RA con respuesta directa y potente"
+      ],
+      "pros": [
+        "Peso de bola y rotación insuperables en aceleraciones máximas",
+        "Gran estabilidad al contraatacar golpes pesados",
+        "Muy sólida en saques cortados y liftados"
+      ],
+      "cons": [
+        "Más exigente físicamente y más firme para el codo que la VCORE 100",
+        "Menos margen si golpeas plano sin cerrar bien la muñeca"
+      ],
+      "analysis": "La Babolat Pure Aero 100 es el espejo obligatorio frente a la Yonex VCORE 100. La Pure Aero ofrece una sensación más firme, directa y explosiva cuando imprimes mucha velocidad de brazo, siendo ligeramente superior en pegada bruta desde el fondo. Sin embargo, la VCORE 100 es más fácil de maniobrar, perdona mejor los impactos en la parte alta del aro gracias a su forma isométrica y resulta más amable con el brazo cuando encadenas varios partidos seguidos.",
+      "queryES": "Babolat Pure Aero 100 300g raqueta tenis",
+      "queryUS": "Babolat Pure Aero 100 tennis racquet"
+    },
+    {
+      "name": "Head Extreme MP",
+      "badge": "Spin sólido y accesible",
+      "bestFor": "Jugadores intermedios y avanzados que buscan efecto sin perder firmeza en tiros planos",
+      "stringOrGearType": "Raqueta de efectos y potencia (Auxetic + Spin Grommets)",
+      "gaugeOrWeight": "300 g / 645 cm² (100 sq in) / Balance 325 mm",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "195–245 € / $",
+      "keySpecs": [
+        "Ojales Spin Grommets en embudo para movimiento lateral de cuerdas",
+        "Corazón reforzado con tecnología Auxetic",
+        "Balance de 325 mm que aporta inercia en el golpeo",
+        "Ángulo de lanzamiento algo más contenido que VCORE 100"
+      ],
+      "pros": [
+        "Transición sencilla para quien viene de una raqueta polivalente",
+        "Buena estabilidad en la red por su balance ligeramente hacia la cabeza",
+        "Precio habitualmente algo más contenido"
+      ],
+      "cons": [
+        "Se siente algo menos rápida en la muñeca que la VCORE 100",
+        "Menor amplitud de punto dulce en la zona superior"
+      ],
+      "analysis": "La Head Extreme MP compite en el mismo nicho de 300 gramos orientada al efecto, pero con un carácter distinto. Su balance de 325 mm da un extra de masa detrás de la pelota al cruzar el impacto, mientras que su ángulo de lanzamiento es un poco más bajo que el de la VCORE 100. Si buscas una raqueta de spin que siga sintiéndose relativamente tradicional al pegar plano, la Extreme MP convence; si priorizas maniobrabilidad y un punto dulce más amplio arriba, la Yonex destaca.",
+      "queryES": "Head Extreme MP 300g raqueta tenis",
+      "queryUS": "Head Extreme MP tennis racquet"
+    },
+    {
+      "name": "Yonex EZONE 100",
+      "badge": "Alternativa más plana y potente",
+      "bestFor": "Quienes prefieren profundidad fácil y trayectoria más directa dentro de Yonex",
+      "stringOrGearType": "Raqueta de potencia moderna (2G-Namd Speed)",
+      "gaugeOrWeight": "300 g / 645 cm² (100 sq in) / Balance 320 mm",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "210–260 € / $",
+      "keySpecs": [
+        "Perfil ligeramente más grueso para mayor potencia gratuita",
+        "Trayectoria de bola más baja y penetrante",
+        "Excelente rendimiento en saques planos",
+        "Confort VDM compartido con la gama VCORE"
+      ],
+      "pros": [
+        "Más fácil de usar en días de poca energía o defensa",
+        "Mejor control en golpes planos y bloqueos",
+        "Punto dulce igual de generoso"
+      ],
+      "cons": [
+        "Menos rotación y altura natural sobre la red que la VCORE 100",
+        "Menor mordida en ángulos cortos liftados"
+      ],
+      "analysis": "Dentro de la propia marca japonesa, la decisión entre Yonex VCORE 100 y EZONE 100 se resume en la trayectoria de tu golpeo. La EZONE 100 te regala velocidad lineal y profundidad con swings más horizontales, mientras que la VCORE 100 te pide cepillar la pelota de abajo arriba para aprovechar sus ojales de baja fricción y levantar bolas con mucho margen sobre la red.",
+      "queryES": "Yonex EZONE 100 300g raqueta tenis",
+      "queryUS": "Yonex EZONE 100 tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tecnología de spin de la Yonex VCORE 100: cómo trabaja el marco",
+      "level": 2,
+      "paragraphs": [
+        "El corazón de la Yonex VCORE 100 está diseñado para resolver un problema concreto: cómo generar máximo efecto liftado sin convertir el marco en una tabla rígida e incómoda. Para lograrlo, Yonex combina un grafito más elástico en la garganta (2G-Namd Flex Force), que permite flexar ligeramente en el impacto y devolver la energía con rapidez, con ojales impregnados en aceite de silicona en la cabeza del aro.",
+        "Al reducir la fricción entre el cordaje y el plástico del ojal, las cuerdas verticales se desplazan con libertad y vuelven a su posición original en milisegundos. Además, la geometría isométrica ensanchada en la zona superior coincide exactamente con el punto donde los jugadores liftados suelen golpear al cepillar la bola hacia arriba."
+      ],
+      "bullets": [
+        "Silicone Oil Infused Grommets para un snapback más vivo del cordaje.",
+        "Cabeza isométrica ensanchada arriba para tolerar impactos liftados altos.",
+        "Malla VDM en el puño que suaviza la respuesta en pista dura."
+      ]
+    },
+    {
+      "heading": "Comportamiento en pista: fondo, defensa y servicio con efecto",
+      "level": 2,
+      "paragraphs": [
+        "En peloteos desde la línea de fondo, la VCORE 100 destaca por su ángulo de lanzamiento alto y la facilidad para pasar la bola con un metro de margen sobre la red. En tierra batida, esa combinación de altura y caída rápida permite empujar al rival detrás de la línea y abrir cruzados cortos muy incómodos. Cuando te toca defender en carrera, su maniobrabilidad facilita sacar globos liftados profundos con un golpe de muñeca rápido.",
+        "En el servicio, brilla especialmente en el segundo saque con kick y en el primero cortado hacia el exterior, donde el agarre del cordaje dibuja parábolas muy marcadas. En la red cumple con corrección y agilidad, aunque si eres un jugador de saque y volea clásico notarás que el marco está más optimizado para acelerar desde atrás que para bloquear voleas pesadas."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si notas que la bola sale demasiado alta al principio con la VCORE 100, no subas la tensión por encima de 25 kg; prueba un poliéster perfilado firme como Yonex PolyTour Rev 1.25 mm a 22–23.5 kg para domar el ángulo de lanzamiento."
+      }
+    },
+    {
+      "heading": "Cordajes ideales para exprimir la Yonex VCORE 100",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una raqueta con un ángulo de lanzamiento alto de serie, la elección del cordaje debe equilibrar spin y control vertical. El matrimonio más natural dentro de la marca es Yonex PolyTour Rev 1.25 mm (octogonal) o PolyTour Spin, montados entre 21.5 y 23.5 kg (47–52 lbs). Su perfil con aristas muerde la pelota y ayuda a que los golpes rápidos caigan dentro del cuadro de fondo.",
+        "Si priorizas comodidad para el codo o juegas más plano de revés, Yonex PolyTour Pro 1.25 mm o un poliéster redondo suave como Luxilon Element moderan ligeramente la altura de salida y aportan una sensación más predecible. En jugadores recreativos con molestias articulares, un multifilamento firme como Tecnifibre Triax 1.28 mm a 23–24 kg mantiene la seguridad del brazo sin perder del todo la esencia del marco."
+      ]
+    },
+    {
+      "heading": "Diferencias prácticas entre Yonex VCORE 100 y VCORE 98",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tenistas dudan entre la VCORE 100 (300 g) y la VCORE 98 (305 g). Aunque comparten estética y tecnologías, en la pista se comportan para niveles distintos. La VCORE 100 ofrece un aro más permisivo, potencia más accesible y una ayuda clara en situaciones defensivas o cuando el rival te quita tiempo.",
+        "La VCORE 98, en cambio, reduce ligeramente el tamaño del punto dulce y baja el ángulo de lanzamiento para entregar mayor control en tiros planos y paralelos. Salvo que compitas a nivel avanzado y generes mucha velocidad propia con técnica limpia, la VCORE 100 suele traducirse en más bolas dentro y partidos más consistentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir la Yonex VCORE 100",
+    "paragraphs": [
+      "Elige la Yonex VCORE 100 si tu juego se apoya en el topspin, disfrutas peloteando con margen sobre la red en tierra batida o pista dura y buscas una alternativa ligeramente más cómoda y maniobrable que la Babolat Pure Aero. Su peso estándar de 300 gramos sin encordar es el punto dulce para adultos de nivel intermedio a avanzado.",
+      "Si estás dando el salto desde una raqueta ligera de iniciación o prefieres menos peso total para no fatigar el hombro, valora la versión VCORE 100L (280 g). Para el resto de jugadores de club habituales, el modelo de 300 gramos ofrece la estabilidad necesaria para competir con garantías."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor la Yonex VCORE 100 o la Babolat Pure Aero?",
+      "answer": "La Babolat Pure Aero ofrece algo más de pegada bruta y rigidez en aceleraciones máximas. La Yonex VCORE 100 destaca por un punto dulce más amplio arriba, mejor amortiguación para el brazo y una maniobrabilidad algo más ágil en defensa."
+    },
+    {
+      "question": "¿Qué cordaje funciona mejor en la Yonex VCORE 100?",
+      "answer": "Los co-poliésteres de calibre 1.25 mm entre 21.5 y 23.5 kg son los más recomendados. Si quieres máximo efecto, Yonex PolyTour Rev o Solinco Hyper-G aprovechan sus ojales deslizantes; si buscas más control y confort, Yonex PolyTour Pro es un acierto seguro."
+    },
+    {
+      "question": "¿La Yonex VCORE 100 sirve para jugadores que golpean plano?",
+      "answer": "Puede usarse para golpeo plano, pero su ángulo de lanzamiento naturalmente alto está pensado para acompañar el golpe con algo de cepillado. Si tu tenis es completamente plano y directo, la Yonex EZONE 100 suele ofrecer trayectorias más predecibles."
+    },
+    {
+      "question": "¿Cuánto pesa la Yonex VCORE 100 ya encordada?",
+      "answer": "Parte de 300 gramos sin encordar; al añadir un cordaje de poliéster (unos 16–18 g), un overgrip y un antivibrador, el peso final en pista se sitúa alrededor de 320 a 324 gramos, con un balance cercano a los 330 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "head-extreme-mp-analisis",
+    "head-gravity-mp-analisis",
+    "head-tis6-analisis-opiniones"
+  ],
+  "wordCount": 1949,
+  "readTime": "10 min de lectura"
+}

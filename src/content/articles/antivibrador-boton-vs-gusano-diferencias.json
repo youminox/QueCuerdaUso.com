@@ -1,0 +1,187 @@
+{
+  "id": 266,
+  "slug": "antivibrador-boton-vs-gusano-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Antivibrador de botón (2 cuerdas) vs gusano (6–8 cuerdas): diferencias",
+  "metaDescription": "Comparamos el nivel de amortiguación acústica, el peso añadido en el tamiz y cuál resiste mejor sin salir volando en bolas descentradas.",
+  "primaryKeyword": "antivibrador boton vs gusano tenis diferencias",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Custom Damp",
+    "Head Smartsorb",
+    "Wilson Pro Feel Dampener"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Accesorios de tamiz y sensación de impacto",
+    "recommendedTension": "Colocación bajo la última cuerda horizontal",
+    "gaugeOrWeight": "2–3 g (botón) vs 4–6 g (gusano)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El antivibrador de botón sujeta únicamente las dos cuerdas verticales centrales, añade entre 2 y 3 gramos y elimina el chasquido metálico manteniendo una sensación viva del cordaje. El antivibrador tipo gusano entrelaza de 6 a 8 cuerdas verticales, pesa entre 4 y 6 gramos, filtra mucha más vibración sonora (tacto más sordo y amortiguado) y prácticamente nunca sale disparado en impactos descentrados.",
+  "products": [
+    {
+      "name": "Babolat Custom Damp",
+      "badge": "Botón clásico personalizable",
+      "bestFor": "Jugadores que quieren quitar el sonido agudo del poliéster sin perder tacto de bola",
+      "stringOrGearType": "Antivibrador de botón de silicona con cápsula intercambiable",
+      "gaugeOrWeight": "2,5–3 g · Sujeción en 2 cuerdas centrales",
+      "tensionOrSpec": "Instalación bajo la última horizontal inferior",
+      "priceRange": "7–10 € / $8–11 USD (pack 2 uds)",
+      "keySpecs": [
+        "Diseño redondo compacto que encaja en patrones 16x19 y 18x20",
+        "Incluye anillo central de relleno para elegir mayor o menor amortiguación",
+        "Goma elástica suave de fácil colocación",
+        "Apenas altera el balance ni el swingweight de la raqueta"
+      ],
+      "pros": [
+        "Mantiene una lectura muy directa de la pelota en el tamiz",
+        "Peso mínimo que no vuelve cabezona la raqueta",
+        "Estética limpia y disponible en varios colores"
+      ],
+      "cons": [
+        "Puede saltar si golpeas muy abajo cerca del puente con el aro descentrado",
+        "Menor capacidad de filtrado sonoro que un gusano largo"
+      ],
+      "analysis": "El Babolat Custom Damp es uno de los antivibradores de botón más populares del circuito y del tenis de club. Su gran acierto es la pieza central extraíble: con ella colocada ofrece un filtrado firme y silencioso; sin ella, deja pasar algo más de información del cordaje para quienes buscan toque en la red. Al sujetarse solo en dos cuerdas centrales, respeta al máximo la respuesta natural de la raqueta.",
+      "queryES": "Babolat Custom Damp antivibrador",
+      "queryUS": "Babolat Custom Damp tennis dampener"
+    },
+    {
+      "name": "Head Smartsorb",
+      "badge": "Gusano antirrebote",
+      "bestFor": "Tenistas que buscan máximo silencio acústico y cero riesgo de perderlo en pista",
+      "stringOrGearType": "Antivibrador tipo gusano trenzado de elastómero",
+      "gaugeOrWeight": "4,5 g aprox. · Abarca 6–8 cuerdas verticales",
+      "tensionOrSpec": "Trenzado entre verticales bajo la última horizontal",
+      "priceRange": "6–9 € / $7–10 USD (unidad/pack)",
+      "keySpecs": [
+        "Tira alargada de goma viscoelástica que se entrelaza en zigzag",
+        "Cubre todo el ancho inferior del punto dulce",
+        "Fijación mecánica muy segura imposible de perder en golpes normales",
+        "Reduce notablemente la resonancia aguda de marcos rígidos"
+      ],
+      "pros": [
+        "No sale volando aunque golpees cerca del marco",
+        "Sonido de impacto seco, sólido y muy agradable",
+        "Excelente opción para raquetas huecas o poliésteres metálicos"
+      ],
+      "cons": [
+        "Aporta alrededor de 4–5 g en la zona baja del aro",
+        "Puede amortiguar demasiado la sensibilidad en dejadas para gustos clásicos"
+      ],
+      "analysis": "Si estás cansado de buscar tu antivibrador de botón entre la tierra batida después de un resto forzado, el Head Smartsorb resuelve el problema para siempre. Al entrelazarse en zigzag a través de seis u ocho cuerdas verticales, queda bloqueado por pura fricción y tensión. Su compuesto viscoelástico apaga casi por completo el zumbido de alta frecuencia tras el golpe, dejando una sensación muy sorda y confortable.",
+      "queryES": "Head Smartsorb antivibrador gusano",
+      "queryUS": "Head Smartsorb vibration dampener"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué hace realmente un antivibrador (y qué no puede hacer)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un mito muy extendido en los clubes: ningún antivibrador —ni de botón ni de gusano— previene o cura la epicondilitis (codo de tenista) por sí solo. La función física de esa pequeña pieza de silicona es amortiguar la vibración de alta frecuencia de las cuerdas tras el impacto, es decir, eliminar el sonido metálico tipo 'ping' y sustituirlo por un golpe más sordo y seco.",
+        "Las vibraciones de baja frecuencia que realmente viajan por el grafito del marco hasta el antebrazo y el codo dependen de la rigidez de la raqueta, del tipo de cordaje y de la tensión aplicada, no del accesorio de goma colocado en el tamiz. Aun así, el confort acústico y la sensación limpia en la mano mejoran la confianza de muchos jugadores."
+      ],
+      "bullets": [
+        "Sí reduce: el zumbido agudo de las cuerdas y la sensación de 'alambre' en poliésteres rígidos.",
+        "No sustituye: a bajar tensión o usar un multifilamento/híbrido si te duele el codo."
+      ]
+    },
+    {
+      "heading": "Amortiguación acústica, peso y sensación en el impacto",
+      "level": 2,
+      "paragraphs": [
+        "El antivibrador de botón (2 a 3 gramos) actúa exclusivamente sobre las dos cuerdas verticales centrales. Al dejar libres las cuerdas adyacentes, apaga la resonancia principal sin apagar del todo el retorno de información en la mano. Es la elección preferida de quienes juegan con sensaciones vivas y buscan tocar voleas o dejadas con máxima lectura del cordaje.",
+        "El antivibrador de gusano (4 a 6 gramos) abarca entre seis y ocho cuerdas verticales, cubriendo prácticamente toda la zona inferior del tamiz. Esto genera un filtrado acústico mucho más profundo y una sensación más blanda y uniforme, aunque también añade unos gramos extra en la cabeza que pueden aumentar ligeramente el swingweight si eres muy sensible al peso."
+      ],
+      "table": {
+        "caption": "Comparativa directa: antivibrador de botón vs antivibrador de gusano",
+        "headers": [
+          "Característica",
+          "Antivibrador de botón",
+          "Antivibrador tipo gusano"
+        ],
+        "rows": [
+          [
+            "Cuerdas que sujeta",
+            "2 cuerdas verticales centrales",
+            "6 a 8 cuerdas verticales"
+          ],
+          [
+            "Peso aproximado",
+            "2–3 gramos",
+            "4–6 gramos"
+          ],
+          [
+            "Nivel de amortiguación",
+            "Moderado (mantiene tacto vivo)",
+            "Alto (tacto muy sordo y seco)"
+          ],
+          [
+            "Riesgo de salir volando",
+            "Medio-alto en bolas descentradas",
+            "Casi nulo (queda entrelazado)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Resistencia en impactos descentrados y normativa ITF",
+      "level": 2,
+      "paragraphs": [
+        "Quien golpea con mucho efecto o suele impactar ocasionalmente cerca del puente sabe lo frustrante que es ver salir disparado un antivibrador de botón hacia la red en mitad de un peloteo. La goma de dos cuerdas solo se sujeta por una ranura lateral; un impacto rasante o en el borde inferior separa las verticales y lo expulsa.",
+        "El gusano, al ir trenzado alternando arriba y abajo entre seis u ocho cuerdas, permanece fijo incluso tras golpes muy descentrados. Recuerda además la regla oficial de la ITF: cualquier antivibrador debe colocarse siempre fuera del patrón de cuerdas cruzadas, es decir, por debajo de la última cuerda horizontal inferior o por encima de la primera superior, nunca en el centro del tamiz."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si usas antivibrador de botón y se te cae a menudo, pasa una pequeña banda elástica o cambia a un modelo de gusano fino como el Wilson Pro Feel o Head Smartsorb: ganarás tranquilidad en partidos oficiales."
+      }
+    },
+    {
+      "heading": "Cómo elegir según tu raqueta y tipo de cordaje",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas con una raqueta de perfil ancho, aro 100 y monofilamento rígido (combinación que suele producir un sonido hueco o metálico marcado), un antivibrador de gusano suaviza de inmediato esa acústica y hace el golpeo mucho más agradable. También es muy recomendable en pistas cubiertas donde el eco amplifica el ruido de cada impacto.",
+        "En cambio, si utilizas un marco clásico de control (aro 97–98) con cordaje híbrido o multifilamento, un botón ligero de 2 gramos —o incluso jugar sin antivibrador como hacen muchos jugadores de tacto— te permitirá percibir con mayor nitidez en qué zona del tamiz has golpeado la pelota."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es legal jugar en torneos con un antivibrador de gusano largo?",
+      "answer": "Sí, siempre que esté colocado fuera del área de cruce de las cuerdas, habitualmente por debajo de la última horizontal inferior junto al corazón de la raqueta. Está prohibido insertarlo en medio del tamiz."
+    },
+    {
+      "question": "¿Una goma elástica normal de oficina funciona igual que un antivibrador?",
+      "answer": "Muchos jugadores profesionales usan una banda elástica de goma anudada en las dos cuerdas centrales (estilo Andre Agassi). Pesa menos de 1 gramo, nunca se pierde si está bien anudada y ofrece una amortiguación muy ligera."
+    },
+    {
+      "question": "¿Afecta el antivibrador al efecto o a la potencia del golpe?",
+      "answer": "No de forma directa, porque está fuera de la zona de impacto. Sin embargo, un gusano de 5–6 gramos en la base del aro añade una mínima cantidad de masa que puede cambiar sutilmente la sensación de peso en mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "como-cambiar-grip-base-limpiar-adhesivo-mango",
+    "puno-pequeno-vs-grande-lesion-antebrazo",
+    "como-medir-balance-peso-raqueta-en-casa"
+  ],
+  "wordCount": 1240,
+  "readTime": "6 min de lectura"
+}

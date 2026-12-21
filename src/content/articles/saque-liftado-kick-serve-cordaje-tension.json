@@ -1,0 +1,187 @@
+{
+  "id": 268,
+  "slug": "saque-liftado-kick-serve-cordaje-tension",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cómo elegir cordaje y tensión para potenciar el saque liftado (kick)",
+  "metaDescription": "Qué combinación de perfil de cuerda, calibre 1.20–1.25 mm y patrón 16x19 ayuda a generar mayor bote alto en tu segundo saque.",
+  "primaryKeyword": "cordaje tension mejorar saque liftado kick serve",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Solinco Hyper-G 1.25",
+    "Babolat RPM Blast 1.25",
+    "Babolat Pure Aero 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Optimización de cordaje para saque kick",
+    "recommendedTension": "20–23 kg (44–51 lbs)",
+    "gaugeOrWeight": "1.20–1.25 mm (perfilado)",
+    "playerLevel": "Intermedio a avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para potenciar el saque liftado (kick serve), la combinación más eficaz es un monofilamento co-poliéster de perfil cuadrado, pentagonal u octogonal en calibre fino-medio (1.20 o 1.25 mm) encordado a tensión moderada-baja (20–23 kg / 44–51 lbs) sobre un patrón abierto 16x19. Esta configuración permite que las cuerdas muerdan el fieltro al cepillar de abajo arriba y regresen con rapidez (snapback) para elevar la parábola y disparar el bote tras tocar el suelo.",
+  "products": [
+    {
+      "name": "Solinco Hyper-G 1.25",
+      "badge": "Mordida extrema en segundo saque",
+      "bestFor": "Jugadores que buscan máximo agarre del fieltro para levantar el bote del segundo servicio",
+      "stringOrGearType": "Monofilamento co-poliéster de sección cuadrada",
+      "gaugeOrWeight": "1.25 mm (16L) · Set 12 m",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "12–15 € / $13–15 USD",
+      "keySpecs": [
+        "Perfil cuadrado de 4 aristas muy marcadas",
+        "Gran agarre en impactos rasantes de abajo hacia arriba",
+        "Buena contención del golpe para evitar saques largos con tensión media-baja",
+        "Disponible también en 1.20 mm para acelerar aún más el spin"
+      ],
+      "pros": [
+        "Genera un margen altísimo sobre la red con caída brusca en el cuadro",
+        "El bote tras tocar el suelo salta con claridad hacia el revés del rival",
+        "Excelente relación rendimiento-precio en formato set y bobina"
+      ],
+      "cons": [
+        "Tacto algo firme si se tensa por encima de 24 kg",
+        "Las aristas pierden filo tras 12–15 horas de uso intenso"
+      ],
+      "analysis": "Solinco Hyper-G 1.25 es una de las cuerdas favoritas de los sacadores con efecto kick por la nitidez de sus cuatro aristas cuadradas. Al cepillar la pelota por detrás y hacia arriba en el segundo servicio, esas esquinas se clavan en el fieltro y multiplican la rotación hacia delante. Montado entre 21 y 22,5 kg, ofrece una bolsa de cuerda elástica que facilita pasar la red con medio metro de margen y ver caer la bola dentro del cuadro de saque.",
+      "queryES": "Solinco Hyper-G 1.25 cordaje",
+      "queryUS": "Solinco Hyper-G 16L tennis string"
+    },
+    {
+      "name": "Babolat Pure Aero 100",
+      "badge": "Marco aliado del kick serve",
+      "bestFor": "Tenistas que desean unir velocidad de cabeza de raqueta y patrón abierto para saques liftados",
+      "stringOrGearType": "Raqueta de efecto aerodinámica (16x19 abierto)",
+      "gaugeOrWeight": "300 g sin encordar · 100 in²",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "215–265 € / $249–279 USD",
+      "keySpecs": [
+        "Marco aerodinámico que facilita acelerar la muñeca en el pronado",
+        "Patrón 16x19 espaciado para mayor desplazamiento de cuerdas",
+        "Gran ángulo de lanzamiento natural en saques con efecto",
+        "Estabilidad sólida en el cuello para segundos servicios agresivos"
+      ],
+      "pros": [
+        "Aumenta la velocidad de paso de la cabeza en el cepillado ascendente",
+        "Muy fácil conseguir altura sobre la red y bote explosivo",
+        "Forma una pareja sobresaliente con poliésteres de 1.20–1.25 mm"
+      ],
+      "cons": [
+        "Menos precisa en saques planos a la T que un aro 97 o 98",
+        "Exige poliéster de control para no pasarse de largo en el resto"
+      ],
+      "analysis": "Aunque la técnica de lanzamiento y flexión de piernas manda en el saque liftado, el diseño de la raqueta multiplica el resultado. La Babolat Pure Aero 100 corta el aire con gran rapidez en el tramo final de aceleración ascendente, permitiendo que el jugador genere más RPM sin forzar el hombro. Combinada con un co-poliéster perfilado a 22 kg, el segundo saque deja de ser un golpe defensivo para convertirse en un arma incómoda.",
+      "queryES": "Babolat Pure Aero 100 raqueta",
+      "queryUS": "Babolat Pure Aero 100 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el perfil y el calibre de la cuerda importan en el kick serve",
+      "level": 2,
+      "paragraphs": [
+        "En un saque plano golpeas la pelota de forma perpendicular, comprimiendo el tamiz de frente. En el saque liftado (kick serve), en cambio, la cabeza de la raqueta viaja casi en diagonal de abajo hacia arriba y de izquierda a derecha (para diestros), rozando la parte trasera de la pelota a gran velocidad. En ese contacto tangencial, una cuerda gruesa de 1.30 mm y sección lisa ofrece menos agarre que un perfil afilado.",
+        "Al bajar a calibres de 1.20 o 1.25 mm con sección cuadrada, pentagonal u octogonal, las aristas del co-poliéster muerden literalmente el fieltro de la pelota y deforman el tamiz lateralmente. Ese desplazamiento lateral seguido de un retorno instantáneo (snapback) es el motor físico que imprime mayor rotación topspin."
+      ],
+      "bullets": [
+        "Calibre 1.20 mm: máximo agarre y aceleración, ideal si no rompes cuerda cada semana.",
+        "Calibre 1.25 mm: el equilibrio más fiable entre mordida para el kick y retención de tensión.",
+        "Evita calibres 1.35 mm o multifilamentos ásperos sin deslizamiento si buscas efecto extremo."
+      ]
+    },
+    {
+      "heading": "La tensión ideal: por qué bajar 1 o 2 kg dispara el bote",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual en jugadores que entrenan el segundo saque es tensar demasiado la raqueta por miedo a cometer doble falta. Un tamiz muy tenso (25–26 kg) devuelve la pelota en línea recta demasiado pronto, reduciendo el tiempo de contacto (dwell time) necesario para envolver la bola hacia arriba.",
+        "Trabajar en una franja moderada-baja de 20 a 23 kg (44 a 51 lbs) permite que las cuerdas verticales se desplacen con libertad y abracen la pelota durante unas milésimas de segundo extra. El resultado es un arco más alto sobre la red, mayor velocidad de giro y una caída brusca dentro del cuadro que obliga al restador a golpear por encima del hombro."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de cordaje y tensión para potenciar el saque liftado",
+        "headers": [
+          "Nivel de jugador",
+          "Tipo de cordaje",
+          "Calibre",
+          "Tensión orientativa"
+        ],
+        "rows": [
+          [
+            "Intermedio",
+            "Poliéster blando perfilado o híbrido",
+            "1.25 mm",
+            "21–22,5 kg (46–50 lbs)"
+          ],
+          [
+            "Avanzado con swing rápido",
+            "Co-poliéster cuadrado / octogonal",
+            "1.20–1.25 mm",
+            "20–23 kg (44–51 lbs)"
+          ],
+          [
+            "Rompedor frecuente",
+            "Co-poliéster perfilado firme",
+            "1.25–1.30 mm",
+            "21,5–23,5 kg (47–52 lbs)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Patrón de encordado y balance del marco en el servicio",
+      "level": 2,
+      "paragraphs": [
+        "Además de la cuerda, el patrón de encordado de tu raqueta condiciona cuánto puede moverse el tamiz. Un patrón abierto 16x19 —o variantes aún más abiertas como 16x18— deja ventanas más amplias entre las cuerdas, permitiendo que el poliéster se desplace y genere ángulo de lanzamiento alto de manera natural. En patrones cerrados 18x20 cuesta más levantar la trayectoria del kick, salvo que bajes la tensión a 20 kg y uses calibre 1.20 mm.",
+        "En cuanto al marco, un balance ligeramente Head Light (315–325 mm) con un peso contenido entre 295 y 305 gramos facilita el movimiento de muñeca y la pronación rápida sin fatigar el manguito rotador cuando sacas sets largos."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si quieres potenciar el segundo saque sin perder control en tus golpes de fondo, prueba a encordar las cuerdas horizontales 1 kg por debajo de las verticales: facilitarás el desplazamiento lateral de las cuerdas principales."
+      }
+    },
+    {
+      "heading": "Ajustes rápidos si tu saque liftado se queda en la red o se va largo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cambias a una cuerda más fina y perfilada, las dos primeras sesiones sirven para calibrar la altura de lanzamiento. Si notas que el segundo saque toca la cinta con frecuencia, suele deberse a falta de extensión hacia arriba o a una tensión excesivamente alta que no deja salir la bola; bajar 1 kg ayuda a ganar margen inmediato.",
+        "Si por el contrario el saque sale con buena altura pero aterriza medio metro más allá de la línea de servicio, no abandones el efecto: lanza la pelota ligeramente más atrás sobre tu cabeza para aumentar el cepillado vertical y sube apenas 1 kg en el siguiente encordado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Ayuda un cordaje multifilamento a hacer mejor saque liftado?",
+      "answer": "El multifilamento aporta potencia fácil y confort, pero sus fibras tienden a rozar entre sí y pierden capacidad de snapback rápido. Para máximo giro y bote alto en el kick serve, un co-poliéster liso o perfilado siempre genera más revoluciones."
+    },
+    {
+      "question": "¿Cada cuántas horas debo cambiar el cordaje si quiero mantener un buen kick serve?",
+      "answer": "En monofilamentos de poliéster, el filo de las aristas y la elasticidad para el snapback se degradan notablemente tras 12 a 18 horas de juego. Con el cordaje muerto el segundo saque pierde caída y tiende a irse largo."
+    },
+    {
+      "question": "¿Qué calibre rinde mejor para el saque liftado: 1.20 o 1.25 mm?",
+      "answer": "El 1.20 mm genera algo más de efecto y velocidad de salida, pero dura menos horas antes de perder tensión o romperse. El 1.25 mm es la opción más equilibrada para la mayoría de jugadores de club."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "cordajes-monofilamento-poliester-guia-compra",
+    "cordajes-poliester-blandos-soft-poly",
+    "cordajes-perfilados-octogonales-pentagonales-spin"
+  ],
+  "wordCount": 1302,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,195 @@
+{
+  "id": 234,
+  "slug": "riesgos-encordar-demasiado-flojo-falta-control",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Qué pasa si encuerdas demasiado flojo: pérdida de control y muñeca",
+  "metaDescription": "Por qué bajar en exceso los kilos en un multifilamento te hace frenar el swing y forzar la muñeca para mantener la pelota dentro.",
+  "primaryKeyword": "que pasa si encuerdo demasiado flojo tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Head Velocity MLT 1.30",
+    "Babolat Xcel 1.30",
+    "Tourna Stringmeter"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Tensión de encordado y control",
+    "recommendedTension": "23–25 kg en multifilamento (50–55 lbs)",
+    "gaugeOrWeight": "1.25–1.30 mm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Encordar demasiado flojo —especialmente con un cordaje multifilamento o tripa sintética por debajo de 21 kg— provoca un efecto trampolín incontrolable que dispara la pelota fuera de la línea de fondo. Para evitar que se marche larga, el jugador frena inconscientemente el swing y quiebra la muñeca en el impacto, aumentando la carga articular y perdiendo profundidad real.",
+  "products": [
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Multifilamento de control",
+      "bestFor": "Jugadores que buscan cuidar el brazo sin sufrir efecto trampolín excesivo",
+      "stringOrGearType": "Multifilamento de poliamida con recubrimiento de baja fricción",
+      "gaugeOrWeight": "1.30 mm (calibre 16)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs) recomendados",
+      "priceRange": "11–14 € / $12–15 USD (set 12 m)",
+      "keySpecs": [
+        "Uno de los multifilamentos con respuesta más firme y controlada del mercado",
+        "Recubrimiento exterior que facilita el movimiento y retorno de las cuerdas",
+        "Excelente absorción de vibraciones sin sensación chiclosa",
+        "Calibre 1.30 mm que aporta estabilidad en impactos descentrados"
+      ],
+      "pros": [
+        "Permite encordar a 24–25 kg manteniendo gran comodidad para el codo",
+        "No dispara la pelota descontroladamente como otros multifilamentos muy blandos",
+        "Precio muy competitivo para encordados frecuentes"
+      ],
+      "cons": [
+        "Menor salida de bola gratuita que un Babolat Xcel o Tecnifibre X-One",
+        "Pierde el recubrimiento liso tras varias horas de juego con efecto"
+      ],
+      "analysis": "Cuando un jugador con molestias en el codo cambia de poliéster a multifilamento y además baja la tensión a 20 o 21 kg por miedo al dolor, suele encontrarse con una raqueta ingobernable. El Head Velocity MLT en calibre 1.30 mm es la solución equilibrada para evitar ese error: su construcción ofrece una rigidez ligeramente superior a la media de los multifilamentos, permitiendo trabajar en la franja de 23,5 a 25,5 kg con total seguridad para el brazo y una trayectoria predecible.",
+      "queryES": "Head Velocity MLT 1.30 cordaje",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    },
+    {
+      "name": "Tourna Stringmeter",
+      "badge": "Medidor de tensión",
+      "bestFor": "Tenistas que quieren comprobar en segundos si su cordaje ha perdido demasiada tensión",
+      "stringOrGearType": "Tensiómetro mecánico portátil de bolsillo",
+      "gaugeOrWeight": "75 g aprox. · Lectura en kg y lbs",
+      "tensionOrSpec": "Escala orientativa de 15 a 36 kg (35–80 lbs)",
+      "priceRange": "30–40 € / $30–38 USD",
+      "keySpecs": [
+        "Mide la pérdida relativa de tensión directamente sobre la malla encordada",
+        "Funciona con calibres finos y gruesos sin necesidad de pilas",
+        "Permite detectar cuándo un cordaje flojo ya no ofrece control"
+      ],
+      "pros": [
+        "Muy rápido para comparar la tensión recién encordada frente a las 4 semanas",
+        "Ayuda a identificar qué cuerdas han caído más rápido en tu raqueta"
+      ],
+      "cons": [
+        "No sustituye la precisión absoluta de un calibrador electrónico de laboratorio",
+        "Requiere medir siempre en el mismo punto central para comparar datos"
+      ],
+      "analysis": "Muchos jugadores no saben que su problema de control se debe a que su encordado ha caído cuatro kilos respecto a la tensión inicial. El Tourna Stringmeter permite llevar un registro sencillo desde el primer día tras recoger la raqueta del taller. Aunque no mide kilos reales con exactitud de báscula digital por el grosor variable de cada cuerda, su lectura comparativa te avisa con claridad cuando la malla ha cedido demasiado y toca cortar.",
+      "queryES": "Tourna Stringmeter medidor tension",
+      "queryUS": "Tourna Stringmeter string tension tester"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El mito de bajar tensión sin límite para proteger el brazo",
+      "level": 2,
+      "paragraphs": [
+        "Es cierto que bajar uno o dos kilos la tensión suaviza la respuesta de la raqueta y amplía el punto dulce. Sin embargo, existe un límite mecánico a partir del cual el remedio resulta peor que la enfermedad, sobre todo cuando se combina una tensión muy baja con cordajes elásticos como el multifilamento o la tripa sintética.",
+        "Cuando el lecho de cuerdas está excesivamente flojo, el tiempo de contacto (dwell time) aumenta y la malla se deforma demasiado, devolviendo la pelota con un ángulo de lanzamiento alto y una potencia difícil de dosificar. En lugar de acelerar el brazo con soltura, el tenista empieza a dudar en cada golpe y a encoger el gesto."
+      ],
+      "bullets": [
+        "Si frenas el swing en la zona de impacto, la raqueta no atraviesa la pelota y el golpe pierde spin.",
+        "Al perder efecto liftado, la pelota vuela más plana y tiende a salir por el fondo.",
+        "La reacción natural es muñequear de última hora para meterla dentro, sobrecargando tendones extensores y flexores."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Un multifilamento trabaja mejor entre 23 y 25 kg (50–55 lbs) en aros de 100 pulgadas. Si vienes de un poliéster a 22 kg, no bajes aún más al pasarte a multifilamento: al contrario, sube 1,5 o 2 kg para compensar su mayor elasticidad."
+      }
+    },
+    {
+      "heading": "Por qué una tensión demasiado baja puede castigar tu muñeca y codo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque parezca contradictorio, encordar demasiado flojo puede generar molestias en la muñeca y el antebrazo. El motivo no es la rigidez del impacto —que efectivamente disminuye—, sino el cambio involuntario en tu técnica de golpeo para compensar la falta de control.",
+        "Cuando sientes que la pelota se escapa larga, tiendes a sujetar el mango con demasiada fuerza (grip excesivo) y a forzar una pronación o flexión brusca de muñeca justo antes del contacto. Esa tensión muscular sostenida en el antebrazo fatiga los tendones mucho más que un cordaje firme bien acompañado con un swing fluido."
+      ]
+    },
+    {
+      "heading": "Rangos mínimos seguros según material de cordaje y aro",
+      "level": 2,
+      "paragraphs": [
+        "Cada familia de cordaje tiene una ventana de tensión donde la elasticidad del material y el retorno de las cuerdas (snapback) funcionan de forma armónica. Por debajo de ese umbral, el lecho de cuerdas se vuelve impreciso o pierde consistencia."
+      ],
+      "table": {
+        "caption": "Umbral mínimo recomendado para evitar efecto trampolín incontrolable (aro 98–100\")",
+        "headers": [
+          "Tipo de cordaje",
+          "Tensión óptima habitual",
+          "Límite mínimo seguro",
+          "Síntoma si bajas de ese límite"
+        ],
+        "rows": [
+          [
+            "Multifilamento (1.30 mm)",
+            "23,5–25,5 kg (52–56 lbs)",
+            "21,5 kg (47 lbs)",
+            "Efecto trampolín acusado y bolas largas"
+          ],
+          [
+            "Tripa sintética (1.30 mm)",
+            "23–25 kg (50–55 lbs)",
+            "21 kg (46 lbs)",
+            "Malla blanda e imprecisa en bloqueos"
+          ],
+          [
+            "Poliéster blando (1.25 mm)",
+            "21–23,5 kg (46–52 lbs)",
+            "18,5 kg (41 lbs)",
+            "Ángulo de lanzamiento muy alto en planos"
+          ],
+          [
+            "Poliéster rígido (1.25 mm)",
+            "20–22,5 kg (44–50 lbs)",
+            "18 kg (40 lbs)",
+            "Pérdida de estabilidad en bolas pesadas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo corregir la falta de control sin castigar el brazo",
+      "level": 2,
+      "paragraphs": [
+        "Si sientes que tu raqueta despide demasiado y te obliga a cortar el golpe, la solución no pasa por volver a un poliéster duro a 26 kg, sino por ajustar el conjunto con criterio. En un multifilamento, subir un calibre (de 1.25 mm a 1.30 mm) aporta control inmediato sin aumentar la rigidez percibida.",
+        "Otra alternativa muy efectiva es montar un híbrido equilibrado con poliéster suave en las verticales a 21–22 kg y multifilamento en las horizontales a 22–23 kg, o bien mantener el multifilamento completo subiendo solo 1 kg respecto a tu encordado anterior para recuperar la confianza al acelerar el brazo."
+      ],
+      "bullets": [
+        "Sube de 1 a 1,5 kg si pasas de poliéster a multifilamento.",
+        "Prioriza calibres 1.30 mm en patrones abiertos 16x19 para contener el ángulo de salida.",
+        "Cambia el cordaje si notas que las cuerdas ya no vuelven a su sitio tras cada punto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los profesionales a veces encuerdan a 18 o 19 kg sin perder control?",
+      "answer": "Porque utilizan monofilamentos de poliéster muy rígidos que apenas tienen elasticidad propia y generan altísima velocidad de cabeza de raqueta para crear efecto liftado. Un jugador amateur que intente imitar esa tensión con un multifilamento o sin suficiente topspin enviará las bolas fuera con facilidad."
+    },
+    {
+      "question": "¿Qué tensión mínima recomiendan para un multifilamento en raqueta de 100 pulgadas?",
+      "answer": "Como norma general, conviene no bajar de 21,5 o 22 kg (47–48 lbs) en un aro de 100 pulgadas cuadradas. La franja más equilibrada para combinar comodidad articular y control suele situarse entre 23 y 25 kg."
+    },
+    {
+      "question": "¿Cómo sé si la falta de control viene del cordaje flojo o de mi técnica?",
+      "answer": "Observa el sonido y el movimiento de las cuerdas: si tras un golpe limpio las cuerdas centrales quedan muy desplazadas y el impacto suena apagado y elástico como un tambor flojo, el encordado ha perdido tensión y está provocando un lanzamiento irregular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "babolat-xcel-cordaje-analisis",
+    "head-velocity-mlt-analisis-opiniones",
+    "tecnifibre-nrg2-analisis"
+  ],
+  "wordCount": 1276,
+  "readTime": "7 min de lectura"
+}

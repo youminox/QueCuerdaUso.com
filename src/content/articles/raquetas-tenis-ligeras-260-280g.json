@@ -1,0 +1,299 @@
+{
+  "id": 142,
+  "slug": "raquetas-tenis-ligeras-260-280g",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "raquetas-de-tenis",
+  "title": "Mejores raquetas de tenis ligeras (260–280 g) para mujeres y club",
+  "metaDescription": "Selección de raquetas manejables en Amazon (Wilson Clash 100L, Yonex EZONE 100L, Babolat Pure Drive Team y Head Boom Team) sin renunciar a grafito.",
+  "primaryKeyword": "raquetas tenis ligeras 260 280 gramos",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Clash 100L",
+    "Yonex EZONE 100L",
+    "Babolat Pure Drive Team",
+    "Head Speed MP L",
+    "Tecnifibre Tempo 275"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Grafito 100% / Marco ligero",
+    "recommendedTension": "22–25 kg (48–55 lbs)",
+    "gaugeOrWeight": "260–285 g sin encordar",
+    "playerLevel": "Principiante avanzado a intermedio de club"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores raquetas de tenis ligeras entre 260 y 280 gramos combinan 100% grafito de alto módulo con aros de 100 a 102 pulgadas cuadradas para acelerar la cabeza sin fatigar el brazo. Si buscas máxima protección articular y flexibilidad, elige la Wilson Clash 100L (280 g); para potencia fácil y punto dulce amplio destaca la Yonex EZONE 100L (285 g) o la Babolat Pure Drive Team (285 g), mientras que en 260–275 g la Head Speed MP L y la Tecnifibre Tempo 275 ofrecen una maniobrabilidad sobresaliente.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores raquetas de tenis ligeras de grafito (260–285 g)",
+    "headers": [
+      "Modelo",
+      "Peso (sin encordar)",
+      "Tamiz",
+      "Patrón",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Wilson Clash 100L v2",
+        "280 g",
+        "100 in² (645 cm²)",
+        "16x19",
+        "Confort articular y control flexible"
+      ],
+      [
+        "Yonex EZONE 100L",
+        "285 g",
+        "100 in² (645 cm²)",
+        "16x19",
+        "Potencia fácil y punto dulce isométrico"
+      ],
+      [
+        "Babolat Pure Drive Team",
+        "285 g",
+        "100 in² (645 cm²)",
+        "16x19",
+        "Pegada profunda y efectos desde el fondo"
+      ],
+      [
+        "Head Speed MP L",
+        "275 g",
+        "100 in² (645 cm²)",
+        "16x19",
+        "Equilibrio control-velocidad en transición"
+      ],
+      [
+        "Tecnifibre Tempo 275",
+        "275 g",
+        "100 in² (645 cm²)",
+        "16x19",
+        "Velocidad de swing para jugadoras de club"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wilson Clash 100L v2",
+      "badge": "Máximo confort",
+      "bestFor": "Jugadoras y jugadores de club con historial de molestias en codo u hombro",
+      "stringOrGearType": "Raqueta de grafito trenzado FORTYFIVE° (baja rigidez)",
+      "gaugeOrWeight": "280 g / 100 in²",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) con multifilamento o soft poly",
+      "priceRange": "175–220 €/$",
+      "keySpecs": [
+        "Rigidez muy baja (~55 RA) que absorbe vibraciones",
+        "Balance 31,5 cm sin encordar para manejo ágil",
+        "Patrón abierto 16x19 de fácil acceso al liftado",
+        "Marco estable pese al peso contenido"
+      ],
+      "pros": [
+        "Protege el brazo incluso en partidos largos sobre pista dura",
+        "Sensación conectada y predecible en voleas y restos",
+        "Admite bien híbridos o poliéster blando a tensión moderada"
+      ],
+      "cons": [
+        "Menor salida de bola gratuita que una Pure Drive Team",
+        "Requiere acompañamiento completo en golpes defensivos"
+      ],
+      "analysis": "La Wilson Clash 100L v2 resuelve el gran problema de las raquetas ligeras tradicionales: la vibración seca al golpear descentrado. Gracias a su baja rigidez estructural (~55 RA), el marco flexa ligeramente en el impacto y filtra el choque antes de que llegue al epicóndilo. En cancha rápida o tierra batida, sus 280 gramos con balance ligeramente hacia el puño permiten acelerar la muñeca en el último instante para pasar bolas bajas o cruzar ángulos cortos. Al encordarla, rinde especialmente bien con un multifilamento como Tecnifibre X-One Biphase o un co-poliéster suave a 22 kg, manteniendo el punto dulce amplio y sin perder firmeza frente a bolas pesadas de rivales que pegan plano.",
+      "queryES": "Wilson Clash 100L v2 raqueta tenis",
+      "queryUS": "Wilson Clash 100L v2 tennis racket"
+    },
+    {
+      "name": "Yonex EZONE 100L",
+      "badge": "Mejor punto dulce",
+      "bestFor": "Tenistas intermedios que buscan potencia limpia y tolerancia en golpes descentrados",
+      "stringOrGearType": "Raqueta de grafito 2G-Namd Speed con cabeza isométrica",
+      "gaugeOrWeight": "285 g / 100 in²",
+      "tensionOrSpec": "22–25 kg (48–55 lbs) con poliéster blando o multifilamento",
+      "priceRange": "190–240 €/$",
+      "keySpecs": [
+        "Forma isométrica que amplía el área útil hacia la punta",
+        "Control de calidad japonés con mínimas variaciones de peso",
+        "Malla VDM en el puño para filtrar vibraciones agudas",
+        "Patrón 16x19 con espaciado progresivo"
+      ],
+      "pros": [
+        "Genera profundidad sin forzar el hombro en el tercer set",
+        "Estabilidad torsional superior a la media en 285 g",
+        "Excelente respuesta en el servicio plano y cortado"
+      ],
+      "cons": [
+        "Precio habitualmente algo más alto que otras opciones de club",
+        "Sensación ligeramente amortiguada si prefieres marcos muy secos"
+      ],
+      "analysis": "La Yonex EZONE 100L es la referencia cuando un jugador de club quiere dar el salto desde una raqueta de iniciación sin asumir los 300 gramos del modelo estándar. La geometría isométrica característica de Yonex estira el punto dulce hacia las 10 y las 2 del reloj, justo donde suelen fallar los golpes apresurados al resto. En el peloteo de fondo sobre polvo de ladrillo, la bola sale viva y con una trayectoria media-alta que facilita mantener al rival detrás de la línea de fondo. Además, los tolerantes estándares de fabricación de Yonex garantizan que el peso real coincida casi al gramo con la ficha técnica, algo clave si decides comprar una segunda unidad idéntica para torneos sociales.",
+      "queryES": "Yonex EZONE 100L raqueta tenis",
+      "queryUS": "Yonex EZONE 100L tennis racket"
+    },
+    {
+      "name": "Babolat Pure Drive Team",
+      "badge": "Potencia explosiva",
+      "bestFor": "Jugadores agresivos de club que priorizan velocidad de bola y liftado",
+      "stringOrGearType": "Raqueta de grafito de perfil elíptico rígido (HTR System)",
+      "gaugeOrWeight": "285 g / 100 in²",
+      "tensionOrSpec": "23–25 kg (50–55 lbs) con multifilamento o co-poliéster suave",
+      "priceRange": "170–215 €/$",
+      "keySpecs": [
+        "Perfil ancho (23-26-23 mm) para máxima devolución de energía",
+        "Tecnología FSI Power en canutillos con forma de diamante",
+        "Rigidez media-alta (~70 RA) muy reactiva",
+        "Balance 32 cm sin encordar"
+      ],
+      "pros": [
+        "Potencia inmediata en restos bloqueados y derechas de ataque",
+        "Muy fácil de mover para generar topspin con muñeca rápida",
+        "Gran disponibilidad de canutillos de repuesto y grips"
+      ],
+      "cons": [
+        "Marco rígido: no conviene montarle poliéster duro a alta tensión",
+        "Menos toque sutil en dejadas que marcos más finos"
+      ],
+      "analysis": "La Babolat Pure Drive Team concentra el ADN ofensivo de la mítica Pure Drive en un chasis 15 gramos más liviano. En pista dura, cada impacto limpio devuelve una velocidad de bola notable, ayudando a quienes tienen un swing compacto a conseguir golpes ganadores sin sobreexigir la espalda. Su patrón 16x19 con canutillos ensanchados permite que las cuerdas verticales se desplacen y recuperen posición con rapidez, añadiendo un extra de efecto liftado en tierra batida. Eso sí, al tratarse de un marco firme, conviene evitar monofilamentos muy rígidos por encima de 24 kg: un multifilamento de calibre 1.30 mm o un poliéster blando a 22–23 kg equilibran perfectamente su potencia natural con la salud del antebrazo.",
+      "queryES": "Babolat Pure Drive Team raqueta tenis",
+      "queryUS": "Babolat Pure Drive Team tennis racket"
+    },
+    {
+      "name": "Head Speed MP L",
+      "badge": "Más polivalente",
+      "bestFor": "Tenistas en progresión que buscan 275 g equilibrados entre control y maniobrabilidad",
+      "stringOrGearType": "Raqueta de grafito Auxetic de perfil medio (23 mm)",
+      "gaugeOrWeight": "275 g / 100 in²",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "165–210 €/$",
+      "keySpecs": [
+        "Peso contenido de 275 g sin encordar",
+        "Construcción Auxetic para respuesta uniforme en todo el tamiz",
+        "Perfil constante de 23 mm orientado al control",
+        "Balance 33 cm para compensar peso en la cabeza"
+      ],
+      "pros": [
+        "Aceleración rapidísima en red y defensa en carrera",
+        "Permite aprender técnica limpia sin catapultar en exceso",
+        "Excelente base para añadir 5–8 g de cinta de plomo en el futuro"
+      ],
+      "cons": [
+        "Exige generar algo más de velocidad de brazo que la Pure Drive Team",
+        "Algo justa si bloqueas saques muy potentes de jugadores de 300+ g"
+      ],
+      "analysis": "Con 275 gramos sin encordar, la Head Speed MP L ocupa el punto exacto para jugadoras de club, juveniles que suben a raqueta de adulto o jugadores recreativos que entrenan dos o tres veces por semana. Su perfil de 23 milímetros es más fino y controlado que el de las raquetas puras de potencia, por lo que premia los swings completos y facilita dirigir la bola hacia las líneas sin miedo a que salga larga. El balance ligeramente desplazado hacia la cabeza (33 cm) aporta la inercia justa para que la raqueta no se sienta hueca al impactar. Es una plataforma excelente que acompaña varios años de mejora técnica antes de necesitar un marco de 300 gramos.",
+      "queryES": "Head Speed MP L raqueta tenis",
+      "queryUS": "Head Speed MP L tennis racket"
+    },
+    {
+      "name": "Tecnifibre Tempo 275",
+      "badge": "Enfoque femenino",
+      "bestFor": "Mujeres de nivel intermedio que priorizan velocidad de swing y ergonomía",
+      "stringOrGearType": "Raqueta de grafito Isoflex optimizada (longitud ligeramente acortada)",
+      "gaugeOrWeight": "275 g / 100 in²",
+      "tensionOrSpec": "22–24 kg (48–53 lbs) con multifilamento",
+      "priceRange": "155–195 €/$",
+      "keySpecs": [
+        "Longitud de 67,3 cm (26,5 in) pensada para acelerar más rápido",
+        "Tecnología Isoflex para uniformidad de respuesta en el cordaje",
+        "Sección ergonómica RSX que reduce torsión",
+        "Peso ligero de 275 g con balance neutro"
+      ],
+      "pros": [
+        "Manejabilidad extraordinaria en restos y peloteos rápidos",
+        "Estabilidad sorprendente pese a su longitud compacta",
+        "Muy cómoda con cordajes multifilamento Tecnifibre"
+      ],
+      "cons": [
+        "Media pulgada menos de palanca en el primer servicio",
+        "Menos conocida en clubes que Wilson o Babolat"
+      ],
+      "analysis": "La Tecnifibre Tempo 275 parte de un diseño inteligente: en lugar de simplemente quitar carbono a un molde de 300 gramos, ajusta la longitud a 26,5 pulgadas para reducir la inercia rotacional y permitir que la cabeza del marco pase más rápido por la zona de impacto. En la práctica, esto se traduce en un golpeo más puntual delante del cuerpo y en menos retrasos en la derecha invertida o en la devolución de saque. Su tecnología Isoflex ajusta la rigidez alrededor del aro según la longitud de cada cuerda, evitando esa sensación dura cuando impactas cerca del marco. Para mujeres de club o jugadores de estatura media-baja que valoran la agilidad por encima de la fuerza bruta, es una de las compras más lógicas del mercado.",
+      "queryES": "Tecnifibre Tempo 275 raqueta tenis",
+      "queryUS": "Tecnifibre Tempo 275 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué 260–280 gramos es la franja clave en tenis de club",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se asumió que cualquier jugador adulto debía empezar con una raqueta de 300 gramos sin encordar. En la práctica, esa cifra exige una técnica de preparación temprana y una musculatura de hombro y antebrazo que muchos aficionados que juegan uno o dos partidos semanales no mantienen todo el año. Cuando el peso estático y el swingweight superan tu capacidad de aceleración en el segundo set, el brazo llega tarde al impacto, el golpe se vuelve forzado y aparecen las sobrecargas en el epicóndilo o el manguito rotador.",
+        "Una raqueta de grafito entre 260 y 285 gramos reduce la fatiga acumulada sin caer en los defectos de las raquetas económicas de aluminio o compuesto básico. Al conservar un chasis de fibra de carbono de calidad, mantiene la rigidez torsional necesaria para que el marco no gire en la mano al restar un primer saque potente, a la vez que permite generar mayor velocidad angular de cabeza de raqueta para producir efecto liftado."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Una raqueta de 275–280 g sin encordar sube aproximadamente entre 15 y 18 gramos al añadir el cordaje, un overgrip y un antivibrador, situándose cerca de los 295–300 g reales en pista."
+      }
+    },
+    {
+      "heading": "Grafito 100% frente a aluminio o grafito compuesto",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar raquetas ligeras en Amazon aparecen decenas de modelos por debajo de 60 euros con pesos similares en el papel, pero fabricados en aluminio o fusión de fibra de vidrio. La diferencia en pista es abismal: el aluminio se deforma con el tiempo, transmite vibraciones metálicas secas y no soporta reencordados frecuentes a tensiones normales sin perder geometría.",
+        "Los cinco modelos analizados en esta guía utilizan grafito integral de alto módulo. Eso garantiza estabilidad en el aro, respuesta homogénea en toda la malla de cuerdas y la posibilidad de personalizar el encordado cada cierto número de horas de juego con cualquier tensión entre 20 y 26 kg sin comprometer el marco."
+      ],
+      "bullets": [
+        "Grafito 100%: absorbe vibraciones de alta frecuencia y permite reencordar decenas de veces.",
+        "Balance equilibrado (31,5–33 cm): compensa la falta de masa para no perder penetración.",
+        "Tamiz de 100 in²: punto dulce generoso sin sacrificar precisión direccional en ángulos cortos."
+      ]
+    },
+    {
+      "heading": "Qué cordaje montar en una raqueta ligera de 260–285 g",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar una raqueta ligera es pedir al encordador un monofilamento de poliéster rígido a 25 kg porque es lo que usan los profesionales. Al tener menos masa en el marco para absorber el impacto, un poliéster duro convierte una raqueta ligera en una tabla incómoda que resta profundidad y castiga la muñeca.",
+        "Si no rompes cuerdas con frecuencia, un multifilamento de nailon de calibre 1.30 mm (como Wilson NXT o Tecnifibre NRG2) entre 23 y 25 kg aprovecha al máximo la elasticidad del cordaje y multiplica el confort. Si tienes un swing rápido y buscas mayor durabilidad y topspin, opta por un co-poliéster blando (soft poly) en calibre 1.20 o 1.25 mm bajando la tensión a 21–23 kg, o bien un montaje híbrido con poliéster en las verticales y multifilamento en las horizontales."
+      ]
+    },
+    {
+      "heading": "Cómo ajustar el peso si mejoras tu nivel con el tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de elegir una raqueta de grafito de 275 o 280 gramos es su margen de evolución. Si tras seis meses o un año entrenando notas que bloqueas con más soltura y quieres mayor peso de bola contra rivales pegadores, no necesitas cambiar de raqueta de inmediato.",
+        "Basta con añadir entre 4 y 6 gramos de cinta de plomo o tungsteno repartidos a las 3 y las 9 del reloj para aumentar la estabilidad torsional, y otros 4 gramos bajo el tapón del puño para conservar el balance original. Así transformas progresivamente una raqueta ligera de club en un marco de 290 gramos adaptado exactamente a tu empuñadura y ritmo de juego."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar entre 260, 275 y 285 gramos",
+    "paragraphs": [
+      "Elige 260–275 gramos (Head Speed MP L o Tecnifibre Tempo 275) si estás consolidando la técnica, juegas principalmente dobles o notas cansancio en el hombro tras una hora de partido. La menor inercia te ayudará a preparar antes y llegar puntual al punto de impacto delante del cuerpo.",
+      "Elige 280–285 gramos (Wilson Clash 100L, Yonex EZONE 100L o Babolat Pure Drive Team) si ya juegas partidos competitivos de liga de club y buscas un marco que aguante ritmos altos desde el fondo sin vibrar. Presta atención también a la talla de puño (L1 o L2 suele ser la más habitual en mujeres y L2 o L3 en hombres), recordando que un overgrip estándar añade aproximadamente media talla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una raqueta de 280 gramos sirve para un hombre adulto intermedio?",
+      "answer": "Sí, perfectamente. Muchos jugadores masculinos de club entre nivel 3.0 y 4.0 juegan mejor con 280–285 g sin encordar (unos 300 g encordada) que con 300 g en vacío, porque mantienen mayor velocidad de brazo en el tercer set y sufren menos el codo."
+    },
+    {
+      "question": "¿Vienen encordadas estas raquetas al comprarlas en Amazon?",
+      "answer": "Depende del vendedor y del modelo. Las versiones Team o L de gama alta suelen venderse sin encordar para que elijas tu tensión y cuerda, aunque algunos distribuidores incluyen un cordaje sintético de cortesía. Conviene revisar la descripción y, si llega con cuerda básica de fábrica, cambiarla pronto por un multifilamento o poliéster blando acorde a tu nivel."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una raqueta de 275 g y una de 300 g?",
+      "answer": "Los 25 gramos extra de una raqueta de 300 g aportan mayor masa detrás de la bola, estabilidad al bloquear golpes fuertes y control frente a rivales rápidos, pero exigen mejor preparación física y técnica. La de 275 g es más ágil en la red, facilita acelerar la muñeca para liftar y reduce la fatiga."
+    },
+    {
+      "question": "¿Qué calibre de cuerda funciona mejor en raquetas ligeras?",
+      "answer": "Un calibre fino o medio (1.20 a 1.25 mm en poliéster blando, o 1.25 a 1.30 mm en multifilamento) es ideal porque aporta salida de bola fácil y mayor agarre para efectos sin exigir una velocidad de swing extrema."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "yonex-percept-100-analisis",
+    "tecnifibre-tfight-iso-300-analisis",
+    "patron-encordado-16x19-vs-18x20-tenis"
+  ],
+  "wordCount": 2377,
+  "readTime": "12 min de lectura"
+}

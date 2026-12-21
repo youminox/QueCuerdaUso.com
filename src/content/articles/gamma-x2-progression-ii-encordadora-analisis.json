@@ -1,0 +1,260 @@
+{
+  "id": 229,
+  "slug": "gamma-x2-progression-ii-encordadora-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Gamma X-2 y Progression II: análisis de las encordadoras drop-weight",
+  "metaDescription": "Todo sobre las encordadoras manuales Gamma X-2 (2 puntos) y Progression II 602FC (6 puntos y pinzas fijas): precisión de tensión constante y durabilidad.",
+  "primaryKeyword": "gamma x2 progression ii encordadora analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma X-2",
+    "Gamma Progression II 602FC",
+    "Tourna 175-CS",
+    "Pros Pro Challenger I"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Encordadoras manuales Drop-Weight (contrapeso)",
+    "recommendedTension": "Rango 4 – 41 kg (9 – 90 lbs)",
+    "gaugeOrWeight": "9 – 21 kg | 2 o 6 puntos de sujeción",
+    "playerLevel": "Doméstico / Club / Encordador aficionado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las encordadoras manuales Gamma X-2 y Gamma Progression II 602FC son la puerta de entrada más fiable para encordar raquetas en casa con tensión constante real mediante contrapeso (drop-weight). La Gamma X-2 (2 puntos y pinzas volantes) destaca por su precio y portabilidad, mientras la Progression II 602FC añade 6 puntos de sujeción y pinzas fijas para trabajar más rápido y cuidar mejor el marco.",
+  "comparisonTable": {
+    "caption": "Comparativa de encordadoras manuales drop-weight en Amazon",
+    "headers": [
+      "Modelo",
+      "Sujeción marco",
+      "Tipo de pinzas",
+      "Peso aprox.",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Gamma X-2",
+        "2 puntos",
+        "2 pinzas volantes",
+        "9 kg",
+        "Presupuesto ajustado, 1–3 raquetas al mes"
+      ],
+      [
+        "Gamma Progression II 602FC",
+        "6 puntos",
+        "2 pinzas fijas giratorias",
+        "21 kg",
+        "Encordado frecuente, máxima seguridad del aro"
+      ],
+      [
+        "Tourna 175-CS",
+        "6 puntos",
+        "2 pinzas volantes",
+        "14 kg",
+        "Alternativa compacta con soporte de 6 puntos"
+      ],
+      [
+        "Pros Pro Challenger I",
+        "6 puntos",
+        "2 pinzas fijas",
+        "19 kg",
+        "Opción económica de taller con pinzas fijas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gamma X-2",
+      "badge": "Inicio económico",
+      "bestFor": "Jugadores que encordan sus propias raquetas 1 o 2 veces al mes ahorrando al máximo",
+      "stringOrGearType": "Encordadora manual de contrapeso (drop-weight) con base de aluminio",
+      "gaugeOrWeight": "9 kg aprox. / Rango 9–90 lbs",
+      "tensionOrSpec": "Sujeción 2 puntos | Embrague de carraca | Pinzas volantes",
+      "priceRange": "240–320 €/$",
+      "keySpecs": [
+        "Sistema drop-weight de tensión constante real sin calibración eléctrica",
+        "Embrague rotatorio (ratchet) para nivelar la barra fácilmente",
+        "Base de aluminio extruido con cajón integrado para herramientas",
+        "Incluye dos pinzas volantes compuestas y kit básico de herramientas"
+      ],
+      "pros": [
+        "Ligera y fácil de guardar en un armario tras encordar",
+        "Mecánica indestructible sin motores ni electrónica que falle",
+        "Se amortiza en unos 15 encordados comprando bobina de 200 m"
+      ],
+      "cons": [
+        "Las pinzas volantes pierden un poco más de tensión que las pinzas fijas",
+        "Sujeción de 2 puntos algo menos protectora con marcos ultraligeros"
+      ],
+      "analysis": "La Gamma X-2 es un clásico indiscutible para quien quiere dar el paso de encordar en casa sin gastar una fortuna. Su funcionamiento por gravedad (drop-weight) garantiza algo muy valioso: tensión constante real (constant pull) en cada cuerda, ya que el brazo con contrapeso sigue tirando mientras la cuerda cede ligeramente hasta quedar horizontal. Gracias a su embrague de carraca giratorio, no importa cuánta holgura tenga la cuerda al principio: puedes girar el tambor hasta dejar la barra paralela al suelo con precisión. Sus 9 kg permiten sacarla en una mesa de salón y guardarla en diez minutos. Aunque las pinzas volantes son algo más lentas que unas fijas, para un jugador particular que encorda cada dos o tres semanas cumplen con creces.",
+      "queryES": "Gamma X-2 encordadora tenis",
+      "queryUS": "Gamma X-2 tennis stringing machine"
+    },
+    {
+      "name": "Gamma Progression II 602FC",
+      "badge": "Salto semiprofesional",
+      "bestFor": "Jugadores frecuentes, padres de tenistas o pequeños encordadores de club",
+      "stringOrGearType": "Encordadora drop-weight de 6 puntos con pinzas fijas",
+      "gaugeOrWeight": "21 kg aprox. / Rango 9–90 lbs",
+      "tensionOrSpec": "Sujeción 6 puntos | Pinzas fijas diamante 360°",
+      "priceRange": "490–620 €/$",
+      "keySpecs": [
+        "Sistema de montaje de 6 puntos que elimina deformaciones del aro",
+        "Dos pinzas fijas giratorias con recubrimiento de polvo de diamante",
+        "Mesa giratoria de 360° con freno y base robusta",
+        "Mismo mecanismo drop-weight fiable de Gamma con mayor estabilidad"
+      ],
+      "pros": [
+        "Pinzas fijas mucho más rápidas y con mínima pérdida de tensión",
+        "Los 6 puntos protegen perfectamente raquetas finas o muy rígidas",
+        "Construcción muy sólida preparada para cientos de encordados"
+      ],
+      "cons": [
+        "Pesa más del doble que la X-2, menos cómoda para mover de sitio",
+        "Inversión inicial notablemente mayor"
+      ],
+      "analysis": "La Gamma Progression II 602FC (la FC indica Fixed Clamps o pinzas fijas) transforma la experiencia de encordar en casa en algo mucho más cercano a un taller profesional. El salto clave respecto a la X-2 no está en el contrapeso —que sigue siendo igual de preciso—, sino en las pinzas fijas montadas sobre carriles y en la sujeción de 6 puntos. Al sujetar la cuerda directamente desde la base giratoria en lugar de apoyarse en la cuerda vecina, las pinzas fijas eliminan casi por completo el retroceso de tensión al soltar el tambor y agilizan muchísimo el encordado de las horizontales. Además, los 6 puntos de apoyo reparten la presión alrededor del tamiz evitando que la raqueta se achate durante el tensado.",
+      "queryES": "Gamma Progression II 602FC encordadora",
+      "queryUS": "Gamma Progression II 602FC stringing machine"
+    },
+    {
+      "name": "Tourna 175-CS",
+      "badge": "Alternativa 6 puntos compacta",
+      "bestFor": "Quienes buscan sujeción de 6 puntos a un precio intermedio entre X-2 y 602FC",
+      "stringOrGearType": "Encordadora drop-weight de 6 puntos con pinzas volantes",
+      "gaugeOrWeight": "14 kg aprox. / Rango 9–88 lbs",
+      "tensionOrSpec": "Sujeción 6 puntos | Pinzas volantes | Base compacta",
+      "priceRange": "320–400 €/$",
+      "keySpecs": [
+        "Montaje de 6 puntos más seguro que una máquina de 2 puntos",
+        "Embrague de carraca de 360° de manejo sencillo",
+        "Incluye dos pinzas volantes metálicas",
+        "Peso contenido de unos 14 kg"
+      ],
+      "pros": [
+        "Ofrece soporte de 6 puntos por bastante menos dinero que la 602FC",
+        "Más estable sobre la mesa que la Gamma X-2",
+        "Buena relación calidad-precio para uso doméstico regular"
+      ],
+      "cons": [
+        "Sigue utilizando pinzas volantes en lugar de pinzas fijas",
+        "Acabados algo más espartanos que los de Gamma"
+      ],
+      "analysis": "La Tourna 175-CS ocupa un hueco muy inteligente entre las dos máquinas de Gamma. Aporta la tranquilidad de un sistema de sujeción de 6 puntos —muy recomendable si encordas marcos modernos ligeros o de perfil fino— sin disparar el precio ni el peso hasta los niveles de una máquina de pinzas fijas. Para un jugador que encorda tres o cuatro raquetas al mes, el soporte extra en las zonas de las 2, 4, 8 y 10 del aro reduce la tensión estructural al mínimo. Aunque mantiene pinzas volantes, sus mordazas metálicas sujetan bien los poliésteres finos.",
+      "queryES": "Tourna 175-CS encordadora tenis",
+      "queryUS": "Tourna 175-CS tennis stringing machine"
+    },
+    {
+      "name": "Pros Pro Challenger I",
+      "badge": "Opción taller económica",
+      "bestFor": "Encordadores aficionados europeos que buscan pinzas fijas al menor precio posible",
+      "stringOrGearType": "Encordadora drop-weight de 6 puntos con pinzas fijas",
+      "gaugeOrWeight": "19 kg aprox. / Rango 4–36 kg",
+      "tensionOrSpec": "Sujeción 6 puntos | Pinzas fijas | Mesa rotatoria",
+      "priceRange": "360–460 €/$",
+      "keySpecs": [
+        "Pinzas fijas de doble acción sobre carriles",
+        "Sujeción de 6 puntos ajustable para tenis, bádminton y squash",
+        "Base metálica pesada de gran estabilidad",
+        "Muy popular en Europa por su bajo coste"
+      ],
+      "pros": [
+        "Acceso más barato a pinzas fijas y 6 puntos",
+        "Estable y funcional tras un buen ajuste inicial",
+        "Repuestos fáciles de conseguir en Europa"
+      ],
+      "cons": [
+        "Control de calidad y suavidad de pinzas inferior a Gamma Progression II",
+        "Requiere más limpieza y ajuste fino periódico de las mordazas"
+      ],
+      "analysis": "La Pros Pro Challenger I es la alternativa clásica en Europa frente a la Gamma Progression II 602FC cuando el presupuesto manda. Sobre el papel ofrece especificaciones muy similares: contrapeso, 6 puntos de sujeción y pinzas fijas. Sin embargo, al compararlas lado a lado, la Gamma 602FC destaca por unas tolerancias de mecanizado más finas, bases de pinza que bloquean con menos esfuerzo de muñeca y recubrimiento de diamante que no marca las cuerdas blandas ni deja resbalar los poliésteres aceitados. Si encuentras la Gamma en oferta, la diferencia de calidad se nota en cada encordado.",
+      "queryES": "Pros Pro Challenger I encordadora tenis",
+      "queryUS": "Pros Pro Challenger tennis stringing machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una encordadora drop-weight es más precisa de lo que parece",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que las encordadoras de contrapeso son imprecisas comparadas con las máquinas electrónicas. En realidad, la física juega a su favor: la gravedad terrestre no se descalibra jamás. Cuando colocas la pesa en la marca de 22 kg y dejas la barra completamente horizontal (a 0 grados), la tensión ejercida sobre la cuerda es exacta.",
+        "Además, el sistema drop-weight funciona por definición como tensión constante (constant pull). Mientras la cuerda se estira ligeramente durante los primeros segundos tras tensarla, el peso sigue tirando hacia abajo manteniendo la fuerza estable, algo que las máquinas manuales de manivela (lock-out) no hacen."
+      ],
+      "bullets": [
+        "No requiere electricidad ni calibraciones electrónicas periódicas",
+        "Mantiene tensión constante real mientras dejas caer el brazo",
+        "Mantenimiento mínimo limitado a limpiar las mordazas de las pinzas con alcohol"
+      ]
+    },
+    {
+      "heading": "Gamma X-2 vs Progression II 602FC: 2 puntos y pinzas volantes vs 6 puntos y pinzas fijas",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia práctica entre ambas máquinas se resume en tiempo de trabajo, comodidad y retención de tensión en los extremos. Con la Gamma X-2, cada encordado suele llevar entre 45 y 60 minutos una vez coges práctica, y debes tener especial cuidado al tensar las últimas cuerdas para no perder un par de libras al cambiar la pinza volante.",
+        "Con la Progression II 602FC, las pinzas fijas se deslizan por la mesa giratoria, sujetan la cuerda en milisegundos sin apoyarse en la cuerda adyacente y reducen el tiempo total a unos 30 o 35 minutos. Además, sus 6 puntos de sujeción abrazan el marco por dentro y por fuera, dando mucha más tranquilidad cuando encordas raquetas caras de carbono fino."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Antes de estrenar cualquier encordadora nueva, limpia las mordazas de las pinzas con un paño humedecido en alcohol isopropílico y ajusta la presión sobre un trozo de cuerda sobrante: debe sujetar firme sin aplastar ni dejar muescas blancas."
+      }
+    },
+    {
+      "heading": "En cuántos encordados se amortiza comprando bobina de 200 metros",
+      "level": 2,
+      "paragraphs": [
+        "Encordar en tienda o club suele costar entre 20 y 30 euros cada vez contando mano de obra y cordaje. Comprando una bobina de 200 metros de un buen co-poliéster (entre 90 y 140 euros según marca), el coste de cuerda por raqueta baja a unos 6 o 7 euros.",
+        "Eso significa un ahorro neto de unos 15 a 20 euros por encordado. En una Gamma X-2 de unos 280 euros, la máquina queda completamente amortizada en apenas 15 o 18 encordados; en una Progression II 602FC, si encordas dos raquetas al mes o compartes máquina con un compañero de dobles, la recuperas en menos de año y medio."
+      ]
+    },
+    {
+      "heading": "Consejos clave para lograr tensión uniforme con barra de contrapeso",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de un encordado homogéneo en una drop-weight es la constancia en el ángulo de la barra. Si una cuerda queda 5 grados por encima de la horizontal y la siguiente 5 grados por debajo, la variación real es mínima, pero conviene acostumbrarse a dejar siempre la barra paralela al suelo y esperar unos 5 segundos antes de cerrar la pinza.",
+        "Utiliza un nudo limpio (como el Parnell o el Pro Knot) en los remates y, si encordas con pinzas volantes en la X-2, evita que la pinza quede torcida al soltar la tensión para minimizar la pérdida en las cuerdas exteriores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu frecuencia de encordado",
+    "paragraphs": [
+      "Elige la Gamma X-2 si encordas solo para ti (una o dos veces al mes), tienes poco espacio en casa para guardar una máquina grande y quieres la inversión inicial más baja posible con precisión drop-weight garantizada.",
+      "Da el salto a la Gamma Progression II 602FC si rompes cuerda a menudo, tienes varios hijos o compañeros que también juegan, o disfrutas del placer mecánico de encordar rápido con pinzas fijas de diamante y protección de 6 puntos para tus raquetas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es difícil aprender a encordar con la Gamma X-2 o Progression II?",
+      "answer": "No, tras encordar las dos o tres primeras raquetas siguiendo un tutorial de patrón 16x19, el proceso se vuelve mecánico. Lo más importante al principio es respetar el orden de salto de canutillos (skip holes) de tu raqueta y aprender a hacer bien el nudo de cierre."
+    },
+    {
+      "question": "¿Sirven las Gamma X-2 y 602FC para raquetas de bádminton o squash?",
+      "answer": "Sí, ambas admiten un rango amplio de tensiones (desde 9 hasta 90 lbs / 4 a 41 kg) e incluyen adaptadores compatibles. No obstante, para bádminton a tensiones bajas y marcos muy frágiles, la sujeción de 6 puntos de la Progression II 602FC es mucho más segura."
+    },
+    {
+      "question": "¿Cada cuánto hay que calibrar una encordadora drop-weight?",
+      "answer": "Prácticamente nunca, porque la tensión depende únicamente de la masa del contrapeso y la distancia a la que lo fijes en la barra graduada. Basta con comprobar que el tornillo de la pesa está bien apretado y mantener limpias las mordazas de las pinzas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-encordar-raqueta-tenis-en-casa-paso-a-paso",
+    "slinger-bag-lanzapelotas-analisis-opiniones",
+    "spinshot-player-lanzapelotas-analisis",
+    "spinshot-lite-lanzapelotas-analisis"
+  ],
+  "wordCount": 1907,
+  "readTime": "10 min de lectura"
+}

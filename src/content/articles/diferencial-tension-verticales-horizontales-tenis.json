@@ -1,0 +1,202 @@
+{
+  "id": 70,
+  "slug": "diferencial-tension-verticales-horizontales-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Diferencial de tensión entre verticales y horizontales: ¿cuándo bajar 1–2 kg?",
+  "metaDescription": "Explicamos cuándo conviene encordar las cuerdas cruzadas 1 o 2 kilos más flojas en poliéster y cuándo subirlas en un híbrido con multifilamento.",
+  "primaryKeyword": "diferencia tension cuerdas verticales horizontales tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Tecnifibre X-One Biphase 1.30",
+    "Gamma X-2"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Técnica de encordado y diferenciales",
+    "recommendedTension": "1–2 kg (2–4 lbs) de ajuste",
+    "gaugeOrWeight": "Verticales vs Horizontales",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un encordado completo de poliéster conviene bajar las cuerdas horizontales entre 1 y 2 kg (2–4 lbs) respecto a las verticales para ampliar el punto dulce, proteger la forma del aro y facilitar el snapback. En cambio, en un híbrido con poliéster en verticales y multifilamento en horizontales, suele recomendarse subir 1 kg la horizontal para compensar su mayor elasticidad.",
+  "products": [
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Vertical ideal en híbrido",
+      "bestFor": "Jugadores que buscan efecto y control en las cuerdas principales bajando 1–2 kg en cruzadas",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "13–17 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección octogonal de 8 caras con recubrimiento de silicona",
+        "Calibre 1.25 mm optimizado para topspin",
+        "Excelente comportamiento al encordar cruzadas a -1,5 kg",
+        "Muy utilizado como cuerda vertical en montajes híbridos"
+      ],
+      "pros": [
+        "Mordida de bola sobresaliente y retorno rápido cuando la horizontal es lisa",
+        "Gran control direccional en swings rápidos",
+        "Fácil de encontrar en sets y bobinas en cualquier tienda"
+      ],
+      "cons": [
+        "Si se encorda demasiado tenso sin diferencial, el aro se siente rígido",
+        "Pierde tensión más rápido que los poliésteres de nueva generación"
+      ],
+      "analysis": "El Babolat RPM Blast 1.25 es uno de los mejores ejemplos de por qué el diferencial de tensión transforma el rendimiento de una raqueta. Al ser un monofilamento octogonal firme, si lo montas a la misma tensión en todo el marco —por ejemplo 24/24 kg— la cama de cuerdas se vuelve exigente fuera del centro. Bajando las horizontales a 22,5 o 23 kg, liberas el desplazamiento lateral de las verticales, suavizas el impacto y ganas un punto dulce más generoso en defensa.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    },
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Horizontal de máximo confort",
+      "bestFor": "Suavizar un poliéster en híbrido o montar completo protegiendo el codo de tenista",
+      "stringOrGearType": "Multifilamento de poliuretano y poliamida",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs)",
+      "priceRange": "16–21 €/$ (set 12 m)",
+      "keySpecs": [
+        "Fibras de poliamida unidas con poliuretano PU 400",
+        "Tratamiento térmico Biphasic para mayor durabilidad",
+        "Calibre 1.30 mm resistente como cuerda cruzada",
+        "Elasticidad dinámica muy superior al poliéster"
+      ],
+      "pros": [
+        "Absorción de impacto excepcional para prevenir la epicondilitis",
+        "Aporta potencia fácil y sensación viva en la volea",
+        "Mantiene la tensión mejor que la mayoría de sintéticos"
+      ],
+      "cons": [
+        "En híbrido requiere subirle 1 o 2 kg respecto al poliéster vertical",
+        "Precio elevado frente a multifilamentos básicos"
+      ],
+      "analysis": "Cuando combinas un poliéster en las verticales con Tecnifibre X-One Biphase 1.30 en las horizontales, la física del encordado cambia por completo. Como el multifilamento es mucho más elástico que el poliéster, encordarlo 1,5 kg más flojo haría que la cama de cuerdas perdiera control y descompensara el marco. En este montaje híbrido, lo correcto es montar el poliéster a 21–22 kg en verticales y subir el X-One Biphase a 23–23,5 kg en horizontales para equilibrar la rigidez de ambos planos.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La física del marco: por qué verticales y horizontales trabajan distinto",
+      "level": 2,
+      "paragraphs": [
+        "En una raqueta de tenis moderna de aro 98 o 100 pulgadas cuadradas, las cuerdas verticales (mains) son más largas que las horizontales (crosses) y sufren la mayor parte del trabajo en el topspin y el slice. Además, cuando el encordador pasa las horizontales, el rozamiento contra las verticales ya tensadas provoca que la tensión real que llega al centro de la cruzada sea ligeramente menor o más irregular.",
+        "Si además aplicamos exactamente la misma tensión en ambos sentidos con un cordaje rígido como el poliéster, las horizontales más cortas quedan proporcionalmente más tensas por unidad de longitud. Esto comprime el aro longitudinalmente (achatándolo unos milímetros) y reduce la capacidad de las cuerdas principales para deslizarse y generar efecto."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Un diferencial de 1 a 2 kg no cambia la potencia de forma extrema, pero sí redondea el marco a su geometría natural y libera el movimiento de las verticales."
+      }
+    },
+    {
+      "heading": "Cuándo bajar 1–2 kg en las horizontales (full poly)",
+      "level": 2,
+      "paragraphs": [
+        "La regla clásica del circuito profesional para un encordado completo de monofilamento (full poly) consiste en encordar las horizontales entre 1 y 2 kg (2 a 4 libras) por debajo de las verticales. Por ejemplo, si tu referencia es 23 kg, encordar a 23/21,5 kg o 23/22 kg ofrece beneficios inmediatos en pista.",
+        "Al relajar ligeramente la presión de las cuerdas cruzadas, las verticales encuentran menos fricción en los puntos de intersección. El resultado es un retorno elástico (snapback) más vivo, un ángulo de lanzamiento algo más alto para superar la red con margen y un punto dulce más amplio que perdona los impactos descentrados."
+      ],
+      "bullets": [
+        "Aros de 95 a 98 sq in o patrones cerrados 18x20: bajar 1,5–2 kg en horizontales abre el punto dulce.",
+        "Patrones abiertos 16x19 con poliéster rígido: bajar 1 kg en horizontales suaviza el tacto sin perder control.",
+        "Si buscas máxima precisión en bolas planas: mantén la diferencia en 0,5–1 kg o iguala tensiones."
+      ]
+    },
+    {
+      "heading": "Tabla guía: qué diferencial usar según tu tipo de cordaje",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en clubes es aplicar la misma receta a todos los materiales. La diferencia de rigidez entre un poliéster, un multifilamento y una tripa natural obliga a invertir el signo del diferencial cuando mezclamos cuerdas en un híbrido."
+      ],
+      "table": {
+        "caption": "Recomendación de diferencial entre verticales y horizontales según montaje",
+        "headers": [
+          "Configuración de cordaje",
+          "Tensión ejemplo (Vertical / Horizontal)",
+          "Diferencial recomendado",
+          "Objetivo principal"
+        ],
+        "rows": [
+          [
+            "Full Poliéster (mismo modelo)",
+            "22,5 kg / 21 kg",
+            "-1 a -2 kg en horizontales",
+            "Más snapback, punto dulce amplio y confort"
+          ],
+          [
+            "Poliéster + Poliéster liso",
+            "23 kg / 21,5 kg",
+            "-1,5 kg en horizontales",
+            "Maximizar deslizamiento y spin"
+          ],
+          [
+            "Híbrido clásico (Poli V / Multi H)",
+            "21,5 kg / 23 kg",
+            "+1 a +2 kg en horizontales",
+            "Compensar la mayor elasticidad del multifilamento"
+          ],
+          [
+            "Híbrido invertido (Tripa o Multi V / Poli H)",
+            "24 kg / 22 kg",
+            "-2 kg en horizontales",
+            "Proteger la cuerda principal blanda y dar control"
+          ],
+          [
+            "Full Multifilamento",
+            "24 kg / 24 kg (o -1 kg H)",
+            "0 a -1 kg en horizontales",
+            "Sensación uniforme y máxima absorción"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El caso especial del híbrido y los límites seguros del marco",
+      "level": 2,
+      "paragraphs": [
+        "En un híbrido estándar —poliéster en las verticales y multifilamento o tripa sintética en las horizontales— conviene subir entre 1 y 2 kg la cuerda cruzada. Si encordaras un multifilamento blando por debajo de la tensión del poliéster, la horizontal se deformaría demasiado rápido y perderías control direccional en dos partidos.",
+        "Por último, respeta siempre la salud estructural de tu raqueta: los fabricantes diseñan sus marcos de grafito para soportar diferenciales de hasta 2 o 2,5 kg (4–5 lbs) sin problemas. Superar los 3 kg de diferencia entre verticales y horizontales somete al puente y a la cabeza a tensiones asimétricas innecesarias que pueden anular la garantía del marco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia máxima segura entre verticales y horizontales?",
+      "answer": "La mayoría de fabricantes y encordadores certificados recomiendan no superar los 2 a 2,5 kg (4–5 libras) de diferencia entre cuerdas verticales y horizontales. Dentro de ese margen el marco mantiene su geometría sin riesgo de fisuras ni deformaciones."
+    },
+    {
+      "question": "¿Si bajo 1,5 kg en las horizontales tendré menos control?",
+      "answer": "No necesariamente. Aunque la cama de cuerdas se siente algo más elástica y el punto dulce crece, la reducción de fricción permite que las verticales muerdan mejor la pelota y generen más topspin, haciendo que la bola caiga antes dentro de la pista."
+    },
+    {
+      "question": "¿Por qué en un híbrido con multifilamento se tensan más las horizontales?",
+      "answer": "Porque el multifilamento tiene una elasticidad mucho mayor que el poliéster. Subirle entre 1 y 2 kg equilibra la firmeza de ambos planos de cuerdas, evita que la pelota salga disparada sin control y mejora la estabilidad en bloqueos y restas."
+    },
+    {
+      "question": "¿Afecta el diferencial de tensión a la durabilidad del cordaje?",
+      "answer": "Sí, de forma positiva en el full poliéster. Al reducir la presión normal en los cruces con horizontales más flojas, disminuye ligeramente la fricción abrasiva en los puntos de contacto, retrasando la aparición de muescas profundas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "tecnifibre-x-one-biphase-analisis",
+    "wilson-nxt-cordaje-multifilamento-analisis",
+    "mejores-cordajes-tenis-principiantes"
+  ],
+  "wordCount": 1293,
+  "readTime": "7 min de lectura"
+}

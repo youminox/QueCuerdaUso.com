@@ -1,0 +1,199 @@
+{
+  "id": 160,
+  "slug": "poliuretano-tratamiento-termico-absorcion-impacto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Cómo el poliuretano (PU) y el proceso Biphase absorben vibraciones",
+  "metaDescription": "Explicación técnica de la construcción interna de los multifilamentos modernos y por qué reducen el pico de choque transmitido al epicóndilo.",
+  "primaryKeyword": "como absorbe vibraciones cordaje multifilamento",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre X-One Biphase 1.30",
+    "Wilson NXT 16",
+    "Babolat Xcel 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Ingeniería de cordajes multifilamento y biomecánica",
+    "recommendedTension": "22–26 kg (48–57 lbs) según tamiz",
+    "gaugeOrWeight": "1.24 mm – 1.30 mm (17 – 16)",
+    "playerLevel": "Todos los niveles / Jugadores con molestias en brazo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un cordaje multifilamento absorbe vibraciones combinando cientos de microfibras de poliamida (nylon) retorcidas entre sí e impregnadas en una matriz de poliuretano (PU) líquido al 40–50 % de su volumen. A diferencia del monofilamento sólido de poliéster, esta estructura multicapa disipa la onda de choque por fricción interna y viscoelasticidad antes de que llegue al mango y al epicóndilo.",
+  "products": [
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Máxima tecnología PU + Biphase",
+      "bestFor": "Tenistas con sensibilidad en el codo que buscan potencia y tacto cercano a tripa natural",
+      "stringOrGearType": "Multifilamento de fibras Elastyl impregnadas en poliuretano",
+      "gaugeOrWeight": "1.30 mm (16) / Disponible en 1.24 mm",
+      "tensionOrSpec": "22–26 kg (48–57 lbs)",
+      "priceRange": "18–24 €/$ (set 12 m)",
+      "keySpecs": [
+        "Proceso térmico bifásico (Biphase) que aumenta un 20 % la vida útil",
+        "Fibra Elastyl con un 12 % más de elasticidad que la poliamida estándar",
+        "Alto contenido de poliuretano (PU 400) para máxima absorción de choque",
+        "Indicador visual de desgaste cuando las fibras se deshilachan"
+      ],
+      "pros": [
+        "Amortiguación excepcional de vibraciones de alta frecuencia hacia el brazo",
+        "Mantiene la tensión mejor que la mayoría de multifilamentos convencionales"
+      ],
+      "cons": [
+        "Precio elevado para grandes rompedores de cuerda",
+        "Algo vivo en raquetas muy potentes si se encuerda por debajo de 23 kg"
+      ],
+      "analysis": "El Tecnifibre X-One Biphase es el ejemplo perfecto de cómo la química del poliuretano y el tratamiento térmico transforman un simple nylon en un cordaje terapéutico de alto rendimiento. Sus fibras Elastyl absorben el impacto inicial con suavidad, mientras el baño de poliuretano y el curado bifásico evitan que las hebras se separen prematuramente, ofreciendo un tacto limpio y seguro para el epicóndilo.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje tenis",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    },
+    {
+      "name": "Wilson NXT 16",
+      "badge": "Confort clásico",
+      "bestFor": "Jugadores en recuperación de epicondilitis que priorizan suavidad absoluta",
+      "stringOrGearType": "Multifilamento de microfibras Xycro unidas con poliuretano",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–26 kg (48–57 lbs)",
+      "priceRange": "16–21 €/$ (set 12 m)",
+      "keySpecs": [
+        "Más de 1.000 microfibras unidas en matriz de poliuretano suave",
+        "Reducción significativa del pico de choque en golpes descentrados",
+        "Tacto muy blando y amplio punto dulce percibido",
+        "Fácil de encordar sin dañar los ojales"
+      ],
+      "pros": [
+        "Sensación extremadamente amable con muñeca, codo y hombro",
+        "Amplía el punto dulce efectivo en raquetas rígidas de carbono"
+      ],
+      "cons": [
+        "Pierde tensión algo antes que el X-One Biphase",
+        "Menor generación de efecto spin que un híbrido con poliéster"
+      ],
+      "analysis": "Wilson NXT es desde hace años el cordaje de referencia que recomiendan fisioterapeutas y encordadores cuando un jugador aparece con dolor en la cara externa del codo. Su matriz de poliuretano de baja dureza actúa como un cojín microscópico entre las fibras, filtrando el golpe seco que transmiten los marcos modernos de grafito rígido.",
+      "queryES": "Wilson NXT 16 cordaje tenis",
+      "queryUS": "Wilson NXT 16 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué ocurre microscópicamente en un multifilamento frente a un poliéster",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la pelota impacta contra el cordaje a más de 100 km/h, la colisión dura apenas cuatro o cinco milisegundos. En ese instante se generan dos fenómenos distintos: la deflexión elástica del plano de cuerdas (que devuelve la bola) y una onda de choque de alta frecuencia que viaja por el marco hacia el mango, la muñeca y los tendones del epicóndilo.",
+        "Un cordaje monofilamento de poliéster es una única varilla sólida extruida: transmite esa vibración de forma rápida y seca, y apenas cede en golpes lentos o descentrados. En cambio, un multifilamento moderno agrupa entre 800 y 1.600 filamentos microscópicos de poliamida (nylon) o fibras elastoméricas trenzadas como un cable de puente colgante, creando cientos de pequeñas interfaces capaces de deformarse y disipar energía."
+      ],
+      "bullets": [
+        "Mayor elongación elástica bajo carga media, reduciendo el pico de fuerza instantáneo (shock).",
+        "Disipación interna de energía por micro-deslizamiento controlado entre hebras.",
+        "Mayor tiempo de contacto pelota-cordaje (dwell time), suavizando la deceleración del impacto."
+      ]
+    },
+    {
+      "heading": "El papel clave del poliuretano (PU) líquido en la absorción de choque",
+      "level": 2,
+      "paragraphs": [
+        "Si simplemente trenzáramos mil microfibras de nylon en seco, al primer golpe fuerte las hebras rozarían entre sí, se cortarían por fricción interna y la cuerda quedaría fofa en diez minutos. Para evitarlo, fabricantes como Tecnifibre (creadores del proceso PU 400), Wilson o Babolat sumergen el haz de fibras bajo vacío en poliuretano líquido antes de aplicar el recubrimiento exterior.",
+        "El poliuretano es un polímero viscoelástico: cuando se deforma rápido ante un pelotazo, absorbe parte de la energía mecánica y la convierte en calor microscópico en lugar de rebotarla íntegra hacia tu brazo. Además, rellena los huecos entre microfibras para mantener la cohesión estructural y aportar una respuesta uniforme en todo el tamiz."
+      ]
+    },
+    {
+      "heading": "Comparativa de construcción interna: poliéster, synthetic gut y multifilamento PU",
+      "level": 2,
+      "paragraphs": [
+        "No todos los cordajes llamados cómodos amortiguan igual. La tabla siguiente compara la arquitectura interna de los tres grandes tipos de cuerda sintética y su efecto directo sobre las vibraciones que llegan al codo."
+      ],
+      "table": {
+        "caption": "Arquitectura interna y capacidad de absorción de vibraciones por tipo de cordaje",
+        "headers": [
+          "Tipo de cordaje",
+          "Estructura interna",
+          "Contenido de PU",
+          "Rigidez dinámica",
+          "Protección al epicóndilo"
+        ],
+        "rows": [
+          [
+            "Monofilamento Poliéster",
+            "Núcleo único sólido extruido",
+            "0 %",
+            "Alta (190–260 lb/in)",
+            "Baja (transmite pico de choque)"
+          ],
+          [
+            "Synthetic Gut (Nylon)",
+            "Núcleo sólido central + 1 capa fina",
+            "Mínimo o nulo",
+            "Media (155–180 lb/in)",
+            "Media (buena en tensiones moderadas)"
+          ],
+          [
+            "Multifilamento estándar",
+            "800–1.200 microfibras trenzadas",
+            "25 – 35 %",
+            "Baja-media (135–155 lb/in)",
+            "Alta"
+          ],
+          [
+            "Multifilamento Premium (PU + Biphase)",
+            "Fibras Elastyl / Xycro + curado térmico",
+            "40 – 50 %",
+            "Muy baja (115–138 lb/in)",
+            "Máxima (cercana a tripa natural)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué es el tratamiento térmico Biphase y por qué alarga la vida de la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "El gran talón de Aquiles de los multifilamentos con mucho poliuretano ha sido siempre su desgaste por entalladura (notching): las cuerdas verticales rozan contra las horizontales en cada golpe con efecto hasta deshilacharse. Para combatirlo, Tecnifibre desarrolló el tratamiento térmico Biphase.",
+        "Este proceso somete al cordaje ya impregnado en poliuretano a dos fases de calentamiento y estiramiento controlado bajo tensión. Al estabilizar térmicamente las moléculas del polímero exterior, se refuerza la unión química entre el PU y la poliamida sin endurecer el núcleo blando. El resultado en pista es un aumento aproximado del 20 % en durabilidad y una retención de tensión muy superior, manteniendo intacta la capacidad de absorción hasta el día en que la cuerda se rompe."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si sufres epicondilitis y usas un multifilamento con poliuretano, no lo encuerdes a 27 o 28 kg pensando que se destensará mucho: una tensión excesiva anula la elasticidad de las microfibras. Quédate entre 22 y 24,5 kg según tu tamiz."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué un multifilamento protege mejor el codo que un synthetic gut?",
+      "answer": "El synthetic gut tiene un núcleo sólido de nylon rodeado por una sola capa fina de filamentos, por lo que su rigidez dinámica es mayor. El multifilamento sustituye ese núcleo sólido por cientos de microfibras bañadas en poliuretano viscoelástico, absorbiendo mucho mejor las vibraciones de alta frecuencia."
+    },
+    {
+      "question": "¿El tratamiento térmico Biphase hace que el cordaje sea más duro para el brazo?",
+      "answer": "No. El proceso térmico actúa estabilizando la cohesión entre el recubrimiento de poliuretano y las fibras de poliamida para resistir mejor la fricción entre cuerdas y la pérdida de tensión, manteniendo intacta la elasticidad y suavidad en el momento del impacto."
+    },
+    {
+      "question": "¿Es normal que un multifilamento se deshilache antes de romperse?",
+      "answer": "Sí, es completamente normal e incluso deseable como aviso. Cuando la capa externa de poliuretano se desgasta por el roce del topspin, las microfibras interiores quedan expuestas y se ven pelillos blancos o amarillos; a diferencia del poliéster, la cuerda sigue siendo segura para el brazo hasta que parte."
+    },
+    {
+      "question": "¿Conviene usar un híbrido con multifilamento si tengo dolor de codo?",
+      "answer": "Si el dolor es agudo, lo más prudente es montar multifilamento completo (verticales y horizontales) durante unas semanas hasta que desaparezca la inflamación. Una vez recuperado, un híbrido con poliéster blando en verticales y multifilamento PU en horizontales aporta buen spin manteniendo parte del confort."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "synthetic-gut-vs-multifilamento-diferencias-reales",
+    "tecnifibre-x-one-biphase-analisis",
+    "wilson-nxt-cordaje-multifilamento-analisis"
+  ],
+  "wordCount": 1259,
+  "readTime": "6 min de lectura"
+}

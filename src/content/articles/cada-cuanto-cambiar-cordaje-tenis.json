@@ -1,0 +1,192 @@
+{
+  "id": 66,
+  "slug": "cada-cuanto-cambiar-cordaje-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cada cuánto cambiar el cordaje de tenis aunque no se haya roto",
+  "metaDescription": "La regla real de reencordado por horas de juego y por tipo de material para evitar jugar con un poliéster muerto que sobrecarga el antebrazo.",
+  "primaryKeyword": "cada cuanto cambiar cordaje tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Head Velocity MLT 1.30",
+    "Signum Pro Poly Plasma 200m"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento de cordaje",
+    "recommendedTension": "Cambio cada 10–25 h",
+    "gaugeOrWeight": "Según material",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque el cordaje siga entero, un monofilamento de poliéster pierde su elasticidad útil entre las 12 y las 20 horas de juego efectivo y debe cortarse para no dañar el brazo ni perder control. Como regla práctica anual, cambia las cuerdas al menos tantas veces al año como días juegas por semana, o usa un multifilamento si tardas meses en romper.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Poliéster de buena retención",
+      "bestFor": "Jugadores frecuentes que buscan estabilidad de tensión durante más horas",
+      "stringOrGearType": "Monofilamento co-poliéster redondo",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Curva de pérdida de tensión más estable que poliésteres rígidos",
+        "Menor fatiga en el antebrazo tras 10 horas de uso",
+        "Disponible en bobina de 200 m para reencordar a bajo coste"
+      ],
+      "pros": [
+        "Tarda más en volverse rígido y muerto",
+        "Excelente equilibrio entre precio y durabilidad elástica",
+        "Muy cómodo en sesiones seguidas"
+      ],
+      "cons": [
+        "Como todo poliéster, conviene cortarlo antes de llegar a las 20–25 horas"
+      ],
+      "analysis": "El mayor problema del poliéster barato o demasiado rígido es que se queda muerto en apenas ocho horas. El Yonex PolyTour Pro 1.25 destaca por mantener una respuesta elástica aprovechable durante más partidos, reduciendo el coste real por hora de juego y protegiendo mejor el codo cuando se acerca el momento del cambio.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Mejor opción si no quieres cortar",
+      "bestFor": "Jugadores ocasionales que tardan meses en romper cuerda",
+      "stringOrGearType": "Multifilamento de poliamida",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–25 kg (51–55 lbs)",
+      "priceRange": "10–13 €/$ (set 12 m)",
+      "keySpecs": [
+        "Conserva su elasticidad hasta que se deshilacha y rompe",
+        "Absorbe vibraciones mucho mejor que un monofilamento",
+        "Ideal para quien juega 1 vez por semana"
+      ],
+      "pros": [
+        "No se cristaliza ni transmite impactos secos aunque pasen meses",
+        "Mantiene la comodidad articular hasta el final de su vida útil",
+        "Precio muy ajustado"
+      ],
+      "cons": [
+        "Menor durabilidad física en pegadores muy fuertes"
+      ],
+      "analysis": "Si juegas una vez por semana y no quieres estar pendiente de cortar una cuerda intacta cada dos meses, el Head Velocity MLT 1.30 es la alternativa más lógica al poliéster. A diferencia del monofilamento, los multifilamentos mantienen su capacidad de amortiguación hasta que las fibras se desgastan y rompen de forma natural.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tabla de frecuencia de reencordado por horas de juego y material",
+      "level": 2,
+      "paragraphs": [
+        "Esperar a que la cuerda se parta es un hábito heredado de la época de la tripa sintética y el nailon, materiales que conservaban cierta comodidad hasta el día en que cedían. Con los monofilamentos de poliéster actuales ocurre justo lo contrario: son tan resistentes a la abrasión que pueden durar cuarenta horas sin romperse, pero pierden su capacidad de deformación mucho antes.",
+        "La siguiente tabla sirve como referencia realista para planificar tus cambios de cordaje según la frecuencia con la que pisas la pista y el material instalado en tu raqueta."
+      ],
+      "table": {
+        "caption": "Calendario orientativo para cambiar el cordaje de tenis según uso y material",
+        "headers": [
+          "Frecuencia de juego",
+          "Horas semanales aprox.",
+          "Cambio con co-poliéster",
+          "Cambio con multifilamento / tripa sintética"
+        ],
+        "rows": [
+          [
+            "1 día / semana",
+            "1,5 – 2 h",
+            "Cada 2 – 3 meses (o usar multifilamento)",
+            "Cada 4 – 6 meses (o al romper)"
+          ],
+          [
+            "2 – 3 días / semana",
+            "4 – 5 h",
+            "Cada 4 – 5 semanas (16–20 h)",
+            "Cada 2 – 3 meses (o al romper)"
+          ],
+          [
+            "4 – 5 días / semana",
+            "7 – 10 h",
+            "Cada 2 semanas (12–16 h)",
+            "Cada 3 – 4 semanas (o al romper)"
+          ],
+          [
+            "Competición diaria",
+            "12+ h",
+            "Cada 8 – 12 horas de pista",
+            "Según desgaste visible"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla rápida del encordador",
+        "text": "La regla tradicional dice: cambia el cordaje tantas veces al año como días juegas a la semana. Con monofilamento de poliéster, esa regla es el mínimo absoluto si quieres evitar jugar con una cuerda muerta."
+      }
+    },
+    {
+      "heading": "Qué ocurre físicamente cuando un poliéster se queda muerto",
+      "level": 2,
+      "paragraphs": [
+        "Desde el mismo instante en que el encordador retira la raqueta de la máquina, el poliéster empieza a sufrir relajación de tensión. Tras las primeras diez a quince horas de impactos fuertes, las cadenas moleculares del polímero pierden su memoria elástica: la cuerda ya no estira ni regresa a su sitio al golpear la pelota.",
+        "En la pista se traduce en dos problemas simultáneos. Primero, pierdes control y altura de bola porque el efecto trampolín se vuelve errático y las cuerdas dejan de deslizar (adiós al snapback). Segundo, al desaparecer la elasticidad, toda la energía del impacto que antes absorbía el tamiz pasa directamente a tu muñeca, antebrazo y codo."
+      ]
+    },
+    {
+      "heading": "Cinco síntomas para saber que debes cortar la cuerda hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un tensiómetro profesional para detectar cuándo ha llegado el final de la vida útil de tu encordado. Basta con prestar atención a las sensaciones auditivas, visuales y físicas durante el peloteo de calentamiento.",
+        "Si identificas dos o más de las siguientes señales en tu raqueta, cortar el cordaje y montar un set nuevo te devolverá de inmediato la confianza en tus golpes y ahorrará visitas al fisioterapeuta."
+      ],
+      "bullets": [
+        "Las cuerdas verticales se quedan torcidas y no regresan a su sitio tras un golpe liftado.",
+        "El sonido del impacto se vuelve más grave, seco o hueco en comparación con los primeros días.",
+        "Notas vibración molesta o ligera sobrecarga en el antebrazo después de jugar un partido.",
+        "Las bolas que antes entraban dentro de la línea empiezan a irse largas sin explicación técnica.",
+        "Al pasar el dedo por los cruces centrales sientes muescas profundas (notching) que bloquean el deslizamiento."
+      ]
+    },
+    {
+      "heading": "Cómo ahorrar dinero si juegas poco o reencordas a menudo",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas una vez por semana y te da rabia cortar un poliéster que sigue entero al cabo de dos meses, la solución más inteligente es cambiar a un multifilamento como el Head Velocity MLT o a un montaje híbrido suave. Estos materiales conservan sus propiedades cómodas durante mucho más tiempo calendario sin castigar el brazo.",
+        "Por el contrario, si pisas la pista tres o cuatro veces por semana con poliéster, comprar una bobina de 200 metros de una cuerda fiable como Yonex PolyTour Pro o Signum Pro Poly Plasma reduce el coste del material a la mitad, haciendo mucho más asumible mantener la raqueta siempre viva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierde tensión una raqueta guardada en el raquetero sin jugar?",
+      "answer": "Sí. Aunque no juegues, el cordaje pierde tensión de forma progresiva por la relajación natural del material, y aún más rápido si dejas el raquetero en el maletero del coche expuesto al calor o al frío extremo."
+    },
+    {
+      "question": "¿Pasa algo por seguir jugando con un poliéster que tiene seis meses?",
+      "answer": "Con seis meses de uso semanal, un monofilamento de poliéster está completamente muerto y rígido. Seguir jugando así reduce drásticamente el control y multiplica el riesgo de sufrir epicondilitis (codo de tenista) o sobrecargas de muñeca."
+    },
+    {
+      "question": "¿Se puede romper el marco de la raqueta si dejo una cuerda cortada o rota sin quitar?",
+      "answer": "Si se rompe una cuerda en pista, conviene cortar el resto del encordado en cuanto llegues a casa siguiendo un patrón en cruz desde el centro hacia fuera para liberar tensiones asimétricas sobre el marco de grafito."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "que-es-efecto-snapback-cordaje-tenis",
+    "que-tension-cordaje-usar-tenis-kg-libras"
+  ],
+  "wordCount": 1154,
+  "readTime": "6 min de lectura"
+}

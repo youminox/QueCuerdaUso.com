@@ -1,0 +1,269 @@
+{
+  "id": 26,
+  "slug": "head-tour-xt-pelotas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Head Tour y Head Tour XT: análisis de bote, control y cajón de 18 botes",
+  "metaDescription": "Evaluamos las pelotas Head Tour y Tour XT (tecnología Encore y SmartOptik): consistencia de presión, visibilidad y rendimiento en tierra y pista dura.",
+  "primaryKeyword": "head tour pelotas tenis analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head Tour",
+    "Head Tour XT",
+    "Wilson US Open",
+    "Dunlop Fort All Court"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Pelotas presurizadas de competición ITF",
+    "recommendedTension": "Presión interna ~14 PSI | Bote de 3 o 4 bolas",
+    "gaugeOrWeight": "56.0–59.4 g | Fieltro SmartOptik",
+    "playerLevel": "Club, liga y competición"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Head Tour son pelotas rápidas y vivas ideales para pistas lentas, clima frío o jugadores que buscan velocidad de salida, mientras que las Head Tour XT incorporan la tecnología Impact Core (Encore) para ofrecer un tacto más blando, bote más contenido y mayor control en pista dura rápida o calor extremo. Comprar el cajón de 18 botes en Amazon reduce el coste por partido hasta un 30 % frente a botes sueltos.",
+  "comparisonTable": {
+    "caption": "Comparativa de Head Tour y Head Tour XT frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Velocidad de bote",
+      "Tacto al impacto",
+      "Superficie ideal",
+      "Durabilidad fieltro",
+      "Formato popular"
+    ],
+    "rows": [
+      [
+        "Head Tour",
+        "Alta (viva y rápida)",
+        "Firme y reactivo",
+        "Tierra batida, pista lenta, invierno",
+        "Alta (SmartOptik)",
+        "Bote 3/4 y cajón 18 botes"
+      ],
+      [
+        "Head Tour XT",
+        "Media (controlada)",
+        "Suave y preciso",
+        "Pista dura rápida, calor, altitud",
+        "Muy alta (Encore)",
+        "Bote 3/4 y cajón 18 botes"
+      ],
+      [
+        "Wilson US Open",
+        "Alta en pista dura",
+        "Crujiente y clásico",
+        "Pista dura (Extra Duty) / Tierra (Regular)",
+        "Muy alta (Tex/Tech)",
+        "Bote 3/4 y caja 24 botes"
+      ],
+      [
+        "Dunlop Fort All Court",
+        "Media-alta constante",
+        "Pesado y sólido",
+        "Todo tipo de pistas (especialmente tierra)",
+        "Muy alta",
+        "Bote 4 y cajón 18 botes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Tour",
+      "badge": "Hero: rápida y versátil",
+      "bestFor": "Partidos en tierra batida, pistas medias-lentas y días fríos donde se busca una bola viva.",
+      "stringOrGearType": "Pelota presurizada ITF con tecnología Encore y SmartOptik",
+      "gaugeOrWeight": "57.7 g aprox. / Bote de 3 o 4 bolas",
+      "tensionOrSpec": "Presión estándar ~14 PSI | Homologación ITF",
+      "priceRange": "6–8 € por bote / 85–105 € cajón 18 botes",
+      "keySpecs": [
+        "Núcleo Encore diseñado para prolongar la retención de presión",
+        "Fieltro amarillo SmartOptik un 19 % más visible en luz natural y artificial",
+        "Bote enérgico y uniforme desde el primer juego de calentamiento",
+        "Pelota oficial en numerosos torneos ATP 250/500 y ligas federadas"
+      ],
+      "pros": [
+        "Excelente visibilidad al atardecer o bajo focos LED de club",
+        "Mantiene muy bien el bote vivo en pistas de polvo de ladrillo pesadas",
+        "Gran relación calidad-precio al comprar por cajón de 18 botes en Amazon"
+      ],
+      "cons": [
+        "En pistas duras muy rápidas o con 35 °C puede resultar algo saltarina los primeros 20 minutos",
+        "El fieltro se esponja ligeramente más rápido en cemento muy abrasivo que en tierra"
+      ],
+      "analysis": "La Head Tour (anteriormente conocida como Head ATP) es una de las pelotas más equilibradas del circuito de club porque ofrece velocidad desde el primer golpe sin sentirse ligera o hueca. Su núcleo Encore mantiene la presión interna cerca de los 14 PSI reglamentarios durante más sets que una pelota recreativa convencional, evitando ese bajón repentino tras el primer set. En tierra batida o pistas rápidas de intensidad media, el fieltro SmartOptik marca una diferencia real: destaca con claridad frente al fondo verde o rojo incluso en horarios crepusculares. Si sueles jugar torneos sociales o entrenamientos exigentes, el cajón de 18 botes de 4 bolas (72 pelotas) es el formato más rentable en Amazon y te garantiza abrir bote nuevo cada semana sin disparar el presupuesto.",
+      "queryES": "Head Tour pelotas tenis cajon 18 botes",
+      "queryUS": "Head Tour tennis balls case"
+    },
+    {
+      "name": "Head Tour XT",
+      "badge": "Máximo control y tacto",
+      "bestFor": "Pistas duras rápidas, climas cálidos y jugadores que buscan precisión milimétrica.",
+      "stringOrGearType": "Pelota presurizada ITF con núcleo Impact (EN)Core",
+      "gaugeOrWeight": "58.0 g aprox. / Bote de 3 o 4 bolas",
+      "tensionOrSpec": "Control optimizado y menor altura de bote en pista rápida",
+      "priceRange": "6.5–8.5 € por bote / 90–115 € cajón 18 botes",
+      "keySpecs": [
+        "Tecnología Impact (EN)Core para un toque más blando y preciso",
+        "Menor velocidad de salida en pista dura respecto a la Head Tour estándar",
+        "Fieltro SmartOptik de alta densidad resistente a la abrasión",
+        "Homologada por la ITF para competición oficial"
+      ],
+      "pros": [
+        "Sensación muy controlada en el cordaje; ideal para pegadores con monofilamento",
+        "No se descontrola ni bota demasiado alto en verano sobre cemento o resina",
+        "Conserva un tacto consistente durante dos o tres partidos usando presurizador"
+      ],
+      "cons": [
+        "En invierno húmedo o tierra batida pesada puede sentirse algo lenta tras un set largo",
+        "Ligeramente más cara por cajón que la Head Tour estándar"
+      ],
+      "analysis": "La Head Tour XT nació específicamente para resolver la queja de muchos tenistas de pista rápida que encontraban la Head Tour demasiado viva al jugar con calor o sobre superficies de resina acrílica veloces. Gracias a una formulación de caucho modificada en su núcleo Impact (EN)Core, la Tour XT permanece una fracción de segundo más en el cordaje, ofreciendo un tacto más noble y un bote ligeramente más bajo y predecible. Esto se nota enseguida al restar primeros saques potentes o al ejecutar derechas cruzadas a máxima velocidad: la bola no sale disparada de forma errática. En pruebas de desgaste sobre pista dura, su fieltro se mantiene compacto sin pelarse prematuramente, convirtiéndose en una alternativa seria a las pelotas americanas clásicas para quienes juegan ligas en superficies rápidas.",
+      "queryES": "Head Tour XT pelotas tenis cajon",
+      "queryUS": "Head Tour XT tennis balls"
+    },
+    {
+      "name": "Wilson US Open",
+      "badge": "Referencia en pista dura",
+      "bestFor": "Jugadores de pista rápida que prefieren un fieltro premium tradicional y bote crujiente.",
+      "stringOrGearType": "Pelota presurizada de torneo Grand Slam",
+      "gaugeOrWeight": "57.5 g aprox. / Bote de 3 o 4 bolas",
+      "tensionOrSpec": "Fieltro tejido Tex/Tech Extra Duty o Regular Duty",
+      "priceRange": "7–9.5 € por bote / 95–125 € caja",
+      "keySpecs": [
+        "Pelota oficial del US Open con fieltro tejido de alta gama",
+        "Disponible en versión Extra Duty (pista dura) y Regular Duty (tierra/indoor)",
+        "Tacto seco, preciso y sonido muy definido en el impacto",
+        "Excelente consistencia de peso y redondez entre bolas del mismo bote"
+      ],
+      "pros": [
+        "Durabilidad sobresaliente del fieltro en cemento y resinas abrasivas",
+        "Velocidad de bola muy lineal y predecible en golpes planos",
+        "Fácil disponibilidad en cajas de 24 botes de 3 bolas en Amazon"
+      ],
+      "cons": [
+        "Precio por bote suele ser algo superior al de Head Tour",
+        "En tierra batida la versión Extra Duty acumula polvo y se vuelve pesada"
+      ],
+      "analysis": "Comparada directamente con la Head Tour XT, la Wilson US Open (especialmente en versión Extra Duty) ofrece una sensación ligeramente más seca y crujiente al impactar con el cordaje, algo que encanta a los jugadores de pista dura que golpean plano o con slice agresivo. Su fieltro tejido Tex/Tech resiste muy bien el desgaste de las superficies acrílicas sin abrirse demasiado rápido, aunque si juegas en tierra batida debes asegurarte de elegir la versión Regular Duty o decantarte por una pelota europea como Head Tour o Dunlop Fort. Frente al cajón de Head Tour, la Wilson US Open suele venir en cajas de 24 botes de 3 pelotas, lo que la hace muy popular en clubes de pista rápida y ligas de fin de semana.",
+      "queryES": "Wilson US Open pelotas tenis bote",
+      "queryUS": "Wilson US Open Extra Duty tennis balls"
+    },
+    {
+      "name": "Dunlop Fort All Court",
+      "badge": "Clásico europeo todo terreno",
+      "bestFor": "Tenistas de tierra batida y clubes tradicionales que buscan una pelota con peso y durabilidad.",
+      "stringOrGearType": "Pelota presurizada HD Core con fieltro Fluoro",
+      "gaugeOrWeight": "58.2 g aprox. / Bote metálico o plástico de 4 bolas",
+      "tensionOrSpec": "Núcleo HD de alta durabilidad y presión estable",
+      "priceRange": "7–9 € por bote / 95–115 € cajón 18 botes",
+      "keySpecs": [
+        "Núcleo HD Core para máxima consistencia de rebote",
+        "Fieltro tejido Fluoro resistente a la humedad de la tierra batida",
+        "Tacto sólido y ligeramente pesado muy apreciado en Europa",
+        "Aprobada por la ITF para todo tipo de superficies"
+      ],
+      "pros": [
+        "Aguanta partidos largos a tres sets sin perder redondez ni firmeza",
+        "Bote muy noble y poco errático en tierra batida irregular",
+        "No se vuelve excesivamente ligera cuando pierde algo de pelo"
+      ],
+      "cons": [
+        "Los primeros 15 minutos puede sentirse algo más dura para brazos sensibles",
+        "Menor visibilidad que el fieltro SmartOptik de Head bajo luz artificial pobre"
+      ],
+      "analysis": "La Dunlop Fort All Court es la gran rival histórica de la Head Tour en los clubes europeos de tierra batida. Mientras que la Head Tour ofrece una salida más viva y un color amarillo más brillante gracias a SmartOptik, la Dunlop Fort se caracteriza por una sensación ligeramente más pesada y compacta en el cordaje, ideal si buscas estabilidad contra el viento o juegas peloteos largos desde el fondo. Ambos modelos comparten el formato clásico de cajón de 18 botes de 4 pelotas, por lo que la decisión suele reducirse a preferencias de tacto: velocidad y visibilidad en la Head Tour, control contenido en la Head Tour XT o solidez clásica en la Dunlop Fort.",
+      "queryES": "Dunlop Fort All Court pelotas tenis cajon",
+      "queryUS": "Dunlop Fort All Court tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Head Tour vs Head Tour XT: diferencias reales en la pista",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten marca, homologación ITF y el llamativo fieltro amarillo SmartOptik, la Head Tour y la Head Tour XT responden de manera distinta en el golpeo. La Head Tour estándar tiene un caucho más reactivo que favorece una salida rápida tras el bote, haciéndola ideal para tierra batida, pistas lentas o mañanas frías de invierno donde cuesta mover la pelota.",
+        "La Head Tour XT incorpora la tecnología Impact (EN)Core, pensada para absorber parte de la energía en pistas duras rápidas o en verano con altas temperaturas. Al impactar, se nota un punto más blanda y menos saltarina, permitiendo que aceleres el brazo con confianza sin que la pelota se escape larga con facilidad."
+      ],
+      "bullets": [
+        "Elige Head Tour si juegas en tierra batida, indoor lento o clima frío (< 18 °C).",
+        "Elige Head Tour XT si juegas en pista dura rápida, resina acrílica o verano caluroso (> 25 °C).",
+        "Ambas mantienen una visibilidad excelente gracias al tratamiento óptico del fieltro."
+      ]
+    },
+    {
+      "heading": "Tecnología Encore y SmartOptik: qué aportan de verdad",
+      "level": 2,
+      "paragraphs": [
+        "Detrás de los nombres comerciales hay dos mejoras prácticas que se perciben partido tras partido. La tecnología Encore mezcla polímeros naturales y sintéticos en el núcleo de caucho para frenar la fuga microscópica de aire a través de la pared de la pelota. Esto no significa que la presión de ~14 PSI dure para siempre una vez abierto el bote, pero sí retrasa la pérdida de viveza entre el primer y el tercer set.",
+        "Por su parte, el fieltro SmartOptik utiliza un tinte de alta luminancia que refleja mejor la luz natural y los focos de pista. En clubes con iluminación mejorable o cuando juegas a última hora de la tarde, ese contraste extra ayuda a leer antes la rotación de la pelota y ajustar los pies con mayor precisión."
+      ],
+      "callout": {
+        "label": "Consejo de equipamiento",
+        "text": "Si sueles jugar solo un partido a la semana con cada bote de 4 pelotas, guarda las bolas inmediatamente al terminar en un presurizador regulado a 14–16 PSI. Así podrás reutilizar un bote de Head Tour o Tour XT durante 3 o 4 partidos manteniendo prácticamente intacto el bote inicial."
+      }
+    },
+    {
+      "heading": "Por qué comprar el cajón de 18 botes en Amazon sale mucho más a cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Comprar botes individuales en la recepción de un club o en tiendas deportivas suele costar entre 7.50 y 9.50 € por bote de 4 pelotas. En cambio, adquirir un cajón cerrado de 18 botes (72 pelotas en total) en Amazon suele situar el precio unitario entre 4.80 y 6.00 € por bote, generando un ahorro superior al 30 % en pocas semanas.",
+        "Además, los botes sellados de fábrica mantienen intacta su presurización durante más de un año si los almacenas en un lugar fresco y alejado de radiadores o del maletero del coche en pleno verano. Si juegas con un grupo habitual de cuatro personas para dobles o individuales, repartir un cajón de 18 botes garantiza pelotas nuevas y homogéneas toda la temporada."
+      ]
+    },
+    {
+      "heading": "Presión PSI, almacenamiento y cuándo jubilar tus pelotas",
+      "level": 2,
+      "paragraphs": [
+        "Todas las pelotas presurizadas salen de fábrica con una presión interna aproximada de 14 PSI (alrededor de 1 bar) dentro del bote sellado para equilibrar la presión exterior del envase. En el instante en que abres la anilla metálica, el aire empieza a escapar lentamente por los poros del caucho y, al mismo tiempo, los impactos contra el cordaje van ablandando la estructura.",
+        "Incluso con un buen presurizador, cuando el fieltro pierde su pelo y el caucho se vuelve blando al apretarlo con los dedos, la aerodinámica cambia y la pelota flota demasiado. En ese punto, conviene pasar las Head Tour o Tour XT jubiladas al cesto de entrenamiento de saques y abrir un bote nuevo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué modelo Head o rival elegir",
+    "paragraphs": [
+      "Si juegas principalmente en tierra batida, pistas de cemento lentas o durante todo el año en climas templados, el cajón de 18 botes de Head Tour es la compra más versátil, rápida y rentable que puedes hacer en Amazon.",
+      "Si tu superficie habitual es la pista dura rápida de resina, juegas con temperaturas altas o eres un pegador que busca sentir la bola un instante más en el cordaje para controlar mejor tus golpes, opta por la Head Tour XT. Y si buscas alternativas clásicas con fieltro ultrarresistente, tanto la Wilson US Open Extra Duty (en pista dura) como la Dunlop Fort All Court (en tierra) completan el podio de garantías."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Head Tour y Head Tour XT?",
+      "answer": "La Head Tour es una pelota más viva, rápida y con mayor altura de rebote, ideal para tierra batida, pistas lentas o clima frío. La Head Tour XT incorpora el núcleo Impact (EN)Core para ofrecer un tacto más suave, menor velocidad de salida y mayor control en pistas duras rápidas o días calurosos."
+    },
+    {
+      "question": "¿Cuántos partidos duran las pelotas Head Tour XT con buen bote?",
+      "answer": "Sin usar presurizador, ofrecen un rendimiento óptimo durante 1 o 2 partidos exigentes (entre 2 y 4 horas de juego), ya que pierden presión de forma natural tras abrir el bote. Si las guardas en un presurizador a 14–16 PSI al acabar cada sesión, pueden rendir a gran nivel durante 4 o 5 partidos antes de que el fieltro se desgaste."
+    },
+    {
+      "question": "¿Caducan los botes de pelotas si compro un cajón de 18 unidades?",
+      "answer": "No caducan a corto plazo siempre que el sello metálico del bote permanezca intacto y las guardes en un lugar seco a temperatura ambiente. Un cajón de 18 botes conserva su presión de fábrica sin problemas durante 12 a 24 meses, evitando dejarlos en maleteros expuestos al calor extremo."
+    },
+    {
+      "question": "¿Es mejor el bote de 3 o de 4 pelotas?",
+      "answer": "En España y gran parte de Europa el estándar de club y cajón de 18 botes es el bote de 4 pelotas, que agiliza los partidos al tener siempre bolas de reserva en los bolsillos. En Estados Unidos y en algunas ligas de pista dura es más común el bote de 3 pelotas (cajas de 24 botes). La pelota interior es exactamente la misma."
+    }
+  ],
+  "relatedSlugs": [
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "pelotas-presurizadas-vs-sin-presion-diferencias",
+    "mejores-pelotas-tenis-bote-cajon",
+    "mejores-presurizadores-pelotas-tenis"
+  ],
+  "wordCount": 2291,
+  "readTime": "11 min de lectura"
+}

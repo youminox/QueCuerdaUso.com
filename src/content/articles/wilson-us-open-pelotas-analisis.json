@@ -1,0 +1,269 @@
+{
+  "id": 27,
+  "slug": "wilson-us-open-pelotas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Wilson US Open Extra Duty y Regular Duty: análisis y durabilidad real",
+  "metaDescription": "Revisamos la pelota oficial del US Open disponible en Amazon: calidad del fieltro Tex/Tech, respuesta rápida en pista dura y cuándo elegir Regular Duty.",
+  "primaryKeyword": "wilson us open pelotas tenis analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Wilson US Open Extra Duty",
+    "Wilson US Open Regular Duty",
+    "Head Tour",
+    "Dunlop Fort All Court"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Pelotas presurizadas oficiales Grand Slam",
+    "recommendedTension": "Presión ~14 PSI | Extra Duty vs Regular Duty",
+    "gaugeOrWeight": "56.0–59.4 g | Fieltro tejido Tex/Tech",
+    "playerLevel": "Jugadores de pista dura, tierra e indoor"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Wilson US Open son una de las pelotas más consistentes del mercado gracias a su fieltro tejido Tex/Tech de alta densidad. Elige la versión Extra Duty (letras negras en el bote) si juegas en pista dura, cemento o resina acrílica para evitar que se pele rápido; opta por la Regular Duty (letras rojas) si juegas en tierra batida o pista cubierta (indoor), donde un fieltro más compacto evita que la bola se vuelva pesada.",
+  "comparisonTable": {
+    "caption": "Comparativa de Wilson US Open Extra Duty / Regular Duty y sus alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de fieltro",
+      "Superficie óptima",
+      "Respuesta y bote",
+      "Durabilidad",
+      "Formato habitual"
+    ],
+    "rows": [
+      [
+        "Wilson US Open Extra Duty",
+        "Tex/Tech grueso (letras negras)",
+        "Pista dura / cemento / resina",
+        "Rápido, firme y lineal",
+        "Muy alta en pista dura",
+        "Bote 3/4 y caja 24 botes"
+      ],
+      [
+        "Wilson US Open Regular Duty",
+        "Tex/Tech fino (letras rojas)",
+        "Tierra batida / indoor / moqueta",
+        "Vivo y ágil en pistas lentas",
+        "Alta en tierra batida",
+        "Bote 3/4 y caja 24 botes"
+      ],
+      [
+        "Head Tour",
+        "SmartOptik alta visibilidad",
+        "Tierra batida y pista media",
+        "Muy vivo desde el primer juego",
+        "Alta (núcleo Encore)",
+        "Bote 4 y cajón 18 botes"
+      ],
+      [
+        "Dunlop Fort All Court",
+        "Fluoro Cloth tejido",
+        "Todo tipo de pistas (tierra)",
+        "Pesado, sólido y constante",
+        "Muy alta",
+        "Bote 4 y cajón 18 botes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wilson US Open Extra Duty",
+      "badge": "Hero: reina de pista dura",
+      "bestFor": "Tenistas de pista dura, cemento poroso y canchas rápidas que exigen durabilidad de fieltro.",
+      "stringOrGearType": "Pelota presurizada ITF con fieltro tejido Tex/Tech reforzado",
+      "gaugeOrWeight": "57.5 g aprox. / Bote de 3 o 4 bolas",
+      "tensionOrSpec": "Presión ~14 PSI | Homologación ITF y USTA",
+      "priceRange": "7–9.5 € por bote / 95–125 € caja",
+      "keySpecs": [
+        "Fieltro tejido Tex/Tech Extra Duty diseñado contra la abrasión del cemento",
+        "Pelota oficial del US Open desde hace más de cuatro décadas",
+        "Bote nítido, predecible y con mínima dispersión entre pelotas",
+        "Identificación rápida por el logotipo en letras negras"
+      ],
+      "pros": [
+        "Resiste partidos intensos en pista dura sin quedarse calva en el primer set",
+        "Sensación crujiente y limpia al impactar con cordajes de poliéster",
+        "Trayectoria muy estable en golpes planos y saques potentes"
+      ],
+      "cons": [
+        "Si la usas en tierra batida húmeda, el fieltro grueso atrapa polvo y se vuelve lenta",
+        "Precio ligeramente superior por bote frente a pelotas de gama club"
+      ],
+      "analysis": "La Wilson US Open Extra Duty es el estándar contra el que se miden todas las pelotas de pista dura. Lo primero que sorprende al abrir un bote es la homogeneidad: las tres o cuatro pelotas tienen exactamente el mismo sonido, el mismo peso y la misma altura de bote desde el primer peloteo. Su fieltro tejido Tex/Tech presenta un entramado más denso y grueso que el de las pelotas recreativas, lo que frena la abrasión brutal que sufren las bolas en cemento o pistas acrílicas con arena. En pista, ofrece una respuesta viva y firme, sin resultar incontrolable: cuando aceleras con la derecha o buscas un primer saque plano a la T, la bola mantiene su línea con total fidelidad. Para jugadores habituales de pista rápida, comprar la caja cerrada en Amazon garantiza consistencia de torneo durante meses.",
+      "queryES": "Wilson US Open Extra Duty pelotas tenis",
+      "queryUS": "Wilson US Open Extra Duty tennis balls"
+    },
+    {
+      "name": "Wilson US Open Regular Duty",
+      "badge": "Especial tierra e indoor",
+      "bestFor": "Jugadores de tierra batida (polvo de ladrillo) y pistas cubiertas de moqueta o madera.",
+      "stringOrGearType": "Pelota presurizada ITF con fieltro tejido Tex/Tech compacto",
+      "gaugeOrWeight": "57.2 g aprox. / Bote de 3 o 4 bolas",
+      "tensionOrSpec": "Fieltro menos esponjoso para evitar acumulación de polvo",
+      "priceRange": "7–9.5 € por bote / 95–125 € caja",
+      "keySpecs": [
+        "Fieltro Tex/Tech de pelo más corto y tejido apretado (letras rojas)",
+        "Evita que el polvo de ladrillo se incruste y ralentice el vuelo",
+        "Menor resistencia aerodinámica en pistas cubiertas rápidas",
+        "Misma calidad de núcleo de caucho que la versión Extra Duty"
+      ],
+      "pros": [
+        "Mantiene la velocidad de pelota intacta durante sets largos en tierra batida",
+        "No se esponja en exceso ni se vuelve pesada para el brazo al tercer set",
+        "Excelente tacto en dejadas y ángulos cortos sobre polvo de ladrillo"
+      ],
+      "cons": [
+        "Si la llevas a una pista de cemento abrasivo, el fieltro se desgasta rápido",
+        "Menos stock en cajas grandes en algunos vendedores de España frente a Extra Duty"
+      ],
+      "analysis": "Muchos compradores en Amazon no reparan en la diferencia entre las letras negras (Extra Duty) y las letras rojas (Regular Duty) de la Wilson US Open, y sin embargo esa distinción cambia por completo la experiencia en tierra batida o pista cubierta. La Regular Duty utiliza un fieltro Tex/Tech con fibra ligeramente más corta y compacta. Gracias a ello, cuando juegas en polvo de ladrillo no atrapa tanta arcilla ni humedad entre los pelos, evitando que la pelota acabe pesando varios gramos más y fatigando tu hombro al final del partido. En pistas indoor de moqueta o resina lisa, donde la fricción con el suelo es menor, la Regular Duty conserva una velocidad limpia y ágil sin volverse esponjosa. Si alternas superficies, merece la pena tener claro qué bote metes en el raquetero.",
+      "queryES": "Wilson US Open Regular Duty pelotas tenis",
+      "queryUS": "Wilson US Open Regular Duty tennis balls"
+    },
+    {
+      "name": "Head Tour",
+      "badge": "Alternativa rápida europea",
+      "bestFor": "Quienes buscan máxima visibilidad bajo focos y formato cajón de 18 botes de 4 bolas.",
+      "stringOrGearType": "Pelota presurizada ITF con núcleo Encore y fieltro SmartOptik",
+      "gaugeOrWeight": "57.7 g aprox. / Bote de 4 bolas",
+      "tensionOrSpec": "Alta visibilidad SmartOptik y bote enérgico",
+      "priceRange": "6–8 € por bote / 85–105 € cajón 18 botes",
+      "keySpecs": [
+        "Tecnología Encore para retener la presión interna más tiempo",
+        "Fieltro amarillo SmartOptik de alta luminancia en luz artificial",
+        "Muy popular en ligas europeas de club y tierra batida",
+        "Precio muy competitivo al comprar el cajón de 18 botes"
+      ],
+      "pros": [
+        "Suele ser más económica por pelota en cajones de 18x4 en Amazon España",
+        "Visibilidad superior en pistas exteriores al anochecer",
+        "Salida de bola rápida ideal para pistas lentas o mañanas frías"
+      ],
+      "cons": [
+        "El fieltro aguanta algo menos que la US Open Extra Duty en cemento muy áspero",
+        "Tacto un punto más elástico y menos seco que la Wilson"
+      ],
+      "analysis": "Si comparas la Wilson US Open con la Head Tour, la principal diferencia está en el carácter del fieltro y en el formato de compra más habitual en Europa. Mientras que la Wilson US Open Extra Duty brilla por la resistencia brutal de su tejido en pistas duras norteamericanas o resinas abrasivas, la Head Tour destaca por su visibilidad SmartOptik y por encontrarse muy fácilmente en cajones de 18 botes de 4 pelotas a un precio por unidad más contenido. En pista, la Head Tour se siente ligeramente más viva desde el primer peloteo en tierra batida fría, mientras que la Wilson US Open ofrece ese tacto crujiente y lineal que prefieren los especialistas en pista dura.",
+      "queryES": "Head Tour pelotas tenis cajon 18 botes",
+      "queryUS": "Head Tour tennis balls case"
+    },
+    {
+      "name": "Dunlop Fort All Court",
+      "badge": "Solidez clásica en tierra",
+      "bestFor": "Jugadores de club en tierra batida que priorizan peso de bola y durabilidad extrema.",
+      "stringOrGearType": "Pelota presurizada HD Core con fieltro Fluoro",
+      "gaugeOrWeight": "58.2 g aprox. / Bote de 4 bolas",
+      "tensionOrSpec": "Núcleo HD de alta consistencia",
+      "priceRange": "7–9 € por bote / 95–115 € cajón 18 botes",
+      "keySpecs": [
+        "Núcleo HD Core desarrollado para mantener el bote uniforme",
+        "Fieltro Fluoro resistente a humedad y tierra batida",
+        "Tacto sólido y ligeramente pesado muy valorado en Europa",
+        "Disponible en botes clásicos de 4 pelotas y cajones de 18"
+      ],
+      "pros": [
+        "Excelente estabilidad en días de viento frente a pelotas más ligeras",
+        "Aguanta partidos largos sin perder firmeza estructural",
+        "Referencia histórica en torneos de tierra batida"
+      ],
+      "cons": [
+        "Puede sentirse algo dura durante los primeros 10 minutos de calentamiento",
+        "No es tan rápida en pista dura como la Wilson US Open Extra Duty"
+      ],
+      "analysis": "La Dunlop Fort All Court representa la escuela opuesta a la Wilson US Open Extra Duty en cuanto a sensaciones: es una pelota más pesada y compacta en el impacto, diseñada originalmente para soportar partidos largos sobre tierra batida y hierba sin desinflarse ni perder redondez. Si juegas habitualmente en polvo de ladrillo y buscas una alternativa a la Wilson US Open Regular Duty, la Dunlop Fort ofrece una estabilidad excelente contra el viento y un rebote muy noble en botes irregulares. Por el contrario, si tu superficie es la pista dura de cemento o resina, la Wilson US Open Extra Duty resulta claramente más ágil, crujiente y específica para ese tipo de pista.",
+      "queryES": "Dunlop Fort All Court pelotas tenis cajon",
+      "queryUS": "Dunlop Fort All Court tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Extra Duty frente a Regular Duty: por qué el color de las letras importa",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al pedir pelotas Wilson US Open por internet es elegir el primer bote que aparece sin mirar si corresponde a Extra Duty o Regular Duty. Aunque por fuera parecen casi idénticas, la versión Extra Duty lleva el texto en negro y monta un fieltro Tex/Tech más grueso y mullido para resistir la lija que supone una pista dura de cemento o resina acrílica.",
+        "La versión Regular Duty se identifica por las letras rojas en el bote y utiliza un fieltro más fino y compacto. Si juegas en tierra batida o pista cubierta con una Extra Duty, el polvo de ladrillo se incrustará en el pelo largo y la pelota se volverá pesada y lenta en veinte minutos. Y si usas una Regular Duty en cemento abrasivo, la dejarás lisa antes de terminar el segundo set."
+      ],
+      "bullets": [
+        "Letras negras (Extra Duty): pista dura, cemento poroso, Quick y resinas acrílicas.",
+        "Letras rojas (Regular Duty): tierra batida (polvo de ladrillo), indoor y moqueta.",
+        "También existe versión High Altitude (letras verdes) específica para ciudades por encima de 1.200 metros de altitud."
+      ]
+    },
+    {
+      "heading": "Calidad del fieltro Tex/Tech y consistencia de presión ITF",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que la Wilson US Open mantiene su estatus en el circuito profesional desde 1979 es la calidad de su fieltro tejido (woven felt) fabricado por Tex/Tech. A diferencia de los fieltros punzonados (needle felt) de las pelotas baratas de entrenamiento, el tejido entrelazado resiste mucho mejor el cizallamiento que provocan los cordajes de poliéster con aristas al golpear con mucho topspin.",
+        "En cuanto a la presión interna, cada bote sale sellado con aproximadamente 14 PSI de acuerdo con la normativa ITF. Al abrir el envase metálico, las pelotas ofrecen un bote vivo y predecible sin esas diferencias molestas entre bolas blandas y duras dentro del mismo tubo que a veces aparecen en marcas económicas."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "En pistas duras de cemento muy áspero, la Wilson US Open Extra Duty se esponja ligeramente durante los primeros 15 minutos hasta alcanzar su vuelo ideal. No bajes la tensión de tu raqueta solo por ese primer contacto: a partir del cuarto juego su aerodinámica se estabiliza por completo."
+      }
+    },
+    {
+      "heading": "Durabilidad real en pista: cuántos partidos aguanta un bote",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones de partido exigente sobre pista dura, un bote de Wilson US Open Extra Duty ofrece su máximo rendimiento durante un partido completo de dos horas o dos partidos cortos de intensidad media. El fieltro Tex/Tech aguanta sorprendentemente bien sin abrirse costuras ni quedarse calvo, incluso frente a saques planos a más de 180 km/h.",
+        "Aun así, como toda pelota presurizada de competición, la pérdida de presión interna empieza desde el momento en que abres la tapa. Si juegas partidos amistosos una o dos veces por semana y guardas las bolas al terminar en un presurizador regulado a 14–16 PSI, puedes alargar su vida útil de calidad hasta 4 partidos antes de pasarlas al cesto de entrenamiento."
+      ]
+    },
+    {
+      "heading": "Botes de 3 o 4 pelotas y cajas de 24: qué formato comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon encontrarás las Wilson US Open principalmente en packs de 2 o 4 botes (de 3 o 4 pelotas cada uno) y en cajas completas de 24 botes de 3 pelotas (72 bolas en total) o 18 botes de 4 pelotas según el distribuidor. El bote de 4 pelotas resulta más cómodo para partidos de club porque permite guardar dos bolas en el bolsillo y dejar dos en el lado opuesto sin interrumpir el ritmo.",
+        "Si juegas al menos una vez por semana en pista dura, comprar la caja cerrada reduce el coste por bote entre un 25 % y un 35 % respecto a comprarlo suelto en clubes. Al estar sellados herméticamente, los botes cerrados mantienen intacta su presión durante más de un año en un lugar fresco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo elegir Wilson US Open",
+    "paragraphs": [
+      "Si tu superficie principal es la pista dura de cemento o resina y buscas una pelota rápida, precisa y con el mejor fieltro anti-abrasión del mercado, la Wilson US Open Extra Duty (letras negras) es una apuesta segura tanto en botes sueltos como en caja.",
+      "Si juegas en tierra batida o pista cubierta, asegúrate de seleccionar la versión Regular Duty (letras rojas), o valora alternativas de club europeo en formato 18x4 como la Head Tour (más viva y brillante) o la Dunlop Fort All Court (más pesada y sólida)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Wilson US Open Extra Duty y Regular Duty?",
+      "answer": "La Extra Duty (letras negras) lleva un fieltro Tex/Tech más grueso y resistente pensado para pistas duras de cemento o resina, donde la abrasión es muy alta. La Regular Duty (letras rojas) tiene un fieltro más fino y compacto para tierra batida o pistas cubiertas, evitando que atrape polvo y se vuelva pesada."
+    },
+    {
+      "question": "¿Sirven las Wilson US Open Extra Duty para tierra batida?",
+      "answer": "Se pueden usar de forma puntual, pero no es lo ideal. En tierra batida, especialmente si está algo húmeda, el fieltro grueso de la Extra Duty absorbe polvo de ladrillo, gana peso y vuelve el juego más lento tras pocos juegos. Para tierra es mucho mejor la versión Regular Duty o pelotas como Head Tour o Dunlop Fort."
+    },
+    {
+      "question": "¿Cuánto duran las pelotas Wilson US Open antes de perder el bote?",
+      "answer": "En un partido intenso de pista dura mantienen su presión y tacto óptimo durante 2 a 3 horas de juego. Si al terminar cada sesión las guardas en un presurizador a 14–16 PSI, el fieltro Tex/Tech aguanta en muy buen estado para 3 o 4 partidos completos."
+    },
+    {
+      "question": "¿Son iguales las pelotas del bote de 3 que las del bote de 4?",
+      "answer": "Sí, la pelota interior es exactamente idéntica en peso, núcleo, presión PSI y fieltro Tex/Tech. La única diferencia es el formato de envasado: en Estados Unidos predomina el tubo de 3 pelotas (cajas de 24 botes) y en España y Europa es muy habitual el tubo de 4 pelotas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "mejores-pelotas-tenis-bote-cajon",
+    "mejores-presurizadores-pelotas-tenis",
+    "head-tour-xt-pelotas-analisis"
+  ],
+  "wordCount": 2289,
+  "readTime": "11 min de lectura"
+}

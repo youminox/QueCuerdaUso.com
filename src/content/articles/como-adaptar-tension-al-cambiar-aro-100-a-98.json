@@ -1,0 +1,193 @@
+{
+  "id": 151,
+  "slug": "como-adaptar-tension-al-cambiar-aro-100-a-98",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Cómo ajustar tu cordaje y tensión al cambiar de aro 100 a aro 98",
+  "metaDescription": "Regla exacta de reducción de kilos y calibre para compensar las cuerdas más cortas del aro 98 y no perder profundidad.",
+  "primaryKeyword": "adaptar tension cambiar raqueta aro 100 a 98",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Blade 98 16x19",
+    "Head Radical MP",
+    "Yonex PolyTour Pro 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Transición de aro 100 a 98 sq in",
+    "recommendedTension": "Bajar 1–2 kg (2–4 lbs)",
+    "gaugeOrWeight": "1.20–1.25 mm en aro 98",
+    "playerLevel": "Intermedio avanzado a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al pasar de una raqueta de aro 100 a una de aro 98 debes bajar la tensión entre 1 y 2 kg (2 a 4 lbs) y, si usabas un calibre grueso como 1.30 mm, reducirlo a 1.25 mm o 1.20 mm. Un aro 98 tiene cuerdas más cortas y un patrón más cerrado que ofrecen mayor control de serie, por lo que mantener la tensión antigua dejaría la cama de cuerdas demasiado rígida y corta.",
+  "products": [
+    {
+      "name": "Wilson Blade 98 16x19",
+      "badge": "Referencia clásica en aro 98",
+      "bestFor": "Jugadores con swing completo que buscan control, sensación conectada y precisión desde el fondo",
+      "stringOrGearType": "Raqueta de competición de grafito trenzado con perfil fino",
+      "gaugeOrWeight": "305 g sin encordar / Aro 98 sq in (632 cm²)",
+      "tensionOrSpec": "21–24 kg recomendados en poliéster / Patrón 16x19",
+      "priceRange": "230–270 €/$",
+      "keySpecs": [
+        "Aro compacto de 98 pulgadas cuadradas con gran precisión direccional",
+        "Perfil fino de 20,6 mm que aporta flexión y tacto clásico",
+        "Peso de 305 g estable ante bolas rápidas",
+        "Patrón 16x19 que equilibra control y acceso al liftado"
+      ],
+      "pros": [
+        "Control quirúrgico para atacar líneas sin miedo a pasarse",
+        "Excelente sensación en la mano en voleas y dejadas",
+        "Gran estabilidad torsional si impactas limpio"
+      ],
+      "cons": [
+        "Exige mejor juego de pies y técnica que un aro 100",
+        "Se siente corta de potencia si se encuerda por encima de 24 kg en poliéster"
+      ],
+      "analysis": "La Wilson Blade 98 16x19 es la transición más habitual para quienes dejan una Babolat Pure Drive o Pure Aero de aro 100 buscando más control. Sin embargo, muchos jugadores cometen el error de montar en ella su mismo cordaje de 1.30 mm a 24 kg. Debido a su perfil fino y cabeza más compacta, esa configuración vuelve la raqueta excesivamente exigente. Al bajar a 21–22 kg con un calibre 1.25 mm, la Blade 98 cobra vida, recupera profundidad fácil y mantiene intacta su precisión.",
+      "queryES": "Wilson Blade 98 16x19 raqueta tenis",
+      "queryUS": "Wilson Blade 98 16x19 tennis racquet"
+    },
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Poliéster ideal para aro 98",
+      "bestFor": "Jugadores en transición a aro 98 que buscan salida lineal y confort en tensiones bajas",
+      "stringOrGearType": "Monofilamento de poliéster de sección redonda",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs) en aro 98",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Calibre 1.25 mm que compensa la menor apertura del aro 98",
+        "Elasticidad suave que amplía el punto dulce efectivo",
+        "Buena retención de tensión en rangos bajos (20–22 kg)",
+        "Tacto homogéneo y poco agresivo con el codo"
+      ],
+      "pros": [
+        "Ayuda a encontrar profundidad sin forzar el brazo",
+        "No resulta excesivamente rígido en marcos compactos",
+        "Muy predecible en golpes planos y liftados"
+      ],
+      "cons": [
+        "No tiene la mordida extrema de un cordaje con aristas",
+        "Requiere reencordar cada 12–15 horas para mantener el punto dulce vivo"
+      ],
+      "analysis": "En un aro 98, el Yonex PolyTour Pro 1.25 brilla especialmente cuando se encuerda en el rango de 21 a 22 kg (46–48 lbs). Su respuesta elástica suaviza el impacto en los golpes ligeramente descentrados hacia la punta del aro, evitando esa sensación de tabla que provocan los poliésteres más secos al reducir el tamaño de la cabeza.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un aro 98 se siente mucho más rígido a la misma tensión",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un aro 100 (645 cm²) y un aro 98 (632 cm²) puede parecer pequeña sobre el papel —apenas un 2 % de superficie—, pero en términos de física de cuerdas el cambio es notable. Al reducirse el tamaño del óvalo, tanto las cuerdas verticales como las horizontales son más cortas, y la distancia entre cuerdas en el centro del punto dulce suele ser algo más estrecha.",
+        "Una cuerda más corta, sometida a los mismos kilos de tensión, se estira menos en milímetros cuando impacta la pelota. Como resultado, el efecto trampolín disminuye bruscamente, el ángulo de lanzamiento baja y la raqueta se siente bastante más dura. Si vienes de encordar tu aro 100 a 24 kg y pones exactamente 24 kg en tu nueva aro 98, sentirás que tus pelotas caen cortas en el cuadro de saque y que el impacto vibra más."
+      ],
+      "callout": {
+        "label": "Regla de oro de transición",
+        "text": "Por cada paso que bajes en tamaño de aro (de 100 a 98) o cierres el patrón (de 16x19 a 18x20), resta entre 1 y 1,5 kg de tensión en tu máquina de encordar para conservar la misma profundidad de bola."
+      }
+    },
+    {
+      "heading": "Cómo ajustar calibre y tipo de cuerda según tu nuevo marco",
+      "level": 2,
+      "paragraphs": [
+        "Además de bajar la tensión, el cambio de aro 100 a 98 es el momento ideal para revisar el grosor del cordaje. En un aro 100 abierto, muchos jugadores utilizan calibres de 1.25 mm o 1.30 mm porque buscan frenar la potencia extra del marco y evitar roturas rápidas. En un aro 98, donde el patrón suele ser más compacto y la cuerda sufre menos desplazamiento lateral, un calibre 1.30 mm suele sentirse apagado y pesado.",
+        "Pasar a un calibre 1.25 mm o incluso 1.20 mm devuelve la viveza al encordado, mejora el agarre sobre el fieltro de la pelota para no perder liftado y amplía ligeramente la zona dulce. Si vienes de un poliéster muy rígido, también es recomendable probar un co-poliéster más elástico o un híbrido."
+      ],
+      "table": {
+        "caption": "Tabla de conversión práctica al pasar de aro 100 a aro 98",
+        "headers": [
+          "Configuración en Aro 100",
+          "Ajuste recomendado en Aro 98 (16x19)",
+          "Ajuste recomendado en Aro 98 (18x20)",
+          "Objetivo del cambio"
+        ],
+        "rows": [
+          [
+            "Poliéster 1.25 mm a 24 kg",
+            "Poliéster 1.25 mm a 22–22,5 kg",
+            "Poliéster 1.20 mm a 21–21,5 kg",
+            "Mantener profundidad y confort"
+          ],
+          [
+            "Poliéster 1.30 mm a 23 kg",
+            "Poliéster 1.25 mm a 21,5–22 kg",
+            "Poliéster 1.20 mm a 20,5–21 kg",
+            "Ganar salida de bola y efecto"
+          ],
+          [
+            "Multifilamento 1.30 mm a 25 kg",
+            "Multifilamento 1.30 mm a 23,5 kg",
+            "Multifilamento 1.25 mm a 22,5–23 kg",
+            "Conservar el punto dulce amplio"
+          ],
+          [
+            "Híbrido a 23 / 24 kg",
+            "Híbrido a 21,5 / 22,5 kg",
+            "Híbrido calibre fino a 21 / 22 kg",
+            "Equilibrar control y sensibilidad"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El papel del patrón de encordado (16x19 frente a 18x20) y el perfil",
+      "level": 2,
+      "paragraphs": [
+        "No todos los aros 98 se comportan igual. Si pasas de una Babolat Pure Drive 100 (perfil ancho y rígido) a una Yonex EZONE 98 o Head Extreme Tour 98, el salto es moderado porque mantienen cierta potencia de marco. En ese caso, bajar 1 o 1,5 kg suele ser suficiente.",
+        "En cambio, si pasas a una raqueta de control puro con perfil fino (20–21 mm) y patrón cerrado 18x20 —como una Wilson Blade 98 18x20 o Head Prestige—, la pérdida de potencia gratuita es mucho mayor. Aquí conviene bajar 2 kg completos respecto a tu aro 100 y utilizar un calibre fino (1.20 mm) para que la pelota salga con peso y no te veas obligado a forzar el hombro."
+      ],
+      "bullets": [
+        "Bajar 1 kg si pasas de aro 100 potente a aro 98 potente (ej. EZONE 100 a EZONE 98).",
+        "Bajar 1,5 a 2 kg si pasas a un aro 98 clásico de perfil fino (ej. Blade 98 o Radical MP).",
+        "Prueba primero un solo encordado con tu nueva configuración antes de comprar una bobina entera."
+      ]
+    },
+    {
+      "heading": "Errores típicos durante las primeras semanas con aro 98",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al estrenar un aro 98 es culpar a la raqueta de falta de potencia o de molestias en el codo durante la primera semana, cuando el problema real es haberla encordado con la misma tensión que la raqueta anterior. Tampoco es buena idea cambiar al mismo tiempo de raqueta, de marca de cordaje y de tensión, porque no sabrás qué variable está funcionando y cuál no.",
+        "Lo más inteligente es mantener exactamente el mismo modelo de cuerda que ya conoces bien en tu aro 100, bajar 1,5 kg la tensión en la primera prueba y evaluar durante tres o cuatro partidos cómo responde en profundidad, saque y volea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si bajo 2 kg en un aro 98 no perderé el control que estoy buscando?",
+      "answer": "No. La propia geometría más compacta del aro 98 y su perfil normalmente más fino ya aportan un extra notable de control y precisión respecto a un aro 100. Bajar 1,5 o 2 kg solo evita que el encordado se vuelva una tabla inerte y te permite conservar el punto dulce activo."
+    },
+    {
+      "question": "¿Es obligatorio bajar a calibre 1.20 mm en un aro 98?",
+      "answer": "No es obligatorio si tienes un patrón 16x19 y pegas muy fuerte o rompes cuerdas rápido; en ese caso el 1.25 mm sigue siendo el estándar más equilibrado. El calibre 1.20 mm es especialmente recomendable si eliges un patrón cerrado 18x20 o si notas que te cuesta generar efecto."
+    },
+    {
+      "question": "¿Puedo encordar un aro 98 a 19–20 kg con poliéster?",
+      "answer": "Sí, cada vez más jugadores de club y competición encuerdan aros 98 entre 19 y 21 kg con monofilamentos de poliéster modernos. A esas tensiones bajas, el punto dulce se amplía muchísimo, el brazo sufre menos y el control sigue siendo excelente gracias al tamaño compacto del aro."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "cabeza-isometrica-yonex-vs-ovalada-tradicional",
+    "mejores-raquetas-tenis-nivel-intermedio",
+    "mejores-raquetas-tenis-principiantes"
+  ],
+  "wordCount": 1454,
+  "readTime": "7 min de lectura"
+}

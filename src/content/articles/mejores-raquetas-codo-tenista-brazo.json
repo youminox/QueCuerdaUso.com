@@ -1,0 +1,286 @@
+{
+  "id": 67,
+  "slug": "mejores-raquetas-codo-tenista-brazo",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "raquetas-de-tenis",
+  "title": "Mejores raquetas de tenis para evitar el codo de tenista (baja rigidez)",
+  "metaDescription": "Selección de marcos flexibles (RA < 62) y con tecnologías de amortiguación real en Amazon como Wilson Clash 100, Head Gravity MP y Yonex Percept.",
+  "primaryKeyword": "mejores raquetas para codo de tenista",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Clash 100",
+    "Head Gravity MP",
+    "Head Speed MP",
+    "Yonex EZONE 100",
+    "Wilson Blade 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Raquetas confortables / Anti-epicondilitis",
+    "recommendedTension": "19–23 kg (42–51 lbs) con multifilamento o híbrido",
+    "gaugeOrWeight": "295–300 g / Rigidez baja (57–64 RA)",
+    "playerLevel": "Intermedio a avanzado con molestias de brazo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Wilson Clash 100 v2 es la raqueta número uno para proteger el codo gracias a su rigidez ultrabaja (57 RA) sin perder potencia. Si prefieres una sensación más tradicional con gran punto dulce, la Head Gravity MP (59 RA) y la Wilson Blade 100 (60 RA) filtran eficazmente las vibraciones, mientras que la Head Speed MP y la Yonex EZONE 100 ofrecen amortiguación extra con mayor salida de bola.",
+  "comparisonTable": {
+    "caption": "Comparativa de raquetas recomendadas para prevenir y aliviar el codo de tenista",
+    "headers": [
+      "Modelo",
+      "Rigidez (RA)",
+      "Peso sin encordar",
+      "Cabeza",
+      "Tecnología clave de confort"
+    ],
+    "rows": [
+      [
+        "Wilson Clash 100 v2",
+        "57 RA",
+        "295 g",
+        "100 in²",
+        "FORTYFIVE° (flexión vertical y horizontal)"
+      ],
+      [
+        "Head Gravity MP Auxetic",
+        "59 RA",
+        "295 g",
+        "100 in²",
+        "Forma lágrima + perfil fino 22 mm + Auxetic"
+      ],
+      [
+        "Wilson Blade 100 v9",
+        "60 RA",
+        "300 g",
+        "100 in²",
+        "Perfil fino 22 mm + StableFeel"
+      ],
+      [
+        "Head Speed MP Auxetic",
+        "62 RA",
+        "300 g",
+        "100 in²",
+        "Equilibrio polivalente + puente Auxetic"
+      ],
+      [
+        "Yonex EZONE 100",
+        "67 RA (amortiguada)",
+        "300 g",
+        "100 in²",
+        "VDM en el puño + aro isométrico amplio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wilson Clash 100 v2",
+      "badge": "Referencia absoluta para el codo",
+      "bestFor": "Jugadores que sufren epicondilitis o molestias en muñeca y hombro y buscan máxima flexión sin perder profundidad.",
+      "stringOrGearType": "Raqueta de grafito ultraflexible FORTYFIVE°",
+      "gaugeOrWeight": "295 g sin encordar / Aro 100 in² / Balance 310 mm",
+      "tensionOrSpec": "20–23 kg (44–51 lbs) con multifilamento o poliéster blando",
+      "priceRange": "190–245 € / 229–259 $",
+      "keySpecs": [
+        "Índice de rigidez excepcionalmente bajo (57 RA)",
+        "Balance hacia el puño (310 mm) muy fácil de mover",
+        "Construcción FORTYFIVE° que flexiona en todos los ángulos",
+        "Punto dulce ampliado en la zona superior del aro v2"
+      ],
+      "pros": [
+        "Absorbe el choque del impacto mejor que casi cualquier marco del mercado",
+        "Pese a ser tan flexible, genera buena potencia y efecto",
+        "Muy maniobrable en voleas y defensa por su balance de 310 mm"
+      ],
+      "cons": [
+        "Sensación ligeramente amortiguada que resta algo de tacto clásico",
+        "Puede sentirse menos precisa en golpes planos muy agresivos"
+      ],
+      "analysis": "La Wilson Clash 100 v2 revolucionó el mercado demostrando que una raqueta flexible no tiene por qué quedarse corta de potencia. Con una rigidez de apenas 57 RA —cuando la mayoría de raquetas de aro 100 superan los 66–70 RA—, el marco se deforma suavemente en el momento del impacto para disipar las frecuencias agudas que inflaman los tendones extensores del antebrazo. Su balance bajo a 310 mm permite acelerar la cabeza sin forzar la muñeca en golpes tardíos. Si vienes de una lesión de codo de tenista, combinar la Clash 100 v2 con un multifilamento o un híbrido suave supone el alivio más inmediato que puedes encontrar.",
+      "queryES": "Wilson Clash 100 v2 raqueta tenis",
+      "queryUS": "Wilson Clash 100 v2 tennis racket"
+    },
+    {
+      "name": "Head Gravity MP",
+      "badge": "Gran punto dulce y tacto limpio",
+      "bestFor": "Tenistas de nivel intermedio-avanzado que buscan un marco blando (59 RA) con sensación conectada y amplio sweetspot.",
+      "stringOrGearType": "Raqueta de grafito Auxetic de perfil fino",
+      "gaugeOrWeight": "295 g sin encordar / Aro 100 in² / Patrón 16x20",
+      "tensionOrSpec": "20–23 kg (44–51 lbs) con cuerda elástica o poliéster fino",
+      "priceRange": "185–230 € / 219–249 $",
+      "keySpecs": [
+        "Rigidez baja (59 RA) y perfil constante delgado de 22 mm",
+        "Cabeza redondeada que ensancha la zona de impacto arriba",
+        "Patrón 16x20 que aporta control extra sin endurecer",
+        "Tecnología Auxetic para suavizar impactos descentrados"
+      ],
+      "pros": [
+        "Punto dulce enorme en la parte superior donde suelen golpear los jugadores modernos",
+        "Tacto más tradicional y predecible que la Clash",
+        "Muy estable en restos y voleas para pesar 295 g"
+      ],
+      "cons": [
+        "Exige un swing medio-amplio para generar bola pesada",
+        "El patrón 16x20 da algo menos de altura gratuita que un 16x19 abierto"
+      ],
+      "analysis": "La Head Gravity MP es la alternativa perfecta si necesitas cuidar el codo pero no te gusta la sensación excesivamente elástica de la Clash. Su secreto reside en combinar un perfil delgado de 22 mm y una rigidez de 59 RA con una cabeza en forma de lágrima redondeada que amplía notablemente el punto dulce en la mitad superior del encordado. Eso significa menos vibraciones nocivas incluso cuando golpeas ligeramente descentrado. Su patrón 16x20 aporta un control excelente en golpes liftados y planos, manteniendo el peso en 295 gramos para no fatigar el brazo durante partidos largos.",
+      "queryES": "Head Gravity MP Auxetic raqueta tenis",
+      "queryUS": "Head Gravity MP tennis racket"
+    },
+    {
+      "name": "Wilson Blade 100 v9",
+      "badge": "Control versátil amable con el brazo",
+      "bestFor": "Jugadores completos que quieren la estética y precisión de la gama Blade en un aro 100 más permisivo y cómodo.",
+      "stringOrGearType": "Raqueta de grafito trenzado con StableFeel",
+      "gaugeOrWeight": "300 g sin encordar / Aro 100 in² / Balance 320 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) con híbrido o co-poliéster suave",
+      "priceRange": "215–255 € / 249–269 $",
+      "keySpecs": [
+        "Rigidez contenida de 60 RA en formato de aro 100",
+        "Perfil plano de 22 mm para control y flexión progresiva",
+        "Peso estándar de 300 g para estabilidad sólida ante bolas rápidas",
+        "Patrón 16x19 equilibrado"
+      ],
+      "pros": [
+        "Mucho más permisiva y confortable que la Blade 98",
+        "Gran equilibrio entre control direccional y comodidad articular",
+        "Muy sólida desde el fondo y en la red"
+      ],
+      "cons": [
+        "Algo más exigente de mover que la Clash 100 por su balance de 320 mm",
+        "Precio elevado respecto a modelos anteriores"
+      ],
+      "analysis": "La Wilson Blade 100 v9 traslada la suavidad del grafito trenzado de la familia Blade a un aro de 100 pulgadas. Con una rigidez de 60 RA y perfil de 22 mm, ofrece una flexión orgánica que protege el codo frente al impacto seco de las raquetas de perfil ancho. A diferencia de la Clash, la Blade 100 transmite una respuesta más nítida y clásica, ideal para jugadores que ya tienen buena técnica y buscan precisión para dirigir la bola sin castigar los tendones. Sus 300 gramos aportan la masa necesaria para absorber la velocidad de los golpes rivales en lugar de que el brazo tenga que frenar la raqueta.",
+      "queryES": "Wilson Blade 100 v9 raqueta tenis",
+      "queryUS": "Wilson Blade 100 v9 tennis racket"
+    },
+    {
+      "name": "Head Speed MP",
+      "badge": "Polivalencia suave y rápida",
+      "bestFor": "Jugadores de club que buscan una raqueta todoterreno cómoda con buena salida de bola y fácil aceleración.",
+      "stringOrGearType": "Raqueta polivalente Auxetic 16x19",
+      "gaugeOrWeight": "300 g sin encordar / Aro 100 in² / Balance 320 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) con multifilamento o poliéster elástico",
+      "priceRange": "185–230 € / 229–249 $",
+      "keySpecs": [
+        "Rigidez moderada-baja (62 RA) muy equilibrada",
+        "Perfil de 23 mm para combinar control y potencia fácil",
+        "Patrón 16x19 abierto que facilita el topspin",
+        "Tecnología Auxetic en el corazón para filtrado de vibraciones"
+      ],
+      "pros": [
+        "Muy fácil de adaptar para casi cualquier estilo de juego",
+        "Comodidad notable sin renunciar a profundidad en defensa",
+        "Buen acceso a efectos en saques y derechas"
+      ],
+      "cons": [
+        "Ligeramente más firme que la Clash 100 o Gravity MP",
+        "En golpes muy descentrados pierde algo de estabilidad lateral"
+      ],
+      "analysis": "La Head Speed MP es una de las raquetas más recomendadas cuando un jugador quiere abandonar un marco rígido tipo Pure Drive sin perder facilidad de juego. Con 62 RA de rigidez y un perfil de 23 mm, sitúa el confort muy por encima de la media de las raquetas polivalentes de 300 gramos. Permite acelerar la cabeza con soltura y generar buena altura sobre la red gracias a su patrón 16x19, reduciendo el esfuerzo muscular necesario para mantener la bola profunda. Es una opción fantástica si tuviste molestias leves y buscas prevención a largo plazo sin cambiar radicalmente tu estilo.",
+      "queryES": "Head Speed MP Auxetic raqueta tenis",
+      "queryUS": "Head Speed MP tennis racket"
+    },
+    {
+      "name": "Yonex EZONE 100",
+      "badge": "Potencia fácil con gran amortiguación",
+      "bestFor": "Jugadores que buscan potencia gratuita y punto dulce gigante pero con tecnología real antivibración en el puño.",
+      "stringOrGearType": "Raqueta isométrica con malla VDM antivibración",
+      "gaugeOrWeight": "300 g sin encordar / Aro 100 in² / Balance 320 mm",
+      "tensionOrSpec": "20–23 kg (44–51 lbs) con cuerda blanda para compensar RA",
+      "priceRange": "215–255 € / 249–269 $",
+      "keySpecs": [
+        "Malla VDM (Vibration Dampening Mesh) integrada en el mango",
+        "Cabeza isométrica que maximiza el punto dulce útil",
+        "Grafito 2G-Namd Speed para respuesta elástica y viva",
+        "Salida de bola muy generosa con mínimo esfuerzo"
+      ],
+      "pros": [
+        "Mucho más suave para el brazo que otras raquetas de potencia",
+        "Perdona muchísimo los golpes descentrados gracias al aro isométrico",
+        "Ayuda enorme en saques y golpes defensivos"
+      ],
+      "cons": [
+        "Su rigidez nominal (67 RA) es más alta que Clash o Gravity",
+        "Si vienes de una lesión aguda de codo, requiere cordaje multifilamento"
+      ],
+      "analysis": "Aunque en ficha técnica la Yonex EZONE 100 marca alrededor de 67 RA, su comportamiento en pista es sorprendentemente amable gracias a dos factores: la malla VDM integrada dentro del puño que filtra las vibraciones de alta frecuencia y un aro isométrico con un punto dulce gigantesco. Gran parte de las sobrecargas de codo aparecen por golpear fuera del centro en raquetas exigentes; con la EZONE 100 casi siempre impactas en zona dulce y obtienes profundidad sin forzar el brazo. Eso sí, si tienes epicondilitis activa, prioriza primero la Clash 100 o la Gravity MP, y reserva la EZONE 100 encordada con multifilamento.",
+      "queryES": "Yonex EZONE 100 raqueta tenis",
+      "queryUS": "Yonex EZONE 100 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué aparece el codo de tenista y qué papel juega la raqueta",
+      "level": 2,
+      "paragraphs": [
+        "La epicondilitis lateral o codo de tenista se produce por microtraumatismos repetidos en los tendones extensores del antebrazo. Aunque la técnica —especialmente golpear tarde o apretar en exceso la empuñadura en el revés a una mano— es el detonante principal, el equipamiento actúa como amplificador o amortiguador del problema.",
+        "Una raqueta con rigidez alta (RA superior a 68), perfil grueso, peso demasiado ligero (por debajo de 275 g en adultos) o un tamaño de puño incorrecto transmite directamente el choque del impacto hacia el codo. Al buscar un marco preventivo, el objetivo es reducir la rigidez por debajo de 62 RA y mantener suficiente masa (295–300 g) para que sea la raqueta quien absorba la energía de la pelota."
+      ],
+      "callout": {
+        "label": "Advertencia clave de encordador",
+        "text": "Incluso la mejor raqueta flexible del mundo (como la Wilson Clash 100) puede causarte dolor de codo si la encuerdas con un poliéster rígido a 26 kg o lo dejas puesto más de 20 horas sin cortar."
+      }
+    },
+    {
+      "heading": "Rigidez (RA), peso y tamaño de puño: los tres números que importan",
+      "level": 2,
+      "paragraphs": [
+        "El índice RA mide cuánto se dobla el marco bajo carga: cuanto menor es el número, más tiempo permanece la pelota sobre las cuerdas y menor es el pico de vibración que viaja hacia tu brazo. Las raquetas entre 57 y 62 RA son el estándar de oro para proteger articulaciones. Paralelamente, un peso de 295 a 300 gramos sin encordar aporta inercia suficiente para que el marco no rebote hacia atrás al bloquear bolas pesadas.",
+        "No descuides tampoco el grosor del grip. Si utilizas un puño demasiado fino (por ejemplo L2 cuando necesitas L3), tu antebrazo contrae involuntariamente los músculos flexores y extensores en cada golpe para evitar que la raqueta gire, multiplicando la tensión sobre el epicóndilo."
+      ]
+    },
+    {
+      "heading": "El cordaje y la tensión: la otra mitad de la solución",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar de raqueta sin revisar el cordaje es resolver solo la mitad de la ecuación. Si arrastras molestias en el codo, evita los monofilamentos de poliéster gruesos y duros a tensiones altas. En su lugar, instala un cordaje multifilamento (como Tecnifibre X-One Biphase, Wilson NXT o Head Velocity MLT) o tripa natural entre 21 y 23 kg.",
+        "Si rompes multifilamento demasiado rápido y necesitas poliéster, opta por un montaje híbrido (multifilamento en las verticales o horizontales combinado con un co-poliéster blando de calibre 1.20 mm) y nunca superes los 22 kg (48 lbs)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu raqueta protectora según el estado de tu brazo",
+    "paragraphs": [
+      "Si estás saliendo de una lesión reciente o sientes dolor agudo al pelotear, la elección más segura es la Wilson Clash 100 v2 (57 RA) acompañada de un cordaje multifilamento a 21–22 kg. Si buscas prevención con un tacto más tradicional y gran estabilidad en aro 100, elige entre la Head Gravity MP (59 RA) y la Wilson Blade 100 v9 (60 RA).",
+      "Para jugadores sin lesión activa que simplemente quieren evitar futuras sobrecargas sin renunciar a potencia fácil y polivalencia, la Head Speed MP y la Yonex EZONE 100 ofrecen una excelente protección frente a marcos rígidos clásicos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor una raqueta ligera (270 g) o una de 300 g para el codo de tenista?",
+      "answer": "Aunque parezca contradictorio, una raqueta demasiado ligera (menos de 275 g) suele ser peor para el codo en adultos porque carece de masa para absorber la fuerza de la pelota y vibra mucho más. Lo ideal suele situarse entre 290 y 300 gramos con balance hacia el puño."
+    },
+    {
+      "question": "¿Qué rigidez (RA) debe tener una raqueta para evitar dolor en el brazo?",
+      "answer": "Para prevenir o aliviar el codo de tenista se recomienda buscar marcos con un índice RA igual o inferior a 62–63. Modelos como la Wilson Clash 100 (57 RA) o la Head Gravity MP (59 RA) ofrecen una flexión muy superior a la media del mercado."
+    },
+    {
+      "question": "¿Puedo usar poliéster en una raqueta flexible si tengo epicondilitis?",
+      "answer": "Si tienes dolor activo, lo más recomendable es cambiar temporalmente a un cordaje multifilamento o tripa natural. Si vuelves al poliéster, elige un co-poliéster blando de galga fina (1.20 mm), baja la tensión a 19–21 kg y cámbialo cada 15–20 horas de juego."
+    },
+    {
+      "question": "¿El tamaño de cabeza 100 ayuda más que el 98 para cuidar el codo?",
+      "answer": "Sí, generalmente un aro de 100 pulgadas cuadradas ofrece un punto dulce más amplio que reduce las vibraciones por impactos descentrados, algo fundamental cuando juegas en defensa o llegas forzado a la pelota."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "babolat-pure-aero-100-analisis",
+    "mejores-raquetas-tenis-nivel-intermedio",
+    "mejores-raquetas-tenis-principiantes"
+  ],
+  "wordCount": 2115,
+  "readTime": "11 min de lectura"
+}

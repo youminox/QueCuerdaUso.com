@@ -1,0 +1,197 @@
+{
+  "id": 202,
+  "slug": "como-cambiar-grip-base-limpiar-adhesivo-mango",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Cómo sustituir el grip base original y limpiar el adhesivo viejo del mango",
+  "metaDescription": "Guía paso a paso para retirar restos pegajosos sin dañar el palet de poliuretano y fijar el nuevo replacement grip con tensión uniforme.",
+  "primaryKeyword": "como cambiar grip base raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Head Hydrosorb Pro",
+    "Babolat Syntec Pro",
+    "Wilson Sublime Grip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento del mango (Replacement Grip)",
+    "recommendedTension": "Cambio cada 12–18 meses o 20 overgrips",
+    "gaugeOrWeight": "Espesor 1,75–2,10 mm · Peso 15–20 g",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sustituir el grip base sin estropear el mango, despega la tira vieja despacio en ángulo bajo, limpia los restos de pegamento frotando con un paño humedecido en alcohol isopropílico (nunca rasques con cuchillas el palet de poliuretano) y enrolla el nuevo replacement grip desde la base del tapón manteniendo tensión constante y un solapamiento uniforme de 2 a 3 milímetros.",
+  "products": [
+    {
+      "name": "Head Hydrosorb Pro",
+      "badge": "Equilibrio y nitidez",
+      "bestFor": "Jugadores que usan overgrip encima y quieren sentir bien los biseles del puño",
+      "stringOrGearType": "Grip base sintético (replacement grip) de poliuretano elastómero",
+      "gaugeOrWeight": "1,75 mm de grosor · 18 g aprox.",
+      "tensionOrSpec": "Superficie lisa perforada con buena absorción y firmeza media",
+      "priceRange": "8–12 € unidad / $9–12 USD",
+      "keySpecs": [
+        "Grosor fino de 1,75 mm que no engorda en exceso la talla del mango",
+        "Sistema de doble capa con canales internos de amortiguación",
+        "Adhesivo trasero de calidad que no deja residuos imposibles",
+        "Excelente transmisión de las aristas octogonales del palet"
+      ],
+      "pros": [
+        "Mantiene intacta la sensación de biseles al poner un overgrip fino encima",
+        "Fácil de instalar con tensión constante gracias a su flexibilidad",
+        "Buena durabilidad frente a la compresión en el talón de la mano"
+      ],
+      "cons": [
+        "Menos acolchado si juegas sin overgrip y buscas tacto muy blando",
+        "La versión blanca se oscurece rápido si se usa a pelo"
+      ],
+      "analysis": "El Head Hydrosorb Pro (de serie en muchas raquetas Head Prestige y Radical) es uno de los grips base más agradecidos cuando juegas habitualmente con overgrip encima. Su grosor contenido de 1,75 mm evita que el puño se vuelva redondo y pierda definición en los cambios de empuñadura. Además, ofrece la firmeza justa para amortiguar sin crear esa sensación esponjosa imprecisa que tienen los grips base demasiado gruesos.",
+      "queryES": "Head Hydrosorb Pro grip base tenis",
+      "queryUS": "Head Hydrosorb Pro replacement grip"
+    },
+    {
+      "name": "Babolat Syntec Pro",
+      "badge": "Referencia firme y directa",
+      "bestFor": "Jugadores que buscan un grip base fino, firme y muy duradero",
+      "stringOrGearType": "Grip base sintético de poliuretano con alta densidad",
+      "gaugeOrWeight": "1,90 mm de grosor · 18 g aprox.",
+      "tensionOrSpec": "Tacto firme y ligeramente adherente con alta absorción",
+      "priceRange": "9–13 € unidad / $9–13 USD",
+      "keySpecs": [
+        "Grip original de gamas Pure Aero y Pure Drive",
+        "Equilibrio muy logrado entre firmeza de aristas y confort",
+        "Bordes biselados que facilitan un acabado plano sin escalones",
+        "Buena resistencia al desgaste en la zona del tapón"
+      ],
+      "pros": [
+        "No se aplasta ni se deforma con rapidez en la parte inferior",
+        "Muy sencillo de colocar de forma uniforme por su corte biselado",
+        "Compatible con cualquier overgrip adherente o seco"
+      ],
+      "cons": [
+        "Algo más firme que un grip acolchado tipo Wilson Comfort",
+        "Requiere tirar con firmeza al inicio para que no queden pliegues en el tapón"
+      ],
+      "analysis": "El Babolat Syntec Pro destaca por su densidad: soporta meses de juego y múltiples cambios de overgrip sin hundirse ni perder la geometría octogonal del mango. Quienes juegan con Pure Drive o Pure Aero y notan que el mango se ha vuelto blando tras un año de uso recuperan exactamente el tacto de fábrica al instalar este reemplazo. Si prefieres todavía más sensibilidad y un puño ligeramente más fino, existe también su hermano Syntec Team de 1,50 mm.",
+      "queryES": "Babolat Syntec Pro grip base tenis",
+      "queryUS": "Babolat Syntec Pro replacement grip"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cuándo toca cambiar el grip base (aunque siempre uses overgrip)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores creen que por poner un overgrip nuevo cada dos semanas el grip base inferior dura para siempre. Sin embargo, la espuma de poliuretano del replacement grip se comprime progresivamente por la presión de la mano, absorbe humedad filtrada a través del overgrip y acaba endureciéndose o deshaciéndose por dentro.",
+        "Cuando el grip base está vencido, notas que el mango se siente más fino en la zona del talón de la mano, pierde firmeza al golpear bolas pesadas y las aristas (biseles) del octógono dejan de sentirse nítidas. En uso habitual de 2 o 3 partidos semanales, conviene sustituirlo cada 12 o 18 meses."
+      ],
+      "bullets": [
+        "La base del mango se siente blanda, hundida o con olor a humedad persistente.",
+        "El grip base se mueve o retuerce ligeramente bajo el overgrip en golpes descentrados.",
+        "Al quitar el overgrip viejo, arranca trozos de la capa superficial del grip base."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si quieres cambiar ligeramente el grosor o el balance de tu raqueta, el cambio de grip base es el momento ideal: un grip fino (1,5 mm) reduce casi media talla y un grip de cuero añade 8–10 g en el puño."
+      }
+    },
+    {
+      "heading": "Cómo retirar el grip viejo y limpiar el adhesivo sin dañar el palet",
+      "level": 2,
+      "paragraphs": [
+        "Retira la cinta de acabado superior y despega el grip viejo tirando despacio en ángulo rasante (casi paralelo al mango) en lugar de tirar perpendicularmente hacia fuera. Así evitas arrancar trozos de la espuma moldeada del palet (en marcas como Head, Wilson o Babolat) o despegar las grapas del tapón inferior.",
+        "Si queda adhesivo pegajoso adherido al mango, nunca uses cuchillas metálicas, estropajos abrasivos ni acetona pura: rayarías o derretirías el poliuretano del palet. En su lugar, utiliza uno de los métodos seguros recogidos en esta tabla:"
+      ],
+      "table": {
+        "caption": "Métodos seguros vs métodos prohibidos para limpiar restos de adhesivo en el mango",
+        "headers": [
+          "Método / Producto",
+          "Seguridad sobre palet",
+          "Eficacia",
+          "Modo de aplicación recomendado"
+        ],
+        "rows": [
+          [
+            "Alcohol isopropílico ≥ 99 %",
+            "Total (evapora rápido)",
+            "Alta en restos recientes",
+            "Paño de microfibra frotando en círculos suaves"
+          ],
+          [
+            "Secador de pelo (calor suave)",
+            "Total a distancia media",
+            "Muy alta en tiras rebeldes",
+            "Templar 10 s y retirar restos con el propio grip viejo"
+          ],
+          [
+            "Cinta americana / de embalar",
+            "Total",
+            "Media-alta en goma blanda",
+            "Pegar y despegar rápido sobre el residuo pegajoso"
+          ],
+          [
+            "Cúter / Acetona / Disolvente",
+            "PELIGROSO (prohibido)",
+            "Daña el palet",
+            "Evitar siempre: corta la espuma o disuelve el plástico"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Instalación paso a paso del nuevo replacement grip",
+      "level": 2,
+      "paragraphs": [
+        "Una vez limpio y completamente seco el mango, localiza la grapa o marca de inicio en la base del tapón inferior. Retira solo los primeros 15 centímetros del plástico protector trasero del nuevo grip para que no se pegue accidentalmente por toda la raqueta. Si eres diestro, enrolla mirando la base del tapón en sentido antihorario (de derecha a izquierda en la parte superior del mango); si eres zurdo, en sentido horario.",
+        "Fija la punta biselada rodeando la base del tapón con una primera vuelta completa al ras del borde inferior. A partir de ahí, ve retirando el plástico protector poco a poco mientras mantienes una tensión firme y constante con la mano que enrolla y giras la raqueta con la otra. Solapa siempre la misma distancia —entre 2 y 3 milímetros— para evitar escalones incómodos y mantener el mismo diámetro en todo el mango."
+      ]
+    },
+    {
+      "heading": "Corte final en ángulo y sellado correcto en el cuello del marco",
+      "level": 2,
+      "paragraphs": [
+        "Al llegar al extremo superior donde termina el mango y empieza la garganta de la raqueta, marca con un bolígrafo o con la uña la línea horizontal paralela al collarín plástico. Desenrolla los últimos 10 centímetros, apoya el grip sobre una superficie plana y corta en diagonal siguiendo esa marca con unas tijeras afiladas para que el final quede recto y limpio.",
+        "Presiona el extremo cortado contra el collarín y da dos vueltas completas con la cinta adhesiva de acabado incluida, estirándola ligeramente para que selle bien sin abultar. Si vas a jugar con overgrip encima, ya puedes instalarlo inmediatamente después."
+      ],
+      "bullets": [
+        "No estires demasiado fuerte al final o el grip se estrechará y dejará huecos.",
+        "Aprovecha para comprobar si el tapón inferior cruje; si tiene holgura, fíjalo con cinta antes de poner el grip."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un grip base nuevo encima del viejo para hacer el puño más grande?",
+      "answer": "No es recomendable. Superponer dos grips base de 1,8 mm redondea por completo los biseles del octógono, añade casi 20 gramos extra en el mango y crea una sensación esponjosa imprecisa. Si quieres subir una talla de puño, usa una funda termorretráctil específica o cambia al tamaño de mango adecuado."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un grip base sintético y un grip de cuero?",
+      "answer": "El grip de cuero natural es más firme, fino en sensación de aristas, pesa unos 8–10 gramos más (retrasando el balance hacia el puño) y dura muchos años si se usa siempre con overgrip. El grip sintético amortigua más vibraciones, es más ligero y resulta más cómodo si juegas sin overgrip."
+    },
+    {
+      "question": "¿Pasa algo si queda un poco de pegamento viejo antes de poner el grip nuevo?",
+      "answer": "Unos restos mínimos y planos no afectan, pero si quedan bultos duros de adhesivo o espuma vieja notarás irregularidades bajo los dedos y el nuevo grip puede despegarse en esa zona. Dedicar dos minutos a limpiar con alcohol isopropílico deja un acabado perfecto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "yonex-super-grap-ac102-analisis",
+    "babolat-vs-original-overgrip-analisis",
+    "como-poner-overgrip-tenis-paso-a-paso"
+  ],
+  "wordCount": 1387,
+  "readTime": "7 min de lectura"
+}

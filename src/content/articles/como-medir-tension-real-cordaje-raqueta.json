@@ -1,0 +1,191 @@
+{
+  "id": 177,
+  "slug": "como-medir-tension-real-cordaje-raqueta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cómo medir la tensión real de tu raqueta (Stringmeter y apps acústicas)",
+  "metaDescription": "Guía práctica para monitorizar la caída de kilos de tu encordado con medidores mecánicos, ERT 300 y apps de frecuencia sonora.",
+  "primaryKeyword": "como medir tension cordaje raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Tourna Stringmeter",
+    "Luxilon 4G 1.25",
+    "Gamma X-2"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Control de tensión dinámica (DT)",
+    "recommendedTension": "Cambio recomendado al perder >15–20 %",
+    "gaugeOrWeight": "Lectura en kg, lbs o unidades DT",
+    "playerLevel": "Jugadores frecuentes y encordadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tensión real de una raqueta encordada no equivale exactamente a los kilos fijados en la máquina, pero puedes monitorizar su caída porcentual con tres métodos: un medidor mecánico como el Tourna Stringmeter, un dispositivo de rigidez dinámica tipo ERT 300 o una aplicación móvil acústica (como RacquetTune) que calcula la tensión a partir de la frecuencia sonora al golpear el tamiz.",
+  "products": [
+    {
+      "name": "Tourna Stringmeter",
+      "badge": "Medidor mecánico clásico",
+      "bestFor": "Comprobar en segundos la caída de tensión entre el día 1 y la semana 3",
+      "stringOrGearType": "Medidor analógico de torsión para cuerdas",
+      "gaugeOrWeight": "Compacto, sin pilas (~60 g)",
+      "tensionOrSpec": "Escala de 15 a 36 kg (35 a 80 lbs)",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Lectura directa en kilogramos y libras",
+        "Funciona sin baterías ni calibración electrónica",
+        "Compatible con cualquier patrón y calibre",
+        "Permite medir cuerdas verticales y horizontales por separado"
+      ],
+      "pros": [
+        "Muy rápido de usar dentro del raquetero",
+        "Mide directamente cada cuerda individual en el centro del tamiz",
+        "Durabilidad indefinida al ser puramente mecánico"
+      ],
+      "cons": [
+        "La cifra absoluta depende del calibre y rigidez de cada cuerda",
+        "Es útil para comparar variaciones relativas, no como cifra exacta de máquina"
+      ],
+      "analysis": "El Tourna Stringmeter sigue siendo la herramienta más práctica para llevar en la bolsa si quieres saber cuándo ha caído de verdad tu encordado. Su funcionamiento es sencillo: introduces sus dos pines entre una cuerda vertical y la adyacente, giras el dial hasta alinear la marca y lees la resistencia en el cuadrante. Aunque la lectura absoluta puede variar 1 o 2 kg respecto a lo que marcaba la máquina según el calibre, su verdadero valor está en medir la raqueta recién encordada y volver a medirla tras 10 horas de partido para detectar caídas del 15 % o más.",
+      "queryES": "Tourna Stringmeter medidor tension tenis",
+      "queryUS": "Tourna Stringmeter tennis string tension"
+    },
+    {
+      "name": "Luxilon 4G 1.25",
+      "badge": "Referencia de estabilidad",
+      "bestFor": "Jugadores que buscan mínima caída de tensión entre encordados",
+      "stringOrGearType": "Monofilamento co-poliéster de alta retención",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–24 kg (44–53 lbs)",
+      "priceRange": "16–21 €/$ (set 12 m)",
+      "keySpecs": [
+        "Polímero molecular diseñado para máxima retención de tensión",
+        "Respuesta firme y muy controlada",
+        "Ideal para comprobar curvas de caída en apps acústicas",
+        "Alto rendimiento en raquetas de competición"
+      ],
+      "pros": [
+        "Pierde mucha menos tensión en las primeras 24 horas que un poliéster estándar",
+        "Mantiene el ángulo de lanzamiento constante durante semanas",
+        "Excelente control direccional en golpes rápidos"
+      ],
+      "cons": [
+        "Rigidez elevada: conviene encordarlo 1–2 kg más bajo de lo habitual",
+        "Precio superior al de poliésteres convencionales"
+      ],
+      "analysis": "Luxilon 4G 1.25 es uno de los cordajes donde mejor se aprecia la utilidad de medir la tensión real a lo largo del tiempo. Mientras muchos co-poliésteres blandos pierden entre un 12 % y un 18 % de tensión en las primeras 48 horas tras salir de la máquina, el 4G conserva su firmeza de forma mucho más estable. Si registras tus lecturas con una app acústica o un Stringmeter, verás que te permite espaciar los cambios sin perder control en las bolas rápidas, siempre que respetes su recomendación de tensarlo a kilos moderados para cuidar el brazo.",
+      "queryES": "Luxilon 4G 1.25 cordaje tenis",
+      "queryUS": "Luxilon 4G 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la tensión en la máquina nunca es igual a la tensión en el tamiz",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pides encordar tu raqueta a 23 kg, esa cifra representa la fuerza de tracción aplicada por el cabezal sobre una cuerda individual antes de cerrarla con la pinza. Sin embargo, al pasar por los ojales del marco, hacer los nudos y esperar las primeras 24 horas, el encordado sufre una relajación inicial inevitable.",
+        "Además, la tensión percibida en la cama de cuerdas depende del tamaño de la cabeza y de la densidad del patrón. Un mismo cordaje tensado a 23 kg ofrece una cama de cuerdas notablemente más firme en un aro 98 (18x20) que en un aro 100 abierto (16x19), porque las cuerdas son más cortas y están más juntas."
+      ],
+      "bullets": [
+        "Caída inicial normal: entre un 8 % y un 14 % en las primeras 24 horas en poliéster.",
+        "Tensión dinámica (DT): mide la rigidez real del conjunto marco + tamiz (kg/cm).",
+        "Regla práctica: el seguimiento relativo desde el día 1 vale más que un número aislado."
+      ]
+    },
+    {
+      "heading": "Comparativa de métodos: Stringmeter, ERT 300 y apps acústicas",
+      "level": 2,
+      "paragraphs": [
+        "Existen tres herramientas principales al alcance de jugadores y encordadores para medir el estado del encordado sin romperlo. Cada una mide un parámetro físico ligeramente distinto, por lo que conviene entender qué esperar de cada sistema antes de interpretar sus números.",
+        "Las aplicaciones móviles basadas en sonido (como RacquetTune o Tennis Tension) analizan la frecuencia fundamental en hercios al golpear suavemente el centro del tamiz con otro mango o con los nudillos, cruzando ese dato con el tamaño del aro, el patrón y la densidad lineal de la cuerda."
+      ],
+      "table": {
+        "caption": "Sistemas para medir la tensión del encordado en raquetas montadas",
+        "headers": [
+          "Método",
+          "Qué mide exactamente",
+          "Precisión relativa",
+          "Ventaja principal",
+          "Limitación principal"
+        ],
+        "rows": [
+          [
+            "Tourna Stringmeter",
+            "Resistencia a torsión entre 2 cuerdas",
+            "Buena para comparar",
+            "Sin pilas y mide por cuerda",
+            "Sensible al calibre y colocación"
+          ],
+          [
+            "App acústica (móvil)",
+            "Frecuencia sonora del tamiz (Hz)",
+            "Muy buena (±0,5 kg relativos)",
+            "Económica y guarda historial",
+            "Exige introducir datos exactos y silencio"
+          ],
+          [
+            "ERT 300 (electrónico)",
+            "Rigidez dinámica (unidades DT)",
+            "Profesional (±1 DT)",
+            "Estándar de torneo y muy repetible",
+            "Precio elevado (~200 €/$)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo usar una aplicación acústica paso a paso sin lecturas erróneas",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener mediciones fiables con una app acústica, realiza siempre la prueba en una habitación silenciosa y con la raqueta en las mismas condiciones. Retira el antivibrador de las cuerdas, ya que modifica la vibración del tamiz y falsea la frecuencia recogida por el micrófono del teléfono.",
+        "Sujeta la raqueta suavemente por la garganta (no por el mango, para no amortiguar el marco), acerca el micrófono a unos 10 cm del centro del tamiz y da tres toques secos y suaves con un bolígrafo o con el tapón de otra raqueta. Configura una sola vez el tamaño exacto de tu aro (por ejemplo, 645 cm²), el patrón (16x19) y el factor de cuerda correcto."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Mide tu raqueta justo al recogerla de la tienda y vuelve a medirla 24 horas después antes de estrenarla. Esa segunda lectura es tu verdadera línea base de referencia para saber cuándo el cordaje ha caído un 15 %."
+      }
+    },
+    {
+      "heading": "Cómo interpretar la caída de tensión para saber cuándo cortar",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al usar un medidor es obsesionarse con que marque exactamente los 22 kg que pagaste en tienda. Lo importante es observar la curva de caída: en un poliéster habitual, verás un descenso rápido el primer día y luego una meseta estable durante varias horas de juego.",
+        "Cuando la lectura cae por debajo de un 15–20 % respecto a esa meseta estable del primer día —o cuando notas que la pelota sale sin control pese a que la cuerda no se mueve— significa que el polímero ha agotado su elasticidad útil y es momento de cortar y reencordar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Stringmeter marca 19 kg si pedí encordar a 23 kg?",
+      "answer": "Es completamente normal por dos motivos: primero, la pérdida natural de tensión al anudar y en las primeras 24 horas baja la tensión real en el tamiz; segundo, el Stringmeter no distingue entre un poliéster rígido y un multifilamento blando, por lo que su escala absoluta puede desplazarse 1 o 2 kg según la cuerda."
+    },
+    {
+      "question": "¿Afecta el calor del coche a la lectura de tensión de una app acústica?",
+      "answer": "Sí, tanto de forma temporal como permanente. El calor reblandece el poliéster y reduce su frecuencia sonora al instante, dando una lectura más baja. Mide siempre la raqueta a temperatura ambiente estable para que tus registros semanales sean comparables entre sí."
+    },
+    {
+      "question": "¿Qué porcentaje de caída indica que un poliéster está muerto?",
+      "answer": "Como norma general en pista, cuando un monofilamento pierde entre un 15 % y un 20 % respecto a su tensión estable de las primeras 24 horas, o deja de recuperar su posición (sin snapback), ya ha perdido su respuesta óptima y conviene cambiarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "tension-alta-vs-tension-baja-tenis",
+    "cada-cuanto-cambiar-cordaje-tenis",
+    "como-saber-si-cordaje-poliester-esta-muerto"
+  ],
+  "wordCount": 1301,
+  "readTime": "7 min de lectura"
+}

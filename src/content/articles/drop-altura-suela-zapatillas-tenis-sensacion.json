@@ -1,0 +1,187 @@
+{
+  "id": 315,
+  "slug": "drop-altura-suela-zapatillas-tenis-sensacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-de-tenis",
+  "title": "Qué es el drop y la altura al suelo en zapatillas de tenis",
+  "metaDescription": "Cómo la cercanía a la pista mejora la sensación de cambio de dirección frente a plataformas más altas con mayor amortiguación de talón.",
+  "primaryKeyword": "que es drop zapatillas tenis estabilidad",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "zapatillas tenis clay espiga",
+    "suela all court",
+    "estabilidad lateral"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Jet Mach 3",
+    "Asics Solution Speed FF 3",
+    "Asics Court FF 3"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Biomecánica de calzado de tenis",
+    "recommendedTension": "Drop habitual en tenis: 6 a 10 mm",
+    "gaugeOrWeight": "Perfil bajo (<20 mm) vs amortiguado",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El drop es la diferencia de altura entre el talón y el antepié de la zapatilla (normalmente entre 6 mm y 10 mm en tenis), mientras que la altura al suelo (stack) mide el grosor total de la suela bajo el pie. Un perfil más bajo aporta mayor conexión con la pista y estabilidad lateral en frenadas; uno más alto prioriza amortiguación de impactos.",
+  "products": [
+    {
+      "name": "Babolat Jet Mach 3 (All Court / Clay)",
+      "badge": "Perfil rápido y bajo",
+      "bestFor": "Jugadores ágiles que buscan sensación cercana al suelo y arranques explosivos",
+      "stringOrGearType": "Zapatilla ligera de tenis con suela Michelin",
+      "gaugeOrWeight": "~325 g (talla 42.5) / Drop ~10 mm perfil bajo",
+      "tensionOrSpec": "Chasis KPRSX en talón + tejido Matryx Evo",
+      "priceRange": "115–145 €/$",
+      "keySpecs": [
+        "Tejido técnico Matryx Evo con fibras de poliamida y aramida para sujeción ligera",
+        "Suela Michelin de perfil bajo con excelente lectura de la pista",
+        "Sistema KPRSX de EVA bajo el talón para absorber apoyos fuertes",
+        "Disponible en versión espiga Clay y All Court"
+      ],
+      "pros": [
+        "Respuesta inmediata en el split step y cambios de dirección laterales",
+        "Muy ligera en carrera hacia dejadas y subidas a la red",
+        "Gran agarre inicial sin sensación de ir subido en una plataforma"
+      ],
+      "cons": [
+        "Menor colchón bajo el antepié que modelos pesados como Asics Gel-Resolution",
+        "Jugadores muy corpulentos pueden echar en falta más soporte de chasis"
+      ],
+      "analysis": "La Babolat Jet Mach 3 ejemplifica a la perfección cómo una zapatilla de tenis moderna combina un drop funcional cercano a los 9–10 mm con un perfil delantero muy cercano al suelo. Al tener poca espuma interpuesta bajo los metatarsos, sientes con nitidez el contacto con la tierra batida o la pista dura en el instante previo al split step. Eso se traduce en menos torsión del tobillo en frenadas agresivas y una transición más directa hacia delante. Para compensar ese perfil bajo en la parte frontal, Babolat concentra la amortiguación en el bloque KPRSX del talón, protegiendo las articulaciones en apoyos abiertos.",
+      "queryES": "Babolat Jet Mach 3 zapatillas tenis",
+      "queryUS": "Babolat Jet Mach 3 tennis shoes"
+    },
+    {
+      "name": "Asics Court FF 3 (All Court / Clay)",
+      "badge": "Estabilidad y confort",
+      "bestFor": "Jugadores intensos que deslizan y buscan sujeción total sin perder cercanía",
+      "stringOrGearType": "Zapatilla de alto rendimiento con construcción Monosock",
+      "gaugeOrWeight": "~410 g (talla 42.5) / Drop ~9 mm",
+      "tensionOrSpec": "Mediasuela FlyteFoam + tecnología Twistruss",
+      "priceRange": "140–175 €/$",
+      "keySpecs": [
+        "Construcción tipo calcetín Monosock que abraza el empeine",
+        "Pieza Twistruss en el mediopié para estabilizar giros y deslizamientos",
+        "Amortiguación FlyteFoam equilibrada con inserción de Gel delantero",
+        "Suela dividida en tres zonas para contacto firme al frenar"
+      ],
+      "pros": [
+        "Estabilidad lateral sobresaliente en apoyos extremos",
+        "Excelente equilibrio entre absorción de impacto y respuesta al suelo",
+        "Gran durabilidad en la puntera y cara interna para quienes arrastran el pie"
+      ],
+      "cons": [
+        "Peso superior a zapatillas puras de velocidad",
+        "La boca tipo calcetín puede resultar algo estrecha al calzarla"
+      ],
+      "analysis": "La Asics Court FF 3 demuestra que no hace falta sacrificar la estabilidad para tener buena amortiguación. Con un drop contenido cercano a los 9 mm y una base ancha en el antepié, mantiene el centro de gravedad bajo y controlado incluso cuando deslizas sobre pista dura o frenas en seco en tierra batida. Su espuma FlyteFoam es más firme y reactiva que las espumas blandas de running, evitando que el pie se hunda hacia el lateral exterior en apoyos abiertos. Es una referencia clara si buscas protección de rodillas y talón sin sentirte desconectado de la superficie.",
+      "queryES": "Asics Court FF 3 zapatillas tenis",
+      "queryUS": "Asics Court FF 3 tennis shoes"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia entre drop y altura al suelo (stack height) en tenis",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a menudo se confunden, el drop y la altura al suelo miden cosas distintas. El drop es la inclinación o caída entre el talón y la punta del pie, expresada en milímetros: si el talón mide 24 mm desde el asfalto hasta la plantilla y el antepié mide 15 mm, la zapatilla tiene un drop de 9 mm. La altura al suelo (stack), en cambio, indica cuánta goma y espuma hay realmente debajo de tu pie.",
+        "Puedes tener dos zapatillas con el mismo drop de 8 mm que se sientan completamente opuestas en pista. Una zapatilla de velocidad con 19 mm en talón y 11 mm delante te hará sentir pegado a la cancha, mientras que un modelo maximalista de 29 mm y 21 mm te aislará más de las irregularidades del cemento, pero elevará tu centro de gravedad."
+      ],
+      "table": {
+        "caption": "Cómo influye la geometría de la suela en tu juego en pista",
+        "headers": [
+          "Geometría de zapatilla",
+          "Drop típico",
+          "Sensación en pista",
+          "Perfil ideal de jugador"
+        ],
+        "rows": [
+          [
+            "Perfil bajo / velocidad (Low-to-the-ground)",
+            "6 – 9 mm",
+            "Máxima lectura del suelo, frenada precisa, menos torsión",
+            "Jugadores rápidos, ligeros o que atacan la red"
+          ],
+          [
+            "Equilibrada / All-around",
+            "8 – 10 mm",
+            "Buen compromiso entre amortiguación de talón y agilidad",
+            "Mayoría de jugadores de club (2–4 días/semana)"
+          ],
+          [
+            "Plataforma alta / máxima estabilidad",
+            "9 – 12 mm",
+            "Gran absorción de impacto, postura adelantada en arranque",
+            "Jugadores pesados, fondo de pista o historial de talón/rodilla"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué un perfil demasiado alto puede comprometer tu tobillo",
+      "level": 2,
+      "paragraphs": [
+        "En el running corres en línea recta; en el tenis el 80% de los desplazamientos implican frenadas bruscas, pasos laterales y cambios de dirección en menos de medio segundo. Cuando la suela bajo el antepié es excesivamente gruesa y blanda, actúa como una palanca mayor si pisas de lado o si la zapatilla se clava en la pista dura.",
+        "Por eso las zapatillas de tenis utilizan espumas más densas que las de correr y refuerzos laterales rígidos (outriggers) que ensanchan la base externa. Cuanto más cerca del suelo esté tu pie, menor es el brazo de palanca en un apoyo forzado y más rápido recibes la información propioceptiva de si la pista resbala o agarra."
+      ],
+      "callout": {
+        "label": "Señal de alerta en pista",
+        "text": "Si al frenar en un desplazamiento lateral sientes que el pie se hunde y rueda hacia el borde exterior de la zapatilla, necesitas un modelo con menor altura al suelo en el antepié o una espuma más firme."
+      }
+    },
+    {
+      "heading": "El papel del drop en el tendón de Aquiles y el split step",
+      "level": 2,
+      "paragraphs": [
+        "En tenis, casi todos los modelos se mueven en una horquilla de 8 mm a 10 mm de drop, una cifra algo más alta que muchas zapatillas de pista cubierta o minimalistas. Esta ligera elevación del talón facilita mantener el peso del cuerpo cargado sobre los metatarsos en la posición de espera, ayudando a ejecutar el split step con menos tensión en los gemelos.",
+        "Sin embargo, si estás acostumbrado a zapatillas muy planas de 4–6 mm y pasas de golpe a un drop de 12 mm, puedes notar sobrecarga en las rodillas al frenar. A la inversa, bajar bruscamente a un drop muy bajo en pistas duras sin adaptación previa puede exigir de más al tendón de Aquiles durante partidos largos a tres sets."
+      ],
+      "bullets": [
+        "Tendón de Aquiles o gemelos cargados: busca un drop de 9–10 mm con buen soporte de talón.",
+        "Sensación de poca estabilidad lateral: prioriza perfil delantero bajo (<15 mm) y base ancha.",
+        "Superficie dura muy abrasiva: valora un extra de densidad en talón sin perder firmeza en bordes."
+      ]
+    },
+    {
+      "heading": "Cómo elegir según tu peso corporal y superficie habitual",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre cercanía al suelo y amortiguación depende tanto de tu fisionomía como del suelo donde juegas. Un jugador de 65 kg que compite en tierra batida —una superficie que ya amortigua de forma natural bajo los pies— sacará mucho partido a una zapatilla de perfil bajo y ágil como la Jet Mach 3 o la Asics Solution Speed.",
+        "En cambio, un jugador por encima de 85 kg que entrena tres veces por semana en cemento o resina acrílica necesita mayor volumen de espuma densa bajo el talón y un chasis rígido que no colapse tras dos meses de uso. En ese escenario, modelos como la Asics Court FF 3 o la Gel-Resolution ofrecen la altura justa para proteger las articulaciones sin perder seguridad en cada apoyo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el drop ideal para unas zapatillas de tenis?",
+      "answer": "La mayoría de zapatillas de tenis de rendimiento utilizan un drop de entre 8 mm y 10 mm. Esta medida favorece una postura inclinada hacia delante para arrancar rápido tras el split step y reduce la tensión excesiva sobre el tendón de Aquiles."
+    },
+    {
+      "question": "¿Es malo jugar al tenis con zapatillas de running por su altura?",
+      "answer": "Sí, es arriesgado. Las zapatillas de running tienen suelas muy altas, espumas blandas y carecen de refuerzos laterales en el empeine y la suela. En una frenada lateral de tenis es muy fácil sufrir un esguince de tobillo."
+    },
+    {
+      "question": "¿Las zapatillas de tierra batida necesitan menos altura que las de pista dura?",
+      "answer": "La tierra batida absorbe parte del impacto de forma natural, por lo que muchos jugadores prefieren perfiles ligeramente más bajos y cercanos al suelo para sentir mejor el deslizamiento, aunque la estructura de drop entre versiones Clay y All Court suele ser idéntica."
+    }
+  ],
+  "relatedSlugs": [
+    "asics-gel-resolution-9-analisis",
+    "babolat-propulse-fury-3-analisis",
+    "wilson-rush-pro-4-analisis",
+    "head-revolt-pro-45-analisis"
+  ],
+  "wordCount": 1448,
+  "readTime": "7 min de lectura"
+}

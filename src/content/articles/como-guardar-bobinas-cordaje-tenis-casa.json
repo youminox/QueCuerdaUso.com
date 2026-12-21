@@ -1,0 +1,202 @@
+{
+  "id": 207,
+  "slug": "como-guardar-bobinas-cordaje-tenis-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cómo almacenar bobinas y sets de cordaje en casa sin que caduquen",
+  "metaDescription": "Consejos sobre humedad, rayos UV y temperatura para conservar poliéster, multifilamentos y tripa natural intactos durante años.",
+  "primaryKeyword": "como guardar bobinas cordaje tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Signum Pro Poly Plasma 200m",
+    "Babolat Touch VS 1.30",
+    "Solinco Hyper-G 200m"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Almacenamiento de cordajes",
+    "recommendedTension": "18–26 kg (40–57 lbs)",
+    "gaugeOrWeight": "1.15–1.35 mm (bobinas 200 m)",
+    "playerLevel": "Todos los niveles / encordadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conservar una bobina de cordaje en casa sin que pierda elasticidad ni se vuelva quebradiza, guárdala en un armario oscuro, seco y estable entre 15 °C y 22 °C, con humedad relativa del 40 % al 55 %. Usa bolsas herméticas con gel de sílice para la tripa natural y el nailon, evitando siempre trasteros calurosos, garajes húmedos y la luz solar directa.",
+  "products": [
+    {
+      "name": "Signum Pro Poly Plasma 200m",
+      "badge": "Estabilidad térmica en bobina",
+      "bestFor": "Jugadores que encordan en casa y buscan retención de tensión prolongada",
+      "stringOrGearType": "Monofilamento co-poliéster liso",
+      "gaugeOrWeight": "1.23 mm (17) / Bobina 200 m",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "75–95 €/$ (bobina 200 m)",
+      "keySpecs": [
+        "Longitud: 200 m (aprox. 16–17 encordados)",
+        "Construcción: co-poliéster de baja fluencia",
+        "Color naranja translúcido con estabilizador UV básico",
+        "Mínima pérdida de tensión tras la instalación"
+      ],
+      "pros": [
+        "Resiste muy bien el almacenamiento prolongado si se mantiene alejado del sol",
+        "Mantiene una respuesta predecible entre el primer set y el último de la bobina",
+        "Excelente relación coste por encordado para uso doméstico"
+      ],
+      "cons": [
+        "La carcasa plástica estándar no es hermética frente a polvo fino",
+        "A temperaturas bajo 10 °C se vuelve más rígido al manipularlo en la máquina"
+      ],
+      "analysis": "Signum Pro Poly Plasma en formato de 200 metros es una referencia clásica para quienes compran bobina pensando en un año o dos de uso. Su formulación molecular presenta una fluencia muy contenida, lo que se traduce en menos variación de respuesta entre el encordado número uno y el dieciseisavo. Aunque el co-poliéster es menos higroscópico que el multifilamento o la tripa natural, dejar esta bobina cerca de una ventana o en un maletero durante el verano acaba degradando los plastificantes superficiales y acelerando la rotura en el nudo. Guardada en su caja de cartón dentro de un armario interior, conserva su tacto firme y controlado durante más de tres temporadas sin alteraciones perceptibles en pista.",
+      "queryES": "Signum Pro Poly Plasma bobina 200m",
+      "queryUS": "Signum Pro Poly Plasma 200m reel"
+    },
+    {
+      "name": "Babolat Touch VS 1.30",
+      "badge": "Máxima sensibilidad a la humedad",
+      "bestFor": "Jugadores de híbrido o brazo delicado que almacenan sets de tripa",
+      "stringOrGearType": "Tripa natural bovina con recubrimiento Thermogut",
+      "gaugeOrWeight": "1.30 mm (16) / Set 12 m",
+      "tensionOrSpec": "23–26 kg (51–57 lbs)",
+      "priceRange": "42–55 €/$ (set 12 m)",
+      "keySpecs": [
+        "Longitud: 12 m (o 2 medios sets de 6 m para híbrido)",
+        "Tratamiento Thermogut frente a humedad ambiental",
+        "Empaque original sellado al vacío/barrera",
+        "Máxima elasticidad y mantenimiento de tensión"
+      ],
+      "pros": [
+        "Si permanece en su envase sellado de fábrica, aguanta años sin secarse",
+        "El tratamiento superficial protege mejor frente a la humedad ocasional",
+        "Rendimiento insuperable en salida de bola y cuidado del antebrazo"
+      ],
+      "cons": [
+        "Una vez abierto el blíster para usar medio set, el resto se degrada rápido si no se sella",
+        "Coste elevado si se estropea por mal almacenamiento doméstico"
+      ],
+      "analysis": "Babolat Touch VS ilustra mejor que ningún otro cordaje por qué el almacenamiento doméstico importa tanto. Mientras el sobre metalizado permanece cerrado de fábrica, el colágeno mantiene su hidratación controlada y su elasticidad intacta durante mucho tiempo. El problema aparece cuando el jugador utiliza seis metros en las cuerdas verticales de un montaje híbrido y deja los otros seis metros enrollados en un cajón cualquiera. Sin una bolsa hermética con cierre zip y un sobre pequeño de gel de sílice, la tripa absorbe humedad en días lluviosos o se reseca junto a un radiador, deshilachándose al pasarla por los canutillos en el siguiente encordado.",
+      "queryES": "Babolat Touch VS 1.30 cordaje tripa natural",
+      "queryUS": "Babolat Touch VS 1.30 natural gut"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Enemigos reales del cordaje en casa: rayos UV, calor y humedad",
+      "level": 2,
+      "paragraphs": [
+        "Un cordaje de tenis no tiene fecha de caducidad impresa como un alimento, pero los polímeros y fibras naturales envejecen en cuanto se exponen a agentes ambientales agresivos. La radiación ultravioleta es el factor más destructivo para el poliéster y el copoliéster: rompe las cadenas superficiales del polímero, apaga el brillo del tinte y vuelve el filamento quebradizo. Un carrete olvidado junto a una ventana soleada puede perder ductilidad en cuestión de semanas, provocando roturas prematuras cerca del marco al primer golpe descentrado.",
+        "La temperatura extrema y los cambios bruscos de humedad completan el trío de riesgos habituales. Guardar bobinas en un garaje sin aislamiento, en un trastero bajo cubierta o dentro del maletero del coche somete el material a ciclos diarios de 10 °C a 45 °C. En los multifilamentos de poliamida y en la tripa natural, la humedad excesiva hincha ligeramente las fibras y debilita las resinas aglutinantes, mientras que el aire muy seco junto a radiadores o calderas vuelve rígido el recubrimiento exterior."
+      ],
+      "bullets": [
+        "Temperatura óptima de conservación: entre 15 °C y 22 °C de forma constante.",
+        "Humedad relativa recomendada: entre 40 % y 55 % sin condensación.",
+        "Oscuridad total: cajas opacas o armarios cerrados lejos de ventanas y focos halógenos."
+      ]
+    },
+    {
+      "heading": "Cómo reacciona cada material al paso del tiempo",
+      "level": 2,
+      "paragraphs": [
+        "No todos los cordajes envejecen igual dentro de un armario. El monofilamento de poliéster es el más estable frente a la humedad porque apenas absorbe agua, pero resulta sensible a los rayos UV y al calor sostenido, que aceleran la migración de aditivos y dejan la cuerda más seca. Si almacenas una bobina de poliéster de 200 metros a temperatura ambiente y a oscuras, su comportamiento tras tres o cuatro años seguirá siendo prácticamente idéntico al de una bobina recién salida de fábrica.",
+        "Por el contrario, los multifilamentos de nailon, el tripa sintética y la tripa natural son higroscópicos. El nailon absorbe humedad ambiental y puede modificar levemente su diámetro y elongación si pasa meses en un sótano húmedo. La tripa natural exige todavía más cuidado: una vez abierto el paquete hermético —algo muy frecuente al montar híbridos de 6 metros—, conviene expulsar el aire sobrante, sellarla en una bolsa tipo zip doble y añadir una bolsita desecante de sílice para evitar que se reblandezca o se reseque."
+      ],
+      "table": {
+        "caption": "Vida útil y condiciones ideales según el tipo de cordaje",
+        "headers": [
+          "Material",
+          "Sensibilidad UV",
+          "Sensibilidad humedad",
+          "Vida útil óptima almacenado",
+          "Envase recomendado"
+        ],
+        "rows": [
+          [
+            "Poliéster / Co-poliéster",
+            "Alta",
+            "Baja",
+            "3–5 años",
+            "Caja original opaca en armario seco"
+          ],
+          [
+            "Multifilamento (poliamida)",
+            "Media",
+            "Media-alta",
+            "2–3 años",
+            "Bolsa zip sellada tras abrir el set"
+          ],
+          [
+            "Tripa sintética (nylon)",
+            "Media",
+            "Media",
+            "2–4 años",
+            "Caja cerrada lejos de radiadores"
+          ],
+          [
+            "Tripa natural",
+            "Alta",
+            "Muy alta",
+            "1–2 años (abierta: 6 meses)",
+            "Bolsa hermética + sobre de gel de sílice"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Protocolo paso a paso para organizar bobinas y medios sets",
+      "level": 2,
+      "paragraphs": [
+        "Si encordas tus propias raquetas o guardas varios sets de prueba, la organización física evita errores y desperdicios. Nunca dejes el extremo libre de una bobina de 200 metros colgando o suelto: el poliéster tiene memoria elástica y tiende a desenrollarse, formando cocas que luego se marcan al pasarlas por la pinza de la máquina. Utiliza las ranuras del propio carrete o una banda de velcro suave para fijar la punta sin doblarla en ángulo recto.",
+        "Cuando cortes un medio set de seis metros para un encordado híbrido, etiqueta de inmediato la bolsa con un rotulador permanente indicando marca, modelo, calibre exacto y fecha de apertura. Muchos aficionados mezclan restos de co-poliéster negro o gris de distintos calibres (1.20 mm frente a 1.25 mm) y acaban montando una cuerda equivocada. Un calibrador digital sencillo o una simple etiqueta adhesiva ahorran disgustos antes de empezar a encordar."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si una bobina de poliéster ha pasado el invierno en un trastero frío (por debajo de 10 °C), llévala al interior de casa al menos 24 horas antes de encordar. Trabajar con polímero frío aumenta la rigidez al hacer los nudos y eleva el riesgo de marcar la cuerda con la pinza."
+      }
+    },
+    {
+      "heading": "Señales claras de que un cordaje guardado ya no sirve",
+      "level": 2,
+      "paragraphs": [
+        "Antes de invertir treinta minutos en encordar una raqueta con un set antiguo encontrado en el fondo del armario, realiza una inspección rápida en tres pasos. Primero, pasa los dedos por un metro de cuerda buscando cambios de textura: si notas polvo blanco superficial, zonas pegajosas o un tacto áspero en un poliéster que originalmente era liso, el recubrimiento se ha degradado. Segundo, dobla suavemente un tramo de prueba en forma de U sin estrangularlo; un cordaje sano recupera la curva con elasticidad, mientras que uno pasado se queda marcado o cruje.",
+        "En la tripa natural, el indicador visual es inequívoco: si aparecen manchas oscuras de moho, zonas opacas excesivamente secas o fibras que se abren al frotar entre el pulgar y el índice, descártala sin dudar. Montar una cuerda envejecida no solo ofrece una sensación muerta en el golpeo, sino que suele romperse en el tensado final o durante el primer peloteo en pista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede guardar una bobina de cordaje en la nevera para que dure más?",
+      "answer": "No es necesario ni recomendable para poliéster o multifilamentos. Aunque el frío frena reacciones químicas, los ciclos de entrada y salida de la nevera generan condensación de humedad sobre el cordaje. Un armario interior oscuro entre 15 °C y 22 °C es mucho más seguro y estable."
+    },
+    {
+      "question": "¿Cuántos años dura una bobina de poliéster de 200 metros sin perder tensión?",
+      "answer": "Si permanece en su caja opaca, lejos de ventanas soleadas y sin calor extremo, una bobina de co-poliéster conserva intactas sus propiedades mecánicas entre 3 y 5 años. La pérdida de tensión ocurre tras instalarla en la raqueta, no mientras descansa bien almacenada."
+    },
+    {
+      "question": "¿Cómo guardo los 6 metros que sobran al hacer un híbrido?",
+      "answer": "Enróllalos en un círculo amplio de unos 20 centímetros de diámetro sin dobleces pronunciados, introduce la cuerda en una bolsa hermética con cierre zip, saca el aire sobrante y añade un sobrecito de gel de sílice si es multifilamento o tripa natural."
+    },
+    {
+      "question": "¿Afecta el calor del coche a un set nuevo dentro del raquetero?",
+      "answer": "Sí. Un coche estacionado al sol supera fácilmente los 50 °C en verano, temperatura suficiente para ablandar resinas de multifilamentos y acelerar la oxidación de recubrimientos. Lleva siempre los sets de repuesto dentro de un compartimento térmico o sácalos del vehículo al terminar."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "influye-color-cordaje-tenis-rigidez-tacto",
+    "como-medir-tension-real-cordaje-raqueta",
+    "por-que-rompes-cuerdas-centro-o-marco-shank"
+  ],
+  "wordCount": 1605,
+  "readTime": "8 min de lectura"
+}

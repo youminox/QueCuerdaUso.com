@@ -1,0 +1,194 @@
+{
+  "id": 115,
+  "slug": "reglamento-itf-peso-tamano-bote-pelota-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Peso, diámetro y altura de bote oficial ITF de una pelota de tenis",
+  "metaDescription": "Cómo hacer en casa la prueba oficial de rebote desde 254 cm para comprobar si tus pelotas siguen dentro de normativa reglamentaria.",
+  "primaryKeyword": "peso medida bote oficial pelota tenis itf",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Dunlop Fort All Court",
+    "Wilson US Open",
+    "Head Tour"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Reglamento técnico ITF",
+    "recommendedTension": "Bote 135–147 cm (desde 254 cm)",
+    "gaugeOrWeight": "56,0–59,4 g / 6,54–6,86 cm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el reglamento oficial de la ITF, una pelota de tenis homologada (Tipo 2 estándar) debe pesar entre 56,0 y 59,4 gramos, medir entre 6,54 y 6,86 cm de diámetro y ofrecer un bote de entre 135 y 147 cm al dejarse caer desde 254 cm (100 pulgadas) sobre una superficie rígida de hormigón a 20 °C.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Dunlop Fort All Court",
+      "badge": "Estándar de torneo en Europa",
+      "bestFor": "Jugadores que buscan consistencia de bote y fidelidad a los parámetros ITF durante varios sets",
+      "stringOrGearType": "Pelota presurizada ITF Tipo 2 con núcleo HD Core",
+      "gaugeOrWeight": "57,5 g aprox. / 6,65 cm",
+      "tensionOrSpec": "Homologación ITF (bote 135–147 cm)",
+      "priceRange": "7–9 €/$ (bote de 4 pelotas)",
+      "keySpecs": [
+        "Cumplimiento estricto de tolerancias ITF en peso y deformación",
+        "Fieltro Fluoro Cloth de alta visibilidad",
+        "Bote vivo y predecible tanto en pista dura como en tierra batida",
+        "Bote metálico presurizado de 4 unidades"
+      ],
+      "pros": [
+        "Gran uniformidad entre pelotas del mismo bote",
+        "Mantiene la deformación reglamentaria durante más juegos que modelos económicos",
+        "Tacto firme muy apreciado en competiciones de club"
+      ],
+      "cons": [
+        "Precio ligeramente superior a botes recreativos",
+        "Como toda pelota presurizada, pierde presión si no se guarda en presurizador"
+      ],
+      "analysis": "La Dunlop Fort All Court es una de las referencias históricas para comprobar cómo se siente una pelota recién salida de fábrica dentro de los márgenes centrales de la ITF. Su núcleo presurizado ofrece un rebote limpio y una deformación delantera y trasera muy homogénea, evitando bolas excesivamente blandas tras el primer set.",
+      "queryES": "Dunlop Fort All Court bote pelotas tenis",
+      "queryUS": "Dunlop Fort All Court tennis balls"
+    },
+    {
+      "name": "Wilson US Open",
+      "badge": "Referencia en pista dura",
+      "bestFor": "Partidos exigentes en cancha rápida donde se necesita fieltro resistente a la abrasión",
+      "stringOrGearType": "Pelota presurizada ITF Tipo 2 (Extra Duty / Regular Duty)",
+      "gaugeOrWeight": "57,7 g aprox. / 6,60 cm",
+      "tensionOrSpec": "Homologación ITF (uso Grand Slam)",
+      "priceRange": "7–10 €/$ (bote de 3 o 4 pelotas)",
+      "keySpecs": [
+        "Fieltro Tex/Tech de alta densidad para reducir el despeluchado",
+        "Presión interna calibrada para pista rápida",
+        "Aprobada por ITF y USTA para competición oficial",
+        "Disponible en versiones Extra Duty y Regular Duty"
+      ],
+      "pros": [
+        "Excelente conservación del diámetro efectivo sin ahuecarse rápido",
+        "Trayectoria rápida y estable en golpes planos",
+        "Muy resistente en pistas de resina abrasiva"
+      ],
+      "cons": [
+        "La versión Extra Duty resulta algo pesada en tierra batida húmeda",
+        "Requiere buen brazo para moverla si baja la temperatura"
+      ],
+      "analysis": "Si quieres medir en casa cómo responde una pelota de máxima categoría al test de los 254 cm, la Wilson US Open ofrece unos valores muy estables al abrir el bote. Su fieltro compacto evita que el diámetro crezca de forma irregular por pelusa suelta, manteniendo la velocidad de vuelo dentro del reglamento.",
+      "queryES": "Wilson US Open pelotas tenis",
+      "queryUS": "Wilson US Open Extra Duty tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Medidas, peso y deformación que exige la Federación Internacional (ITF)",
+      "level": 2,
+      "paragraphs": [
+        "Para que una pelota reciba el sello ITF Approved, no basta con que bote bien el primer día. El laboratorio técnico de la federación mide con precisión cuatro parámetros físicos: masa, diámetro, rebote vertical y deformación bajo carga. Cualquier desviación fuera de rango altera por completo la velocidad del juego y el esfuerzo articular del tenista.",
+        "Además del peso y el diámetro, la ITF distingue entre tres velocidades oficiales (Tipo 1 rápida, Tipo 2 estándar y Tipo 3 lenta) y una categoría específica para gran altitud. La inmensa mayoría de pelotas presurizadas que compras en tienda corresponden al Tipo 2."
+      ],
+      "table": {
+        "caption": "Especificaciones oficiales ITF para pelotas de tenis homologadas (Tipo 2 estándar)",
+        "headers": [
+          "Parámetro reglamentario",
+          "Valor oficial ITF",
+          "Qué ocurre si está fuera de rango"
+        ],
+        "rows": [
+          [
+            "Peso (masa)",
+            "56,0 – 59,4 gramos",
+            "Por debajo flota con el viento; por encima sobrecarga muñeca y codo"
+          ],
+          [
+            "Diámetro",
+            "6,54 – 6,86 cm",
+            "Más grande frena el juego por resistencia aerodinámica; más pequeña acelera"
+          ],
+          [
+            "Bote (caída desde 254 cm)",
+            "135 – 147 cm",
+            "Menos de 135 cm indica pérdida de presión; más de 147 cm pelota sobrepresurizada"
+          ],
+          [
+            "Deformación delantera",
+            "0,56 – 0,74 cm (con 8,165 kg)",
+            "Si se deforma demasiado, se siente blanda y exige más fuerza para despedir"
+          ],
+          [
+            "Presión interna habitual",
+            "12 – 14 PSI aprox. (relativa)",
+            "Al abrir el bote empieza a escapar lentamente por permeabilidad del caucho"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo hacer en casa la prueba oficial de bote desde 254 cm",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un laboratorio para saber si tus pelotas usadas siguen vivas o ya deberían pasar al cubo de entrenamiento. Puedes replicar el test de rebote de la ITF en el garaje, la terraza o cualquier suelo rígido de hormigón o baldosa maciza (evita tarima flotante o alfombras, porque absorben energía y falsean el resultado).",
+        "Marca una línea con cinta de carrocero en la pared exactamente a 254 cm del suelo y otra banda entre los 135 cm y los 147 cm. Coloca la pelota con su parte inferior alineada a la marca de 254 cm y suéltala sin darle impulso ni giro. Si la parte más alta del primer bote no alcanza los 135 cm, la pelota ha perdido presión por debajo del umbral reglamentario."
+      ],
+      "bullets": [
+        "Realiza la prueba a temperatura ambiente cercana a 20 °C, ya que el frío reduce drásticamente el bote.",
+        "Graba el rebote en cámara lenta con el móvil frente a la cinta métrica para leer la altura exacta sin error de paralaje.",
+        "Repite tres caídas por pelota y calcula la media para descartar irregularidades puntuales del fieltro."
+      ],
+      "callout": {
+        "label": "Nota práctica",
+        "text": "Una pelota que rebota entre 125 y 134 cm ya no sirve para partido competitivo, pero sigue siendo perfectamente aprovechable para entrenar saques o ejercicios de cesta sin castigar el brazo."
+      }
+    },
+    {
+      "heading": "Diferencias entre pelotas Tipo 1, Tipo 2, Tipo 3 y High Altitude",
+      "level": 2,
+      "paragraphs": [
+        "Aunque casi todo el mercado amateur gira en torno al Tipo 2, la ITF contempla variaciones de dureza y tamaño para equilibrar la velocidad de las distintas superficies. Las pelotas Tipo 1 (rápidas) son ligeramente más duras y se deforman menos (0,49 a 0,60 cm), pensadas para pistas lentas de tierra batida donde se busca dar un extra de chispa al juego.",
+        "Por su parte, las pelotas Tipo 3 (lentas) tienen un diámetro mayor (de 7,00 a 7,30 cm) para generar más resistencia al aire y frenar el juego en pistas ultrarrápidas bajo techo. Finalmente, las pelotas High Altitude se fabrican con menor presión interna o menor bote en condiciones de nivel del mar para compensar la menor densidad del aire por encima de los 1.219 metros (4.000 pies)."
+      ]
+    },
+    {
+      "heading": "Cuándo desechar o represurizar tus pelotas según el desgaste del fieltro",
+      "level": 2,
+      "paragraphs": [
+        "El bote vertical es solo la mitad de la historia. Una pelota puede alcanzar los 136 cm en la prueba de los 254 cm gracias a un presurizador, pero comportarse de forma errática en pista si el fieltro está completamente calvo. Cuando la lana y el nailon exteriores se desgastan, la pelota pierde peso, su diámetro disminuye y deja de agarrar el aire, haciendo que los golpes liftados patinen y salgan planos.",
+        "Por eso, antes de jugar un partido serio, combina la prueba de altura con una inspección visual de las costuras y la textura del fieltro. Si el fieltro está liso y brillante o la pelota baja de 130 cm en el test casero, sustitúyela por un bote nuevo como Head Tour o Dunlop Fort para mantener intactas tus sensaciones de control."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos puede pesar como máximo una pelota de tenis oficial?",
+      "answer": "El reglamento de la ITF fija el peso máximo en 59,4 gramos y el mínimo en 56,0 gramos. En la práctica, la mayoría de pelotas nuevas de competición como Dunlop Fort o Wilson US Open se sitúan en torno a los 57,5 gramos al salir del bote."
+    },
+    {
+      "question": "¿Por qué las pelotas sin presión botan diferente aunque cumplan medidas?",
+      "answer": "Las pelotas sin presión (pressureless) dependen del grosor de su pared de caucho y no de gas comprimido en su interior. Aunque pueden acercarse al rango de 135–147 cm, resultan más pesadas al impacto inicial y se sienten más duras en la raqueta hasta que el caucho se ablanda."
+    },
+    {
+      "question": "¿Sirve un presurizador para devolver una pelota muerta al estándar ITF?",
+      "answer": "Si la pelota solo perdió aire reciente pero su núcleo y fieltro están sanos, un presurizador con manómetro a 14–20 PSI puede recuperar el bote dentro de los 135–147 cm. Sin embargo, si el caucho ya está cuarteado o el fieltro gastado, no recuperará las prestaciones originales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "cuantos-partidos-dura-bote-pelotas-tenis",
+    "pelotas-all-court-vs-clay-vs-hard-extra-duty"
+  ],
+  "wordCount": 1333,
+  "readTime": "7 min de lectura"
+}

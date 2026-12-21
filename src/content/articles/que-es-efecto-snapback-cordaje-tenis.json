@@ -1,0 +1,186 @@
+{
+  "id": 34,
+  "slug": "que-es-efecto-snapback-cordaje-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Qué es el efecto snapback en un cordaje y por qué multiplica el spin",
+  "metaDescription": "Descubre cómo el deslizamiento y retorno rápido de las cuerdas verticales genera más revoluciones por minuto y cuándo el desgaste frena el efecto.",
+  "primaryKeyword": "que es snapback cordaje tenis topspin",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Solinco Hyper-G 1.25",
+    "Yonex PolyTour Rev 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Física del topspin y deslizamiento",
+    "recommendedTension": "20–24 kg para maximizar retorno elástico",
+    "gaugeOrWeight": "1.20–1.25 mm (baja fricción superficial)",
+    "playerLevel": "Jugadores con swing rápido y topspin"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El efecto snapback es el movimiento por el cual las cuerdas verticales se deslizan lateralmente sobre las horizontales al golpear la pelota y regresan violentamente a su posición original antes de que la bola abandone el tamiz. Ese latigazo de retorno imprime revoluciones extra por minuto (RPM) y multiplica el topspin o el slice.",
+  "products": [
+    {
+      "name": "Babolat RPM Blast 1.25 mm",
+      "badge": "Snapback con recubrimiento de silicona",
+      "bestFor": "Jugadores de swing rápido que buscan máximo topspin gracias a un recubrimiento exterior de baja fricción.",
+      "stringOrGearType": "Co-poliéster octogonal con recubrimiento de silicona",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "13–17 € / 15–19 $ (set 12 m)",
+      "keySpecs": [
+        "Sección octogonal de 8 caras suaves",
+        "Capa exterior reticulada de silicona para reducir la fricción entre cuerdas",
+        "Retorno rápido de las verticales tras el impacto",
+        "Gran control en aceleraciones completas desde el fondo"
+      ],
+      "pros": [
+        "Genera un snapback muy vivo durante las primeras 8–10 horas de juego",
+        "No se queda desplazado en el tamiz tras golpes liftados"
+      ],
+      "cons": [
+        "Cuando se desgasta el recubrimiento de silicona, el efecto cae rápido",
+        "Tacto firme que exige buena velocidad de brazo"
+      ],
+      "analysis": "Babolat RPM Blast 1.25 mm es el ejemplo más famoso de cómo la ingeniería de superficie potencia el snapback. Aunque su perfil es octogonal, sus aristas no son tan agresivas como las de un cable cuadrado; en cambio, incorpora un recubrimiento de silicona muy resbaladizo. Cuando cepillas la bola de abajo arriba, las cuerdas verticales patinan sobre las horizontales con mínima resistencia y vuelven en milisegundos, lanzando la pelota con un arco alto y caída pesada dentro de la línea de fondo.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    },
+    {
+      "name": "Yonex PolyTour Rev 1.25 mm",
+      "badge": "Snapback duradero (SIF)",
+      "bestFor": "Jugadores de efecto que buscan que el deslizamiento entre cuerdas dure más horas antes de formar muescas.",
+      "stringOrGearType": "Co-poliéster octogonal con tecnología SIF (Silicone Oil Infused)",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "14–18 € / 16–20 $ (set 12 m)",
+      "keySpecs": [
+        "Tecnología SIF con aceite de silicona infusionado en el polímero",
+        "Perfil octogonal equilibrado para morder y deslizar",
+        "Mantenimiento de tensión y snapback superior a la media",
+        "Tacto algo más vivo y reactivo que un poliéster rígido"
+      ],
+      "pros": [
+        "El lubricante interno sigue actuando aunque se desgaste la capa externa",
+        "Mantiene las cuerdas rectas durante más partidos"
+      ],
+      "cons": [
+        "Salida de bola algo más viva si estás acostumbrado a cuerdas muy muertas",
+        "Menos conocido en clubes que RPM Blast o Hyper-G"
+      ],
+      "analysis": "Mientras muchos cordajes pierden su capacidad de snapback en cuanto se gasta la película exterior, Yonex PolyTour Rev infunde silicona directamente en el filamento mediante su tecnología SIF. En pista esto se traduce en unas cuerdas que siguen regresando a su sitio con rapidez incluso tras varias sesiones intensas en tierra batida, evitando que el lecho quede trabado.",
+      "queryES": "Yonex PolyTour Rev 1.25 cordaje",
+      "queryUS": "Yonex PolyTour Rev 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La mecánica real del snapback: qué ocurre en 4 milisegundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando golpeas una derecha liftada moderna, la pelota permanece en contacto con el cordaje apenas entre 4 y 5 milisegundos. Durante los primeros instantes del impacto, el movimiento ascendente de la raqueta arrastra las cuerdas verticales hacia arriba en dirección a la trayectoria de la bola.",
+        "Si la fricción entre las cuerdas verticales y las horizontales es baja, las verticales se deslizan con libertad y almacenan energía elástica lateral. Justo antes de que la pelota se despegue del tamiz, esas cuerdas verticales regresan de golpe a su línea recta original (snapback), transfiriendo un impulso rotacional adicional que dispara las revoluciones por minuto (RPM)."
+      ],
+      "bullets": [
+        "Desplazamiento lateral: las verticales se mueven 2 a 4 mm sobre las horizontales al cepillar la bola.",
+        "Retorno elástico: vuelven a su sitio antes de que la pelota salga despedida.",
+        "Resultado en pista: bola más pesada, trayectoria curva segura sobre la red y bote alto tras tocar el suelo."
+      ]
+    },
+    {
+      "heading": "Qué favorece y qué destruye el snapback en tu raqueta",
+      "level": 2,
+      "paragraphs": [
+        "Para que el snapback funcione, necesitas tres aliados: baja fricción entre cuerdas, tensión moderada y un patrón con espacio suficiente para que la cuerda viaje. Por eso los monofilamentos de co-poliéster lisos o con recubrimiento lubricado superan ampliamente al nailon tradicional o a los multifilamentos rugosos.",
+        "Cuando encordamos con un multifilamento clásico o una tripa sintética barata, las cuerdas se muerden entre sí y quedan torcidas después de cada punto; al no volver a su sitio en esos 4 milisegundos, el efecto extra desaparece."
+      ],
+      "table": {
+        "caption": "Factores que potencian o bloquean el efecto snapback",
+        "headers": [
+          "Factor técnico",
+          "Favorece el snapback",
+          "Frena el snapback"
+        ],
+        "rows": [
+          [
+            "Material del cordaje",
+            "Co-poliéster liso o lubricado con silicona",
+            "Multifilamento rugoso o nailon que se queda desplazado"
+          ],
+          [
+            "Tensión de encordado",
+            "Media-baja (20–23 kg): permite más recorrido lateral",
+            "Muy alta (26+ kg): bloquea el movimiento de las cuerdas"
+          ],
+          [
+            "Patrón de encordado",
+            "Abierto (16x19 o 16x18): más hueco para deslizar",
+            "Cerrado (18x20) con calibre grueso 1.30 mm"
+          ],
+          [
+            "Estado de las cuerdas",
+            "Superficie limpia sin muescas (primeras 10–15 h)",
+            "Cuerdas con surcos profundos (notching) por desgaste"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué las muescas (notching) matan tu efecto antes de que rompa la cuerda",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores creen que un cordaje de poliéster sigue funcionando igual hasta el día en que se parte. Sin embargo, tras 12 o 18 horas de juego intenso, el roce continuo en los cruces va tallando pequeñas muescas (notching) donde las verticales se encajan sobre las horizontales.",
+        "En el momento en que una cuerda vertical queda encajada dentro de una muesca, ya no puede patinar lateralmente ni regresar con rapidez. El snapback desaparece, notas que las cuerdas se quedan desalineadas tras cada peloteo y la pelota empieza a volar más plana y larga hacia el fondo."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si juegas con co-poliéster y notas que de repente tienes que recolocar las cuerdas con los dedos entre puntos o que tus derechas liftadas se marchan largas sin caer, es la señal inequívoca de que las muescas han bloqueado el snapback y toca cortar y encordar."
+      }
+    },
+    {
+      "heading": "Cuerdas perfiladas vs lisas: ¿cuál da más snapback?",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que cuanto más afilada y rugosa es una cuerda, más efecto genera. En realidad, una cuerda muy texturizada muerde mejor el fieltro de la pelota, pero también genera más fricción contra las cuerdas horizontales, acelerando la aparición de muescas.",
+        "Por eso muchos encordadores montan combinaciones inteligentes: o bien un poliéster liso y resbaladizo de punta a punta (que desliza sin trabarse), o un montaje híbrido con cuerda perfilada en las verticales (para agarrar la bola) y un poliéster redondo y ultra liso en las horizontales (para que las verticales patinen libremente sobre él)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las cuerdas de poliéster casi nunca se mueven de sitio después del punto?",
+      "answer": "Precisamente gracias al snapback: durante el impacto sí se desplazan varios milímetros, pero su baja fricción y rigidez elástica hacen que regresen instantáneamente a su posición recta antes de que termine el golpe. Si empiezan a quedarse torcidas, significa que han perdido tensión y elasticidad."
+    },
+    {
+      "question": "¿Bajar la tensión ayuda a conseguir más snapback y spin?",
+      "answer": "Dentro de un rango lógico (por ejemplo, bajar de 25 kg a 22 kg), sí: una cuerda menos apretada permite un mayor desplazamiento lateral y más tiempo de contacto en el tamiz. Si bajas demasiado (por debajo de 17–18 kg), puedes perder control direccional aunque sigas generando efecto."
+    },
+    {
+      "question": "¿La tierra batida afecta al deslizamiento entre cuerdas?",
+      "answer": "Sí, el polvo fino de ladrillo se adhiere a la superficie del cordaje y actúa como un abrasivo entre los cruces verticales y horizontales, reduciendo el snapback y acelerando las muescas frente al juego en pista dura cubierta."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "que-tension-cordaje-usar-tenis-kg-libras",
+    "tension-alta-vs-tension-baja-tenis",
+    "luxilon-alu-power-analisis-opiniones"
+  ],
+  "wordCount": 1217,
+  "readTime": "6 min de lectura"
+}

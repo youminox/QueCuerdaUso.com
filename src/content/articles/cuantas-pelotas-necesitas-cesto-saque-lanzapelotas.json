@@ -1,0 +1,197 @@
+{
+  "id": 198,
+  "slug": "cuantas-pelotas-necesitas-cesto-saque-lanzapelotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cuántas pelotas necesitas para un cesto de saque o una lanzapelotas",
+  "metaDescription": "Cálculo práctico del número óptimo de pelotas (45 a 120) según el tiempo de recogida, el peso del canasto y la capacidad de tolva.",
+  "primaryKeyword": "cuantas pelotas tenis necesito cesto lanzapelotas",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Tourna Ballport Deluxe 80",
+    "Tretorn Micro X",
+    "Slinger Bag Grand Slam Pack"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Logística de entrenamiento y cestos",
+    "recommendedTension": "45–60 para saque · 72–120 para máquina",
+    "gaugeOrWeight": "2,6–6,9 kg en pelotas (57 g/ud.)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para entrenar saques por tu cuenta el punto dulce está entre 45 y 60 pelotas: permiten series de 5 minutos con ritmo fluido sin fatigar el hombro ni perder demasiado tiempo recogiendo. En cambio, para una máquina lanzapelotas necesitas entre 72 y 120 pelotas (idealmente sin presión) para aprovechar su tolva sin detener la sesión cada dos minutos.",
+  "products": [
+    {
+      "name": "Tourna Ballport Deluxe 80",
+      "badge": "Cesto ergonómico líder",
+      "bestFor": "Jugadores que entrenan saques y profesores que recogen pelotas a diario",
+      "stringOrGearType": "Cesto recogepelotas de polipropileno con patas plegables y ruedas",
+      "gaugeOrWeight": "Capacidad hasta 80 pelotas · Peso vacío ~2 kg",
+      "tensionOrSpec": "Barras inferiores deslizantes + tapa superior con cierre",
+      "priceRange": "50–68 € / $49–65 USD",
+      "keySpecs": [
+        "Capacidad ideal para 50–80 pelotas sin resultar pesado",
+        "Ruedas en las patas para rodarlo sin cargar el brazo",
+        "Barras giratorias reemplazables para recoger bolas sin agacharse",
+        "Construcción plástica resistente que no se oxida ni raya la pista"
+      ],
+      "pros": [
+        "Mucho más ligero y silencioso que las cestas metálicas clásicas",
+        "No engancha la ropa ni araña el suelo del coche",
+        "Altura cómoda para coger pelotas al sacar sin doblar la espalda"
+      ],
+      "cons": [
+        "Ocupa bastante espacio en maleteros muy pequeños si no se desmontan las patas",
+        "Las barras inferiores requieren no presionar de lado para durar años"
+      ],
+      "analysis": "El Tourna Ballport Deluxe 80 es la referencia práctica para quienes entrenan saques o dan clases particulares. Aunque admite hasta 80 pelotas, su punto más cómodo de manejo está en torno a 55 o 60 unidades: recoges la pista entera en poco más de un minuto sin forzar los lumbares y lo mueves de un lado a otro con sus ruedas integradas. Frente a los cestos metálicos de alambre, el polipropileno no se dobla ni pierde soldaduras con los golpes.",
+      "queryES": "Tourna Ballport Deluxe 80 cesto pelotas tenis",
+      "queryUS": "Tourna Ballport Deluxe 80 tennis ball hopper"
+    },
+    {
+      "name": "Tretorn Micro X",
+      "badge": "Pelota de tolva premium",
+      "bestFor": "Propietarios de lanzapelotas y cestos que buscan el bote más parecido a una pelota ITF",
+      "stringOrGearType": "Pelota sin presión rellena de 700 millones de microcélulas de aire",
+      "gaugeOrWeight": "Cubo de 72 unidades · Peso reglamentario",
+      "tensionOrSpec": "Bote consistente en frío y calor sin pérdida de gas",
+      "priceRange": "115–145 € cubo 72 / $115–140 USD",
+      "keySpecs": [
+        "Tecnología Micro X que evita el tacto pétreo de las pressureless baratas",
+        "No pierde presión jamás aunque pase un año guardada",
+        "Fieltro resistente de alta visibilidad amarillo torneo",
+        "Cubo rígido de 72 unidades listo para llenar una lanzapelotas"
+      ],
+      "pros": [
+        "Sensación de impacto notablemente más suave que otras pelotas sin presión",
+        "Excelente consistencia de bote en máquina lanzapelotas",
+        "Gran durabilidad de fieltro en pista dura y tierra batida"
+      ],
+      "cons": [
+        "Precio inicial más alto que una pelota de entrenamiento básica",
+        "Algo más viva al principio en pistas muy rápidas"
+      ],
+      "analysis": "El cubo de 72 unidades de Tretorn Micro X es probablemente la mejor inversión si tienes una máquina lanzapelotas o un cesto fijo de entrenamiento. Su estructura interna con millones de microcélulas rellenas de aire le da una deformación mucho más amable con el codo que las pelotas sin presión convencionales de caucho macizo. Con 72 bolas llenas perfectamente una tolva estándar y tienes volumen de sobra para sesiones intensas de 45 minutos.",
+      "queryES": "Tretorn Micro X cubo 72 pelotas tenis",
+      "queryUS": "Tretorn Micro X 72 tennis balls bucket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué más pelotas no siempre significa mejor entrenamiento de saque",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien compra su primer cesto de tenis suele pensar que llenarlo con 90 o 100 pelotas le permitirá entrenar el doble. En la práctica ocurre justo lo contrario: sacar 100 servicios seguidos sin pausas provoca fatiga técnica a partir de la pelota número 35. Sin darte cuenta, bajas el codo, lanzas peor la bola y acabas automatizando vicios por puro cansancio del hombro.",
+        "Además, recoger 100 pelotas esparcidas por toda la pista contraria (y las que quedan en la red) rompe por completo el ritmo de la sesión. Con 45 a 60 pelotas completas dos rondas limpias de 25 saques (lado par e impar), descansas el hombro un par de minutos mientras las recoges y mantienes una calidad mecánica alta de principio a fin."
+      ],
+      "bullets": [
+        "Cada pelota pesa ~57,5 g: 50 pelotas suman 2,9 kg; 100 pelotas superan los 5,7 kg más el peso del cesto.",
+        "En tubos recogepelotas manuales caben 15–18 bolas: con 50 pelotas llenas 3 tubos rápidos.",
+        "Si compartes pista para sacar con un compañero, 60 pelotas (30 por lado) es el reparto perfecto."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "En sesiones de saque en solitario, limita tus series a 25 o 30 servicios por cada lado de la pista y tómate 10 segundos entre bolas para visualizar el objetivo, igual que en partido."
+      }
+    },
+    {
+      "heading": "Cálculo exacto según uso: tubo, cesto de saque, clase o lanzapelotas",
+      "level": 2,
+      "paragraphs": [
+        "La cantidad óptima cambia radicalmente si sacas solo, si entrenas golpes de fondo con un amigo lanzando a mano o si alimentas una máquina lanzapelotas con intervalos de tres segundos. En una lanzapelotas a 20 bolas por minuto, un lote de 40 pelotas se agota en apenas dos minutos, obligándote a parar constantemente.",
+        "Usa esta tabla para elegir el número exacto de pelotas antes de comprar un cubo o cajón:"
+      ],
+      "table": {
+        "caption": "Número recomendado de pelotas según modalidad de entrenamiento",
+        "headers": [
+          "Tipo de entrenamiento",
+          "Cantidad óptima",
+          "Tiempo de serie continuo",
+          "Tiempo aprox. de recogida"
+        ],
+        "rows": [
+          [
+            "Saque individual rápido (con tubo)",
+            "30–40 pelotas",
+            "3–4 minutos",
+            "45–60 segundos"
+          ],
+          [
+            "Cesto de saque estándar (Ballport)",
+            "45–60 pelotas",
+            "5–7 minutos",
+            "1,5 minutos"
+          ],
+          [
+            "Clase o entrenamiento con sparring",
+            "60–75 pelotas",
+            "6–8 minutos",
+            "2 minutos entre ambos"
+          ],
+          [
+            "Máquina lanzapelotas portátil / club",
+            "72–120 pelotas",
+            "4–6 minutos a 20 bolas/min",
+            "2–3 minutos (con recogedor)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Peso, espacio en el maletero y ergonomía de recogida",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que suele pasarse por alto es el volumen real de 100 pelotas. Un cubo estándar de 60–72 pelotas ocupa aproximadamente como una maleta de cabina, mientras que un cesto de 80 bolas lleno hasta arriba pesa cerca de 6,5 kg. Si vas al club en moto, bicicleta o transporte público, un tubo recogepelotas de 18 pelotas o una bolsa ligera con 30 bolas presurizadas resulta mucho más realista.",
+        "Si vas en coche y tienes máquina lanzapelotas, recuerda que las tolvas de modelos como Slinger Bag (hasta 144 bolas) o Spinshot Player (120 bolas) no necesitan llenarse hasta el borde para funcionar bien. Trabajar con 72 o 90 pelotas reduce el peso sobre los rodillos internos y te deja una carga cómoda para transportarlas desde casa."
+      ]
+    },
+    {
+      "heading": "Cómo renovar el lote sin mezclar pelotas nuevas y muertas",
+      "level": 2,
+      "paragraphs": [
+        "El peor error logístico en un cesto o lanzapelotas es ir añadiendo 4 pelotas de cada partido nuevo sobre un fondo de 60 pelotas viejas de hace dos años. Acabas teniendo bolas que botan a la rodilla mezcladas con bolas nuevas que botan al pecho, lo que destruye tu timing y provoca errores de distancia en la lanzapelotas.",
+        "Es mucho mejor mantener el lote uniforme: si usas pelotas sin presión de calidad (como Tretorn Micro X o Head Trainer), renueva todo el cubo de 60–72 unidades de una vez cada 10 o 12 meses. Si reutilizas pelotas presurizadas de tus partidos, clasifícalas y retira cada mes las que hayan perdido el fieltro o cedan al apretarlas con los dedos."
+      ],
+      "bullets": [
+        "Aprieta cada bola cada pocas semanas: si se hunde fácil con el pulgar, sácala del cesto.",
+        "Marca tus pelotas con un rotulador permanente fino si entrenas en clubes con pistas contiguas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pelotas caben en un tubo recogepelotas estándar?",
+      "answer": "La mayoría de tubos recogepelotas de PVC o acrílico admiten entre 15 y 18 pelotas. Dos tubos (30–36 bolas) son suficientes para una sesión rápida de saque, aunque para entrenar con continuidad sin parar cada tres minutos resulta más cómodo un cesto de 50–60 pelotas."
+    },
+    {
+      "question": "¿Con 60 pelotas es suficiente para una máquina lanzapelotas?",
+      "answer": "Sí, es el mínimo práctico razonable. A un ritmo de una bola cada 3,5 segundos, 60 pelotas te dan unos tres minutos y medio de golpeo continuo, que equivale a una serie física intensa de 35–40 bolas reales antes de hacer una pausa breve para recoger."
+    },
+    {
+      "question": "¿Puedo llenar el cesto solo con pelotas usadas de mis partidos?",
+      "answer": "Sí, siempre que juegues con frecuencia y renueves el cesto con botes recientes de las últimas semanas. El problema aparece si dejas pasar meses: las pelotas presurizadas abiertas pierden su gas interno y el cesto acaba lleno de bolas muertas con bote irregular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "cuantos-partidos-dura-bote-pelotas-tenis",
+    "pelotas-all-court-vs-clay-vs-hard-extra-duty"
+  ],
+  "wordCount": 1338,
+  "readTime": "7 min de lectura"
+}

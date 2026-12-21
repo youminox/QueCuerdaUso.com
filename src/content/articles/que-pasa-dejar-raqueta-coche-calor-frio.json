@@ -1,0 +1,192 @@
+{
+  "id": 194,
+  "slug": "que-pasa-dejar-raqueta-coche-calor-frio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raqueteros-y-mochilas",
+  "title": "Qué ocurre con tu raqueta y cordaje si los dejas en el maletero del coche",
+  "metaDescription": "Por qué superar 50 °C en un coche cerrado arruina la elasticidad de co-poliésteres y tripa natural y puede ablandar la resina del marco.",
+  "primaryKeyword": "que pasa dejar raqueta tenis en el coche calor",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raquetero térmico tenis",
+    "thermoguard cct+",
+    "mochila raquetas"
+  ],
+  "amazonBrandsModels": [
+    "Head Pro X Racquet Bag L",
+    "Wilson Super Tour 9 Pack",
+    "Babolat Touch VS 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Protección térmica de raquetas",
+    "recommendedTension": "Evitar > 45 °C y < 5 °C",
+    "gaugeOrWeight": "Compartimento térmico CCT+ / Thermoguard",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dejar la raqueta en el maletero del coche al sol —donde se superan fácilmente los 55–65 °C— provoca una caída brusca y permanente de tensión en el cordaje (especialmente en co-poliésteres), reseca la tripa natural, ablanda el pegamento de grips y canutillos y puede debilitar la resina epoxi del grafito bajo la tensión de las cuerdas.",
+  "products": [
+    {
+      "name": "Head Pro X Racquet Bag L",
+      "badge": "Protección térmica CCT+",
+      "bestFor": "Jugadores que viajan en coche y necesitan aislar hasta 9 raquetas de cambios térmicos",
+      "stringOrGearType": "Raquetero de 9 raquetas con compartimento térmico CCT+",
+      "gaugeOrWeight": "Capacidad 9 raquetas · Doble asa tipo mochila",
+      "tensionOrSpec": "Revestimiento interior reflectante Climate Control Technology",
+      "priceRange": "95–125 € / $105–135 USD",
+      "keySpecs": [
+        "Uno de los dos compartimentos principales con aislamiento CCT+",
+        "Material exterior resistente que frena la transferencia de calor",
+        "Bolsillo ventilado independiente para zapatillas y ropa húmeda",
+        "Estructura semirrígida que protege los marcos de golpes"
+      ],
+      "pros": [
+        "Reduce los picos de temperatura durante traslados al club",
+        "Protege eficazmente híbridos y co-poliésteres recién encordados",
+        "Muy cómodo de llevar en moto, bicicleta o a pie"
+      ],
+      "cons": [
+        "Ningún raquetero térmico evita daños si se deja 6 horas a 60 °C al sol",
+        "Voluminoso si solo llevas una raqueta y un bote de bolas"
+      ],
+      "analysis": "El Head Pro X Racquet Bag L incorpora la tecnología CCT+ (Climate Control Technology) en su compartimento lateral para amortiguar las variaciones rápidas de temperatura entre el exterior y la pista. Es una barrera muy útil mientras conduces hasta el club o durante un torneo de día completo con las bolsas en el banquillo al sol. Aun así, conviene recordar su límite físico: el aislamiento retrasa el calentamiento, pero no es una nevera activa; en verano, saca siempre el raquetero del coche al llegar a casa o al trabajo.",
+      "queryES": "Head Pro X Racquet Bag L raquetero termico",
+      "queryUS": "Head Pro X Racquet Bag L tennis bag"
+    },
+    {
+      "name": "Wilson Super Tour 9 Pack",
+      "badge": "Aislamiento Thermoguard",
+      "bestFor": "Competidores habituales que llevan 2 o 3 raquetas y cuidan la estabilidad de tensión",
+      "stringOrGearType": "Raquetero de competición con doble compartimento Thermoguard",
+      "gaugeOrWeight": "Capacidad 9 raquetas · Paneles laterales reforzados",
+      "tensionOrSpec": "Forro térmico Thermoguard de aluminio laminado",
+      "priceRange": "110–145 € / $119–149 USD",
+      "keySpecs": [
+        "Paneles laterales rígidos que evitan aplastamientos en el maletero",
+        "Forro Thermoguard para mantener estable la tensión del cordaje",
+        "Compartimentos amplios para ropa, toallas y presurizador de bolas",
+        "Cremalleras robustas y correas acolchadas"
+      ],
+      "pros": [
+        "Excelente protección mecánica y térmica en viajes largos",
+        "Mantiene la forma incluso cuando va medio vacío",
+        "Acabados duraderos resistentes al roce en pistas de cemento"
+      ],
+      "cons": [
+        "Precio algo elevado frente a raqueteros básicos sin forro térmico",
+        "Tamaño grande para taquillas pequeñas de vestuario"
+      ],
+      "analysis": "El Wilson Super Tour 9 Pack destaca por combinar paneles exteriores reforzados con forro Thermoguard. Esa rigidez estructural es clave si transportas el material en el maletero junto a cestos de pelotas o mochilas, evitando que el peso de otros objetos presione lateralmente el aro de grafito caliente. Para quienes juegan con híbridos de tripa natural o co-poliésteres finos, llevar las raquetas dentro de su bolsillo Thermoguard marca una diferencia real en consistencia de juego entre partidos.",
+      "queryES": "Wilson Super Tour 9 Pack raquetero tenis",
+      "queryUS": "Wilson Super Tour 9 Pack tennis bag"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué sucede a 60 °C dentro de un maletero con el cordaje y el grafito",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparcas el coche al sol en primavera o verano con una temperatura exterior de 32 °C, el habitáculo y el maletero alcanzan entre 55 y 68 °C en menos de una hora. A esa temperatura, los polímeros plásticos de un cordaje co-poliéster sufren un fenómeno de relajación acelerada (creep): las cadenas moleculares se reblandecen y ceden de forma irreversible bajo los 22–25 kg de tracción constante.",
+        "Al sacar la raqueta a pista, aunque se enfríe de nuevo, esa tensión perdida no regresa. El cordaje queda muerto, sin capacidad de retorno (snapback) y con la sensación de haberse quedado blando y sin control. En casos extremos y repetidos, la resina epoxi que une las láminas de fibra de carbono del marco también puede reblandecerse ligeramente y sufrir microdeformaciones ovaladas en la cabeza."
+      ],
+      "bullets": [
+        "Co-poliéster: pierde entre 2 y 4 kg de tensión real en una sola tarde a 60 °C y se vuelve inerte.",
+        "Tripa natural: se deshidrata, pierde su recubrimiento protector y se vuelve quebradiza.",
+        "Adhesivos de overgrips, tapón del mango y cinta protectora: se derriten dejando residuos pegajosos."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si olvidaste la raqueta al sol en el coche y la notas caliente al tacto, no juegues inmediatamente con ella: déjala enfriar a la sombra 20 minutos antes de impactar para no forzar la resina ni los canutillos."
+      }
+    },
+    {
+      "heading": "Efectos del frío extremo y resumen de daños por temperatura",
+      "level": 2,
+      "paragraphs": [
+        "El extremo opuesto también pasa factura. Dejar el raquetero toda la noche en el coche con temperaturas cercanas o inferiores a 0 °C vuelve quebradizos tanto los cordajes de poliéster como los plásticos de los canutillos (grommets) y el tapón del mango. Al golpear una bola fría y pesada en el primer juego de la mañana, la probabilidad de sufrir una rotura prematura junto al marco (shank) se multiplica.",
+        "Esta tabla detalla cómo afecta cada rango térmico a los distintos componentes de tu equipo:"
+      ],
+      "table": {
+        "caption": "Impacto de las temperaturas extremas en raqueta, cordaje y accesorios",
+        "headers": [
+          "Componente",
+          "Calor extremo (> 50 °C en coche)",
+          "Frío intenso (< 5 °C nocturno)"
+        ],
+        "rows": [
+          [
+            "Cordaje co-poliéster",
+            "Relajación térmica severa; pierde elasticidad y tensión",
+            "Se vuelve rígido, seco y propenso a partir en descentrados"
+          ],
+          [
+            "Multifilamento / Tripa natural",
+            "Resecamiento rápido y pérdida de recubrimiento",
+            "Menor elasticidad inicial en los primeros 15 minutos"
+          ],
+          [
+            "Marco de grafito y resina",
+            "Riesgo de fatiga de resina y deformación leve bajo tensión",
+            "Aumenta la rigidez percibida y la vibración al codo"
+          ],
+          [
+            "Canutillos, grips y pelotas",
+            "Pegamento derretido; pelotas pierden gas por difusión",
+            "Canutillos quebradizos; pelotas botan muy bajas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Para qué sirve realmente un raquetero térmico (y qué no puede hacer)",
+      "level": 2,
+      "paragraphs": [
+        "Los compartimentos térmicos (Thermoguard en Wilson, CCT+ en Head, isotérmicos en Babolat o Yonex) están forrados con una lámina reflectante y una capa fina de espuma aislante. Su función es frenar la velocidad a la que el calor o el frío exterior penetran hasta las cuerdas durante un trayecto en coche, un vuelo o una espera de dos horas en la valla de la pista.",
+        "Sin embargo, la física manda: si dejas un raquetero térmico ocho horas dentro de un coche a 60 °C mientras trabajas, el interior acabará igualando la temperatura del maletero. El raquetero térmico gana tiempo y amortigua los picos cortos, pero no sustituye a guardar las raquetas en un lugar ventilado a temperatura ambiente."
+      ]
+    },
+    {
+      "heading": "Buenas prácticas para quienes van al club directos desde el trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Si entrenas al salir de la oficina y no puedes subir el raquetero grande contigo, existen soluciones sencillas. La más práctica es usar una mochila de tenis compacta para llevar las dos raquetas bajo el escritorio en un ambiente climatizado y dejar las zapatillas, pelotas y ropa en el maletero.",
+        "Si obligatoriamente debes dejar el raquetero en el vehículo durante unas horas, aparca a la sombra, utiliza un parasol en el parabrisas, coloca el raquetero en el suelo detrás de los asientos delanteros (siempre más fresco que el maletero bajo la luneta trasera) y guarda las raquetas dentro del bolsillo térmico."
+      ],
+      "bullets": [
+        "Evita la bandeja trasera bajo el cristal: recibe radiación solar directa.",
+        "No guardes pelotas presurizadas en el coche al sol: el calor acelera la fuga de gas a través del caucho."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper o doblar el marco de grafito por dejarlo una tarde en el coche?",
+      "answer": "En una sola tarde ocasional es raro que el grafito se rompa, pero si el coche supera los 60 °C de forma repetida mientras el cordaje ejerce más de 22 kg de compresión, la resina epoxi puede fatigarse y favorecer microfisuras o una ligera pérdida de simetría del aro."
+    },
+    {
+      "question": "¿Por qué mis pelotas de tenis botan menos o se quedan blandas si las dejo en el maletero?",
+      "answer": "En calor extremo la presión interna aumenta temporalmente, pero el caucho se vuelve mucho más permeable y deja escapar el gas con rapidez, por lo que al enfriarse quedan deshinchadas. En frío, el gas se contrae y el caucho se endurece, reduciendo notablemente la altura del bote."
+    },
+    {
+      "question": "¿Es mejor guardar la raqueta con el cordaje recién puesto en el bolsillo térmico?",
+      "answer": "Sí, especialmente durante las primeras 24 horas tras salir de la máquina de encordar, que es cuando el cordaje estabiliza su tensión inicial. Mantenerla a temperatura estable y dentro del bolsillo térmico ayuda a que conserve mejor sus prestaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-raqueteros-termicos-tenis",
+    "como-viajar-avion-raquetas-tenis-cabina",
+    "que-tamano-raquetero-elegir-3-6-9-12-mochila",
+    "babolat-pure-aero-rh6-rh12-raquetero-analisis"
+  ],
+  "wordCount": 1379,
+  "readTime": "7 min de lectura"
+}

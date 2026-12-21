@@ -1,0 +1,253 @@
+@import "tailwindcss";
+
+/* ===== QueCuerdaUso.com — Championship Navy + Clay Terracotta + Optic Tennis Volt ===== */
+:root {
+  --court-navy: #0b1d33;
+  --court-navy-deep: #071424;
+  --court-slate: #142f4f;
+  --clay: #c84b28;
+  --clay-deep: #9f3618;
+  --clay-soft: #f9ebe6;
+  --volt: #c6e53b;
+  --volt-deep: #8fb114;
+  --canvas: #f7f6f2;
+  --ink: #0f1722;
+  --muted: #526173;
+  --line: #e2dfd6;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1200px;
+}
+
+@theme inline {
+  --color-courtnavy: #0b1d33;
+  --color-clay: #c84b28;
+  --color-claydeep: #9f3618;
+  --color-volt: #c6e53b;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--canvas);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--display);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4vw, 32px);
+    padding-right: clamp(16px, 4vw, 32px);
+  }
+  :focus-visible {
+    outline: 3px solid var(--volt);
+    outline-offset: 2px;
+  }
+}
+
+/* Lenis smooth scrolling */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+@layer components {
+  /* ===== Hero & Article Dark Court Stage (60fps GPU) ===== */
+  .court-stage {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    color: #fff;
+    background:
+      radial-gradient(52% 62% at 84% 28%, rgba(200, 75, 40, 0.36) 0%, transparent 64%),
+      radial-gradient(48% 58% at 14% 20%, rgba(198, 229, 59, 0.16) 0%, transparent 62%),
+      linear-gradient(155deg, #071424 0%, #0b1d33 52%, #1a2436 100%);
+  }
+  .court-stage-clay {
+    background:
+      radial-gradient(58% 65% at 82% 35%, rgba(200, 75, 40, 0.56) 0%, transparent 65%),
+      radial-gradient(42% 52% at 15% 22%, rgba(198, 229, 59, 0.14) 0%, transparent 60%),
+      linear-gradient(155deg, #21120e 0%, #161c29 48%, #3c1910 100%);
+  }
+  .court-aurora {
+    position: absolute;
+    inset: -25%;
+    z-index: -2;
+    background:
+      radial-gradient(30% 30% at 70% 38%, rgba(200, 75, 40, 0.28), transparent 70%),
+      radial-gradient(28% 32% at 32% 64%, rgba(198, 229, 59, 0.14), transparent 70%),
+      radial-gradient(26% 26% at 56% 70%, rgba(56, 189, 248, 0.14), transparent 70%);
+    animation: court-aurora-spin 28s linear infinite;
+    will-change: transform;
+    pointer-events: none;
+  }
+  @keyframes court-aurora-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .court-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* Inspired by 16x19 tennis string bed lattice */
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse at 55% 45%, #000 22%, transparent 74%);
+    -webkit-mask-image: radial-gradient(ellipse at 55% 45%, #000 22%, transparent 74%);
+    pointer-events: none;
+  }
+
+  /* LCP-safe animated headline words (opacity: 0.01 start) */
+  .hw {
+    display: inline-block;
+    opacity: 0.01;
+    transform: translateY(0.35em);
+    background: linear-gradient(100deg, #e5f987 0%, #c6e53b 32%, #ffffff 62%, #f49b7a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    background-size: 240% auto;
+    animation: wordup 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) forwards, gradmove 7s ease-in-out infinite alternate;
+  }
+  @keyframes wordup {
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes gradmove {
+    to {
+      background-position: 100% center;
+    }
+  }
+
+  /* CTA shine sweep */
+  .shine {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .shine::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(110deg, transparent 32%, rgba(255, 255, 255, 0.42) 49%, transparent 66%);
+    transform: translateX(-120%);
+    animation: shine-sweep 3.8s ease-in-out infinite;
+    z-index: -1;
+    pointer-events: none;
+  }
+  @keyframes shine-sweep {
+    0%,
+    58% {
+      transform: translateX(-120%);
+    }
+    88%,
+    100% {
+      transform: translateX(120%);
+    }
+  }
+
+  /* Dual-direction 60fps Marquee */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.2rem;
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+  .marquee-track {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 2.2rem;
+    min-width: 100%;
+    animation: marquee-scroll 42s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 50s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marquee-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-100% - 2.2rem));
+    }
+  }
+
+  /* Editorial Cards with GPU lift */
+  .tennis-card {
+    border-radius: 1.25rem;
+    border: 1px solid var(--line);
+    background: #ffffff;
+    box-shadow: 0 2px 10px -4px rgba(11, 29, 51, 0.06);
+    transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+  }
+  .tennis-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(200, 75, 40, 0.45);
+    box-shadow: 0 18px 34px -18px rgba(11, 29, 51, 0.22);
+  }
+
+  /* GPU scroll reveal */
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.55s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .court-aurora,
+    .marquee-track,
+    .shine::after,
+    .hw {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    [data-reveal] {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+}

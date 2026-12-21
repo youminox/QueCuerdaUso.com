@@ -1,0 +1,193 @@
+{
+  "id": 106,
+  "slug": "donde-colocar-antivibrador-reglamento-itf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Dónde colocar legalmente el antivibrador en tu raqueta según la ITF",
+  "metaDescription": "Regla oficial de colocación por fuera del patrón de cuerdas cruzadas y diferencia real entre botón central y antivibrador tipo gusano.",
+  "primaryKeyword": "donde poner antivibrador raqueta tenis itf",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Custom Damp",
+    "Tecnifibre Vibra Clip",
+    "Tourna Pete Sampras Dampener"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Reglamento ITF (Apéndice II) + Accesorios de tamiz",
+    "recommendedTension": "Compatible con cualquier tensión y calibre",
+    "gaugeOrWeight": "2 g – 4.5 g (botón vs gusano)",
+    "playerLevel": "Todos los niveles y torneos federados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el reglamento oficial de la ITF (Apéndice II, regla sobre la raqueta), el antivibrador solo puede colocarse por fuera del patrón de cuerdas cruzadas: debajo de la última cuerda transversal inferior o por encima de la primera cuerda transversal superior. Montarlo dentro de la cuadrícula central está prohibido en partidos oficiales y conlleva la pérdida del punto si el rival reclama o el árbitro lo advierte.",
+  "products": [
+    {
+      "name": "Babolat Custom Damp",
+      "badge": "Botón versátil con cápsula",
+      "bestFor": "Jugadores que quieren ajustar el nivel de amortiguación sonora entre dos cuerdas centrales",
+      "stringOrGearType": "Antivibrador de botón de silicona con inserto central extraíble",
+      "gaugeOrWeight": "2.5 g – 3.5 g aprox.",
+      "tensionOrSpec": "Instalación entre las 2 cuerdas principales centrales bajo la última cruzada",
+      "priceRange": "7–10 € / $ (pack 2 unidades)",
+      "keySpecs": [
+        "Diseño de dos piezas con cápsula interior desmontable",
+        "Ranura profunda que evita que salte en impactos descentrados",
+        "Ajuste compatible con patrones 16x19 y 18x20",
+        "Cumple estrictamente la normativa ITF al ir fuera de las cruzadas"
+      ],
+      "pros": [
+        "No se suelta con facilidad gracias a su canal de sujeción",
+        "Permite elegir entre sonido seco o amortiguación media",
+        "Peso mínimo que no altera el balance de la raqueta"
+      ],
+      "cons": [
+        "Cubre solo las dos cuerdas principales centrales",
+        "La cápsula interna puede perderse si se desmonta en pista"
+      ],
+      "analysis": "El Babolat Custom Damp es uno de los antivibradores de botón más fiables para respetar la norma de la ITF sin preocuparte de que salga volando en un resto potente. Su goma de silicona encaja con firmeza entre las dos cuerdas verticales centrales, justo por debajo de la última cuerda transversal inferior, apoyado contra el marco del corazón. Al llevar una pequeña cápsula central desmontable, puedes jugar con él completo para apagar al máximo el timbre metálico del poliéster o retirar el núcleo si prefieres sentir un poco más la respuesta del cordaje.",
+      "queryES": "Babolat Custom Damp antivibrador tenis",
+      "queryUS": "Babolat Custom Damp tennis dampener"
+    },
+    {
+      "name": "Tourna Pete Sampras Dampener",
+      "badge": "Clásico minimalista tipo O-ring",
+      "bestFor": "Tenistas que buscan sensación pura de cordaje eliminando solo el zumbido agudo",
+      "stringOrGearType": "Antivibrador circular minimalista (O-ring)",
+      "gaugeOrWeight": "1.8 g – 2 g",
+      "tensionOrSpec": "Colocación en las 2 cuerdas centrales por debajo de la última transversal",
+      "priceRange": "5–8 € / $ (pack 2 unidades)",
+      "keySpecs": [
+        "Formato anillo de perfil ultrabajo y peso pluma",
+        "Mantiene intacta la sensación viva de la pelota",
+        "Silicona resistente que no se reseca rápido",
+        "Legal en torneos ITF y circuitos ATP/WTA"
+      ],
+      "pros": [
+        "No apaga en exceso la respuesta del cordaje",
+        "Muy difícil que se salga durante un peloteo intenso",
+        "Precio económico y alta durabilidad"
+      ],
+      "cons": [
+        "Amortigua menos el sonido que un antivibrador largo tipo gusano",
+        "Cuesta un poco más montarlo la primera vez en patrones cerrados 18x20"
+      ],
+      "analysis": "Popularizado durante décadas en el circuito profesional, el Tourna Pete Sampras Dampener demuestra que no hace falta un bloque grande de goma para limpiar el sonido de la raqueta. Su peso inferior a dos gramos resulta imperceptible en la maniobrabilidad del marco y su ajuste estrecho entre las dos cuerdas principales centrales evita que salga despedido cuando impactas bajo en el tamiz. Es la opción favorita de quienes juegan con raquetas de control y no quieren perder ni un ápice de tacto.",
+      "queryES": "Tourna Pete Sampras antivibrador tenis",
+      "queryUS": "Tourna Pete Sampras vibration dampener"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué dice exactamente el reglamento de la ITF sobre el antivibrador",
+      "level": 2,
+      "paragraphs": [
+        "El Apéndice II de las Reglas del Tenis de la ITF (Federación Internacional de Tenis) regula las especificaciones legales de la raqueta y sus accesorios en el tamiz. En lo referente a los dispositivos antivibradores, la norma es tajante: solo están permitidos si se colocan por fuera del patrón de cuerdas cruzadas.",
+        "Esto significa que el antivibrador debe situarse debajo de la última cuerda horizontal (la más cercana al corazón de la raqueta) o, aunque es mucho menos habitual, por encima de la primera cuerda horizontal más próxima a la punta del aro. También puede ubicarse en los laterales entre el marco y la primera cuerda vertical externa, aunque en la práctica casi todos los modelos se diseñan para las cuerdas verticales centrales en la parte inferior."
+      ],
+      "bullets": [
+        "Zona legal habitual: entre las cuerdas principales centrales, bajo la última transversal inferior.",
+        "Zona prohibida: cualquier cuadrícula interior rodeada por cuerdas verticales y horizontales.",
+        "Consecuencia en torneo: el árbitro ordenará retirarlo o reubicarlo y puede sancionarse como raqueta no reglamentaria."
+      ]
+    },
+    {
+      "heading": "Por qué está prohibido ponerlo dentro del patrón de cuerdas cruzadas",
+      "level": 2,
+      "paragraphs": [
+        "La razón técnica por la que la ITF prohíbe colocar dispositivos dentro de la zona de cuerdas cruzadas es evitar que cualquier objeto altere de forma artificial el comportamiento aerodinámico, la fricción o la superficie de impacto con la pelota. Si se permitiera insertar piezas de goma en medio del tamiz, podrían usarse para modificar el rebote o el efecto de forma irregular.",
+        "Además, en el plano práctico para cualquier jugador, colocar el antivibrador debajo de la última cuerda transversal tiene todo el sentido biomecánico: esa zona está fuera del área habitual de golpeo limpio, de modo que la goma amortigua la vibración residual de las cuerdas principales sin interferir con el contacto directo de la bola."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si colocas un antivibrador de botón justo pegado a la última cuerda transversal inferior (y no dentro de la cuadrícula), absorberá más vibración de las cuerdas centrales sin incumplir la normativa ITF en campeonatos oficiales."
+      }
+    },
+    {
+      "heading": "Diferencia real entre antivibrador de botón y antivibrador tipo gusano",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la norma legal es idéntica para ambos formatos, su comportamiento en pista difiere claramente. Un antivibrador de botón (como el Babolat Custom Damp o el Tourna O-ring) abraza únicamente las dos cuerdas principales centrales, eliminando el zumbido metálico agudo pero manteniendo una sensación relativamente viva y directa en el resto del tamiz.",
+        "Por el contrario, un antivibrador tipo gusano (como el Tecnifibre Vibra Clip o los modelos largos de Wilson y Babolat) se entrelaza a lo largo de cuatro, seis u ocho cuerdas principales, siempre por debajo de la última transversal. Al abarcar más cuerdas, apaga mucho más el sonido, genera un tacto más sordo y aporta alrededor de 2 gramos extra en la parte baja del aro."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre antivibrador de botón y tipo gusano bajo normativa ITF",
+        "headers": [
+          "Característica",
+          "Botón / O-ring",
+          "Tipo gusano (largo)"
+        ],
+        "rows": [
+          [
+            "Cuerdas que abarca",
+            "2 cuerdas principales centrales",
+            "4 a 8 cuerdas principales"
+          ],
+          [
+            "Ubicación legal ITF",
+            "Debajo de la última cuerda transversal",
+            "Entrelazado debajo de la última transversal"
+          ],
+          [
+            "Nivel de amortiguación",
+            "Medio (elimina timbre agudo)",
+            "Alto (tacto muy sordo y apagado)"
+          ],
+          [
+            "Peso aproximado",
+            "1.8 – 3.0 g",
+            "3.5 – 5.0 g"
+          ],
+          [
+            "Riesgo de salirse en un golpe",
+            "Medio si impactas muy abajo",
+            "Muy bajo al ir trenzado en varias cuerdas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Mito médico: ¿protege el antivibrador contra el codo de tenista?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar un mito muy extendido en los clubes: el antivibrador no previene ni cura la epicondilitis (codo de tenista). Estudios biomecánicos realizados en laboratorio demuestran que un pequeño trozo de silicona de 3 gramos reduce principalmente las vibraciones acústicas de alta frecuencia en el cordaje (el sonido de 'ping' tras golpear), pero apenas modifica la onda de choque estructural que viaja por el marco de grafito hasta el antebrazo.",
+        "Si notas molestias en el codo al jugar, el antivibrador te hará sentir el golpe más agradable al oído, pero la solución real pasa por revisar el calibre y material del cordaje (pasar a multifilamento o poliéster blando), bajar la tensión en 1 o 2 kg, comprobar que la talla del puño con overgrip sea la correcta y revisar la técnica de impacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede jugar sin antivibrador o es obligatorio llevarlo?",
+      "answer": "Es totalmente opcional. Muchos jugadores profesionales, incluido Roger Federer durante toda su carrera, compiten sin antivibrador para sentir directamente la vibración natural del cordaje y escuchar con precisión si la bola tocó el centro del tamiz."
+    },
+    {
+      "question": "¿Es legal usar una goma elástica anudada en lugar de un antivibrador comercial?",
+      "answer": "Sí, es completamente legal en torneos ITF siempre que la goma elástica esté atada exclusivamente en las cuerdas principales por debajo de la última cuerda transversal inferior, sin invadir el interior del patrón cruzado."
+    },
+    {
+      "question": "¿Por qué se sale volando el antivibrador cuando resto fuerte?",
+      "answer": "Ocurre cuando impactas la pelota muy cerca del borde inferior del aro, flexionando las cuerdas justo donde apoya el botón, o cuando el modelo tiene ranuras demasiado anchas para tu calibre de cuerda. Usar un antivibrador tipo gusano trenzado soluciona este problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "mejores-grips-base-reemplazo-tenis",
+    "como-poner-overgrip-tenis-paso-a-paso",
+    "como-saber-talla-grip-puno-raqueta-tenis"
+  ],
+  "wordCount": 1344,
+  "readTime": "7 min de lectura"
+}

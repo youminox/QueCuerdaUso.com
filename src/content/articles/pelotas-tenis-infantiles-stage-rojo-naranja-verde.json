@@ -1,0 +1,229 @@
+{
+  "id": 244,
+  "slug": "pelotas-tenis-infantiles-stage-rojo-naranja-verde",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Pelotas de tenis infantiles ITF: Stage 3 Roja, Stage 2 Naranja y Verde",
+  "metaDescription": "Guía de compra de pelotas de baja compresión homologadas ITF Play & Stay en Amazon para escuelas y niños de 5 a 11 años.",
+  "primaryKeyword": "pelotas tenis ninos punto rojo naranja verde",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head T.I.P. Red / Orange / Green",
+    "Wilson Starter Red / Orange / Green",
+    "Babolat Red / Orange / Green Felt"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Pelotas ITF Play & Stay (Stage 3, 2 y 1)",
+    "recommendedTension": "75 %, 50 % y 25 % menos compresión que amarilla",
+    "gaugeOrWeight": "40–58 g / Diámetro 6,54 – 7,80 cm según Stage",
+    "playerLevel": "Niños de 5 a 11 años y escuelas de tenis"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores pelotas de tenis infantiles homologadas ITF son las Head T.I.P. (Red, Orange y Green) por su durabilidad de fieltro y consistencia de bote en escuela, seguidas muy de cerca por las Wilson Starter y las Babolat Felt. Elegir el color correcto según la edad —Roja (5–8 años), Naranja (8–9 años) y Verde (9–11 años)— permite que el niño golpee a la altura de la cintura y desarrolle técnica limpia.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas de pelotas infantiles ITF (Stage 3, 2 y 1)",
+    "headers": [
+      "Gama / Marca",
+      "Etapas disponibles",
+      "Construcción",
+      "Duración fieltro",
+      "Formato habitual Amazon"
+    ],
+    "rows": [
+      [
+        "Head T.I.P. (Red/Orange/Green)",
+        "Stage 3, Stage 2 y Stage 1",
+        "Fieltro de alta visibilidad bicolor",
+        "Muy alta en pista dura y tierra",
+        "Bolsa 24 uds / Cubo 60 / Bote 3"
+      ],
+      [
+        "Wilson Starter (Red/Orange/Green)",
+        "Stage 3, Stage 2 y Stage 1",
+        "Fieltro suave de bote progresivo",
+        "Alta, tacto muy amable",
+        "Bote 3 uds / Bolsa 36 / Cubo 72"
+      ],
+      [
+        "Babolat Red / Orange / Green Felt",
+        "Stage 3, Stage 2 y Stage 1",
+        "Goma ligera y fieltro bicolor",
+        "Alta en club y enseñanza",
+        "Pack 3 uds / Bolsa 24 / Cubo 72"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head T.I.P. Red / Orange / Green",
+      "badge": "Favorita de escuelas",
+      "bestFor": "Padres y monitores que buscan bote muy fiel a la norma ITF y gran durabilidad",
+      "stringOrGearType": "Pelotas de baja compresión homologadas ITF Play & Stay",
+      "gaugeOrWeight": "Stage 3 (75% menos bote) / Stage 2 (50%) / Stage 1 (25%)",
+      "tensionOrSpec": "Bote calibrado para pistas reducidas y pista completa",
+      "priceRange": "8–95 €/$ (según pack de 3 a 60 uds)",
+      "keySpecs": [
+        "Diseño bicolor (amarillo-rojo, amarillo-naranja, punto verde) para leer el efecto",
+        "Fieltro resistente a la abrasión en pistas de colegio y cemento",
+        "Homologación oficial ITF en las tres etapas",
+        "Disponible en bolsas prácticas de 12 y 24 unidades"
+      ],
+      "pros": [
+        "Regularidad excelente de bote entre todas las bolas de la bolsa",
+        "Fieltro que tarda en pelarse incluso en patios rugosos",
+        "Los dos colores ayudan al niño a visualizar la rotación del golpe"
+      ],
+      "cons": [
+        "Las Stage 1 Verdes presurizadas pierden algo de viveza si se dejan meses sin usar",
+        "Precio ligeramente superior en botes pequeños de 3 unidades"
+      ],
+      "analysis": "La serie Head T.I.P. (Tennis Instruction Program) es una de las más extendidas en clubes europeos porque clava la velocidad y altura de bote que pide la federación internacional en cada fase del aprendizaje. La pelota Roja (Stage 3) es más grande y un 75 % más lenta que una amarilla adulta, dando tiempo al niño de 5 a 8 años para colocarse y pasar el brazo por delante. La Naranja (Stage 2) mantiene el tamaño estándar pero reduce el bote a la mitad para la pista de 18 metros, mientras que la Verde (Stage 1) prepara la transición a la pista completa. Su fieltro bicolor facilita enormemente enseñar los primeros conceptos de liftado y cortado.",
+      "queryES": "Head TIP pelotas tenis ninos rojo naranja verde",
+      "queryUS": "Head TIP red orange green kids tennis balls"
+    },
+    {
+      "name": "Wilson Starter Red / Orange / Green",
+      "badge": "Tacto más suave",
+      "bestFor": "Niños que empiezan con raquetas ligeras de aluminio y necesitan impacto blando",
+      "stringOrGearType": "Pelotas infantiles de baja compresión",
+      "gaugeOrWeight": "Stage 3 Roja / Stage 2 Naranja / Stage 1 Verde",
+      "tensionOrSpec": "Bote progresivo homologado ITF",
+      "priceRange": "8–90 €/$ (packs 3, 12, 36 o 72 uds)",
+      "keySpecs": [
+        "Fieltro suave que reduce la vibración en raquetas junior de aluminio",
+        "Disponible en versiones de fieltro y espuma (Stage 3 Foam)",
+        "Excelente visibilidad en pistas exteriores e interiores",
+        "Amplia disponibilidad en Amazon España y USA"
+      ],
+      "pros": [
+        "Impacto muy amable para muñecas pequeñas de 5 a 9 años",
+        "Fácil de encontrar en packs familiares de 12 o 36 pelotas",
+        "Bote predecible tanto en pista rápida como en arcilla"
+      ],
+      "cons": [
+        "En cemento muy áspero el fieltro se despeina un poco antes que Head",
+        "La versión Foam Stage 3 solo sirve para pistas sin viento"
+      ],
+      "analysis": "La gama Wilson Starter destaca por ofrecer una sensación muy amable en el impacto, algo fundamental cuando los más pequeños juegan con raquetas junior económicas de aluminio que apenas filtran vibraciones. En la etapa Roja de 75 mm, Wilson ofrece tanto versión de goma con fieltro para exteriores como versión de espuma blanda ideal para jugar en casa, garajes o pistas polideportivas cubiertas. Al pasar a Stage 2 Naranja y Stage 1 Verde, mantiene un bote limpio a la altura de la cintura del niño, evitando que tenga que golpear por encima del hombro y ayudando a construir una empuñadura natural desde el primer día.",
+      "queryES": "Wilson Starter pelotas tenis rojo naranja verde",
+      "queryUS": "Wilson Starter red orange green tennis balls"
+    },
+    {
+      "name": "Babolat Red / Orange / Green Felt",
+      "badge": "Gran visibilidad y peso",
+      "bestFor": "Escuelas y torneos infantiles de minitenis y transición a pista grande",
+      "stringOrGearType": "Pelotas de enseñanza homologadas ITF",
+      "gaugeOrWeight": "Stage 3 (75 mm) / Stage 2 (65 mm) / Stage 1 (65 mm)",
+      "tensionOrSpec": "Reducción oficial de velocidad 75 %, 50 % y 25 %",
+      "priceRange": "9–95 €/$ (packs de 3, 24 o cubo 72)",
+      "keySpecs": [
+        "Caucho ligero de alta consistencia desarrollado para minitenis",
+        "Fieltro bicolor de alto contraste muy fácil de seguir visualmente",
+        "Homologación ITF para competición de categorías benjamín y alevín",
+        "Excelente comportamiento en tierra batida"
+      ],
+      "pros": [
+        "Peso muy equilibrado: no se frena en exceso contra brisa suave",
+        "Mantiene muy bien la forma redonda tras decenas de sesiones",
+        "Bote vivo pero controlado en Stage 1 Verde"
+      ],
+      "cons": [
+        "La Stage 3 Roja puede resultar un pelo más viva que la versión espuma",
+        "Los cubos de 72 unidades suelen tener stock más intermitente"
+      ],
+      "analysis": "Babolat ha cuidado mucho el equilibrio de peso en sus pelotas infantiles de fieltro, logrando que incluso la Stage 3 Roja mantenga una trayectoria limpia cuando sopla algo de brisa en pistas descubiertas. Las versiones Naranja y Verde son habituales en torneos federados de categoría sub-10 y sub-11 porque ofrecen un bote honesto y constante que premia a los niños que ya empiezan a acelerar la cabeza de la raqueta. Si tu hijo compite los fines de semana en ligas de escuela o entrena en tierra batida, comprar una bolsa de 24 unidades Babolat permite practicar peloteos largos y saques en casa o en el club con el mismo material de torneo.",
+      "queryES": "Babolat pelotas tenis rojo naranja verde felt",
+      "queryUS": "Babolat red orange green felt tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué NO debes dar pelotas amarillas normales a un niño menor de 11 años",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente de muchos padres es comprar un bote de pelotas amarillas presurizadas estándar pensando que así el niño se acostumbra antes al tenis de verdad. En la práctica ocurre lo contrario: una pelota amarilla bota por encima de la cabeza de un niño de 7 u 8 años, obligándole a agarrar la raqueta con empuñadura sartén y a golpear encogido o hacia arriba.",
+        "Las pelotas de baja compresión del programa ITF Play & Stay reducen el rebote y la velocidad en vuelo exactamente en la proporción que necesita su estatura. Al botar entre la rodilla y la cadera, el niño aprende de forma natural a preparar de lado, golpear delante del cuerpo y terminar el swing sobre el hombro."
+      ],
+      "callout": {
+        "label": "Guía rápida por edades",
+        "text": "5–8 años: Stage 3 Roja (pista 11–12 m). 8–9 años: Stage 2 Naranja (pista 18 m). 9–11 años: Stage 1 Verde (pista completa de 23,77 m)."
+      }
+    },
+    {
+      "heading": "Diferencias técnicas entre Stage 3 Roja, Stage 2 Naranja y Stage 1 Verde",
+      "level": 2,
+      "paragraphs": [
+        "La pelota Roja (Stage 3) es visiblemente más grande (unos 75 mm frente a los 65–68 mm estándar) y tiene un 75 % menos de compresión. Existe en goma ligera con fieltro —mejor para exterior— y en espuma blanda —ideal para interiores o niños de 4 a 6 años—.",
+        "La pelota Naranja (Stage 2) recupera el diámetro de una pelota adulta pero mantiene la velocidad y el bote un 50 % más bajos, permitiendo jugar puntos completos en pista reducida sin que el punto acabe en dos golpes. Por último, la Verde (Stage 1) solo reduce la compresión un 25 %, sirviendo de puente perfecto hacia la pelota amarilla en pista grande."
+      ],
+      "bullets": [
+        "Stage 3 Roja: ideal para raquetas de 19, 21 y 23 pulgadas.",
+        "Stage 2 Naranja: ideal para raquetas de 23 y 25 pulgadas.",
+        "Stage 1 Verde: ideal para raquetas junior de 25 y 26 pulgadas."
+      ]
+    },
+    {
+      "heading": "¿Bote de 3 unidades o bolsa de 24 pelotas?",
+      "level": 2,
+      "paragraphs": [
+        "Si solo vais a pelotear un rato en pareja los domingos, un par de botes o mallas de 3 pelotas son suficientes y caben en cualquier mochila infantil. Sin embargo, para entrenar el saque o hacer juegos de coordinación en familia, pasar demasiado tiempo recogiendo tres bolas rompe por completo la diversión.",
+        "Comprar una bolsa de 12 o 24 unidades en Amazon reduce el precio por pelota y permite hacer series fluidas de lanzamientos a la mano y peloteos continuos. Como la mayoría de bolas Rojas y Naranjas son sin presión o de baja presión estable, no pierden el bote aunque pasen meses guardadas."
+      ]
+    },
+    {
+      "heading": "Cómo saber cuándo toca subir al siguiente color de pelota",
+      "level": 2,
+      "paragraphs": [
+        "No cambies de etapa únicamente por cumplir años: el indicador real es el control del intercambio. Cuando un niño es capaz de mantener peloteos de 10 o más golpes cruzados con pelota Roja sin que la bola le supere por altura y empieza a desbordar con facilidad la pista corta, está listo para pasar a Naranja.",
+        "Del mismo modo, si con pelota Verde ya consigue sacar por arriba con regularidad y cubrir el fondo de la pista completa sin forzar el hombro, puede empezar a intercalar botes de pelota amarilla estándar de forma progresiva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pack de pelotas infantiles elegir en Amazon",
+    "paragraphs": [
+      "Elige Head T.I.P. si buscas la máxima resistencia del fieltro en pistas duras o escolares y una visibilidad bicolor excelente. Apuesta por Wilson Starter si tu hijo tiene entre 5 y 8 años y valoras un tacto algo más blando, o si quieres probar la versión de espuma en casa. Quédate con Babolat Felt si ya entrena en club o compite en torneos de categoría benjamín.",
+      "Un último detalle útil al comprar en Amazon: verifica que la descripción indique claramente 'Stage 3 Red', 'Stage 2 Orange' o 'Stage 1 Green' para no confundir packs mixtos con botes de un solo color."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las pelotas de punto verde sirven también para adultos principiantes?",
+      "answer": "Sí, muchísimo. Muchos monitores utilizan pelotas Stage 1 Verdes con adultos que empiezan desde cero porque ralentizan ligeramente el juego, reducen los errores no forzados y permiten disfrutar de peloteos reales desde la primera clase."
+    },
+    {
+      "question": "¿Las pelotas Rojas y Naranjas pierden la presión si abro la bolsa?",
+      "answer": "La gran mayoría de pelotas Stage 3 Rojas y Stage 2 Naranjas son sin presión (pressureless), por lo que vienen en bolsas de malla y no pierden su bote con el tiempo. Las Stage 1 Verdes suelen venir presurizadas en bote, aunque también existen versiones de entrenamiento sin presión."
+    },
+    {
+      "question": "¿Qué diferencia hay entre pelota Roja de espuma (foam) y de fieltro?",
+      "answer": "La de espuma es más ligera, silenciosa y segura para interiores o niños de 4–6 años, pero el viento la desvía fácil en el exterior. La de fieltro pesa algo más, bota de forma más real en pista dura o tierra y resiste mejor el desgaste."
+    },
+    {
+      "question": "¿Se pueden meter pelotas Stage Verde en una máquina lanzapelotas?",
+      "answer": "Sí, al tener el mismo diámetro exterior que una pelota de tenis estándar (65 mm aprox.), funcionan sin problemas en lanzapelotas y cestos recogepelotas convencionales."
+    }
+  ],
+  "relatedSlugs": [
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "pelotas-presurizadas-vs-sin-presion-diferencias",
+    "reglamento-itf-peso-tamano-bote-pelota-tenis",
+    "como-afecta-frio-calor-altitud-bote-pelota"
+  ],
+  "wordCount": 1803,
+  "readTime": "9 min de lectura"
+}

@@ -1,0 +1,303 @@
+{
+  "id": 184,
+  "slug": "mejores-raquetas-head-gamas-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "raquetas-de-tenis",
+  "title": "Mejores raquetas Head: Speed, Radical, Extreme, Boom y Gravity",
+  "metaDescription": "Guía clara para no perderte en el catálogo Head en Amazon: diferencias de perfil, punto dulce y cordaje ideal para cada silo.",
+  "primaryKeyword": "mejores raquetas head comparativa",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Head Speed MP",
+    "Head Radical MP",
+    "Head Extreme MP",
+    "Head Gravity MP",
+    "Head Boom MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Raquetas de grafito Auxetic (gamas MP 295–300 g)",
+    "recommendedTension": "22–25 kg (48–55 lbs)",
+    "gaugeOrWeight": "290–300 g sin encordar / 100 in²",
+    "playerLevel": "Intermedio a avanzado y competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada silo de Head responde a un estilo de juego distinto: Head Speed MP es la más polivalente del catálogo, Head Radical MP ofrece mayor precisión y estabilidad en pista rápida, Head Extreme MP lidera en facilidad de topspin, Head Gravity MP destaca por su enorme punto dulce y tacto flexible, y Head Boom MP combina potencia accesible con una maniobrabilidad excelente.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 5 gamas principales de raquetas Head (versiones MP)",
+    "headers": [
+      "Modelo Head",
+      "Cabeza",
+      "Peso sin encordar",
+      "Patrón",
+      "Perfil / Rigidez",
+      "Enfoque principal"
+    ],
+    "rows": [
+      [
+        "Head Speed MP",
+        "100 in² (645 cm²)",
+        "300 g",
+        "16x19",
+        "23 mm / Control-Potencia",
+        "Polivalencia total"
+      ],
+      [
+        "Head Radical MP",
+        "98 in² (630 cm²)",
+        "300 g",
+        "16x19",
+        "20-23-21 mm / Firme",
+        "Precisión y juego todo terreno"
+      ],
+      [
+        "Head Extreme MP",
+        "100 in² (645 cm²)",
+        "300 g",
+        "16x19",
+        "23-26-21 mm / Vivo",
+        "Spin pesado y ángulo"
+      ],
+      [
+        "Head Gravity MP",
+        "100 in² (645 cm²)",
+        "295 g",
+        "16x20",
+        "22 mm / Muy flexible",
+        "Control suave y gran punto dulce"
+      ],
+      [
+        "Head Boom MP",
+        "100 in² (645 cm²)",
+        "295 g",
+        "16x19",
+        "24 mm / Cómodo",
+        "Potencia fácil y tolerancia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Speed MP",
+      "badge": "La más equilibrada y polivalente",
+      "bestFor": "Jugadores intermedios y avanzados que buscan equilibrio entre control, potencia y manejo",
+      "stringOrGearType": "Raqueta de grafito 100 in² con tecnología Auxetic",
+      "gaugeOrWeight": "300 g sin encordar / balance 320 mm",
+      "tensionOrSpec": "22–25 kg (48–55 lbs) en patrón 16x19",
+      "priceRange": "190–250 €/$",
+      "keySpecs": [
+        "Tamiz de 100 pulgadas cuadradas con perfil constante de 23 mm",
+        "Peso de 300 g sin encordar ideal para progresar sin fatiga excesiva",
+        "Construcción Auxetic que mejora la sensación en impactos limpios",
+        "Patrón 16x19 espaciado para combinar golpe plano y liftado fluido"
+      ],
+      "pros": [
+        "Se adapta a casi cualquier estilo: fondo, contragolpe o subida a la red",
+        "Excelente estabilidad frente a bolas pesadas sin perder velocidad de cabeza",
+        "Fácil de ajustar mediante el cordaje según busques más control o salida"
+      ],
+      "cons": [
+        "No tiene el spin extremo de la Extreme ni la precisión quirúrgica de la Radical",
+        "Algo exigente en inercia (swingweight) para jugadores puramente principiantes"
+      ],
+      "analysis": "La Head Speed MP es el comodín de oro dentro de la marca austriaca y la raqueta que más fácil resulta recomendar a ciegas a un jugador intermedio-avanzado. Con sus 300 gramos sin encordar, cabeza de 100 pulgadas y perfil recto de 23 mm, logra ese punto medio tan difícil de encontrar entre salida de bola y control direccional. En pista se siente sólida al restar primeros saques potentes, pero sigue siendo suficientemente ágil para acelerar la muñeca en passings en carrera o voleas de reflejo. Con un co-poliéster suave como Head Hawk Touch o Lynx Tour a 22,5 kg ofrece una respuesta sumamente predecible; si buscas más comodidad articular, admite perfectamente un multifilamento como Velocity MLT a 24,5 kg.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    },
+    {
+      "name": "Head Radical MP",
+      "badge": "Precisión y control todo terreno",
+      "bestFor": "Tenistas de golpe limpio que atacan la bola pronto y buscan control direccional",
+      "stringOrGearType": "Raqueta de grafito 98 in² de perfil variable",
+      "gaugeOrWeight": "300 g sin encordar / balance 320 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) en patrón 16x19",
+      "priceRange": "190–250 €/$",
+      "keySpecs": [
+        "Cabeza compacta de 98 pulgadas cuadradas para máxima precisión",
+        "Perfil variable 20-23-21 mm que aporta estabilidad sin perder tacto",
+        "Tecnología Sound Grommets que optimiza el movimiento de las cuerdas",
+        "Patrón 16x19 más cerrado en el centro para controlar golpes planos"
+      ],
+      "pros": [
+        "Control sobresaliente para apuntar a las líneas y cambiar de dirección",
+        "Muy sólida en la volea y en el resto bloqueado",
+        "Equilibrio ideal para jugadores que generan su propia velocidad"
+      ],
+      "cons": [
+        "Punto dulce más pequeño y menos permisivo que la Speed o la Boom",
+        "Exige mejor juego de piernas para no quedarse corto en defensa"
+      ],
+      "analysis": "La Head Radical MP está pensada para el jugador todo terreno que disfruta dictando el punto con golpes planos o ligeramente liftados y subiendo a cerrar en la red. Al reducir el tamiz a 98 pulgadas cuadradas y afinar el perfil en la parte superior del aro, la raqueta transmite una conexión directa con la pelota que da muchísima confianza cuando buscas ángulos cortos o paralelos ajustados. No regala tanta profundidad gratuita como una Extreme o una Boom, pero a cambio te permite pegar a plena potencia sin miedo a que la bola se vaya larga. Funciona de maravilla con poliésteres de calibre fino (1.20–1.25 mm) a tensiones moderadas de 21,5 a 23 kg para abrir un poco el punto dulce.",
+      "queryES": "Head Radical MP raqueta tenis",
+      "queryUS": "Head Radical MP tennis racquet"
+    },
+    {
+      "name": "Head Extreme MP",
+      "badge": "Máquina de spin y ángulos",
+      "bestFor": "Jugadores de tierra batida y fondo de pista que viven del topspin pesado",
+      "stringOrGearType": "Raqueta de grafito 100 in² con canutillos Spin Grommets",
+      "gaugeOrWeight": "300 g sin encordar / balance 325 mm",
+      "tensionOrSpec": "22–25 kg (48–55 lbs) en patrón 16x19",
+      "priceRange": "185–245 €/$",
+      "keySpecs": [
+        "Canutillos especiales Spin Grommets que permiten mayor desplazamiento de cuerda",
+        "Perfil ancho en la zona media (26 mm) para multiplicar la potencia",
+        "Balance ligeramente más hacia la cabeza (325 mm) que añade peso a la bola",
+        "Tamiz de 100 in² muy tolerante en bolas altas o descentradas"
+      ],
+      "pros": [
+        "Facilidad pasmosa para levantar bolas bajas con mucho efecto",
+        "Gran potencia en el saque y en derechas invertidas desde el fondo",
+        "Punto dulce generoso que ayuda en peloteos largos"
+      ],
+      "cons": [
+        "Sensación algo menos conectada en toques sutiles y dejadas",
+        "Menos estable para golpeo plano clásico que una Radical o Gravity"
+      ],
+      "analysis": "Si tu tenis se construye desde detrás de la línea de fondo con parábolas altas y mucho efecto sobre tierra batida, la Head Extreme MP es la gran especialista de la marca. Su perfil más grueso en el centro del marco y unos canutillos ensanchados en las cuerdas principales permiten que el encordado atrape la pelota y la escupa con una rotación superior a la de la Speed. El balance de 325 mm aporta masa extra en el impacto, haciendo que tus bolas boten pesadas y empujen al rival lejos de la pista. Eso sí, pide acompañarla con un co-poliéster firme o perfilado (como Head Lynx Tour o Babolat RPM Blast) a 23–24 kg para mantener el control bajo llave.",
+      "queryES": "Head Extreme MP raqueta tenis",
+      "queryUS": "Head Extreme MP tennis racquet"
+    },
+    {
+      "name": "Head Gravity MP",
+      "badge": "Control flexible y punto dulce alto",
+      "bestFor": "Jugadores agresivos con swing amplio que buscan confort y un sweet spot enorme",
+      "stringOrGearType": "Raqueta de grafito 100 in² con cabeza en forma de lágrima",
+      "gaugeOrWeight": "295 g sin encordar / balance 325 mm",
+      "tensionOrSpec": "21–24 kg (46–53 lbs) en patrón 16x20",
+      "priceRange": "190–250 €/$",
+      "keySpecs": [
+        "Forma de cabeza redondeada hacia arriba que amplía el punto dulce superior",
+        "Patrón 16x20 poco habitual que combina agarre de efecto con gran control",
+        "Rigidez baja (alrededor de 59–61 RA) muy amable con el codo y hombro",
+        "Perfil fino constante de 22 mm para sensaciones clásicas modernas"
+      ],
+      "pros": [
+        "Tacto suave y aterciopelado que protege el brazo incluso con poliéster",
+        "Punto dulce enorme en la parte alta del aro donde golpean muchos jugadores",
+        "Excelente precisión direccional sin sentirse pesada en la mano"
+      ],
+      "cons": [
+        "Requiere acelerar bien el brazo para generar velocidad de bola",
+        "Menos potencia gratuita en golpes defensivos forzados"
+      ],
+      "analysis": "La Head Gravity MP es una joya para quienes adoran las sensaciones flexibles y el control pero no quieren renunciar a una cabeza de 100 pulgadas cuadradas. Su geometría en forma de lágrima ensancha la parte superior del aro, justo la zona donde impactan la mayoría de derechas modernas y primeros saques. El patrón 16x20 le da un punto extra de densidad frente al clásico 16x19, evitando que la bola flote en golpes planos y ofreciendo un control delicioso. Al tener una rigidez baja y un perfil fino de 22 mm, resulta muy cómoda para las articulaciones. Si la encuerdas con un poliéster elástico a 21,5–22,5 kg o un híbrido, disfrutarás de una raqueta sumamente precisa y agradable.",
+      "queryES": "Head Gravity MP raqueta tenis",
+      "queryUS": "Head Gravity MP tennis racquet"
+    },
+    {
+      "name": "Head Boom MP",
+      "badge": "Potencia fácil y máxima comodidad",
+      "bestFor": "Jugadores intermedios en progresión que buscan facilidad de juego y un punto dulce amplio",
+      "stringOrGearType": "Raqueta de grafito 100 in² con forma de cabeza modificada",
+      "gaugeOrWeight": "295 g sin encordar / balance 315 mm",
+      "tensionOrSpec": "22–25 kg (48–55 lbs) en patrón 16x19",
+      "priceRange": "185–240 €/$",
+      "keySpecs": [
+        "Peso de 295 g con balance bajo (315 mm) que la hace rapidísima de mover",
+        "Tecnología Morph Beam con cuello de perfil cuadrado y cabeza potente",
+        "Punto dulce muy tolerante y respuesta amortiguada en impactos descentrados",
+        "Ideal para pasar de una raqueta de iniciación a una de nivel club avanzado"
+      ],
+      "pros": [
+        "Muy fácil de manejar en la red, restos rápidos y defensas al límite",
+        "Potencia accesible desde el primer peloteo sin esfuerzo físico excesivo",
+        "Confort notable gracias a su construcción flexible y estable"
+      ],
+      "cons": [
+        "Puede quedarse algo corta de masa frente a rivales que pegan muy pesado",
+        "Algo menos precisa al buscar líneas que la Radical o la Gravity"
+      ],
+      "analysis": "La Head Boom MP nació para cerrar la brecha entre las raquetas recreativas y las de competición, y cumple su cometido con nota alta. Con 295 gramos y un balance muy manejable de 315 mm, se mueve en el aire con una ligereza sorprendente, lo que ayuda muchísimo a llegar a tiempo al impacto cuando juegas contra rivales rápidos. Su forma de cabeza ensanchada ofrece un punto dulce generoso que perdona errores de centrado sin castigar la muñeca con vibraciones secas. En pista entrega potencia fácil y un acceso natural al liftado, convirtiéndose en la opción más amigable del quinteto para tenistas de club que quieren disfrutar más sin complicarse la vida.",
+      "queryES": "Head Boom MP raqueta tenis",
+      "queryUS": "Head Boom MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo entender las siglas de Head: Pro, MP, Team y L",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir entre Speed, Radical, Extreme, Gravity o Boom, conviene descifrar la nomenclatura de peso de Head, ya que cada silo se vende en varias versiones. La versión MP (Midplus) suele rondar los 295–300 gramos sin encordar y es el estándar para adultos de nivel intermedio a avanzado. Por encima se sitúan las versiones Pro o Tour (310–315 g), pensadas para jugadores de competición con gran preparación física.",
+        "Por debajo encontramos las versiones Team (alrededor de 280–285 g) y Team L (260–270 g), ideales para jugadores en iniciación, mujeres que prefieren menor inercia o juniors que dan el salto al marco de 27 pulgadas. Comprar el silo correcto en el peso equivocado es el fallo más frecuente al pedir una raqueta en Amazon."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Todas estas versiones MP vienen habitualmente sin encordar de fábrica en tiendas especializadas o con un cordaje básico si se ofrecen encordadas en Amazon. Presupuesta unos 15–20 € adicionales para montarle un cordaje adaptado a tu brazo."
+      }
+    },
+    {
+      "heading": "Diferencias en pista según tu estilo de golpeo",
+      "level": 2,
+      "paragraphs": [
+        "Si golpeas con empuñadura semi-oeste o oeste buscando pasar la bola con margen alto sobre la red, la Extreme MP te dará una ventaja clara gracias a su perfil ancho y a la libertad de movimiento de sus canutillos. En cambio, si tu empuñadura es más clásica (este o continental) y prefieres jugar plano, raso y atacar la red con frecuencia, la Radical MP o la Gravity MP te ofrecerán mucha mayor seguridad direccional.",
+        "Entre ambos extremos se sitúan la Speed MP y la Boom MP. La Speed pide un poco más de técnica y velocidad de swing para sacar todo su jugo, premiándote con una estabilidad magnífica; la Boom te lo pone todo más fácil desde el primer minuto gracias a su balance bajo y su generosa salida de bola."
+      ],
+      "bullets": [
+        "Juego todo terreno equilibrado: Head Speed MP.",
+        "Golpe plano, ataque y precisión: Head Radical MP.",
+        "Topspin pesado desde el fondo: Head Extreme MP.",
+        "Control suave y confort en 100 in²: Head Gravity MP.",
+        "Maniobrabilidad y potencia fácil: Head Boom MP."
+      ]
+    },
+    {
+      "heading": "Qué cordaje montar en cada silo Head",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el cordaje adecuado potencia las virtudes de cada marco o corrige sus pequeños defectos. En la Head Extreme MP, que ya despide mucho, conviene montar un co-poliéster firme o de perfil poligonal (como Head Lynx Tour o Babolat RPM Blast) entre 23 y 24 kg para domar la profundidad. En la Radical MP y la Gravity MP, que priorizan el control, bajar a 21,5–22,5 kg con un poliéster de calibre 1.25 mm aporta el extra de vida necesario.",
+        "Para la Head Boom MP y la Speed MP en jugadores de club, un multifilamento con buen control como Head Velocity MLT 1.30 a 24–25 kg o un híbrido suave es una combinación fantástica que respeta el codo y mantiene un tacto muy vivo."
+      ]
+    },
+    {
+      "heading": "Qué talla de puño y detalles revisar al comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar una raqueta Head en Amazon, verifica siempre dos datos en el título o selector: la generación del modelo (por ejemplo, Auxetic o Auxetic 2.0 frente a versiones Graphene 360+ anteriores que a veces están en oferta) y la talla de puño. En Europa y América se usan las tallas L2 (4 1/4) y L3 (4 3/8) para la mayoría de adultos.",
+        "Si dudas entre dos tallas de grip, elige siempre la más pequeña: siempre podrás engordar medio número añadiendo un overgrip fino o grueso, mientras que rebajar un puño L3 o L4 resulta mucho más complejo. Comprueba también que el peso indicado corresponda a la versión sin encordar para evitar confusiones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final para elegir tu raqueta Head",
+    "paragraphs": [
+      "Si buscas una única raqueta capaz de acompañarte durante años mientras subes de nivel sin limitarte en ningún golpe, la Head Speed MP es la apuesta más segura del catálogo. Si ya tienes buena técnica y quieres máxima precisión en un marco de 98 pulgadas, la Head Radical MP es tu mejor herramienta.",
+      "Para los amantes del efecto desde el fondo de la cancha, Head Extreme MP no tiene rival en la marca; si cuidas mucho tu codo pero buscas control, Head Gravity MP te enamorará por su tacto; y si prefieres ligereza de manejo con potencia inmediata, Head Boom MP es la compra más acertada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la raqueta Head más polivalente para nivel intermedio?",
+      "answer": "La Head Speed MP (300 g, 100 in²) es la más polivalente para jugadores intermedios que ya tienen un swing completo. Si prefieres un peso algo más manejable y mayor facilidad de salida de bola, la Head Boom MP (295 g) es aún más amigable."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Head Speed MP y Head Gravity MP?",
+      "answer": "Aunque ambas tienen cabeza de 100 pulgadas cuadradas, la Speed MP usa patrón 16x19, perfil de 23 mm y un tacto más vivo y polivalente. La Gravity MP tiene patrón 16x20, perfil de 22 mm, menor rigidez y un punto dulce desplazado hacia la parte superior del aro, ofreciendo mayor control y suavidad."
+    },
+    {
+      "question": "¿Las raquetas Head de gama MP vienen encordadas de Amazon?",
+      "answer": "Depende del vendedor. Muchos modelos de gama alta (MP y Pro) se venden sin encordar para que cada jugador monte su tensión y cordaje preferido, aunque algunos distribuidores en Amazon las ofrecen ya encordadas con cordaje sintético de serie. Revisa siempre la ficha antes de finalizar el pedido."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "comprar-raqueta-encordada-vs-sin-encordar-amazon",
+    "como-detectar-fisura-marco-raqueta-carbono",
+    "cuantos-anos-dura-raqueta-tenis-grafito"
+  ],
+  "wordCount": 2383,
+  "readTime": "12 min de lectura"
+}

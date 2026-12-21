@@ -1,0 +1,193 @@
+{
+  "id": 55,
+  "slug": "que-es-rigidez-ra-raqueta-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Qué es la rigidez RA de una raqueta de tenis y cómo afecta a tu codo",
+  "metaDescription": "Interpretamos la escala RA (de 55 a 74): relación directa con potencia, transmisión de impactos y elección del cordaje adecuado.",
+  "primaryKeyword": "que significa rigidez ra raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Clash 100",
+    "Head Gravity MP",
+    "Babolat Pure Drive 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Índice de rigidez estructural (RA)",
+    "recommendedTension": "20–24 kg según flexibilidad del marco",
+    "gaugeOrWeight": "Marcos de 55 a 74 RA / 285–310 g",
+    "playerLevel": "Todos los niveles y prevención de epicondilitis"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La rigidez RA mide cuánto se flexiona el marco de una raqueta al recibir una fuerza, en una escala habitual de 55 a 74 puntos. Valores altos (68–74 RA) devuelven más potencia inmediata pero transmiten mayor vibración al codo y muñeca; valores bajos (55–63 RA) absorben el impacto, protegen las articulaciones y priorizan el control y el tacto conectado.",
+  "products": [
+    {
+      "name": "Wilson Clash 100 v2",
+      "badge": "Referencia en confort (57 RA)",
+      "bestFor": "Jugadores con molestias en el codo o muñeca que buscan potencia accesible sin vibraciones",
+      "stringOrGearType": "Raqueta de grafito flexible con tecnología torsional",
+      "gaugeOrWeight": "295 g sin encordar / Aro 100 sq in",
+      "tensionOrSpec": "21–25 kg (46–55 lbs)",
+      "priceRange": "195–240 €/$",
+      "keySpecs": [
+        "Rigidez ultrabaja de 57 RA encordada",
+        "Cabeza de 100 sq in y patrón 16x19",
+        "Balance 310 mm muy maniobrable",
+        "Perfil de marco de 24,5 mm"
+      ],
+      "pros": [
+        "Absorción excepcional del choque en golpes descentrados",
+        "Permite usar poliéster suave sin castigar el antebrazo",
+        "Gran tiempo de permanencia de la bola en el cordaje"
+      ],
+      "cons": [
+        "Sensación algo amortiguada para quien busca respuesta seca",
+        "Menos estabilidad pura ante saques muy planos de competición"
+      ],
+      "analysis": "La Wilson Clash 100 rompió la regla tradicional que asociaba baja rigidez con falta de potencia. Con un índice encordado en torno a los 57 RA, su estructura de carbono flexiona de forma vertical y torsional en el momento del impacto para acunar la pelota y devolverla con un lanzamiento generoso. En pista, la diferencia frente a marcos rígidos de 70 RA se percibe desde el primer peloteo: las vibraciones agudas que suelen irradiar hacia el epicóndilo desaparecen casi por completo, incluso al bloquear restos rápidos cerca del marco. Para jugadores que vuelven de una tendinitis o simplemente entrenan cuatro días por semana en pista dura, combinar la Clash 100 con un multifilamento o un co-poliéster elástico a 22 kg ofrece una seguridad articular difícil de igualar.",
+      "queryES": "Wilson Clash 100 raqueta tenis",
+      "queryUS": "Wilson Clash 100 tennis racket"
+    },
+    {
+      "name": "Babolat Pure Drive 100",
+      "badge": "Potencia rígida (71 RA)",
+      "bestFor": "Jugadores sanos de fondo que buscan máxima velocidad de bola con mínimo esfuerzo",
+      "stringOrGearType": "Raqueta de grafito de alta rigidez y perfil ancho",
+      "gaugeOrWeight": "300 g sin encordar / Aro 100 sq in",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "200–245 €/$",
+      "keySpecs": [
+        "Rigidez elevada de 71 RA encordada",
+        "Perfil variable 23-26-23 mm",
+        "Cabeza de 100 sq in y patrón 16x19",
+        "Balance 320 mm estable"
+      ],
+      "pros": [
+        "Salida de bola explosiva en saques y derechas",
+        "Excelente estabilidad en golpes descentrados",
+        "Respuesta viva y nítida en la red"
+      ],
+      "cons": [
+        "Transmite más impacto seco si se usa poliéster tenso",
+        "Exige cuidar la elección del cordaje para proteger el brazo"
+      ],
+      "analysis": "En el extremo opuesto de la escala se sitúa la Babolat Pure Drive 100, un icono con alrededor de 71 RA que ejemplifica para qué sirve un marco rígido. Al deformarse muy poco durante los cuatro milisegundos que dura el contacto con la pelota, la raqueta desperdicia mínima energía en flexión estructural y la transfiere directamente al rebote del cordaje. El resultado en pista es potencia gratuita en el servicio y profundidad fácil cuando llegas forzado a defender un paralelo. Eso sí, esa misma eficiencia mecánica implica que la energía sobrante viaja hacia tu muñeca y codo. Quien elija un marco por encima de 69 RA debe evitar cordajes de poliéster duro a tensiones altas y apostar por calibres suaves o montajes híbridos a 21–23 kg.",
+      "queryES": "Babolat Pure Drive 100 raqueta tenis",
+      "queryUS": "Babolat Pure Drive 100 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se mide la escala RA y qué indican sus rangos",
+      "level": 2,
+      "paragraphs": [
+        "El índice RA (acrónimo heredado de la máquina de medición Babolat RDC, Racquet Diagnostic Center) cuantifica cuánta fuerza se necesita para doblar el marco de una raqueta desde el corazón hasta la punta. Cuanto menor es el número, más se flexiona la raqueta al golpear; cuanto mayor es la cifra, más firme y resistente a la deformación resulta su estructura de grafito.",
+        "Es importante recordar que la rigidez publicada por las marcas puede corresponder al marco sin encordar o ya encordado, lo que suele generar una diferencia de 2 a 3 puntos RA (encordar reduce ligeramente la lectura final por la compresión del aro). En términos prácticos, la mayoría de raquetas modernas de adulto se mueven entre los 57 RA de los marcos orientados al confort y los 73 RA de las raquetas enfocadas en la potencia pura."
+      ],
+      "table": {
+        "caption": "Interpretación práctica de la escala de rigidez RA en tenis",
+        "headers": [
+          "Rango RA",
+          "Clasificación",
+          "Sensación y potencia",
+          "Impacto en el brazo"
+        ],
+        "rows": [
+          [
+            "55–61 RA",
+            "Baja (Flexible)",
+            "Gran tacto, control y tiempo de contacto",
+            "Muy amable; ideal para prevenir epicondilitis"
+          ],
+          [
+            "62–66 RA",
+            "Media (Equilibrada)",
+            "Balance óptimo entre salida de bola y precisión",
+            "Confortable con poliéster suave o híbrido"
+          ],
+          [
+            "67–70 RA",
+            "Media-Alta (Firme)",
+            "Potencia notable y respuesta viva desde el fondo",
+            "Exige bajar tensión o usar cuerda elástica"
+          ],
+          [
+            "71–74 RA",
+            "Alta (Muy rígida)",
+            "Máxima velocidad de bola y estabilidad en resto",
+            "Mayor transmisión de choque; evitar poliéster tenso"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Relación directa entre rigidez del marco y salud del codo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la pelota impacta contra las cuerdas, se genera una onda de choque que viaja por las varillas del corazón hasta el puño. Una raqueta flexible por debajo de 63 RA absorbe parte de esa energía mediante una microflexión controlada del grafito, suavizando el pico de fuerza que llega a los tendones extensores del antebrazo.",
+        "En cambio, un marco rígido de 70 RA o más apenas cede al impacto, por lo que transfiere un porcentaje mayor de vibración directa hacia la mano, la muñeca y el codo. Si a esa rigidez estructural le sumamos golpes descentrados frecuentes en la parte superior del aro, una técnica de revés a una mano con impacto tardío y pelotas pesadas o húmedas, el riesgo de sufrir codo de tenista aumenta de forma significativa."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Un marco rígido de 70 RA encordado con multifilamento puede resultar más cómodo que un marco flexible de 60 RA con un poliéster muerto a 26 kg. El cordaje es siempre el primer filtro de impacto."
+      }
+    },
+    {
+      "heading": "Cómo combinar rigidez RA y cordaje sin perder rendimiento",
+      "level": 2,
+      "paragraphs": [
+        "La rigidez del marco y la elasticidad del cordaje funcionan como un sistema conjunto: cuando uno de los dos elementos es muy rígido, el otro debe aportar absorción. Si juegas con una raqueta de 69–72 RA porque valoras la potencia fácil en el saque y la profundidad en defensa, compensa esa firmeza utilizando un multifilamento, un montaje híbrido o un co-poliéster suave en calibre 1.20 o 1.25 mm entre 20 y 22 kg.",
+        "Por el contrario, si tu raqueta tiene una rigidez baja de 58 a 62 RA, puedes permitirte cordajes de poliéster más firmes o perfiles poligonales para añadir respuesta nítida y control sin comprometer la salud articular. Además, renovar el poliéster cada 15–20 horas de juego evita que la cuerda pierda elasticidad y se convierta en un alambre rígido aunque tu marco sea flexible."
+      ],
+      "bullets": [
+        "Marco 57–63 RA: admite poliéster completo a 21–23 kg con buen margen de seguridad.",
+        "Marco 64–67 RA: ideal con co-poliéster elástico 1.25 mm a 21–23 kg o híbrido.",
+        "Marco 68–73 RA: prioriza multifilamento, tripa sintética o poliéster muy blando bajo 22 kg."
+      ]
+    },
+    {
+      "heading": "Rigidez RA frente a perfil del marco y peso en pista",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el índice RA ofrece una pista muy fiable, no actúa aislado del peso ni del grosor del perfil (beam width). Un perfil ancho de 25 o 26 mm suele acompañar a raquetas rígidas de aro 100 pensadas para devolver potencia rápida, mientras que los perfiles finos de 20 a 22 mm aparecen en marcos más flexibles orientados al jugador que genera su propia velocidad de brazo.",
+        "Del mismo modo, una raqueta demasiado ligera (265–275 g) con rigidez alta sufre más retroceso al bloquear bolas rápidas que una raqueta de 300 g con el mismo RA, porque la falta de masa obliga al brazo a frenar el impacto. Por eso, al buscar comodidad real, conviene revisar el equilibrio completo entre peso estable, rigidez moderada y un cordaje fresco acorde a tu frecuencia de juego."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una raqueta con menos RA siempre tiene menos potencia?",
+      "answer": "En igualdad de peso, perfil y tamaño de cabeza, una raqueta con menor RA absorbe algo más de energía y ofrece ligeramente menos potencia gratuita que una rígida. Sin embargo, modelos modernos de baja rigidez compensan esto con perfiles más anchos o patrones abiertos para mantener buena salida de bola."
+    },
+    {
+      "question": "¿Qué rigidez RA es recomendable si tengo dolor en el codo?",
+      "answer": "Si sufres molestias de epicondilitis, conviene buscar marcos con rigidez encordada igual o inferior a 63 RA y acompañarlos siempre de un cordaje elástico como multifilamento o tripa natural. También es clave revisar que la talla del grip sea correcta y no apretar en exceso la empuñadura."
+    },
+    {
+      "question": "¿Cambia la rigidez RA de una raqueta con el paso de los años?",
+      "answer": "Sí, aunque de forma gradual. Tras cientos de horas de impactos intensos y múltiples encordados, las fibras de grafito y resina sufren fatiga estructural y la raqueta se vuelve ligeramente más blanda y menos viva. Si notas que dos marcos idénticos responden distinto, puede deberse al desgaste acumulado."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "mejores-raquetas-tenis-principiantes",
+    "wilson-clash-100-analisis-opiniones",
+    "como-elegir-peso-raqueta-tenis-gramos"
+  ],
+  "wordCount": 1474,
+  "readTime": "8 min de lectura"
+}

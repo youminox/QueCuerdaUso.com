@@ -1,0 +1,184 @@
+{
+  "id": 245,
+  "slug": "empunaduras-este-semi-oeste-oeste-y-cordaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Empuñaduras (Este, Semi-Oeste y Oeste): cómo influyen en tu cordaje",
+  "metaDescription": "Relación directa entre el ángulo de la cara de la raqueta al impactar y la necesidad de un poliéster perfilado frente a un multifilamento.",
+  "primaryKeyword": "empunaduras tenis este semi oeste oeste cordaje",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Solinco Hyper-G 1.25",
+    "Wilson Pro Overgrip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Biomecánica de golpeo y elección de cuerda",
+    "recommendedTension": "20–25 kg según empuñadura y swing",
+    "gaugeOrWeight": "1.20–1.30 mm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu empuñadura de derecha determina cuánto cepillas la pelota de abajo arriba al impactar y, por tanto, qué cordaje necesitas. Con empuñadura Este (golpe más plano y hacia delante) rinden mejor los multifilamentos o poliésteres redondos por su salida limpia; con Semi-Oeste y especialmente Oeste (trayectoria muy vertical y muñeca cerrada) necesitas un poliéster perfilado con buen snapback para generar topspin y evitar roturas prematuras.",
+  "products": [
+    {
+      "name": "Solinco Hyper-G 1.25",
+      "badge": "Ideal Semi-Oeste / Oeste",
+      "bestFor": "Jugadores con empuñadura Semi-Oeste u Oeste que cepillan fuerte la bola buscando altura y peso",
+      "stringOrGearType": "Monofilamento co-poliéster de sección cuadrada (4 aristas)",
+      "gaugeOrWeight": "1.25 mm (calibre 16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "12–15 € / $13–15 USD (set 12 m)",
+      "keySpecs": [
+        "Sección cuadrada con aristas definidas para morder la pelota en swings ascendentes",
+        "Control sobresaliente que permite acelerar con empuñaduras cerradas sin pasarse de largo",
+        "Mantiene buena estabilidad de tensión frente a otros co-poliésteres de perfil",
+        "Disponible también en calibre 1.30 mm para empuñaduras Oeste muy agresivas"
+      ],
+      "pros": [
+        "Agarre espectacular cuando entras a la pelota de abajo hacia arriba",
+        "Permite jugar bolas altas con mucha parábola que caen dentro de la línea",
+        "Gran relación rendimiento-precio en set y bobina de 200 m"
+      ],
+      "cons": [
+        "Tacto firme: conviene no pasar de 24 kg si tienes antecedentes de molestias en muñeca",
+        "Las aristas pierden filo tras 12–15 horas de peloteo intenso"
+      ],
+      "analysis": "Cuando juegas con empuñadura Semi-Oeste u Oeste, el plano de la raqueta llega ligeramente cerrado al punto de contacto y la aceleración vertical es enorme. Si montas un multifilamento clásico en ese contexto, las cuerdas se quedan descolocadas en tres peloteos y se deshilachan en una tarde. El Solinco Hyper-G 1.25 aprovecha justo esa fricción tangencial: sus cuatro aristas agarran el fieltro, cargan la pelota de revoluciones y devuelven las cuerdas a su sitio sin perder el control direccional.",
+      "queryES": "Solinco Hyper G 1.25 cordaje tenis",
+      "queryUS": "Solinco Hyper G 1.25 tennis string"
+    },
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Equilibrio Este / Semi-Oeste",
+      "bestFor": "Tenistas con empuñadura Este agresiva o Semi-Oeste que combinan golpes planos y liftados",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal con recubrimiento de silicona",
+      "gaugeOrWeight": "1.25 mm (calibre 17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "14–18 € / $16–20 USD (set 12 m)",
+      "keySpecs": [
+        "Perfil octogonal de 8 caras más suave al deslizamiento que una arista cuadrada",
+        "Recubrimiento de silicona reticulada que favorece el snapback limpio",
+        "Respuesta sólida tanto en impactos planos hacia delante como en lifts profundos"
+      ],
+      "pros": [
+        "Versátil si alternas derechas planas de ataque con bolas liftadas de margen",
+        "Sensación nítida y predecible en el centro de la raqueta"
+      ],
+      "cons": [
+        "Pierde el recubrimiento deslizante tras unas 10–12 horas de uso fuerte",
+        "Menos recomendable para jugadores principiantes con swing corto"
+      ],
+      "analysis": "Muchos jugadores con empuñadura Este avanzada o Semi-Oeste no quieren un cordaje de aristas agresivas que frene la bola cuando deciden pegarle plano para cerrar el punto. El Babolat RPM Blast 1.25 ofrece ese punto medio: su forma octogonal y su baño de silicona permiten que las cuerdas deslicen rápido al cepillar, pero mantienen una salida limpia y estable cuando atraviesas la pelota en línea recta.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo cambia el ángulo de impacto entre Este, Semi-Oeste y Oeste",
+      "level": 2,
+      "paragraphs": [
+        "La empuñadura define la posición de los nudillos sobre los biseles octogonales del puño y, como consecuencia directa, el ángulo con el que la cara de la raqueta se presenta ante la pelota. En una empuñadura Este (nudillo índice en el bisel 3), la cara llega casi perpendicular al suelo y el recorrido del brazo es más horizontal, buscando atravesar la bola hacia delante.",
+        "Al girar la mano hacia Semi-Oeste (bisel 4) o Oeste extrema (bisel 5), el aro se inclina de forma natural hacia abajo. Para levantar la pelota por encima de la red, el jugador se ve obligado a generar un recorrido ascendente muy pronunciado y a imprimir mucha velocidad de cabeza de raqueta, lo que somete al cordaje a una fricción lateral intensa."
+      ],
+      "bullets": [
+        "Empuñadura Este: impacto más frontal, menor deslizamiento lateral de cuerdas y mayor facilidad para golpear plano.",
+        "Empuñadura Semi-Oeste: equilibrio moderno entre profundidad hacia delante y rotación topspin.",
+        "Empuñadura Oeste: trayectoria muy vertical, punto de contacto alto y máxima exigencia de snapback y durabilidad."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si pasas de empuñadura Este a Semi-Oeste mientras entrenas con máquina lanzapelotas o profesor, vigila tu cordaje: es muy común empezar a romper multifilamentos en la mitad de tiempo simplemente por el nuevo ángulo de cepillado."
+      }
+    },
+    {
+      "heading": "Tabla de cordaje, perfil y tensión ideal según tu empuñadura",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el cordaje sin tener en cuenta tu empuñadura suele provocar dos problemas opuestos: falta de profundidad si montas un poliéster muy muerto en una Este clásica, o roturas constantes y bolas cortas si montas un multifilamento blando en una Oeste agresiva."
+      ],
+      "table": {
+        "caption": "Recomendación técnica de cordaje según empuñadura de derecha",
+        "headers": [
+          "Empuñadura",
+          "Trayectoria típica de swing",
+          "Cordaje más adecuado",
+          "Calibre y tensión orientativa"
+        ],
+        "rows": [
+          [
+            "Este (Bisel 3)",
+            "Lineal hacia delante, golpe plano o semi-liftado",
+            "Multifilamento firme, híbrido o poliéster redondo blando",
+            "1.25–1.30 mm · 22–25 kg"
+          ],
+          [
+            "Semi-Oeste (Bisel 4)",
+            "Mixta ascendente, topspin moderno equilibrado",
+            "Co-poliéster octogonal o redondo con buen snapback",
+            "1.25 mm · 21–24 kg"
+          ],
+          [
+            "Oeste (Bisel 5)",
+            "Muy vertical de abajo arriba, efecto extremo",
+            "Poliéster perfilado (cuadrado/pentagonal) o calibre grueso",
+            "1.25–1.30 mm · 20–23 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué la empuñadura Oeste castiga tanto los cordajes blandos",
+      "level": 2,
+      "paragraphs": [
+        "En una empuñadura Oeste, la pelota no golpea la malla de frente y rebota sin más: roza y arrastra las cuerdas verticales hacia arriba en cada impacto. Ese desplazamiento brusco genera calor por fricción en los cruces entre verticales y horizontales, creando muescas profundas en cuestión de pocas horas si el material es poliamida blanda.",
+        "Además, los jugadores con empuñadura Oeste suelen golpear con muñeca más flexionada y ángulos forzados en bolas bajas. Por eso conviene evitar tensiones excesivamente altas (más de 24 kg en poliéster), ya que la combinación de muñeca cerrada y lecho rígido puede sobrecargar el lado cubital de la muñeca."
+      ]
+    },
+    {
+      "heading": "Ajuste del grosor del puño y overgrip para cada agarre",
+      "level": 2,
+      "paragraphs": [
+        "La relación entre empuñadura y material no termina en las cuerdas: también afecta al grosor del mango y al tipo de overgrip. En empuñaduras Semi-Oeste y Oeste, donde la mano gira mucho la raqueta durante el látigo de muñeca, un puño ligeramente más fino (por ejemplo L2 o L3 con un solo overgrip adherente) facilita soltar la muñeca y cerrar el golpe sin agarrotamiento.",
+        "En cambio, quienes juegan con empuñadura Este clásica y bloquean restos fuertes o suben a volear con frecuencia agradecen un puño bien asentado con aristas marcadas en los biseles, lo que da estabilidad torsional frente a impactos planos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si juego con empuñadura Este no debo usar poliéster perfilado?",
+      "answer": "Puedes usarlo si tienes buena velocidad de brazo y buscas un extra de agarre para cerrar la bola, pero muchos jugadores de empuñadura Este prefieren poliésteres redondos o híbridos porque ofrecen un ángulo de lanzamiento más lineal y consistente en golpes planos."
+    },
+    {
+      "question": "¿Qué tensión es recomendable si tengo empuñadura Oeste?",
+      "answer": "Suele funcionar mejor bajar un poco la tensión en poliéster —entre 20 y 22,5 kg— para ampliar el punto dulce en bolas bajas y proteger la muñeca, compensando esa menor tensión con el propio topspin natural de la empuñadura."
+    },
+    {
+      "question": "¿Influye el overgrip en la comodidad al cambiar de empuñadura?",
+      "answer": "Sí. Si estás practicando el cambio hacia Semi-Oeste, un overgrip adherente de 0,55–0,60 mm y aristas bien definidas te ayuda a sentir exactamente el bisel 4 sin tener que mirar la raqueta entre punto y punto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "lobster-elite-two-lanzapelotas-analisis",
+    "nisplay-n1-n2-lanzapelotas-analisis",
+    "gamma-x2-progression-ii-encordadora-analisis"
+  ],
+  "wordCount": 1206,
+  "readTime": "6 min de lectura"
+}

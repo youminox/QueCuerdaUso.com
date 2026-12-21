@@ -1,0 +1,192 @@
+{
+  "id": 74,
+  "slug": "por-que-se-deshilacha-multifilamento-fraying",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Por qué un cordaje multifilamento se deshilacha (fraying) y cuándo rompe",
+  "metaDescription": "Qué significa ver pelusilla en tus cuerdas multifilamento, por qué no es un defecto de fábrica y cómo calcular cuántos partidos le quedan.",
+  "primaryKeyword": "por que se deshilacha cordaje multifilamento",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Wilson NXT 16",
+    "Tecnifibre X-One Biphase 1.30",
+    "Head Velocity MLT 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Multifilamento de poliamida/PU",
+    "recommendedTension": "23–26 kg (51–57 lbs)",
+    "gaugeOrWeight": "1.25–1.35 mm (15L–17)",
+    "playerLevel": "Principiante a Intermedio / Confort"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El deshilachado (fraying) en un cordaje multifilamento es completamente normal y no indica ningún defecto de fábrica. Ocurre cuando la capa externa protectora se desgasta por la fricción entre cuerdas y el roce con la pelota, exponiendo los cientos de microfibras internas de poliamida. Un multifilamento suele romperse poco después de perder más del 40–50% de su grosor en un cruce central.",
+  "products": [
+    {
+      "name": "Wilson NXT 16",
+      "badge": "Estándar de confort clásico",
+      "bestFor": "Tenistas que priorizan la máxima absorción de impacto para proteger el codo y el hombro",
+      "stringOrGearType": "Multifilamento de microfibras Xycro unidas en poliuretano",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs)",
+      "priceRange": "15–19 €/$ (set 12,2 m)",
+      "keySpecs": [
+        "Más de 1.000 microfibras entrelazadas en matriz de poliuretano",
+        "Calibre 1.30 mm de gran absorción de vibraciones",
+        "Tacto muy similar a la tripa natural",
+        "Excelente potencia fácil desde el fondo de pista"
+      ],
+      "pros": [
+        "Uno de los cordajes más amables con el tendón extensor del codo",
+        "Punto dulce enorme y sensación limpia incluso en bolas descentradas",
+        "No cristaliza ni muere como el poliéster"
+      ],
+      "cons": [
+        "Presenta fraying visible relativamente pronto si golpeas con mucho efecto",
+        "Se mueve más entre puntos que un monofilamento"
+      ],
+      "analysis": "El Wilson NXT 16 es el ejemplo perfecto de por qué el deshilachado forma parte de la naturaleza de un buen multifilamento. Sus microfibras bañadas en poliuretano blando ofrecen una amortiguación soberbia para jugadores con historial de epicondilitis, pero en cuanto la película externa se abre por el roce de la tierra batida o del patrón 16x19, verás aparecer esa pelusilla blanca característica. Lejos de empeorar de golpe, el NXT conserva un tacto dulce hasta el mismo partido en que cede.",
+      "queryES": "Wilson NXT 16 cordaje multifilamento",
+      "queryUS": "Wilson NXT 16 tennis string"
+    },
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Mayor resistencia al fraying",
+      "bestFor": "Jugadores que buscan confort multifilamento con recubrimiento más liso y menos deshilachado",
+      "stringOrGearType": "Multifilamento con recubrimiento antifricción",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs)",
+      "priceRange": "10–13 €/$ (set 12 m)",
+      "keySpecs": [
+        "Núcleo multifilamento recubierto con capa externa de baja fricción",
+        "Calibre 1.30 mm pensado para aguantar más sesiones",
+        "Potencia controlada ligeramente más firme que otros multis",
+        "Gran relación calidad-precio en pista"
+      ],
+      "pros": [
+        "Se deshilacha mucho más tarde que los multifilamentos tradicionales",
+        "Mejor retorno de cuerdas (snapback) dentro de su categoría",
+        "Precio muy competitivo frente a alternativas premium"
+      ],
+      "cons": [
+        "Algo menos mullido y vivo que el Wilson NXT o el X-One Biphase",
+        "En calibre 1.30 mm puede sentirse algo sobrio en marcos cerrados 18x20"
+      ],
+      "analysis": "Si te molesta ver cómo tus cuerdas se despeluchan a las cuatro horas de juego, el Head Velocity MLT 1.30 resuelve buena parte del problema gracias a su camisa exterior de baja fricción. Aunque sigue siendo un multifilamento auténtico —y acabará mostrando fibras sueltas antes de partirse—, retrasa notablemente la aparición del fraying y evita que las cuerdas queden tan desalineadas tras cada intercambio liftado.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anatomía de un multifilamento: por qué aparece la pelusilla",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que un cordaje de poliéster es un cable sólido de un único polímero extruido, un multifilamento se fabrica trenzando entre 800 y 1.500 microfibras sintéticas (normalmente poliamida o nailon) cohesionadas mediante una resina de poliuretano y selladas con una fina camisa protectora exterior.",
+        "Cuando golpeas la pelota, las cuerdas verticales rozan contra las horizontales en cada impacto y el fieltro abrasivo de la bola lija la superficie de la cama de cuerdas. Con las horas, la capa protectora externa se desgasta en la zona dulce y las microfibras individuales empiezan a soltarse y asomar. Ese aspecto desflecado —conocido en inglés como fraying— es simplemente la estructura interna quedando a la vista."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Nunca tires de los hilillos sueltos ni los cortes con tijeras: forman parte de las fibras que aún soportan tensión. Si el cordaje no ha perdido más de la mitad de su sección, puedes seguir jugando con normalidad."
+      }
+    },
+    {
+      "heading": "Por qué no debes preocuparte cuando empieza a deshilacharse",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común que un jugador reciba su raqueta recién encordada con multifilamento y, tras tres o cuatro partidos en tierra batida, piense que la cuerda le ha salido defectuosa al ver pelusa en el centro del aro. En realidad, ocurre exactamente lo contrario: significa que estás golpeando en el punto dulce y que la cuerda está absorbiendo energía como debe.",
+        "De hecho, la gran ventaja del multifilamento frente al poliéster es que no muere silenciosamente. Aunque esté deshilachado por fuera, el núcleo de fibras sigue siendo elástico y amable con el codo hasta el instante en que se rompe."
+      ],
+      "bullets": [
+        "Fraying superficial (10–20%): solo se ha abierto la camisa externa; le queda más del 70% de vida útil.",
+        "Fraying medio (25–40%): fibras visibles en 3 o 4 cruces centrales; rendimiento totalmente jugable.",
+        "Desgaste crítico (>50%): el grosor de la cuerda vertical se ha estrechado visiblemente en un cruce y puede partir en cualquier golpe descentrado."
+      ]
+    },
+    {
+      "heading": "Guía visual: cuántos partidos le quedan a tu multifilamento",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si puedes afrontar un torneo de fin de semana con una sola raqueta o si necesitas pasar por el taller antes, revisa los cruces del tercio central del aro bajo buena luz y compara con esta tabla."
+      ],
+      "table": {
+        "caption": "Evaluación del desgaste por deshilachado (fraying) en multifilamentos",
+        "headers": [
+          "Estado visual en el centro",
+          "Reducción estimada de sección",
+          "Partidos restantes aproximados",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Camisa brillante intacta",
+            "0%",
+            "10 a 20+ partidos",
+            "Estado óptimo tras encordar"
+          ],
+          [
+            "Pelusilla fina en 2–4 cruces",
+            "10% a 25%",
+            "6 a 12 partidos",
+            "Rendimiento perfecto; sin riesgo inmediato"
+          ],
+          [
+            "Fibras abiertas y muesca visible",
+            "30% a 45%",
+            "2 a 5 partidos",
+            "Lleva segunda raqueta si juegas torneo"
+          ],
+          [
+            "Núcleo adelgazado a menos de la mitad",
+            "Más del 50%",
+            "0 a 1 partido (rotura inminente)",
+            "Reencordar antes de competir"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo retrasar el deshilachado si rompes demasiado rápido",
+      "level": 2,
+      "paragraphs": [
+        "Si golpeas con mucho topspin en polvo de ladrillo y partes un multifilamento de 1.25 mm en menos de seis horas, tienes varias soluciones sencillas sin renunciar al confort. La primera es subir a un calibre 1.30 mm o 1.35 mm, que aporta más masa de fibra en el núcleo y soporta mejor la abrasión de la arena.",
+        "La segunda opción consiste en instalar protectores de cuerda (string savers) en los 8 o 12 cruces centrales para eliminar el rozamiento directo entre verticales y horizontales, o bien elegir un multifilamento con recubrimiento lubricado de baja fricción o un híbrido suave."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cordaje multifilamento pierde rendimiento cuando se deshilacha?",
+      "answer": "Apenas. A diferencia del poliéster, que se vuelve rígido y muerto antes de romperse, el multifilamento conserva su elasticidad y absorción de vibraciones casi intactas mientras se deshilacha. Solo notarás una leve pérdida de tensión progresiva hasta que se parte."
+    },
+    {
+      "question": "¿Por qué se deshilacha más rápido en tierra batida que en pista dura?",
+      "answer": "Porque la arcilla fina se adhiere al fieltro de la pelota y se deposita en los cruces entre verticales y horizontales. Ese polvo actúa como lija cada vez que las cuerdas se mueven durante el impacto, acelerando la apertura de la camisa externa."
+    },
+    {
+      "question": "¿Puedo evitar el fraying poniendo un poliéster en las horizontales?",
+      "answer": "Ten cuidado con esa mezcla: si pones un poliéster perfilado en las horizontales y multifilamento en las verticales, el poliéster duro serrará el multifilamento aún más rápido. Para alargar la vida, usa una horizontal redonda muy lisa o monta el poliéster suave en verticales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "mejores-cordajes-tenis-principiantes",
+    "encordado-hibrido-tenis-como-funciona-mains-crosses",
+    "hibrido-clasico-vs-hibrido-invertido-federer"
+  ],
+  "wordCount": 1181,
+  "readTime": "6 min de lectura"
+}

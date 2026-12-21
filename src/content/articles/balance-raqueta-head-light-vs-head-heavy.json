@@ -1,0 +1,211 @@
+{
+  "id": 81,
+  "slug": "balance-raqueta-head-light-vs-head-heavy",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Balance de la raqueta (Head Light vs Head Heavy): cómo leer los milímetros",
+  "metaDescription": "Tabla de equivalencias entre milímetros (310 a 345 mm) y puntos HL/HH para entender la maniobrabilidad en red y la inercia desde el fondo.",
+  "primaryKeyword": "balance raqueta tenis head light head heavy",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Pro Staff 97",
+    "Head Ti.S6",
+    "Babolat Natural Leather Grip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía de equilibrio y biomecánica",
+    "recommendedTension": "Aplica a todo tipo de encordado",
+    "gaugeOrWeight": "310–345 mm (HL / Even / HH)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El balance de una raqueta indica a qué distancia desde la base del puño se sitúa su centro de gravedad. En una raqueta estándar de 68,5 cm (27 pulgadas), el punto neutro está en 343 mm. Valores inferiores (310–330 mm) son Head Light (peso hacia el mango, más maniobrables en la red), mientras que valores superiores (345–365 mm) son Head Heavy (peso en la cabeza, mayor inercia y potencia fácil).",
+  "products": [
+    {
+      "name": "Wilson Pro Staff 97",
+      "badge": "Referencia Head Light",
+      "bestFor": "Jugadores avanzados que buscan maniobrabilidad en la red y control quirúrgico",
+      "stringOrGearType": "Raqueta de competición Head Light (310 mm sin encordar)",
+      "gaugeOrWeight": "315 g sin encordar · 10 pts HL",
+      "tensionOrSpec": "23–27 kg (50–60 lbs) · 16x19",
+      "priceRange": "210–270 € / $239–269 USD",
+      "keySpecs": [
+        "Balance muy retrasado hacia el puño (310 mm / 10 pts HL)",
+        "Aro de 97 pulgadas cuadradas para máxima precisión",
+        "Gran agilidad en voleas rápidas y revés a una mano",
+        "Estabilidad torsional alta al combinar peso y balance HL"
+      ],
+      "pros": [
+        "Sensación sorprendentemente ligera al mover la cabeza en la red",
+        "Facilita acelerar la muñeca en saques y golpes de aproximación",
+        "Excelente control direccional en intercambios rápidos"
+      ],
+      "cons": [
+        "Exige swing completo y buena técnica para generar profundidad",
+        "Peso estático elevado para jugadores principiantes o intermedios bajos"
+      ],
+      "analysis": "La Wilson Pro Staff 97 ejemplifica por qué el balance Head Light es indispensable en raquetas de más de 310 gramos. Si esos 315 gramos estuvieran repartidos hacia la punta del aro, la raqueta sería prácticamente inmanejable durante un partido a tres sets. Al concentrar la masa cerca de la mano (310 mm sin encordar, equivalente a 10 puntos Head Light), el jugador siente un control total sobre la cara del aro, pudiendo preparar rápido el revés a una mano, reaccionar en voleas reflejas y acelerar la cabeza en el último instante sin fatigar prematuramente la muñeca.",
+      "queryES": "Wilson Pro Staff 97 raqueta tenis",
+      "queryUS": "Wilson Pro Staff 97 tennis racquet"
+    },
+    {
+      "name": "Head Ti.S6",
+      "badge": "Referencia Head Heavy",
+      "bestFor": "Principiantes, jugadores senior y swings compactos que necesitan potencia automática",
+      "stringOrGearType": "Raqueta ultraligera Head Heavy (380 mm aprox.)",
+      "gaugeOrWeight": "225 g sin encordar · 8 pts HH",
+      "tensionOrSpec": "24–28 kg (52–62 lbs) · Aro 115\"",
+      "priceRange": "95–130 € / $99–119 USD",
+      "keySpecs": [
+        "Peso ultraligero de 225 g fácil de sostener",
+        "Balance claramente hacia la cabeza (Head Heavy)",
+        "Cabeza oversize de 115 pulgadas con punto dulce gigante",
+        "Longitud ligeramente extendida para mayor palanca"
+      ],
+      "pros": [
+        "Genera profundidad y velocidad de bola con un movimiento mínimo",
+        "Ideal para jugadores con swings cortos o bloqueos defensivos",
+        "Muy económica y duradera para juego recreativo"
+      ],
+      "cons": [
+        "Poco control si intentas acelerar el brazo al máximo",
+        "Transmite más impacto a la muñeca si golpeas contra bolas muy pesadas"
+      ],
+      "analysis": "La Head Ti.S6 es el ejemplo clásico de cómo funciona el balance Head Heavy en la práctica. Con apenas 225 gramos en báscula, si tuviera un balance hacia el puño no tendría masa suficiente detrás de la pelota y vibraría ante cualquier tiro medio fuerte. Al desplazar el centro de gravedad hacia la cabeza de 115 pulgadas, Head consigue que el propio peso de la punta empuje la pelota al otro lado de la red con un gesto corto y relajado. Es una solución fantástica para tenistas recreativos o veteranos, aunque no conviene a quienes ya aceleran el swing con fuerza.",
+      "queryES": "Head Ti.S6 raqueta tenis",
+      "queryUS": "Head Ti.S6 tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa exactamente el balance en milímetros y en puntos HL / HH",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees la ficha técnica de una raqueta, el balance suele expresarse de dos formas: en milímetros (sistema métrico habitual en Europa y Latinoamérica) o en puntos (sistema imperial habitual en Estados Unidos). Para entenderlo sin complicaciones, toma como referencia la longitud estándar de una raqueta de adulto: 68,5 centímetros (685 mm o 27 pulgadas). El punto medio exacto de ese marco está en 342,5 mm (34,3 cm).",
+        "Si el centro de equilibrio está por debajo de 343 mm —por ejemplo, en 320 mm—, significa que hay más masa concentrada hacia el puño: a esto se le llama Head Light (HL). Si está por encima de 343 mm —por ejemplo, en 355 mm—, hay más masa hacia la punta del aro, lo que se conoce como Head Heavy (HH). Cada punto equivale a 1/8 de pulgada (unos 3,175 mm) de distancia respecto al centro."
+      ],
+      "bullets": [
+        "Head Light (HL): balance < 340 mm. Mayor agilidad de muñeca y rapidez en la red.",
+        "Balance neutro (Even): alrededor de 340–345 mm. Equilibrio intermedio.",
+        "Head Heavy (HH): balance > 345 mm. Mayor inercia en la punta para empujar la bola."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Recuerda siempre si el dato de fábrica es 'sin encordar' (unstrung) o 'encordada' (strung). Añadir el cordaje suma entre 15 y 18 gramos en la cabeza y desplaza el balance unos 8 a 10 mm hacia la punta (unos 3 puntos menos Head Light)."
+      }
+    },
+    {
+      "heading": "Tabla de equivalencias: milímetros vs puntos HL/HH (raqueta 27 pulgadas)",
+      "level": 2,
+      "paragraphs": [
+        "Para comparar raquetas de marcas diferentes sin confundirte entre especificaciones encordadas y sin encordar, utiliza esta tabla de referencia basada en una longitud estándar de 685 mm (27 pulgadas). Te permitirá saber al instante qué comportamiento esperar en pista."
+      ],
+      "table": {
+        "caption": "Equivalencia aproximada entre milímetros (mm), centímetros (cm) y puntos HL/HH",
+        "headers": [
+          "Balance en mm",
+          "Balance en cm",
+          "Equivalencia en puntos",
+          "Tipo de raqueta habitual",
+          "Sensación en pista"
+        ],
+        "rows": [
+          [
+            "310 mm",
+            "31,0 cm",
+            "10 pts Head Light (HL)",
+            "Competición pesada (310–320 g sin encordar)",
+            "Máxima agilidad en red y control de muñeca"
+          ],
+          [
+            "320 mm",
+            "32,0 cm",
+            "7 pts Head Light (HL)",
+            "Polivalente moderna (300 g sin encordar)",
+            "Equilibrio ideal entre maniobrabilidad y estabilidad"
+          ],
+          [
+            "330 mm",
+            "33,0 cm",
+            "4 pts Head Light (HL)",
+            "Intermedia ligera (275–285 g sin encordar)",
+            "Fácil de acelerar con algo de ayuda en profundidad"
+          ],
+          [
+            "343 mm",
+            "34,3 cm",
+            "0 pts (Even Balance)",
+            "Transición o marcos ligeros (260–270 g)",
+            "Reparto neutro entre mango y cabeza"
+          ],
+          [
+            "355 mm",
+            "35,5 cm",
+            "4 pts Head Heavy (HH)",
+            "Principiante o confort ligero (240–255 g)",
+            "La cabeza ayuda a pasar la bola con swing corto"
+          ],
+          [
+            "368+ mm",
+            "36,8+ cm",
+            "8+ pts Head Heavy (HH)",
+            "Ultraligera oversize (< 240 g)",
+            "Máxima inercia en la punta y potencia automática"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Head Light en la red vs Head Heavy desde el fondo de la pista",
+      "level": 2,
+      "paragraphs": [
+        "En situaciones de juego real, el balance determina cómo responde la raqueta ante la velocidad de la pelota rival. Una raqueta Head Light concentra el peso cerca de tu mano, lo que reduce la resistencia al giro cuando cambias de empuñadura entre derecha y revés o cuando interceptas una volea a quemarropa. Además, facilita el movimiento de látigo necesario para generar topspin moderno y saques con efecto.",
+        "Por el contrario, una raqueta Head Heavy ofrece más masa justo detrás de la zona de impacto. Si tu swing es compacto o juegas de forma defensiva bloqueando bolas sin tiempo para armar el brazo, ese peso adelantado evita que la raqueta recule y envía la pelota más profunda. Sin embargo, si tienes un swing largo y rápido, un balance demasiado cabezón puede fatigarte el hombro o provocar retrasos al impactar."
+      ]
+    },
+    {
+      "heading": "Cómo modificar el balance de tu raqueta con grip de cuero o cinta de plomo",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas cambiar de raqueta si notas que tu marco actual resulta un poco cabezón o, al contrario, demasiado ligero de cabeza. Puedes ajustar el balance de forma reversible en pocos minutos. Si quieres volver tu raqueta más Head Light (más manejable en la red), sustituye el grip sintético original por un grip de cuero natural como el Babolat Natural Leather Grip: añadirás unos 10 a 12 gramos directamente en el mango sin alterar la manejabilidad de la cabeza.",
+        "Si buscas lo opuesto —ganar estabilidad y peso de bola desde el fondo—, coloca tiras simétricas de cinta de plomo o tungsteno en las posiciones 3 y 9 en punto del aro (4 a 6 gramos en total). Eso desplazará el balance ligeramente hacia la cabeza y aumentará la estabilidad ante tiros potentes del rival."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor una raqueta Head Light o Head Heavy para el codo de tenista?",
+      "answer": "En términos generales, una raqueta de peso moderado (295–305 g) con balance Head Light y rigidez baja suele ser más segura para el codo. Las raquetas ultraligeras y muy Head Heavy generan mayor torsión y palanca negativa sobre los tendones del antebrazo al impactar pelotas rápidas."
+    },
+    {
+      "question": "¿Cuánto cambia el balance al encordar la raqueta?",
+      "answer": "Un encordado completo añade entre 15 y 18 gramos en la zona de la cabeza. Esto desplaza el punto de equilibrio entre 8 y 10 milímetros hacia la punta (aproximadamente 3 puntos menos Head Light respecto al dato sin encordar)."
+    },
+    {
+      "question": "¿Cómo puedo medir el balance de mi raqueta en casa?",
+      "answer": "Coloca la raqueta en equilibrio horizontal sobre el canto de una regla o el lomo de un cuchillo de mesa hasta que no se incline hacia ningún lado. Mide con un metro la distancia exacta desde la base del tapón del mango hasta ese punto de apoyo."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "que-es-rigidez-ra-raqueta-tenis",
+    "tamano-cabeza-aro-raqueta-97-98-100-105",
+    "que-es-swingweight-peso-swing-tenis"
+  ],
+  "wordCount": 1448,
+  "readTime": "7 min de lectura"
+}

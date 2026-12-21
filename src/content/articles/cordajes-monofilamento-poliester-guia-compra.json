@@ -1,0 +1,299 @@
+{
+  "id": 144,
+  "slug": "cordajes-monofilamento-poliester-guia-compra",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cordajes monofilamento de poliéster: cuáles comprar según tu nivel",
+  "metaDescription": "Guía comercial de cordajes monofilamento de co-poliéster en Amazon: diferencias entre control firme, spin extremo y opciones polivalentes.",
+  "primaryKeyword": "cordajes monofilamento poliester tenis comprar",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Luxilon ALU Power 1.25",
+    "Solinco Hyper-G 1.25",
+    "Yonex PolyTour Pro 1.25",
+    "Head Lynx Tour 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Monofilamento co-poliéster",
+    "recommendedTension": "20–24 kg (44–53 lbs)",
+    "gaugeOrWeight": "1.20–1.30 mm (17–16)",
+    "playerLevel": "Intermedio a competición con swing completo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprar el mejor cordaje monofilamento de poliéster según tu nivel debes distinguir tres perfiles: si priorizas spin extremo y mordida, elige Solinco Hyper-G 1.25 (cuadrado) o Babolat RPM Blast 1.25 (octogonal); si buscas control firme y sensación nítida de competición, el estándar sigue siendo Luxilon ALU Power 1.25; y si quieres durabilidad, confort y mantenimiento de tensión para nivel intermedio o club, apuesta por Yonex PolyTour Pro 1.25 o Head Lynx Tour 1.25.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cordajes monofilamento de co-poliéster (calibre 1.25 mm)",
+    "headers": [
+      "Cordaje",
+      "Perfil",
+      "Rigidez / Sensación",
+      "Mantenimiento tensión",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Babolat RPM Blast 1.25",
+        "Octogonal",
+        "Firme / Crisp",
+        "Media (10–12 h)",
+        "Topspin pesado y pegadores"
+      ],
+      [
+        "Luxilon ALU Power 1.25",
+        "Liso",
+        "Firme / Reactiva",
+        "Media-baja (8–10 h)",
+        "Control puro y alta velocidad de brazo"
+      ],
+      [
+        "Solinco Hyper-G 1.25",
+        "Cuadrado",
+        "Media-firme",
+        "Buena (14–16 h)",
+        "Efectos máximos y ángulo agresivo"
+      ],
+      [
+        "Yonex PolyTour Pro 1.25",
+        "Liso",
+        "Media-blanda",
+        "Muy buena (16–20 h)",
+        "Intermedios y transición desde multi"
+      ],
+      [
+        "Head Lynx Tour 1.25",
+        "Hexagonal",
+        "Firme controlada",
+        "Muy buena (16–18 h)",
+        "Control + spin con alta durabilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Referencia en spin",
+      "bestFor": "Jugadores agresivos con swing rápido que buscan liftado pesado",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal con recubrimiento de silicona",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "14–18 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección octogonal de 8 caras para morder el fieltro",
+        "Recubrimiento de silicona reticulada que facilita el snapback",
+        "Respuesta seca y predecible en golpes a máxima potencia",
+        "Disponible en sets de 12 m y bobinas de 200 m"
+      ],
+      "pros": [
+        "Excelente combinación de efecto liftado y control direccional",
+        "Permite acelerar la derecha sin miedo a pasarse de línea",
+        "Gran consistencia en saques kick y segundos servicios"
+      ],
+      "cons": [
+        "Pierde elasticidad de forma perceptible tras 10–12 horas de juego",
+        "Exigente con el brazo si se tensa por encima de 24 kg"
+      ],
+      "analysis": "Babolat RPM Blast 1.25 sigue siendo uno de los monofilamentos más vendidos en Amazon por una razón sencilla: su equilibrio entre mordida de arista y deslizamiento entre cuerdas. El recubrimiento de silicona permite que las verticales se desplacen con fluidez al impactar y regresen con fuerza a su sitio, generando ese efecto snapback que hace caer la bola dentro de la pista en el último metro. En tierra batida o polvo de ladrillo destaca especialmente en derechas con trayectoria parabólica alta. Eso sí, conviene ser disciplinado con el cambio: cuando el recubrimiento se desgasta y las cuerdas dejan de volver solas a su posición, el cordaje se vuelve seco y conviene cortarlo para no perder sensación ni sobrecargar el antebrazo.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "Estándar Pro Tour",
+      "bestFor": "Tenistas avanzados con técnica limpia que buscan precisión quirúrgica y toque vivo",
+      "stringOrGearType": "Monofilamento co-poliéster liso con fibras de aluminio",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "18–23 €/$ (set 12 m)",
+      "keySpecs": [
+        "Compuesto con trazas de aluminio para respuesta nítida",
+        "Perfil redondo liso de deslizamiento limpio",
+        "Control sobresaliente en golpes planos y contragolpes",
+        "Ideal también en montaje híbrido con tripa o multifilamento"
+      ],
+      "pros": [
+        "Sensación inigualable de conexión bola-cordaje en impactos limpios",
+        "Gran salida de bola cuando aceleras al máximo",
+        "Estabilidad direccional de primer nivel en restos agresivos"
+      ],
+      "cons": [
+        "Precio por set más elevado que la mayoría de rivales",
+        "Caída de tensión rápida tras 8–10 horas de uso intenso"
+      ],
+      "analysis": "Si ves un torneo profesional, la mitad del cuadro sigue utilizando Luxilon ALU Power 1.25, ya sea en cama completa o en híbrido. Su secreto no es el agarre agresivo de una cuerda perfilada, sino la forma en que mezcla rigidez controlada con una respuesta viva y elástica en el punto dulce cuando golpeas con velocidad de cabeza de raqueta. A diferencia de otros poliésteres que se sienten muertos a baja tensión, ALU Power funciona de maravilla entre 20 y 22 kg, entregando un sonido seco y una precisión milimétrica en paralelos. Para jugadores de club que reencordan solo cada tres meses no es la opción más rentable por su rápida pérdida de tensión, pero para quien compite y cambia cuerdas con regularidad sigue siendo la vara de medir.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje tenis",
+      "queryUS": "Luxilon ALU Power 1.25 tennis string"
+    },
+    {
+      "name": "Solinco Hyper-G 1.25",
+      "badge": "Spin extremo",
+      "bestFor": "Jugadores de fondo que buscan máximo agarre de bola y ángulo de lanzamiento alto",
+      "stringOrGearType": "Monofilamento co-poliéster de sección cuadrada (4 aristas marcadas)",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Perfil cuadrado de cuatro cantos vivos para máxima fricción",
+        "Rigidez media-firme muy equilibrada para su agarre",
+        "Buena retención de tensión frente a otros poliésteres perfilados",
+        "Excelente relación prestaciones-precio en set y bobina"
+      ],
+      "pros": [
+        "Genera muchísimo topspin y revés cortado profundo",
+        "Mantiene la jugabilidad más horas que RPM Blast o ALU Power",
+        "Precio competitivo en Amazon tanto por set como en bobina de 200 m"
+      ],
+      "cons": [
+        "El color verde neón no gusta a todo el mundo",
+        "Las aristas se redondean progresivamente en el centro del tamiz"
+      ],
+      "analysis": "Solinco Hyper-G 1.25 revolucionó el mercado de los monofilamentos al ofrecer un nivel de efecto comparable al de las cuerdas más caras del circuito a un precio sensiblemente inferior. Sus cuatro caras planas y aristas marcadas agarran la pelota con contundencia, elevando ligeramente el ángulo de lanzamiento sobre la red para dar margen de seguridad en peloteos largos. Además, su compuesto de co-poliéster mantiene una firmeza muy estable durante más de 14 horas de tenis, evitando ese efecto trampolín repentino que obliga a corregir el gesto. Si juegas con raquetas de aro abierto (como Babolat Pure Aero o Yonex VCORE) y buscas exprimir cada vuelta de topspin, es una compra segura.",
+      "queryES": "Solinco Hyper-G 1.25 cordaje tenis",
+      "queryUS": "Solinco Hyper-G 1.25 tennis string"
+    },
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Mejor polivalente",
+      "bestFor": "Jugadores intermedios y quienes dan su primer paso desde el multifilamento al poliéster",
+      "stringOrGearType": "Monofilamento co-poliéster liso de baja-media rigidez",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "12–16 €/$ (set 12 m)",
+      "keySpecs": [
+        "Impacto suave y amortiguado respecto a poliésteres clásicos",
+        "Excelente retención de tensión en pista dura y tierra",
+        "Perfil redondo muy consistente en calibres 1.20, 1.25 y 1.30",
+        "Control neutro sin sorpresas en el ángulo de salida"
+      ],
+      "pros": [
+        "Cuida el codo y la muñeca mejor que la media de monofilamentos",
+        "Muy predecible en voleas, dejadas y golpes planos",
+        "Mantiene la tensión estable durante semanas de juego de club"
+      ],
+      "cons": [
+        "Menos mordida pura de efecto que Solinco Hyper-G",
+        "Sensación ligeramente apagada para quienes buscan toque metálico"
+      ],
+      "analysis": "Yonex PolyTour Pro 1.25 es el cordaje comodín por excelencia dentro de los monofilamentos de poliéster. Mientras otros modelos exigen técnica de competición para no resultar duros o incontrolables, PolyTour Pro ofrece una cama de cuerdas amigable, homogénea y muy predecible desde el primer peloteo. Su gran virtud es la estabilidad: aguanta muchas horas de juego sin perder tensión de golpe, por lo que el jugador de club de dos partidos por semana siente prácticamente la misma respuesta el día 1 que el día 15. Si vienes de un multifilamento porque empiezas a romper cada diez días o porque quieres frenar un poco la salida de bola de tu raqueta sin sacrificar el brazo, este es el punto de entrada más seguro.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Head Lynx Tour 1.25",
+      "badge": "Durabilidad y control",
+      "bestFor": "Pegadores de club y torneos que rompen cuerda rápido y buscan control firme",
+      "stringOrGearType": "Monofilamento co-poliéster hexagonal de alta densidad",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "12–16 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección de 6 lados para combinar spin y durabilidad",
+        "Compuesto más denso y resistente al desgaste por fricción",
+        "Muy estable en tensión incluso en climas cálidos",
+        "Gran rendimiento en raquetas de potencia (Speed, Boom, Pure Drive)"
+      ],
+      "pros": [
+        "Aguanta muchas horas de peloteo pesado sin romperse ni aflojarse",
+        "Control sobresaliente en golpes de ataque planos o semi-liftados",
+        "Precio muy competitivo frente a marcas premium"
+      ],
+      "cons": [
+        "Bastante firme: conviene encordar 1 o 2 kg por debajo de tu tensión habitual",
+        "Poco recomendable para principiantes o jugadores con dolor de codo"
+      ],
+      "analysis": "Head Lynx Tour 1.25 es una joya algo más discreta en marketing pero muy valorada en talleres de encordado. Su mezcla de co-poliéster de alta densidad y perfil hexagonal le otorga una resistencia a la muesca (notching) superior a la de la mayoría de cuerdas con aristas. En pista se siente sólida, con un control excelente para domar raquetas potentes de aro 100 y permitir golpes profundos sin miedo a perder la línea de fondo. Eso sí, al tratarse de un monofilamento firme, el truco para sacarle el máximo partido es no pasarse con la báscula: entre 20 y 22,5 kg abre el punto dulce, libera potencia controlada y conserva su gran durabilidad.",
+      "queryES": "Head Lynx Tour 1.25 cordaje tenis",
+      "queryUS": "Head Lynx Tour 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cuándo tiene sentido comprar un monofilamento de poliéster",
+      "level": 2,
+      "paragraphs": [
+        "El monofilamento de co-poliéster nació para resolver un problema concreto: los jugadores con velocidad de swing alta rompían el nailon o la tripa en pocos juegos y necesitaban una cuerda más rígida que no catapultara la pelota fuera de la pista. Su baja elasticidad absorbe la energía del golpe sin efecto rebote excesivo, permitiendo acelerar el brazo con confianza y mantener la bola dentro gracias al efecto liftado.",
+        "Sin embargo, esa misma rigidez lo convierte en una mala elección para principiantes o jugadores de toque suave que no generan velocidad propia. Si tu golpe es corto y plano, un monofilamento te restará profundidad y transmitirá vibraciones innecesarias al antebrazo. En cambio, si ya realizas un swing completo desde el hombro y buscas control o efectos, pasar a un buen co-poliéster transforma tu juego."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si cambias por primera vez de cordaje sintético o multifilamento a monofilamento de poliéster, baja la tensión entre 2 y 3 kg (4–6 lbs) respecto a tu tensión anterior."
+      }
+    },
+    {
+      "heading": "Liso frente a perfilado (octogonal, cuadrado o hexagonal)",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir entre los cinco modelos de esta guía verás dos familias claras: cuerdas redondas lisas (Luxilon ALU Power y Yonex PolyTour Pro) y cuerdas con aristas (RPM Blast, Hyper-G y Lynx Tour). Las lisas ofrecen una respuesta más homogénea, un ángulo de lanzamiento predecible y mejor deslizamiento en golpes planos y voleas.",
+        "Las perfiladas añaden fricción adicional contra el fieltro de la pelota, ayudando a elevar la trayectoria sobre la red y acentuar la caída por topspin. La contrapartida es que las aristas tienden a morder también las cuerdas horizontales con el paso de las horas, acelerando ligeramente el desgaste si eres un jugador que pega muy pesado desde el fondo."
+      ],
+      "bullets": [
+        "Perfil redondo: ideal para juego plano-liftado, voleas rápidas y transición al poliéster.",
+        "Perfil cuadrado/octogonal: máxima mordida para liftado agresivo en tierra batida.",
+        "Perfil hexagonal: compromiso equilibrado entre agarre de bola y vida útil."
+      ]
+    },
+    {
+      "heading": "Qué calibre elegir: 1.20, 1.25 o 1.30 mm",
+      "level": 2,
+      "paragraphs": [
+        "El calibre 1.25 mm (equivalente a 16L o 17 según la marca) es el estándar universal porque equilibra durabilidad, spin y sensación. Es el grosor más seguro si compras tu primer set de poliéster en Amazon y juegas en raquetas de patrón 16x19.",
+        "Si utilizas una raqueta de patrón cerrado 18x20 o buscas un extra de salida de bola y efecto, bajar a 1.20 mm abre ligeramente la malla de cuerdas. Por el contrario, si rompes un set de 1.25 mm en menos de ocho horas de juego sobre cancha dura o polvo de ladrillo, subir a 1.30 mm te dará bastantes horas adicionales sin cambiar de modelo."
+      ]
+    },
+    {
+      "heading": "Set individual de 12 metros o bobina de 200 metros",
+      "level": 2,
+      "paragraphs": [
+        "Comprar sets individuales de 12 metros es la vía lógica para probar dos o tres modelos distintos hasta encontrar la combinación exacta de rigidez y mordida que mejor se adapta a tu raqueta. Una vez elegido tu cordaje fijo, dar el salto a la bobina de 200 metros reduce el coste por encordado entre un 35% y un 45%.",
+        "De una bobina de 200 metros salen entre 16 y 18 encordados completos dependiendo del tamaño del aro y del patrón. Si juegas dos o tres veces por semana y reencordas cada mes o mes y medio para no jugar con el poliéster muerto, la bobina se amortiza en menos de un año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu monofilamento en 30 segundos",
+    "paragraphs": [
+      "Si juegas con liftado intenso y buscas el mejor precio-rendimiento, compra Solinco Hyper-G 1.25. Si buscas el toque clásico de competición y cambias cuerda a menudo, elige Luxilon ALU Power 1.25 o Babolat RPM Blast 1.25.",
+      "Si tu prioridad es cuidar el brazo, mantener la tensión estable durante semanas y evitar sensaciones secas, Yonex PolyTour Pro 1.25 es la apuesta más segura; y si rompes cuerda rápido y necesitas máxima firmeza, prueba Head Lynx Tour 1.25 a 21–22 kg."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuántas horas hay que cambiar un cordaje monofilamento de poliéster?",
+      "answer": "En términos de rendimiento y salud articular, un poliéster suele mantener sus propiedades elásticas entre 12 y 20 horas de juego efectivo. Aunque no se haya roto visualmente, cuando pierde elasticidad transmite más vibración al codo y conviene cortarlo."
+    },
+    {
+      "question": "¿Puedo poner monofilamento de poliéster si soy principiante?",
+      "answer": "No es lo más recomendable. Un principiante necesita la elasticidad y salida de bola de un tripa sintética o multifilamento para ayudar a pasar la bola con soltura y proteger el hombro y el codo mientras perfecciona la técnica."
+    },
+    {
+      "question": "¿A qué tensión se debe encordar un monofilamento 1.25 mm?",
+      "answer": "La horquilla óptima para la mayoría de jugadores intermedios y avanzados está entre 20 y 24 kg (44 a 53 lbs). Superar los 25 kg en un poliéster moderno suele cerrar demasiado el punto dulce y aumentar el riesgo de molestias en el antebrazo."
+    },
+    {
+      "question": "¿Es mejor poliéster completo o montaje híbrido?",
+      "answer": "El poliéster completo ofrece máximo control y spin uniforme; el híbrido (poliéster en las verticales y multifilamento en las horizontales) mantiene gran parte del efecto pero añade confort, potencia fácil y un punto dulce más generoso."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "mejores-cordajes-tenis-efectos-topspin",
+    "mejores-bobinas-cordaje-tenis-200m",
+    "solinco-hyper-g-analisis-opiniones"
+  ],
+  "wordCount": 2186,
+  "readTime": "11 min de lectura"
+}

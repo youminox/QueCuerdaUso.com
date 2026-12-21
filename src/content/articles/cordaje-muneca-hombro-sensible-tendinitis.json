@@ -1,0 +1,184 @@
+{
+  "id": 91,
+  "slug": "cordaje-muneca-hombro-sensible-tendinitis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Qué cordaje y tensión elegir si tienes dolor de muñeca u hombro",
+  "metaDescription": "Diferencias biomecánicas entre sobrecarga de muñeca (impacto seco) y hombro (peso/swingweight) y cómo aliviarlas desde el encordado.",
+  "primaryKeyword": "mejor cordaje dolor muneca hombro tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Head Velocity MLT 1.30",
+    "Tecnifibre NRG2 1.32",
+    "Wilson Clash 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Confort muñeca y hombro",
+    "recommendedTension": "20–23 kg según cuerda",
+    "gaugeOrWeight": "1.25–1.32 mm",
+    "playerLevel": "Jugadores con molestias"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si te duele la muñeca por impactos secos, necesitas reducir la rigidez del lecho de cuerdas usando un multifilamento elástico (1.30 mm) o bajando la tensión 2–3 kg para aumentar el tiempo de contacto. Si la molestia está en el hombro (manguito rotador), el culpable suele ser el exceso de peso o swingweight combinado con poca potencia gratuita: un cordaje más vivo y fino ayuda a no forzar el saque.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Equilibrio confort y control",
+      "bestFor": "Jugadores con dolor de muñeca o antebrazo que quieren dejar el poliéster sin perder control",
+      "stringOrGearType": "Multifilamento de poliamida con recubrimiento de baja fricción",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "10–13 €/$ (set 12 m)",
+      "keySpecs": [
+        "Más firme y controlado que otros multifilamentos muy elásticos",
+        "Reduce drásticamente el impacto seco en muñeca y codo",
+        "Mantiene buena capacidad de efecto gracias a su capa externa suave"
+      ],
+      "pros": [
+        "Transición muy natural para quien viene de co-poliéster",
+        "Excelente relación calidad-precio por set",
+        "No se cristaliza ni transmite golpes duros con el paso de los meses"
+      ],
+      "cons": [
+        "Menor salida de bola gratuita que un multifilamento de poliuretano puro como NRG2"
+      ],
+      "analysis": "El Head Velocity MLT 1.30 es el punto de partida más sensato cuando aparece una tendinitis de muñeca por culpa de un poliéster rígido o demasiado tenso. A diferencia de los multifilamentos excesivamente blandos, ofrece una respuesta controlada que te permite seguir golpeando con confianza mientras descargas la articulación.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    },
+    {
+      "name": "Tecnifibre NRG2 1.32",
+      "badge": "Máxima potencia fácil para hombro",
+      "bestFor": "Jugadores con hombro cargado que buscan profundidad sin forzar el brazo",
+      "stringOrGearType": "Multifilamento de fibras de elastómero con poliuretano",
+      "gaugeOrWeight": "1.32 mm (16)",
+      "tensionOrSpec": "23–25 kg (51–55 lbs)",
+      "priceRange": "16–20 €/$ (set 12 m)",
+      "keySpecs": [
+        "Elasticidad sobresaliente para generar velocidad fácil de bola",
+        "Absorción de choque de referencia en el segmento multifilamento",
+        "Ayuda a descargar el manguito rotador en saques y derechas defensivas"
+      ],
+      "pros": [
+        "Sensación extremadamente mullida en impactos descentrados",
+        "Aporta potencia gratuita sin tener que acelerar al límite",
+        "Muy estable en tensión para ser un multifilamento"
+      ],
+      "cons": [
+        "Precio más alto y menor durabilidad si juegas con mucho liftado"
+      ],
+      "analysis": "Cuando el dolor está en el hombro, cada gramo de esfuerzo extra para pasar la pelota al otro lado suma fatiga en el manguito rotador. El Tecnifibre NRG2 1.32 actúa como un pequeño trampolín controlado: te da profundidad con un swing más corto y suave, reduciendo el estrés en el saque y el revés.",
+      "queryES": "Tecnifibre NRG2 1.32 cordaje tenis",
+      "queryUS": "Tecnifibre NRG2 1.32 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Muñeca vs hombro: dos lesiones distintas que piden soluciones distintas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque solemos meter todas las molestias del brazo en el mismo saco que el codo de tenista, la biomecánica de la muñeca y la del hombro responden a estímulos diferentes. La muñeca suele sufrir por el pico de choque inmediato (shock) al impactar la pelota: un cordaje rígido, una tensión excesiva o golpes descentrados con empuñaduras muy pasadas (semioeste extrema u oeste).",
+        "El hombro, en cambio, rara vez se lesiona por una vibración puntual de la cuerda. Su problema habitual es la sobrecarga por tracción e inercia: una raqueta con demasiado swingweight, un balance pesado hacia la cabeza o un cordaje tan muerto que te obliga a forzar la aceleración en cada saque y remate para que la bola corra."
+      ]
+    },
+    {
+      "heading": "Tabla de ajustes de cordaje y tensión según la zona dolorida",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar el encordado no sustituye a un diagnóstico médico ni a corregir la técnica, pero sí elimina el detonante mecánico que mantiene inflamado el tendón en cada entrenamiento. Usar el material equivocado durante una recuperación suele provocar recaídas constantes.",
+        "En esta tabla comparamos qué cambiar en tu cuerda, calibre y kilos dependiendo de si tu punto débil actual es la muñeca o el hombro."
+      ],
+      "table": {
+        "caption": "Recomendaciones de cordaje y tensión para aliviar dolor de muñeca o de hombro",
+        "headers": [
+          "Zona afectada",
+          "Causa mecánica habitual",
+          "Material recomendado",
+          "Ajuste de tensión y calibre"
+        ],
+        "rows": [
+          [
+            "Muñeca (lado cubital o dorsal)",
+            "Impacto seco, poliéster tenso o golpe tardío",
+            "Multifilamento o tripa natural",
+            "Bajar 2–3 kg; usar 1.25–1.30 mm elástico"
+          ],
+          [
+            "Hombro (manguito rotador / bíceps)",
+            "Esfuerzo extra para generar velocidad, raqueta pesada",
+            "Multifilamento potente (NRG2, X-One)",
+            "22–24 kg; evitar calibres gruesos (1.35 mm) que frenan la bola"
+          ],
+          [
+            "Muñeca + pegador frecuente",
+            "Rotura rápida con multifilamento puro",
+            "Híbrido (tripa/multi en verticales + poliéster blando en horizontales)",
+            "22/20 kg o 23/21 kg; poliéster fino 1.20 mm en cruces"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si te duele la muñeca y usas un co-poliéster grueso (1.30 mm) a 24 kg, bajar a 20–21 kg o pasar a un multifilamento cambia por completo la sensación en el impacto desde el primer peloteo."
+      }
+    },
+    {
+      "heading": "Por qué un poliéster antiguo empeora cualquier tendinitis",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores aficionados arrastran molestias de muñeca durante meses mientras aseguran que su cordaje \"todavía está nuevo\" porque no se ha roto. Sin embargo, los monofilamentos de poliéster pierden su elasticidad útil entre las 12 y las 20 horas de pista. A partir de ese momento la cuerda se comporta casi como un cable rígido sin capacidad de deformación.",
+        "Cuando el lecho de cuerdas deja de ceder unos milímetros en el impacto, toda esa energía cinética viaja sin filtro hacia la raqueta y la muñeca. Si juegas una o dos veces por semana y no rompes cuerdas, cambiar a un multifilamento o a un híbrido suave es la decisión más inteligente para tu salud articular."
+      ]
+    },
+    {
+      "heading": "Otros dos factores clave: talla de puño y peso de la raqueta",
+      "level": 2,
+      "paragraphs": [
+        "De poco sirve montar el mejor multifilamento del mercado si empuñas mal el mango. Un grip demasiado fino para tu mano obliga a contraer los flexores del antebrazo y la muñeca en cada impacto para evitar que la raqueta rote, multiplicando la tensión tendinosa. Verifica que al agarrar la raqueta quede el espacio aproximado de un dedo entre las yemas y la palma.",
+        "Si el problema es el hombro, revisa también el peso y el balance del marco. A veces pasar de una raqueta de 300 g con balance alto a un marco más maniobrable (280–295 g con balance bajo) combinado con un multifilamento vivo devuelve la fluidez al saque en cuestión de días."
+      ],
+      "bullets": [
+        "Evita overgrips desgastados o resbaladizos: aumentan la fuerza de agarre inconsciente.",
+        "Calienta el manguito rotador con goma elástica antes de sacar en frío.",
+        "No juegues con pelotas mojadas o muy pesadas si estás saliendo de una tendinitis."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor bajar la tensión de mi poliéster o cambiar a multifilamento?",
+      "answer": "Si el dolor de muñeca o codo ya está presente, cambiar a multifilamento es mucho más efectivo. Bajar un poliéster a 19–20 kg suaviza el impacto, pero sigue teniendo mucha menor elasticidad y pierde sus propiedades en pocas horas."
+    },
+    {
+      "question": "¿Un cordaje más blando me ayudará con el dolor de hombro al sacar?",
+      "answer": "Sí, de forma indirecta. Un multifilamento elástico ofrece más velocidad gratuita de bola, lo que te permite sacar más relajado sin forzar el hombro al límite. Aun así, revisa también que el peso y el balance de tu raqueta no sean excesivos."
+    },
+    {
+      "question": "¿Puedo usar un encordado híbrido si tengo la muñeca sensible?",
+      "answer": "Sí, siempre que montes el multifilamento (o tripa natural) en las cuerdas verticales y un co-poliéster fino y blando (1.20 mm) a 2 kg menos en las horizontales. Nunca pongas el poliéster rígido en las verticales si buscas máximo confort."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "babolat-xcel-cordaje-analisis",
+    "encordado-hibrido-tenis-como-funciona-mains-crosses",
+    "hibrido-clasico-vs-hibrido-invertido-federer"
+  ],
+  "wordCount": 1171,
+  "readTime": "6 min de lectura"
+}

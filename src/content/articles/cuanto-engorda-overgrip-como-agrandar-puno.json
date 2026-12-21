@@ -1,0 +1,210 @@
+{
+  "id": 39,
+  "slug": "cuanto-engorda-overgrip-como-agrandar-puno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Cuánto engorda un overgrip y cómo agrandar o reducir la talla del puño",
+  "metaDescription": "Guía práctica usando fundas termorretráctiles (heat sleeves), grips base finos (1,5 mm) u overgrips ultrafinos de 0,43 mm.",
+  "primaryKeyword": "como agrandar o reducir talla grip raqueta",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Babolat VS Original Overgrip",
+    "Head Hydrosorb Pro",
+    "Wilson Pro Overgrip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Ajuste de perímetro L0–L5",
+    "recommendedTension": "Compensar balance si añades >10 g",
+    "gaugeOrWeight": "+1,5 mm a +3,2 mm por capa",
+    "playerLevel": "Jugadores entre dos tallas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un overgrip estándar de 0,60 mm engorda el puño aproximadamente media talla (unos 1,5 a 2 mm de perímetro efectivo), mientras que uno ultrafino de 0,43 mm apenas suma un cuarto de talla. Para subir una talla completa de forma limpia usa una funda termorretráctil; para reducir media talla sustituye el grip base por uno fino de 1,5 mm.",
+  "products": [
+    {
+      "name": "Babolat VS Original Overgrip",
+      "badge": "Ultrafino 0,43 mm",
+      "bestFor": "Jugadores que quieren reducir volumen sin renunciar a usar overgrip",
+      "stringOrGearType": "Overgrip seco-suave ultrafino de poliuretano",
+      "gaugeOrWeight": "0,43 mm espesor / ~4,5 g",
+      "tensionOrSpec": "110 cm longitud x 25 mm ancho",
+      "priceRange": "7–10 €/$ (blíster de 3 uds)",
+      "keySpecs": [
+        "Espesor ultrafino de 0,43 mm (casi un 30% menos que el estándar)",
+        "Tacto seco y directo que preserva intactas las aristas de los biseles",
+        "Peso ligero de ~4,5 g para no alterar el balance del marco",
+        "Modelo usado por profesionales como Rafael Nadal"
+      ],
+      "pros": [
+        "Apenas engorda el mango, ideal si tu talla L3 ya te va justa",
+        "Permite sentir con máxima nitidez cada cambio de empuñadura",
+        "No añade peso apreciable al puño"
+      ],
+      "cons": [
+        "Menor amortiguación en golpes descentrados que un overgrip de 0,60 mm",
+        "Se desgasta algo más rápido si aprietas mucho la mano"
+      ],
+      "analysis": "El Babolat VS Original es la herramienta más sencilla y económica cuando sientes que un overgrip convencional te deja el mango demasiado grueso. Con apenas 0,43 milímetros de espesor, su impacto en la circunferencia total es mínimo, permitiendo conservar la agilidad de muñeca y la definición de los biseles como si jugaras directamente sobre el grip base. En pista ofrece una sensación seca muy limpia que absorbe bien la humedad moderada sin resultar pegajosa. Si compraste una raqueta en talla L3 y al ponerle un Wilson Pro Overgrip notas que los dedos no cierran con comodidad, cambiar al Babolat VS Original suele resolver el problema al instante sin necesidad de tocar el grip de fábrica.",
+      "queryES": "Babolat VS Original Overgrip tenis",
+      "queryUS": "Babolat VS Original Overgrip tennis"
+    },
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Estándar +0,5 talla",
+      "bestFor": "Subir media talla exacta con tacto adherente y buena amortiguación",
+      "stringOrGearType": "Overgrip liso de poliuretano sobre fieltro",
+      "gaugeOrWeight": "0,60 mm espesor / ~6 g",
+      "tensionOrSpec": "110 cm longitud (admite solapamiento amplio)",
+      "priceRange": "7–10 €/$ (blíster de 3 uds)",
+      "keySpecs": [
+        "0,60 mm que aportan aproximadamente media talla real",
+        "Permite solapar 4–5 mm para ganar algo más de grosor uniforme",
+        "Buena absorción de vibraciones en el impacto",
+        "Fácil montaje sin arrugas"
+      ],
+      "pros": [
+        "Aumenta el diámetro de forma cómoda y homogénea",
+        "Mantiene una buena lectura de los biseles en una sola capa",
+        "Disponible en formatos ahorro para cambios frecuentes"
+      ],
+      "cons": [
+        "Apilar dos unidades seguidas redondea demasiado las aristas",
+        "Suma unos 6 gramos por capa en el mango"
+      ],
+      "analysis": "El Wilson Pro Overgrip actúa como el parámetro de referencia cuando calculamos cuánto engorda un overgrip. Una sola capa colocada con solapamiento normal de 2 a 3 milímetros incrementa el perímetro efectivo entre 1,5 y 2 milímetros, lo que equivale en la práctica a subir media talla (por ejemplo, transformar un L2 en un L2,5). Si necesitas ganar un poco más sin recurrir todavía a una funda térmica, puedes aumentar el solapamiento a 4 milímetros y enrollar con tracción suave para que la espuma conserve todo su espesor. Eso sí, conviene evitar apilar dos overgrips gruesos uno encima del otro de forma permanente, ya que la doble capa blanda difumina los ángulos del octógono.",
+      "queryES": "Wilson Pro Overgrip tenis",
+      "queryUS": "Wilson Pro Overgrip tennis"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cuánto engorda realmente un overgrip en milímetros y en peso",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha confusión sobre cuánto aumenta el tamaño del puño al colocar un overgrip. Geométricamente, añadir una capa de 0,60 milímetros de espesor alrededor de un octógono debería incrementar el perímetro en 2 × π × 0,60 = 3,77 milímetros (más de una talla completa de 3,17 mm). Sin embargo, en la práctica esto no ocurre porque tanto la espuma del grip base como el propio overgrip se comprimen bajo la tensión del enrollado y la presión de la mano.",
+        "En mediciones reales sobre mango estándar, un overgrip de 0,60 milímetros suma entre 1,5 y 2,0 milímetros de perímetro efectivo, lo que equivale exactamente a media talla. Un modelo ultrafino de 0,40 a 0,45 milímetros aporta apenas 1,0 milímetro (un cuarto de talla), mientras que montar dos overgrips estándar sí te hará subir aproximadamente una talla entera, aunque a costa de redondear las aristas y añadir entre 11 y 13 gramos en el mango."
+      ],
+      "table": {
+        "caption": "Impacto real de cada modificación sobre talla y peso",
+        "headers": [
+          "Modificación aplicada",
+          "Cambio aproximado de talla",
+          "Cambio en perímetro",
+          "Peso añadido / restado"
+        ],
+        "rows": [
+          [
+            "Overgrip ultrafino (0,43 mm)",
+            "+0,25 talla",
+            "+1,0 mm",
+            "+4,5 g"
+          ],
+          [
+            "Overgrip estándar (0,60 mm)",
+            "+0,5 talla",
+            "+1,5 – 2,0 mm",
+            "+6,0 g"
+          ],
+          [
+            "Doble overgrip estándar",
+            "+1,0 talla",
+            "+3,0 – 3,5 mm",
+            "+12,0 g"
+          ],
+          [
+            "Funda termorretráctil media talla",
+            "+0,5 talla",
+            "+1,6 mm",
+            "+8 – 10 g"
+          ],
+          [
+            "Funda termorretráctil 1 talla",
+            "+1,0 talla",
+            "+3,2 mm",
+            "+14 – 16 g"
+          ],
+          [
+            "Grip base fino (1,5 mm) vs estándar (2,0 mm)",
+            "-0,5 talla",
+            "-1,5 mm",
+            "-4 a -6 g"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo agrandar el puño de forma profesional: fundas termorretráctiles y grips gruesos",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas subir una talla completa (por ejemplo de L2 a L3) y quieres conservar los biseles bien definidos, la mejor solución técnica es instalar una funda termorretráctil (heat sleeve) de PVC sobre el mango desnudo. Primero retiras el grip base original, deslizas la funda por el puño hasta cubrir el borde del tapón y aplicas calor uniforme con una pistola de aire caliente o un secador potente mientras giras la raqueta. El plástico se contrae y copia al milímetro las ocho caras del octógono.",
+        "Después solo tienes que volver a colocar el grip base original encima y cortar el pequeño sobrante de la funda junto al cuello. Ten en cuenta que una funda de talla completa pesa alrededor de 15 gramos, lo que desplaza el balance hacia el puño entre 4 y 6 milímetros y aumenta el peso estático total. Si solo buscas subir media talla sin añadir tanto peso, puedes sustituir el grip base por un grip de cuero natural o un reemplazo grueso de 2,1 a 2,2 milímetros."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si instalas una funda termorretráctil de 15 gramos en una raqueta ligera de 280 g, notarás el marco mucho más manejable pero con menos inercia al fondo de pista. Puedes compensarlo colocando 2 o 3 gramos de cinta de plomo a las 12 en la cabeza si notas pérdida de potencia."
+      }
+    },
+    {
+      "heading": "Cómo reducir la talla del grip sin dañar la raqueta",
+      "level": 2,
+      "paragraphs": [
+        "Reducir la talla de un puño ya fabricado tiene mucho menos margen que agrandarlo, porque nunca debes lijar ni rebajar la espuma de poliuretano del mango: debilitarías la estructura, perderías la simetría de los biseles y anularías la garantía del fabricante. La vía segura para ganar entre un cuarto y media talla hacia abajo consiste en retirar el grip base de serie (que suele medir entre 1,9 y 2,1 mm) e instalar un grip base fino de 1,45 a 1,60 milímetros, como el Babolat Skin Feel o modelos equivalentes.",
+        "Combinado con un overgrip ultrafino de 0,43 milímetros (o jugando directamente sobre el grip base fino si no sudas mucho), puedes reducir el perímetro efectivo en casi 2 milímetros sin comprometer el marco. En raquetas Head antiguas o modelos con sistema de paletas intercambiables (pallets), un taller especializado puede sustituir directamente las cachas de L3 por unas de L2 con un acabado idéntico al de fábrica."
+      ],
+      "bullets": [
+        "Nunca lijes el núcleo de espuma o grafito del mango.",
+        "Cambia el grip base de 2,0 mm por uno fino de 1,5 mm para bajar media talla.",
+        "Usa overgrips de 0,43 mm en lugar de 0,60 mm para ahorrar 1 mm adicional.",
+        "En marcos Head y Volkl con paletas desmontables, cambia las paletas y el tapón."
+      ]
+    },
+    {
+      "heading": "Qué método elegir según tu caso y nivel de juego",
+      "level": 2,
+      "paragraphs": [
+        "Si te equivocaste por media talla hacia abajo, no te compliques: un solo overgrip estándar de 0,60 milímetros soluciona el problema manteniendo el tacto intacto y con un gasto mínimo. Si te falta una talla completa y juegas con frecuencia, invierte en una funda termorretráctil en tu tienda o taller de encordado de confianza; evitarás la sensación esponjosa e imprecisa de llevar dos overgrips apilados.",
+        "Por el contrario, si el puño te queda ligeramente grande, prueba primero a cambiar únicamente el overgrip por uno de 0,43 milímetros antes de invertir en un grip base fino. Muchas veces ese pequeño milímetro de diferencia basta para que el dedo índice encaje en la prueba de holgura y tu muñeca recupere la soltura necesaria en el servicio y los golpes con efecto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo poner dos overgrips uno encima del otro?",
+      "answer": "No daña la raqueta, pero sí perjudica la precisión táctil. Dos overgrips apilados vuelven el mango blando, redondean los biseles del octógono y añaden unos 12 gramos en el puño. Es válido como solución temporal de emergencia, pero a medio plazo es mejor instalar una funda termorretráctil."
+    },
+    {
+      "question": "¿Cuánto peso añade una funda termorretráctil?",
+      "answer": "Una funda termorretráctil de media talla pesa entre 8 y 10 gramos, mientras que una de talla completa (1/8\") añade entre 14 y 16 gramos en el mango. Ese peso extra desplaza el punto de equilibrio ligeramente hacia el puño (más headlight)."
+    },
+    {
+      "question": "¿Puedo quitar el grip base y poner solo dos overgrips para reducir la talla?",
+      "answer": "Aunque algunos jugadores lo hacen para sentir mucho los biseles, no es recomendable para la mayoría. Perderás casi toda la amortiguación contra vibraciones secas y los bordes del mango pueden provocarte rozaduras o sobrecarga en la muñeca."
+    },
+    {
+      "question": "¿Todas las raquetas permiten cambiar las paletas del mango?",
+      "answer": "No. Solo marcas con sistema de paletas atornilladas o pegadas sobre un alma rectangular —principalmente Head y Volkl— permiten cambiar la talla sustituyendo las piezas. En Wilson, Babolat o Yonex el mango es espuma moldeada directamente sobre el grafito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "como-poner-overgrip-tenis-paso-a-paso",
+    "como-saber-talla-grip-puno-raqueta-tenis",
+    "diferencia-grip-base-y-overgrip-tenis"
+  ],
+  "wordCount": 1598,
+  "readTime": "8 min de lectura"
+}

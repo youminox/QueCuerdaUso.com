@@ -1,0 +1,191 @@
+{
+  "id": 36,
+  "slug": "tension-alta-vs-tension-baja-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Tensión alta vs tensión baja en tenis: cómo cambia tu bola en pista",
+  "metaDescription": "Explicamos con física real cómo subir o bajar 2 kilos modifica el ángulo de salida, el punto dulce, la potencia gratuita y las vibraciones en el codo.",
+  "primaryKeyword": "tension alta vs tension baja cordaje tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Luxilon ALU Power 1.25",
+    "Tourna Stringmeter"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Física de la tensión (kg y lbs)",
+    "recommendedTension": "19–25 kg (42–55 lbs) según material",
+    "gaugeOrWeight": "Poliéster 1.25 mm vs Multifilamento 1.30 mm",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Subir 2 kilos la tensión reduce el efecto trampolín, baja el ángulo de lanzamiento de la pelota y da mayor control en golpes planos, pero achica el punto dulce y aumenta las vibraciones en el brazo. Bajar 2 kilos amplía el punto dulce, da más potencia gratuita, facilita la profundidad y protege el codo, especialmente con cordajes de poliéster.",
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25 mm",
+      "badge": "Estabilidad en tensión media-baja",
+      "bestFor": "Jugadores que quieren probar tensiones de 20–22 kg con un poliéster cómodo, estable y sin descontrolarse.",
+      "stringOrGearType": "Monofilamento co-poliéster redondo",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "12–15 € / 14–17 $ (set 12 m)",
+      "keySpecs": [
+        "Excelente retención de tensión sin caídas bruscas el primer día",
+        "Tacto suave y predecible para jugar entre 20 y 22 kg",
+        "Perfil redondo que protege el hombro y el codo",
+        "Disponible en amarillo flúor y grafito"
+      ],
+      "pros": [
+        "Funciona de maravilla a tensiones bajas sin efecto trampolín descontrolado",
+        "Muy amable con el brazo frente a poliésteres más rígidos"
+      ],
+      "cons": [
+        "Menos mordida agresiva que un cordaje cuadrado como Solinco Hyper-G",
+        "En tensiones muy altas (25+ kg) pierde su gracia elástica"
+      ],
+      "analysis": "Yonex PolyTour Pro 1.25 mm es uno de los cordajes más recomendados cuando un jugador decide bajar de 25 kg a 21–22 kg para ganar confort y profundidad. Su capacidad para mantener la tensión estable durante horas evita que el tamiz se vuelva incontrolable al tercer partido, ofreciendo un punto dulce amplio y una salida de bola limpia y predecible.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Tourna Stringmeter (Medidor de tensión)",
+      "badge": "Herramienta para controlar kg/lbs",
+      "bestFor": "Tenistas metódicos que quieren medir cuánta tensión pierde su cordaje entre el encordado y la tercera semana de uso.",
+      "stringOrGearType": "Tensiómetro mecánico analógico portátil",
+      "gaugeOrWeight": "Bolsillo / escala en libras y kg",
+      "tensionOrSpec": "Mide tensión relativa tras el encordado",
+      "priceRange": "30–40 € / 32–42 $",
+      "keySpecs": [
+        "Mide la tensión individual de cada cuerda en segundos",
+        "Permite comparar la pérdida entre verticales y horizontales",
+        "No requiere pilas ni calibración electrónica",
+        "Cabe en cualquier bolsillo lateral del raquetero"
+      ],
+      "pros": [
+        "Te enseña exactamente cuándo muere tu cordaje en lugar de adivinar",
+        "Útil para comprobar la consistencia de tu encordador habitual"
+      ],
+      "cons": [
+        "Mide rigidez relativa en la cuerda montada, no equivale exactamente al tirón de la máquina",
+        "Requiere medir siempre en el mismo cruce central para comparar bien"
+      ],
+      "analysis": "El Tourna Stringmeter es una herramienta pequeña pero reveladora para quien experimenta con tensiones altas y bajas. Aunque su lectura no debe tomarse como valor absoluto de la máquina de encordar, medir siempre la cuerda central justo al salir del taller y repetir la medición tras 10 horas de partido te muestra objetivamente cuántos kilos ha caído tu poliéster.",
+      "queryES": "Tourna Stringmeter medidor tension tenis",
+      "queryUS": "Tourna Stringmeter tennis string tension tester"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué cambia físicamente en pista al subir o bajar 2 kilos",
+      "level": 2,
+      "paragraphs": [
+        "El mito más extendido en los clubes es pensar que apretar más las cuerdas da más potencia porque la raqueta queda 'más dura'. En realidad, la física funciona exactamente al revés: una malla más floja se deforma más al recibir la pelota (efecto trampolín) y devuelve mayor parte de la energía cinética con menos esfuerzo de tu brazo.",
+        "Cuando subes 2 kilos (por ejemplo, de 22 a 24 kg), el lecho de cuerdas se hunde menos, la pelota sale con un ángulo de lanzamiento más bajo y directo, y sientes mayor precisión al golpear plano. Sin embargo, a cambio reduces el tamaño efectivo del punto dulce y obligas a tu muñeca y codo a absorber mayor vibración en golpes descentrados."
+      ],
+      "table": {
+        "caption": "Comparativa directa: tensión alta vs tensión baja en el mismo cordaje",
+        "headers": [
+          "Variable en pista",
+          "Tensión baja (19–21 kg / 42–46 lbs)",
+          "Tensión alta (24–26 kg / 53–57 lbs)"
+        ],
+        "rows": [
+          [
+            "Potencia gratuita",
+            "Alta (mayor efecto trampolín)",
+            "Baja (toda la velocidad la genera tu brazo)"
+          ],
+          [
+            "Control direccional",
+            "Menor en golpes planos sin efecto",
+            "Alto en pegadores rápidos y planos"
+          ],
+          [
+            "Ángulo de salida",
+            "Más alto (facilita pasar la red con margen)",
+            "Más bajo y tenso"
+          ],
+          [
+            "Punto dulce",
+            "Amplio y permisivo en descentrados",
+            "Más reducido y exigente"
+          ],
+          [
+            "Confort en codo/hombro",
+            "Muy superior (menos vibración)",
+            "Menor (mayor impacto en epicóndilo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué el poliéster moderno se encorda más bajo que hace 20 años",
+      "level": 2,
+      "paragraphs": [
+        "Hace dos décadas, cuando predominaban el nailon y la tripa sintética, encordar a 26 o 27 kg era habitual porque esos materiales eran muy elásticos. Hoy, con la hegemonía del monofilamento de co-poliéster, replicar esas tensiones antiguas en una raqueta rígida moderna es la receta más rápida para sufrir epicondilitis (codo de tenista).",
+        "Los co-poliésteres actuales están diseñados para trabajar en su zona óptima entre 19 y 23 kg (42 a 51 lbs). A esa tensión, el poliéster conserva la firmeza suficiente para no descontrolar la pelota, pero permite que la cuerda flexione lo necesario para generar snapback, proteger las articulaciones y ofrecer buena profundidad en defensa."
+      ],
+      "bullets": [
+        "Poliéster estándar en jugador de club: 20 a 22 kg (44 a 48 lbs).",
+        "Multifilamento o tripa sintética: 23 a 25 kg (51 a 55 lbs) para compensar su mayor elasticidad.",
+        "Diferencial habitual en híbrido: poliéster 1–1,5 kg más bajo que el multifilamento."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene subir tensión y cuándo bajarla según clima y bola",
+      "level": 2,
+      "paragraphs": [
+        "La tensión ideal no es un número fijo para todo el año. En verano, a 32 °C, el aire es menos denso, la pelota presurizada rebota más rápida y el plástico del cordaje se ablanda con el calor; subir 1 kilo en julio o agosto ayuda a mantener la bola dentro de las líneas.",
+        "En invierno, con temperaturas por debajo de 10 °C, humedad alta o pelotas pesadas en tierra batida mojada, bajar 1 o 1,5 kilos devuelve la vida al tamiz, evita que la bola se quede corta en el cuadro de saque y protege el brazo cuando los músculos están fríos."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si notas que tus golpes se quedan cortos en el centro de la pista o te duele la cara externa del codo tras jugar, baja 1,5 kg en tu próximo encordado antes de cambiar de raqueta. Es el ajuste más barato y efectivo del tenis."
+      }
+    },
+    {
+      "heading": "Verticales y horizontales: ¿misma tensión o 1 kilo menos en cruces?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores piden la misma tensión en toda la raqueta (por ejemplo, 22/22 kg), lo cual funciona muy bien en la mayoría de marcos modernos. Sin embargo, encordar las horizontales 1 kilo más bajas que las verticales (22/21 kg) es un truco clásico de taller para redondear el punto dulce y facilitar que las cuerdas verticales deslicen mejor.",
+        "Si por el contrario usas un montaje híbrido con poliéster en verticales y multifilamento en horizontales, conviene subir 1 kilo el multifilamento (por ejemplo, 21 kg en poliéster / 22 kg en multifilamento) para equilibrar la rigidez distinta de ambos materiales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos debo cambiar para notar una diferencia real en pista?",
+      "answer": "Un cambio de 0,5 kg apenas es perceptible salvo para jugadores muy avanzados. Para notar una modificación clara en potencia, ángulo de salida y confort, conviene ajustar en saltos de 1,5 a 2 kilos (aproximadamente 3 a 4 libras)."
+    },
+    {
+      "question": "¿Es verdad que si bajo la tensión la bola se me va a ir siempre fuera?",
+      "answer": "Solo si golpeas completamente plano y bajas demasiado de golpe. Si juegas con un mínimo de topspin, bajar 1,5 o 2 kilos en poliéster suele aumentar la mordida y el efecto snapback, haciendo que la bola coja más altura sobre la red pero caiga dentro con más peso."
+    },
+    {
+      "question": "¿Qué tensión es mejor si juego con una raqueta ligera de 275–285 gramos?",
+      "answer": "En raquetas ligeras que tienen menos masa para absorber el impacto, evita superar los 23 kg en poliéster. Un rango entre 20 y 22 kg (o 22–24 kg en multifilamento) maximiza el punto dulce y evita vibraciones molestas en el antebrazo."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "luxilon-alu-power-analisis-opiniones",
+    "mejores-cordajes-tenis-calidad-precio",
+    "mejores-cordajes-tenis-efectos-topspin"
+  ],
+  "wordCount": 1259,
+  "readTime": "6 min de lectura"
+}

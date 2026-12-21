@@ -1,0 +1,299 @@
+{
+  "id": 156,
+  "slug": "cordajes-perfilados-octogonales-pentagonales-spin",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Cordajes perfilados, octogonales y cuadrados: los que más muerden bola",
+  "metaDescription": "Comparamos los mejores cordajes con aristas en Amazon (4, 5, 6 y 8 caras) para maximizar la rotación topspin y el saque liftado.",
+  "primaryKeyword": "cordajes perfilados octogonales tenis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Solinco Hyper-G 1.25",
+    "Solinco Tour Bite 1.25",
+    "Tecnifibre Black Code 1.24",
+    "Head Lynx Tour 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Monofilamento co-poliéster perfilado (4 a 8 caras)",
+    "recommendedTension": "21–24 kg (46–53 lbs)",
+    "gaugeOrWeight": "1.24–1.25 mm (Gauge 17 / 16L)",
+    "playerLevel": "Intermedio a competición con swing rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cordajes perfilados con aristas aumentan la fricción entre la cuerda y el fieltro de la pelota, pero el verdadero motor del topspin sigue siendo el retorno elástico (snapback). Para máximo mordiente y control firme en calibre 1.25 mm, Solinco Tour Bite (cuadrado) y Hyper-G lideran; si buscas sensación más suave y uniforme con 8 caras, Babolat RPM Blast y Tecnifibre Black Code son las opciones más equilibradas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cordajes perfilados en calibre 1.24–1.25 mm",
+    "headers": [
+      "Modelo",
+      "Geometría",
+      "Rigidez / Sensación",
+      "Mordiente de bola",
+      "Retención de tensión"
+    ],
+    "rows": [
+      [
+        "Babolat RPM Blast 1.25",
+        "Octogonal (8 caras)",
+        "Media-firme con recubrimiento liso",
+        "Alto en las primeras 8 horas",
+        "Media (cae tras 6–8 h)"
+      ],
+      [
+        "Solinco Hyper-G 1.25",
+        "Cuadrada (4 aristas)",
+        "Firme pero más viva que Tour Bite",
+        "Muy alto y constante",
+        "Alta"
+      ],
+      [
+        "Solinco Tour Bite 1.25",
+        "Cuadrada afilada (4 aristas)",
+        "Rígida y seca",
+        "Máximo mordiente agresivo",
+        "Media-alta"
+      ],
+      [
+        "Tecnifibre Black Code 1.24",
+        "Pentagonal (5 caras)",
+        "Media-suave (tecnología Thermocore)",
+        "Alto con buen confort",
+        "Media"
+      ],
+      [
+        "Head Lynx Tour 1.25",
+        "Hexagonal (6 caras)",
+        "Firme y muy controlada",
+        "Alto, trayectoria más tensa",
+        "Muy alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Referencia octogonal",
+      "bestFor": "Jugadores de fondo con swing amplio que buscan potencia controlada y snapback rápido",
+      "stringOrGearType": "Co-poliéster monofilamento octogonal con recubrimiento de silicona",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "15–19 €/$ (set 12 m)",
+      "keySpecs": [
+        "8 caras suavizadas con baja fricción entre cuerdas",
+        "Recubrimiento de silicona reticulada",
+        "Excelente aceleración de salida en golpes liftados",
+        "Disponible en sets de 12 m y bobinas de 200 m"
+      ],
+      "pros": [
+        "Deslizamiento muy limpio entre verticales y horizontales",
+        "Sensación nítida y sólida en el impacto centrado",
+        "Gran facilidad para generar ángulos cortos con topspin"
+      ],
+      "cons": [
+        "Pierde el recubrimiento liso y la tensión inicial tras unas 8 horas",
+        "Precio por set ligeramente superior a rivales directos"
+      ],
+      "analysis": "El Babolat RPM Blast 1.25 sigue siendo el punto de partida cuando se habla de cordajes octogonales. Sus ocho caras no son tan cortantes al tacto como un perfil cuadrado, pero esa geometría suavizada combinada con su capa exterior de silicona favorece un deslizamiento casi sin fricción entre cuerdas verticales y horizontales. En pista dura o tierra batida, permite acelerar la cabeza de la raqueta con confianza: la bola entra con arco seguro y cae rápido dentro de la línea de fondo. Conviene recordar que su rendimiento óptimo dura entre seis y diez horas de juego intenso; pasado ese umbral, las muescas frenan el snapback y el tacto se vuelve más apagado. Encordado entre 22 y 23 kg en aros 100 de patrón 16x19 ofrece su mejor equilibrio entre salida de bola y control.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 17 tennis string"
+    },
+    {
+      "name": "Solinco Hyper-G 1.25",
+      "badge": "Mejor equilibrio spin-control",
+      "bestFor": "Tenistas intermedios y avanzados que buscan spin pesado con mayor estabilidad de tensión",
+      "stringOrGearType": "Co-poliéster monofilamento cuadrado de 4 aristas",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "12–15 €/$ (set 12 m)",
+      "keySpecs": [
+        "Perfil cuadrado de cuatro lados bien definidos",
+        "Color verde lima de alta visibilidad",
+        "Mantiene la jugabilidad más horas que el promedio",
+        "Equilibrio notable entre mordiente y salida de bola"
+      ],
+      "pros": [
+        "Agarre excepcional de la pelota en derechas liftadas y saques kick",
+        "Excelente relación calidad-precio en set y bobina",
+        "Menor caída de tensión en las primeras sesiones"
+      ],
+      "cons": [
+        "Tacto algo firme si vienes de multifilamentos o poliésteres blandos",
+        "Las aristas pueden marcar las horizontales si juegas a tensiones altas"
+      ],
+      "analysis": "Solinco Hyper-G en calibre 1.25 mm (16L) se ha ganado un lugar fijo en los raqueteros de jugadores de club y circuito universitario por una razón práctica: combina el mordiente de un perfil cuadrado con una respuesta ligeramente más elástica y viva que otros poliésteres rígidos. Sus cuatro aristas muerden el fieltro desde el primer peloteo, facilitando levantar bolas bajas en pista rápida o cargar de efecto pesado los peloteos cruzados en polvo de ladrillo. A diferencia de cuerdas que se vuelven incontrolables tras dos partidos, Hyper-G conserva una respuesta predecible durante más tiempo, permitiendo mantener la confianza en golpes profundos. Si utilizas una raqueta rígida como una Pure Drive o Ultra, encordar a 21 o 22 kg evita sobrecargar el antebrazo y potencia la ventana de spin.",
+      "queryES": "Solinco Hyper-G 1.25 cordaje tenis",
+      "queryUS": "Solinco Hyper-G 16L tennis string"
+    },
+    {
+      "name": "Solinco Tour Bite 1.25",
+      "badge": "Máximo mordiente agresivo",
+      "bestFor": "Pegadores con swing rápido que necesitan máximo agarre y control bajo",
+      "stringOrGearType": "Co-poliéster monofilamento cuadrado de arista viva",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "12–15 €/$ (set 12 m)",
+      "keySpecs": [
+        "Cuatro aristas marcadas de perfil cuadrado",
+        "Alta rigidez estructural para contener golpes planos y liftados",
+        "Trayectoria más baja y penetrante que Hyper-G",
+        "Muy popular en híbridos con multifilamento en horizontales"
+      ],
+      "pros": [
+        "Mordiente brutal en saques cortados, kick y derechas invertidas",
+        "Control quirúrgico cuando se acelera el brazo al máximo",
+        "Resiste bien el desgaste en jugadores que no rompen por fricción extrema"
+      ],
+      "cons": [
+        "Poco perdón en impactos descentrados",
+        "Exigente para el codo y la muñeca si se tensa por encima de 24 kg"
+      ],
+      "analysis": "Si tu prioridad absoluta es sentir que la cuerda se clava en la pelota, Solinco Tour Bite 1.25 es probablemente el perfilado más agresivo del mercado. Sus aristas cuadradas son más afiladas que las de modelos octogonales o hexagonales, lo que se traduce en un agarre instantáneo al cepillar la bola de abajo hacia arriba. A cambio, ofrece una sensación más seca y firme, con menos potencia gratuita que Hyper-G o Black Code. Por eso funciona especialmente bien en manos de jugadores con técnica consolidada y velocidad de swing alta, que generan su propia potencia y necesitan frenar la salida de bola dentro de la cancha. Muchos encordadores recomiendan bajar uno o dos kilos respecto a un poliéster redondo, o montarlo solo en verticales dentro de un encordado híbrido para suavizar el impacto.",
+      "queryES": "Solinco Tour Bite 1.25 cordaje tenis",
+      "queryUS": "Solinco Tour Bite 16L tennis string"
+    },
+    {
+      "name": "Tecnifibre Black Code 1.24",
+      "badge": "Perfilado más confortable",
+      "bestFor": "Jugadores que quieren efecto con perfil pentagonal sin castigar el brazo",
+      "stringOrGearType": "Co-poliéster monofilamento pentagonal (Thermocore)",
+      "gaugeOrWeight": "1.24 mm (17)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "13–17 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección pentagonal de 5 caras",
+        "Proceso térmico Thermocore para mayor flexibilidad",
+        "Buena absorción de vibraciones para ser monofilamento",
+        "Salida de bola más fácil en pelotas lentas"
+      ],
+      "pros": [
+        "Mucho más amable con el codo que los poliésteres cuadrados rígidos",
+        "Sensación elástica agradable en voleas y dejadas",
+        "Buen equilibrio entre spin y profundidad fácil"
+      ],
+      "cons": [
+        "Mordiente algo menor que Tour Bite o Hyper-G en golpes extremos",
+        "Las aristas se redondean progresivamente con uso intenso"
+      ],
+      "analysis": "Tecnifibre Black Code 1.24 demuestra que un cordaje perfilado no tiene por qué sentirse como un alambre rígido. Gracias a su construcción pentagonal combinada con el tratamiento Thermocore de Tecnifibre, ofrece una elasticidad superior en el impacto, reduciendo el choque seco que suelen transmitir los poliésteres con aristas. En pista, esto ayuda a los jugadores de club que desean aumentar la rotación de sus golpes y mejorar el margen sobre la red sin sacrificar comodidad en partidos largos de dos horas. Aunque no alcanza el mordiente extremo de un perfil cuadrado afilado, sus cinco caras aportan un agarre muy solvente en el segundo saque liftado y en el revés cortado, manteniendo una salida de bola generosa cuando toca defender desde atrás.",
+      "queryES": "Tecnifibre Black Code 1.24 cordaje tenis",
+      "queryUS": "Tecnifibre Black Code 17 tennis string"
+    },
+    {
+      "name": "Head Lynx Tour 1.25",
+      "badge": "Control y durabilidad",
+      "bestFor": "Jugadores de competición que priorizan estabilidad de tensión y trayectoria controlada",
+      "stringOrGearType": "Co-poliéster monofilamento hexagonal (6 caras)",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "13–16 €/$ (set 12 m)",
+      "keySpecs": [
+        "Diseño hexagonal de 6 aristas en color champán o negro",
+        "Mezcla de co-poliéster orientada a retener tensión",
+        "Respuesta muy predecible en golpes planos y semi-liftados",
+        "Menor tendencia a moverse fuera de sitio"
+      ],
+      "pros": [
+        "Retención de tensión sobresaliente frente a otros perfilados",
+        "Control direccional excelente para atacar líneas",
+        "Buena resistencia a la muesca y al desgaste"
+      ],
+      "cons": [
+        "Requiere swing completo para exprimir su potencial de spin",
+        "Tacto firme en climas fríos si se sube demasiado la tensión"
+      ],
+      "analysis": "Head Lynx Tour 1.25 adopta una geometría hexagonal de seis caras pensada para quienes buscan efectos sin perder la precisión de un cordaje de control. Frente a perfiles más blandos que disparan la pelota con demasiada altura, Lynx Tour mantiene una trayectoria algo más tensa y predecible, permitiendo golpear fuerte hacia las esquinas con seguridad. Su punto fuerte real aparece a partir de la tercera o cuarta sesión: aguanta la tensión notablemente mejor que la media de los co-poliésteres perfilados, evitando ese efecto trampolín tardío que obliga a cortar el encordado antes de tiempo. Es una opción muy sólida en raquetas de aro 98 o 100 para tenistas que combinan golpes planos agresivos con cargas de topspin para abrir ángulos.",
+      "queryES": "Head Lynx Tour 1.25 cordaje tenis",
+      "queryUS": "Head Lynx Tour 17 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo influyen 4, 5, 6 u 8 caras en el mordiente de la pelota",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas cordajes perfilados octogonales tenis frente a modelos cuadrados o pentagonales, la diferencia geométrica determina el ángulo de las aristas que contactan con el fieltro. Un perfil cuadrado de cuatro caras tiene esquinas de 90 grados muy marcadas que se clavan con facilidad en la pelota al cepillar hacia arriba, generando una sensación de agarre inmediato muy apreciada en el saque kick y la derecha liftada.",
+        "Por el contrario, a medida que aumentamos el número de caras —de cinco en un pentagonal a seis en un hexagonal u ocho en un octogonal—, cada arista se vuelve menos aguda y se aproxima progresivamente a una sección circular. Esto suaviza el contacto, mejora la resistencia a la muesca entre cuerdas cruzadas y permite un deslizamiento más fluido, equilibrando el efecto con una respuesta más uniforme en golpes planos o voleas."
+      ],
+      "bullets": [
+        "4 caras (cuadrado): máximo mordiente inicial, tacto más seco y mayor desgaste de la horizontal.",
+        "5–6 caras (pentagonal/hexagonal): compromiso entre agarre de fieltro, confort y retención de tensión.",
+        "8 caras (octogonal): contacto más homogéneo y excelente deslizamiento cuando incluye recubrimiento liso."
+      ],
+      "callout": {
+        "label": "Dato de taller",
+        "text": "Un perfil cuadrado no genera efecto por sí solo si las cuerdas no pueden desplazarse; el snapback (deslizamiento lateral y retorno rápido de las verticales) sigue siendo responsable de la mayor parte de la rotación."
+      }
+    },
+    {
+      "heading": "Calibre 1.25 mm y tensión en kg y lbs para no matar el snapback",
+      "level": 2,
+      "paragraphs": [
+        "El calibre 1.25 mm (Gauge 17 o 16L según marca) representa el punto dulce para la mayoría de cordajes de poliéster con aristas. Es lo bastante fino como para penetrar en la pelota y ofrecer buena sensibilidad en los toques cortos, pero conserva suficiente masa plástica para no perder tensión en dos horas ni romperse prematuramente en patrones abiertos 16x19.",
+        "Un error frecuente al montar estas cuerdas es encordar demasiado tenso buscando control extra. Por encima de 24 o 25 kg (53–55 lbs), las aristas del cordaje vertical se incrustan con más fuerza sobre las horizontales, creando muescas rápidas que bloquean el movimiento lateral. Trabajar entre 21 y 23 kg (46–51 lbs) mantiene vivo el retorno elástico y protege el antebrazo."
+      ]
+    },
+    {
+      "heading": "Superficie de pista: tierra batida frente a pista dura",
+      "level": 2,
+      "paragraphs": [
+        "En tierra batida o polvo de ladrillo, el polvo fino de arcilla se adhiere a la pelota y actúa como un abrasivo entre las cuerdas. Los cordajes perfilados con recubrimiento liso, como el RPM Blast, sufren una pérdida más rápida de esa capa inicial, mientras que los perfiles firmes sin recubrimiento resbaladizo mantienen una mordida más constante, aunque acumulan polvo en las muescas.",
+        "En pista dura o cancha rápida, donde la bola llega con más velocidad y menos tiempo para armar el swing, conviene priorizar cordajes que no exijan demasiado esfuerzo físico en golpes defensivos. Aquí brillan opciones como Tecnifibre Black Code 1.24 o Solinco Hyper-G 1.25, que ofrecen suficiente profundidad fácil cuando bloqueas restos o golpeas en carrera."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene un híbrido con perfilado en verticales y liso en horizontales",
+      "level": 2,
+      "paragraphs": [
+        "Muchos encordadores experimentados montan un cordaje perfilado únicamente en las cuerdas verticales (mains) y un poliéster completamente redondo y liso en las horizontales (crosses). La razón mecánica es sencilla: las verticales son las que se desplazan lateralmente para cargar el efecto, mientras que las horizontales actúan como carriles de deslizamiento.",
+        "Si colocas una cuerda cuadrada afilada también en las horizontales, las aristas de ambas capas chocan entre sí y aceleran la aparición de muescas. Al combinar, por ejemplo, Solinco Tour Bite 1.25 en verticales con un poliéster redondo suave en horizontales, obtienes el mordiente de la arista sobre la pelota junto con un snapback mucho más duradero y un confort superior para la muñeca."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu cordaje perfilado ideal según tu juego",
+    "paragraphs": [
+      "Empieza evaluando tu velocidad de swing y la rigidez de tu raqueta. Si juegas con un marco rígido de perfil ancho (68–72 RA) o has sentido molestias en el epicóndilo, descarta los perfiles cuadrados más secos y apuesta por Tecnifibre Black Code 1.24 o por bajar la tensión a 21 kg con Solinco Hyper-G.",
+      "Si por el contrario tienes un brazo sano, aceleras con soltura y buscas que la bola bote alto tras tocar el suelo, Solinco Tour Bite 1.25 y Babolat RPM Blast 1.25 te darán ese extra de rotación y seguridad sobre la red. Recuerda renovar el encordado cada 12–15 horas de juego aunque no haya roto: un poliéster muerto pierde elasticidad y deja de proteger tu brazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un cordaje octogonal genera más spin que uno cuadrado?",
+      "answer": "No necesariamente. Un perfil cuadrado tiene aristas de 90 grados más agresivas que muerden más la pelota al inicio, mientras que un octogonal tiene ángulos más suaves que facilitan el deslizamiento entre cuerdas. El resultado final depende tanto de tu velocidad de brazo como de la capacidad de retorno elástico (snapback) del material."
+    },
+    {
+      "question": "¿Qué tensión en kg y lbs recomiendas para calibre 1.25 mm?",
+      "answer": "Para la mayoría de jugadores de club en raquetas de aro 98 a 100, el rango ideal oscila entre 21 y 23 kg (46 a 51 lbs). Bajar a 20–21 kg aporta más salida de bola y confort; subir a 24 kg solo conviene si rompes muy rápido o tienes un swing extremadamente potente."
+    },
+    {
+      "question": "¿Los cordajes con aristas se rompen antes que los redondos?",
+      "answer": "En las primeras horas resisten muy bien, pero sus propias aristas generan fricción localizada contra las cuerdas horizontales, acelerando la formación de muescas. En patrones muy abiertos (16x18 o 16x19) suelen durar algo menos que un poliéster redondo de idéntico calibre y rigidez."
+    },
+    {
+      "question": "¿Sirven los cordajes perfilados para jugadores principiantes?",
+      "answer": "No son recomendables para quienes están aprendiendo la técnica básica. Al ser monofilamentos de poliéster, exigen velocidad de swing para deformar la cuerda y generar potencia; en un jugador principiante pueden provocar golpes cortos y sobrecarga innecesaria en el codo frente a un multifilamento o tripa sintética."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "mejores-cordajes-tenis-calidad-precio",
+    "mejores-cordajes-tenis-efectos-topspin",
+    "mejores-bobinas-cordaje-tenis-200m"
+  ],
+  "wordCount": 2333,
+  "readTime": "12 min de lectura"
+}

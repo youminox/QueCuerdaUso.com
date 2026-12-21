@@ -1,0 +1,193 @@
+{
+  "id": 317,
+  "slug": "diferencia-nylon-multifilamento-poliester-principiantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Cordaje de fábrica de nylon vs multifilamento nuevo: por qué cambiarlo",
+  "metaDescription": "Por qué las cuerdas preinstaladas de fábrica en raquetas nuevas limitan tu progreso y cuánto mejora tu golpe al instalar tu primer multifilamento.",
+  "primaryKeyword": "cuerda nylon vs multifilamento principiantes",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Head Velocity MLT 1.30",
+    "Prince Synthetic Gut Duraflex 16",
+    "Babolat Boost Aero"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Primer cambio de cordaje en raqueta nueva",
+    "recommendedTension": "22–24 kg (48–53 lbs)",
+    "gaugeOrWeight": "Calibre 1.30 mm (16) recomendado",
+    "playerLevel": "Principiante a intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las raquetas que vienen encordadas de fábrica suelen montar un nylon básico de bajo coste que lleva meses almacenado perdiendo tensión y elasticidad. Cambiarlo por un multifilamento nuevo como Head Velocity MLT o un synthetic gut de calidad mejora al instante el confort en el codo, amplía el punto dulce y da mayor salida de bola.",
+  "products": [
+    {
+      "name": "Head Velocity MLT 1.30 mm (Set 12 m)",
+      "badge": "Primer multifilamento ideal",
+      "bestFor": "Jugadores principiantes e intermedios que quieren sustituir el cordaje de fábrica",
+      "stringOrGearType": "Multifilamento de poliamida con recubrimiento de baja fricción",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Más de 1.000 microfilamentos trenzados para absorber el impacto",
+        "Recubrimiento exterior de baja fricción que favorece el movimiento de cuerdas",
+        "Calibre 1.30 mm con excelente equilibrio entre confort y duración",
+        "Disponible en negro, natural y colores visibles"
+      ],
+      "pros": [
+        "Protege el codo y la muñeca desde el primer peloteo",
+        "No dispara la bola sin control como algunos multifilamentos ultra elásticos",
+        "Precio muy accesible para dar el salto desde el nylon de fábrica"
+      ],
+      "cons": [
+        "Se deshilacha progresivamente con el uso (es normal en multifilamentos)",
+        "Menos efecto mordiente que un poliéster perfilado en jugadores avanzados"
+      ],
+      "analysis": "El Head Velocity MLT en calibre 1.30 mm es el cordaje que más instalamos en el taller cuando un alumno llega con su primera raqueta de grafito recién comprada. Frente al nylon rígido y muerto que suele venir preinstalado de almacén, sus cientos de microfibras trenzadas se comprimen en el impacto y devuelven la pelota con una sensación limpia, silenciosa y muy amable para el antebrazo. Además, gracias a su recubrimiento exterior liso, no se queda atascado tan rápido y permite empezar a generar algo de topspin sin tener que forzar el brazo. Encordado a 23 kg, transforma por completo el tacto de cualquier raqueta de iniciación.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 16 tennis string"
+    },
+    {
+      "name": "Prince Synthetic Gut Duraflex 1.30 mm (16)",
+      "badge": "Clásico económico",
+      "bestFor": "Quienes buscan durabilidad y tacto firme gastando lo mínimo",
+      "stringOrGearType": "Nylon de núcleo sólido con envoltura Duraflex",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "6–9 €/$ (set 12 m)",
+      "keySpecs": [
+        "Núcleo central sólido rodeado de filamentos exteriores resistentes",
+        "Tecnología Duraflex que mejora la retención de tensión y vida útil",
+        "Respuesta predecible y nítida en golpes planos y voleas",
+        "El cordaje sintético más vendido de la historia para aprendizaje"
+      ],
+      "pros": [
+        "Muy económico y fácil de encontrar en cualquier tienda o club",
+        "Dura más horas que muchos multifilamentos blandos",
+        "Excelente punto medio para quien aún no rompe cuerdas"
+      ],
+      "cons": [
+        "Algo más seco y menos elástico que un multifilamento puro",
+        "Las cuerdas principales tienden a quedarse movidas tras golpes fuertes"
+      ],
+      "analysis": "Aunque técnicamente es un synthetic gut (nylon evolucionado), el Prince Synthetic Gut Duraflex 1.30 mm está a años luz de la cuerda genérica blanca que montan las raquetas de gran superficie comercial. Su núcleo sólido envuelto en fibras con aditivo Duraflex ofrece una respuesta viva, predecible y con suficiente amortiguación para no castigar el hombro ni el codo mientras aprendes la técnica básica. Es la opción lógica si juegas una vez por semana, buscas gastar menos de 10 € en el material y quieres comprobar por ti mismo cuánto cambia una raqueta cuando lleva una cuerda fresca montada a tu tensión real.",
+      "queryES": "Prince Synthetic Gut Duraflex 16 tenis",
+      "queryUS": "Prince Synthetic Gut Duraflex 16 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El problema oculto del cordaje preinstalado de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras una raqueta recreativa o intermedia que ya viene encordada de serie (como muchos modelos de iniciación en tiendas deportivas), ese cordaje cumple únicamente una función logística: salir de la fábrica con tensión aproximada para que pueda colgarse en la estantería. Casi siempre se trata de un nylon básico extruido de bajo coste.",
+        "Entre que la raqueta se fabrica en Asia, viaja en contenedor marítimo con cambios bruscos de temperatura y espera meses en un almacén o tienda hasta que la compras, esa cuerda ha perdido entre un 20% y un 30% de su elasticidad original. El resultado en pista es un encordado sordo, con sensación acartonada, poca salida de bola y un punto dulce muy pequeño."
+      ],
+      "table": {
+        "caption": "Comparativa directa para principiantes: fábrica vs. multifilamento vs. poliéster",
+        "headers": [
+          "Tipo de cordaje",
+          "Confort para el brazo",
+          "Potencia fácil",
+          "¿Recomendado al empezar?"
+        ],
+        "rows": [
+          [
+            "Nylon básico de fábrica",
+            "Medio-bajo (tacto seco y muerto)",
+            "Baja-media",
+            "No: cambiar tras 10–15 horas"
+          ],
+          [
+            "Synthetic Gut nuevo (ej. Duraflex)",
+            "Bueno",
+            "Media-alta",
+            "Sí: opción económica y equilibrada"
+          ],
+          [
+            "Multifilamento nuevo (ej. Velocity MLT)",
+            "Excelente (protege codo/muñeca)",
+            "Alta y controlable",
+            "Sí: la mejor inversión inicial"
+          ],
+          [
+            "Monofilamento de poliéster",
+            "Bajo (rígido si no aceleras)",
+            "Baja",
+            "No: solo para swings rápidos avanzados"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué cambia en tu juego al poner tu primer multifilamento nuevo",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia al estrenar un multifilamento trenzado se nota desde el primer peloteo en el cuadro de saque. Al estar compuesto por cientos de microfibras flexibles unidas por resinas elásticas, el cordaje se deforma con facilidad al contacto con la pelota y actúa como un pequeño trampolín controlado.",
+        "Para un jugador principiante o intermedio cuyo swing todavía es compacto y de velocidad moderada, esa elasticidad extra es oro puro: la pelota cruza la red con profundidad sin necesidad de pegar con el hombro tenso, y las bolas descentradas cerca del marco no transmiten ese latigazo seco hacia el codo que suele provocar epicondilitis."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si tu raqueta nueva ya venía encordada, no esperes a que se rompa la cuerda de fábrica para cambiarla: ese nylon puede durar dos años sin partirse mientras limita tu aprendizaje y fatiga tu brazo."
+      }
+    },
+    {
+      "heading": "Por qué NO debes copiar a los profesionales y poner poliéster todavía",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común ver a un jugador que lleva seis meses jugando pedir un monofilamento de poliéster negro o amarillo flúor porque es el que usan los tenistas del circuito ATP. Sin embargo, el poliéster está diseñado para frenar la potencia en jugadores que aceleran la raqueta a más de 110 km/h y rompen multifilamentos en pocas horas.",
+        "Si instalas un poliéster rígido cuando todavía estás aprendiendo a golpear delante del cuerpo, la bola saldrá corta y sin peso, obligándote a forzar la muñeca y el antebrazo para darle profundidad. Además, el poliéster pierde sus propiedades elásticas en unas 15 horas de juego y se vuelve duro como un alambre, multiplicando el riesgo de lesiones de codo y hombro."
+      ],
+      "bullets": [
+        "Calibre ideal para empezar: 1.30 mm (16) para equilibrar confort y duración.",
+        "Tensión recomendada: 22–24 kg (48–53 lbs) en tamiz de 100 pulgadas.",
+        "Cambia el multifilamento cuando veas muchas fibras deshilachadas o tras 6 meses de uso."
+      ]
+    },
+    {
+      "heading": "Cuándo dar el salto del multifilamento al híbrido o poliéster",
+      "level": 2,
+      "paragraphs": [
+        "El propio cordaje te avisará de cuándo has superado la etapa del multifilamento. Si empiezas a romper un set de 1.30 mm cada 6 u 8 horas de juego por efecto de tu topspin, o si notas que incluso subiendo la tensión a 25 kg tus derechas se van largas más allá de la línea de fondo, habrá llegado el momento de evolucionar.",
+        "En ese punto, el paso más inteligente y seguro para el brazo no es saltar directamente a un poliéster grueso y rígido, sino probar un montaje híbrido (poliéster fino de 1.20–1.25 mm en las verticales y multifilamento en las horizontales) a unos 21–22 kg."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta cambiar el cordaje de fábrica por un multifilamento?",
+      "answer": "El set de un buen multifilamento cuesta entre 10 € y 16 €, más entre 10 € y 15 € de mano de obra en la tienda o club de tu zona. Por unos 22–28 € en total obtienes una mejora mucho mayor que comprando una raqueta más cara con cuerda mala."
+    },
+    {
+      "question": "¿Es normal que el multifilamento se deshilache y eche pelusa?",
+      "answer": "Sí, es totalmente normal. Al estar formado por cientos de microfilamentos trenzados, el roce entre cuerdas va desgastando las capas externas poco a poco hasta que parte. Que se deshilache indica que el cordaje está trabajando y absorbiendo el impacto."
+    },
+    {
+      "question": "¿A qué tensión debo encordar mi primer multifilamento?",
+      "answer": "Para una raqueta estándar de 100 pulgadas cuadradas, una tensión de 23 kg (50 lbs) es el punto de partida más equilibrado. Si buscas un poco más de potencia fácil baja a 22 kg; si prefieres algo más de control, sube a 24 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "prince-synthetic-gut-duraflex-analisis",
+    "wilson-synthetic-gut-power-analisis",
+    "cordajes-multifilamento-tenis-comparativa"
+  ],
+  "wordCount": 1335,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,198 @@
+{
+  "id": 181,
+  "slug": "como-calibrar-limpiar-maquina-encordar-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Cómo calibrar y limpiar las pinzas y rieles de tu máquina de encordar",
+  "metaDescription": "Mantenimiento periódico con alcohol isopropílico para eliminar residuos de silicona de los cordajes y asegurar una tensión real exacta.",
+  "primaryKeyword": "como calibrar limpiar pinzas maquina encordar",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma X-2",
+    "Tourna Stringmeter",
+    "Gamma Progression II 602FC"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento de encordadoras",
+    "recommendedTension": "Comprobación cada 15–20 raquetas",
+    "gaugeOrWeight": "Alcohol isopropílico ≥ 99 %",
+    "playerLevel": "Encordadores domésticos y clubes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar y limpiar una máquina de encordar debes desengrasar las mordazas de las pinzas con alcohol isopropílico al 99 % cada 10 o 15 raquetas, limpiar los rieles de la base en seco o con lubricante seco de PTFE y verificar el tensor con un dinamómetro digital de equipaje o calibrador específico. Así evitas deslizamientos silenciosos y pérdidas de hasta 2 kg.",
+  "products": [
+    {
+      "name": "Gamma Progression II 602FC",
+      "badge": "Encordadora de referencia",
+      "bestFor": "Encordadores domésticos que buscan pinzas fijas precisas y caída de peso constante",
+      "stringOrGearType": "Máquina manual de contrapeso (drop-weight) con pinzas fijas",
+      "gaugeOrWeight": "Rango 4–41 kg (9–90 lbs) · Montaje 6 puntos",
+      "tensionOrSpec": "Carril fijo de doble acción con ajuste fino de mordaza",
+      "priceRange": "550–680 € / $549–649 USD",
+      "keySpecs": [
+        "Sistema de caída de peso autocalibrado por gravedad",
+        "Dos pinzas fijas con recubrimiento diamantado",
+        "Montaje de 6 puntos que protege la geometría del marco",
+        "Carriles deslizantes de mantenimiento sencillo"
+      ],
+      "pros": [
+        "Tensión constante real sin necesidad de recalibrar muelles",
+        "Pinzas fijas de alta retención con mínimo aplastamiento de cuerda",
+        "Construcción robusta ideal para amortizar bobinas de 200 metros"
+      ],
+      "cons": [
+        "Más lenta que una máquina electrónica de motor lineal",
+        "Requiere limpiar los rieles con frecuencia para mantener suavidad"
+      ],
+      "analysis": "La Gamma Progression II 602FC es uno de los modelos más fiables para quienes encuerdan en casa con regularidad. Su mecanismo de contrapeso depende únicamente de la gravedad y de que el brazo quede horizontal, pero sus pinzas fijas diamantadas acumulan con rapidez ceras, aceites y siliconas de multifilamentos y tripa sintética. Si limpias sus mordazas con un cepillo interdental y alcohol isopropílico tras cada bobina o cada diez trabajos, mantendrás una sujeción impecable sin tener que apretar en exceso la rueda de ajuste ni marcar los co-poliésteres.",
+      "queryES": "Gamma Progression II 602FC maquina encordar tenis",
+      "queryUS": "Gamma Progression II 602FC stringing machine"
+    },
+    {
+      "name": "Tourna Stringmeter",
+      "badge": "Control de tensión rápido",
+      "bestFor": "Jugadores y encordadores que desean detectar desajustes y pérdida de tensión en pista",
+      "stringOrGearType": "Medidor mecánico de tensión de cordaje por deflexión",
+      "gaugeOrWeight": "Escala dual en libras y kilogramos · Tamaño bolsillo",
+      "tensionOrSpec": "Lectura comparativa sobre cuerdas ya montadas",
+      "priceRange": "35–48 € / $34–44 USD",
+      "keySpecs": [
+        "Mide la rigidez relativa entre las cuerdas centrales y laterales",
+        "Permite comprobar si la pinza inicial dejó floja la primera vertical",
+        "Funciona sin pilas y cabe en cualquier bolsillo del raquetero",
+        "Útil para comparar trabajos entre distintos encordados"
+      ],
+      "pros": [
+        "Detecta al instante si una cuerda perdió tensión por deslizamiento",
+        "Ayuda a decidir cuándo cortar un poliéster muerto",
+        "Muy sencillo de usar sobre cualquier patrón 16x19 o 18x20"
+      ],
+      "cons": [
+        "No sustituye a un dinamómetro de tracción para calibrar el cabezal",
+        "La lectura varía ligeramente según el calibre y la rigidez de la cuerda"
+      ],
+      "analysis": "Aunque para calibrar el cabezal tractor de la máquina hace falta un dinamómetro en línea, el Tourna Stringmeter resulta muy útil como testigo después de bajar la raqueta del soporte. Si al medir las primeras cuerdas centrales notas una caída brusca respecto a las adyacentes, es señal inequívoca de que la pinza de inicio patinó o de que el nudo inicial cedió al soltar la tensión. Usarlo siempre sobre el mismo modelo de raqueta y cordaje te dará una referencia repetible para saber cuándo toca limpiar mordazas.",
+      "queryES": "Tourna Stringmeter medidor tension tenis",
+      "queryUS": "Tourna Stringmeter string tension tester"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las pinzas pierden agarre y falsean la tensión real",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que pasas un cordaje nuevo por las pinzas de tu máquina, parte de su recubrimiento superficial queda adherido a los dientes o al polvo diamantado de las mordazas. Los multifilamentos con poliuretano, las tripas sintéticas siliconadas y los co-poliésteres con aditivos de baja fricción dejan una película invisible que reduce el coeficiente de rozamiento. Cuando esa capa se acumula, la cuerda se desliza uno o dos milímetros al liberar el cabezal tractor.",
+        "El error más habitual del encordador principiante ante ese deslizamiento es cerrar todavía más el tornillo de apriete de la pinza. Al hacerlo sin limpiar antes la superficie, acabas aplastando el núcleo de la cuerda, dejando muescas blancas en el poliéster o debilitando las fibras externas del multifilamento. Una mordaza limpia sujeta con firmeza aplicando mucha menos presión lateral."
+      ],
+      "bullets": [
+        "Residuos de silicona y cera procedentes de cuerdas lubricadas para mejorar el snapback.",
+        "Polvo de poliéster rayado por mordazas demasiado cerradas en trabajos previos.",
+        "Restos de óxido o humedad si la máquina se guarda en garajes o trasteros sin ventilación."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si ves marcas brillantes o aplastamientos en un co-poliéster de 1.25 mm, no sigas cerrando la pinza: limpia primero las mordazas con alcohol isopropílico y comprueba el agarre con un retal de cuerda."
+      }
+    },
+    {
+      "heading": "Protocolo paso a paso para limpiar pinzas, mordazas y rieles",
+      "level": 2,
+      "paragraphs": [
+        "Desmonta las pinzas fijas o retira el cuerpo móvil de las pinzas flotantes siguiendo el manual del fabricante para abrir al máximo el espacio entre mordazas. Empapa un trozo de tela que no suelte pelusa o un bastoncillo firme con alcohol isopropílico de al menos 99 % de pureza. Evita el alcohol sanitario común de 70 % con aditivos y nunca uses acetona ni disolventes agresivos cerca de piezas plásticas o gomas de los brazos de montaje.",
+        "Frota en dirección paralela a las estrías de la mordaza o utiliza un cepillo de cerdas de latón muy suave si el fabricante lo autoriza para dientes metálicos sin recubrimiento de diamante. Para pinzas diamantadas, usa únicamente un cepillo de nailon duro y alcohol. Después, limpia los rieles de la base con un paño seco para retirar virutas metálicas y polvo; si aplicas lubricante, que sea exclusivamente spray seco de teflón (PTFE) en cantidad mínima, nunca aceite líquido o grasa que atraiga suciedad."
+      ],
+      "table": {
+        "caption": "Frecuencia recomendada de mantenimiento según componente y carga de trabajo",
+        "headers": [
+          "Componente de la máquina",
+          "Producto de limpieza",
+          "Frecuencia recomendada",
+          "Síntoma de alerta"
+        ],
+        "rows": [
+          [
+            "Mordazas de pinzas fijas o flotantes",
+            "Alcohol isopropílico ≥ 99 % y cepillo de nailon",
+            "Cada 10–15 raquetas",
+            "La cuerda patina al soltar el tensor"
+          ],
+          [
+            "Rieles y carros de la base",
+            "Paño seco de microfibra + PTFE seco puntual",
+            "Cada 20–25 raquetas",
+            "La base se atasca al bloquear la palanca"
+          ],
+          [
+            "Pinza de tracción rotatoria (gripper)",
+            "Alcohol isopropílico y aire comprimido",
+            "Cada 15–20 raquetas",
+            "Muescas excesivas en el extremo de la cuerda"
+          ],
+          [
+            "Calibración del cabezal tractor",
+            "Dinamómetro digital de precisión",
+            "Cada 50 raquetas o cambio de estación",
+            "Diferencia > 0,5 kg frente a la marca seleccionada"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo calibrar una máquina de manivela (lockout) o electrónica",
+      "level": 2,
+      "paragraphs": [
+        "La calibración verifica que cuando pides 24 kg (53 lbs) en la escala, el cabezal ejerza exactamente esa fuerza de tracción. Necesitarás un dinamómetro digital fiable (calibrado y con lectura estable en kg o lbs) y un trozo de cordaje de poliéster rígido o Kevlar de baja elasticidad, de unos 60 cm, con un lazo bien anudado en cada extremo. Sujeta un extremo en una pinza fija bloqueada en el lado opuesto de la plataforma y engancha el dinamómetro entre ese lazo y la pinza de tracción.",
+        "En máquinas de manivela con muelle (lockout), realiza tres tracciones suaves a velocidad constante hasta que salte el bloqueo y anota la lectura pico del dinamómetro. Si marca 23,2 kg en lugar de 24 kg, gira el tornillo de calibración interno siguiendo el sentido indicado por el fabricante hasta clavar el valor deseado en tres repeticiones consecutivas. En máquinas electrónicas de tracción constante, entra en el menú de calibración o ajusta el potenciómetro siguiendo la secuencia de puntos (normalmente 15 kg, 25 kg y 35 kg)."
+      ]
+    },
+    {
+      "heading": "Ajuste fino de la presión de pinza y comprobación del drawdown",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar una raqueta, ajusta la apertura de la pinza usando un retal del mismo calibre que vas a encordar, ya sea 1.18 mm o 1.30 mm. Cierra la palanca y tira con la mano suavemente: la cuerda no debe moverse ni mostrar aplastamiento severo. Cuando cambies de un poliéster fino de 1.20 mm a un multifilamento blando de 1.30 mm, recuerda abrir ligeramente el dial de la pinza para no seccionar la funda externa.",
+        "Comprueba también el retroceso de la base (drawdown) al liberar la tensión del cabezal. Un ligero movimiento elástico de la torre de la pinza de 1 a 2 mm es normal, pero si la base resbala sobre el riel al bloquear la leva, significa que el tornillo inferior de fricción de la base necesita un cuarto de vuelta de apriete o que hay restos de aceite en el patín de bloqueo."
+      ],
+      "bullets": [
+        "Ajusta siempre la pinza con un trozo del cordaje exacto que vas a montar.",
+        "No limpies el gripper rotatorio con aceites penetrantes multiusos tipo WD-40.",
+        "Revisa los protectores plásticos de los brazos de 6 puntos para evitar rayar la pintura del marco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar una máquina de caída de peso (drop-weight)?",
+      "answer": "Las máquinas de caída de peso funcionan por gravedad pura, por lo que no tienen muelles que se fatiguen ni sensores electrónicos que deriven. Solo necesitas verificar que el brazo quede perfectamente horizontal al tensar y comprobar una vez al año que los tornillos del cabezal y del soporte estén firmes."
+    },
+    {
+      "question": "¿Puedo usar acetona o quitaesmaltes para limpiar las pinzas de encordar?",
+      "answer": "No es recomendable. La acetona disuelve recubrimientos plásticos, gomas protectoras y pegamentos de los brazos de montaje si cae una gota fuera de la mordaza. El alcohol isopropílico al 99 % elimina eficazmente ceras y siliconas de los cordajes, se evapora rápido y no deja residuos aceitosos."
+    },
+    {
+      "question": "¿Por qué se desliza la base de la pinza fija cuando libero el tensor?",
+      "answer": "Ocurre por dos motivos principales: suciedad o lubricante excesivo en el riel de bloqueo, o falta de apriete en la tuerca inferior de la leva de la base. Limpia el riel con alcohol isopropílico y ajusta la tuerca inferior en incrementos de un octavo de vuelta hasta que bloquee sin esfuerzo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "como-hacer-nudo-parnell-y-starting-knot-tenis",
+    "encordado-2-nudos-vs-4-nudos-diferencias",
+    "tipos-maquinas-encordar-pesa-manivela-electronica"
+  ],
+  "wordCount": 1581,
+  "readTime": "8 min de lectura"
+}

@@ -1,0 +1,291 @@
+{
+  "id": 152,
+  "slug": "raquetas-tenis-menos-100-euros-dolares",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "raquetas-de-tenis",
+  "title": "Mejores raquetas de tenis por menos de 100 €/$ en Amazon",
+  "metaDescription": "Separamos el grafito real del aluminio barato: las mejores raquetas asequibles en Amazon que sí te permiten mejorar tu técnica y reencordar bien.",
+  "primaryKeyword": "raquetas tenis calidad precio menos 100",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Boost Aero",
+    "Babolat Boost Drive",
+    "Head Ti.S6",
+    "Head MX Attitude Pro",
+    "Wilson Blade Feel 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Grafito 100% / Compuesto avanzado",
+    "recommendedTension": "22–25 kg (48–55 lbs)",
+    "gaugeOrWeight": "225–285 g sin encordar",
+    "playerLevel": "Iniciación seria, recreativo y club ocasional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por menos de 100 €/$ en Amazon debes evitar las raquetas de aluminio puro y buscar chasis de grafito 100% o grafito-titanio que soporten reencordados reales. La mejor compra en grafito integral por este presupuesto son la Babolat Boost Aero (260 g, maniobrable y con facilidad de efecto) y la Babolat Boost Drive (260 g, 105 in², mayor punto dulce). Si buscas máxima ligereza y potencia oversize, destaca la Head Ti.S6 (225 g); y como opciones de iniciación estable destacan la Wilson Blade Feel 100 y la Head MX Attitude Pro.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores raquetas de tenis por menos de 100 €/$ en Amazon",
+    "headers": [
+      "Modelo",
+      "Material del marco",
+      "Peso (sin encordar)",
+      "Tamiz",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Babolat Boost Aero",
+        "100% Grafito",
+        "260 g",
+        "102 in² (660 cm²)",
+        "Iniciación-intermedio que busca agilidad y spin"
+      ],
+      [
+        "Babolat Boost Drive",
+        "100% Grafito",
+        "260 g",
+        "105 in² (680 cm²)",
+        "Principiantes que priorizan punto dulce amplio"
+      ],
+      [
+        "Head Ti.S6",
+        "Grafito / Titanio",
+        "225 g",
+        "115 in² (742 cm²)",
+        "Seniors y swing corto que buscan potencia fácil"
+      ],
+      [
+        "Wilson Blade Feel 100",
+        "Compuesto Grafito / Basalto",
+        "284 g",
+        "100 in² (645 cm²)",
+        "Jugadores recreativos con algo de fuerza física"
+      ],
+      [
+        "Head MX Attitude Pro",
+        "Compuesto Arcore / Metalix",
+        "270 g",
+        "100 in² (645 cm²)",
+        "Presupuesto ajustado para partidas ocasionales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Babolat Boost Aero",
+      "badge": "Mejor compra <100 €",
+      "bestFor": "Principiantes con ambición de progresar y jugadores de club ocasionales",
+      "stringOrGearType": "Raqueta 100% grafito inspirada en la gama Pure Aero",
+      "gaugeOrWeight": "260 g / 102 in²",
+      "tensionOrSpec": "23–25 kg (50–55 lbs)",
+      "priceRange": "80–99 €/$",
+      "keySpecs": [
+        "Construcción íntegra en grafito (sin aluminio)",
+        "Tamiz de 102 in² con patrón abierto 16x19",
+        "Peso manejable de 260 g sin encordar",
+        "Sistema Woofer para mayor contacto bola-cordaje"
+      ],
+      "pros": [
+        "Grafito real por debajo de 100 €/$, apta para reencordar durante años",
+        "Muy rápida de mover para aprender a liftar",
+        "Viene encordada de fábrica lista para jugar desde el primer día"
+      ],
+      "cons": [
+        "El cordaje sintético de serie es básico y conviene mejorarlo al cabo de unos meses",
+        "Algo ligera si juegas contra pegadores muy avanzados"
+      ],
+      "analysis": "La Babolat Boost Aero es el ejemplo perfecto de cómo gastar bien menos de 100 euros. Mientras la mayoría de modelos de este rango de precio recurren a aleaciones de aluminio o compuestos muy blandos, la serie Boost de Babolat ofrece un marco 100% de grafito con un peso de 260 gramos y un aro de 102 pulgadas cuadradas. Eso significa que absorbe mucho mejor las vibraciones en golpes descentrados y te permite pedirle a tu encordador cualquier multifilamento o poliéster blando en el futuro sin miedo a que el marco ceda. En pista es ágil, facilita acelerar la cabeza para levantar bolas en tierra batida y no castiga el hombro.",
+      "queryES": "Babolat Boost Aero raqueta tenis",
+      "queryUS": "Babolat Boost Aero tennis racket"
+    },
+    {
+      "name": "Babolat Boost Drive",
+      "badge": "Más tolerante",
+      "bestFor": "Principiantes adultos que buscan un punto dulce generoso en grafito real",
+      "stringOrGearType": "Raqueta 100% grafito de cabeza ligeramente amplia",
+      "gaugeOrWeight": "260 g / 105 in²",
+      "tensionOrSpec": "23–25 kg (50–55 lbs)",
+      "priceRange": "80–99 €/$",
+      "keySpecs": [
+        "Chasis 100% grafito de 260 g sin encordar",
+        "Tamiz de 105 pulgadas cuadradas muy permisivo",
+        "Balance 34,5 cm para ayudar a pasar la bola al fondo",
+        "Patrón 16x19 con buena salida de bola"
+      ],
+      "pros": [
+        "Mayor margen de error en restos y voleas que una 100 in²",
+        "Potencia cómoda para quienes empiezan a tomar clases",
+        "Excelente estética y calidad de acabados para su precio"
+      ],
+      "cons": [
+        "Un poco menos maniobrable en swings muy rápidos que la Boost Aero",
+        "El balance en cabeza requiere acompañar el golpe"
+      ],
+      "analysis": "Si estás empezando desde cero o vuelves a jugar después de años sin pisar una pista, la Babolat Boost Drive te pone las cosas todavía más fáciles que la Boost Aero. Al ampliar el tamiz hasta las 105 pulgadas cuadradas y desplazar ligeramente el balance hacia la cabeza, ofrece un punto dulce más amplio y una potencia gratuita muy agradecida cuando todavía estás ajustando el juego de pies. Conserva la construcción íntegra en grafito, por lo que no se siente como una raqueta de juguete y te acompañará sin problemas durante tus primeros dos o tres años de clases y partidos sociales.",
+      "queryES": "Babolat Boost Drive raqueta tenis",
+      "queryUS": "Babolat Boost Drive tennis racket"
+    },
+    {
+      "name": "Head Ti.S6",
+      "badge": "Potencia oversize",
+      "bestFor": "Jugadores seniors o recreativos con swing corto que buscan alcance máximo",
+      "stringOrGearType": "Raqueta oversize de titanio y grafito",
+      "gaugeOrWeight": "225 g / 115 in²",
+      "tensionOrSpec": "24–27 kg (53–60 lbs)",
+      "priceRange": "85–105 €/$",
+      "keySpecs": [
+        "Peso ultraligero de 225 g sin encordar",
+        "Cabeza oversize de 115 in²",
+        "Longitud extendida de 70,5 cm",
+        "Balance muy hacia la punta (38 cm)"
+      ],
+      "pros": [
+        "Máxima facilidad para pasar la bola con un gesto corto",
+        "Muy cómoda en dobles gracias a su gran alcance en la red",
+        "Precio habitualmente por debajo de 100 €/$ en ofertas de Amazon"
+      ],
+      "cons": [
+        "Poco recomendable para jóvenes con swing largo que quieren aprender técnica moderna",
+        "Menos estable frente a golpes muy pesados"
+      ],
+      "analysis": "La Head Ti.S6 es un clásico absoluto que suele encontrarse rondando los 90–100 euros en Amazon. Su propuesta es muy específica: 225 gramos y un aro gigante de 115 pulgadas cuadradas pensados para quien prioriza devolver bolas con mínimo esfuerzo físico por encima de todo. Si eres un jugador senior, juegas dobles de fin de semana o tienes limitaciones de movilidad en el hombro, ofrece una ayuda mecánica difícil de igualar en este presupuesto. En cambio, si eres joven y buscas aprender un topspin moderno con swing amplio, te convendrá mucho más la Babolat Boost Aero.",
+      "queryES": "Head Ti.S6 raqueta tenis",
+      "queryUS": "Head Ti.S6 tennis racket"
+    },
+    {
+      "name": "Wilson Blade Feel 100",
+      "badge": "Peso más estable",
+      "bestFor": "Jugadores recreativos con buena fuerza física que prefieren sensaciones más firmes",
+      "stringOrGearType": "Raqueta de grafito compuesto con fibras de basalto (BLX)",
+      "gaugeOrWeight": "284 g / 100 in²",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Peso de 284 g sin encordar (alrededor de 300 g encordada)",
+        "Tamiz estándar de 100 in² con patrón 16x19",
+        "Fibras BLX para amortiguar vibraciones",
+        "Perfil fino inspirado en la familia Blade"
+      ],
+      "pros": [
+        "Sensación más sólida y estable al bloquear golpes fuertes que las de 260 g",
+        "Estética sobria de la gama Blade a precio contenido",
+        "Buen control direccional en golpes planos"
+      ],
+      "cons": [
+        "No es 100% grafito puro de alta gama como la serie Boost",
+        "Sus 284 g sin encordar pueden hacerse pesados para principiantes absolutos"
+      ],
+      "analysis": "Para hombres adultos con buena complexión física que juegan partidos ocasionales y sienten que una raqueta de 260 gramos les resulta demasiado liviana, la Wilson Blade Feel 100 aporta casi 300 gramos ya encordada por debajo de la barrera de los 100 euros. Su perfil algo más contenido y el tamiz de 100 pulgadas ofrecen un control decente cuando ya tienes cierta base técnica de golpes planos. Aunque su chasis mezcla grafito con compuesto para ajustar el precio, las fibras de basalto filtran razonablemente bien el impacto para partidos recreativos de una hora.",
+      "queryES": "Wilson Blade Feel 100 raqueta tenis",
+      "queryUS": "Wilson Blade Feel 100 tennis racket"
+    },
+    {
+      "name": "Head MX Attitude Pro",
+      "badge": "Más económica",
+      "bestFor": "Quienes buscan gastar lo mínimo posible (55–70 €/$) para jugar de vez en cuando",
+      "stringOrGearType": "Raqueta de compuesto grafito-aleación cristalina (Metallix)",
+      "gaugeOrWeight": "270 g / 100 in²",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Peso intermedio de 270 g sin encordar",
+        "Tamiz versátil de 100 in²",
+        "Tecnología Metallix para reforzar el compuesto",
+        "Incluye funda básica en la mayoría de packs"
+      ],
+      "pros": [
+        "Muy por encima de las raquetas de aluminio de supermercado",
+        "Precio muy accesible para probar el tenis sin gran inversión",
+        "Balance neutro fácil de manejar desde el primer día"
+      ],
+      "cons": [
+        "No tiene la estabilidad ni absorción de vibraciones del 100% grafito",
+        "Si te enganchas al tenis semanal, se te quedará corta en un año"
+      ],
+      "analysis": "Si tu presupuesto estricto ronda los 60 o 70 euros y quieres una raqueta digna para jugar un par de veces al mes con amigos, la Head MX Attitude Pro cumple con honestidad. Su peso de 270 gramos y aro de 100 pulgadas la mantienen en parámetros lógicos para adultos, y aunque utiliza un compuesto reforzado en lugar de grafito puro de alto módulo, supera claramente en firmeza a las raquetas metálicas de grandes superficies. Es la puerta de entrada razonable cuando no quieres acercarte al techo de los 100 euros.",
+      "queryES": "Head MX Attitude Pro raqueta tenis",
+      "queryUS": "Head MX Attitude Pro tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla de oro bajo 100 €/$: huye del aluminio puro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas una raqueta barata en Amazon, los primeros resultados suelen costar entre 25 y 45 euros y presumen de pesos ligeros y fundas vistosas. Casi todas están fabricadas en aluminio o aleación básica con corazón en T atornillado o soldado. En pista, el aluminio vibra de forma agresiva al mínimo golpe descentrado, transmite el choque directo al codo y se deforma en cuanto intentas reencordarla en una máquina profesional.",
+        "Por eso el umbral real donde empieza el tenis serio está entre 75 y 100 euros/dólares. En esa franja ya encuentras marcos 100% de grafito como las Babolat Boost o compuestos avanzados de marcas de tenis consolidadas que mantienen su geometría intacta y cuidan tus articulaciones."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Fíjate siempre en la palabra 'Graphite' o '100% Grafito' en las especificaciones técnicas. Si pone 'Aluminum' o 'Alloy', déjala solo para niños pequeños o juego recreativo muy puntual."
+      }
+    },
+    {
+      "heading": "Qué hacer con el cordaje de fábrica nada más comprarla",
+      "level": 2,
+      "paragraphs": [
+        "Todas las raquetas de menos de 100 €/$ llegan preencordadas de fábrica con un nailon sintético económico (synthetic gut) alrededor de 24 kg. Para tus primeras diez o quince sesiones es perfectamente válido y te permite salir a jugar nada más abrir la caja.",
+        "Sin embargo, al cabo de un par de meses jugando cada semana, esa cuerda pierde elasticidad y se mueve mucho. En lugar de cambiar de raqueta cuando notes que pierdes control, llévala a encordar con un multifilamento cómodo (como Wilson Sensation o Tecnifibre NRG2) por unos 20 euros: parecerá una raqueta de gama superior al instante."
+      ],
+      "bullets": [
+        "Peso ideal de entrada: 260–280 g sin encordar para adultos.",
+        "Tamiz recomendado: 100–105 in² para equilibrar control y perdón.",
+        "Talla de puño: L2 (4 1/4) suele ser estándar en mujeres y L3 (4 3/8) en hombres."
+      ]
+    },
+    {
+      "heading": "Otra alternativa inteligente: modelos de gama alta de años anteriores",
+      "level": 2,
+      "paragraphs": [
+        "Además de las gamas de entrada en grafito como Babolat Boost, en épocas de rebajas o liquidación de stock en Amazon aparecen puntualmente raquetas de gama alta de generaciones anteriores (de hace dos o tres temporadas) rozando los 95–110 euros, normalmente sin encordar.",
+        "Si ves una Head Speed, Dunlop SX o Prince Tour de temporada pasada a ese precio y ya tienes nivel intermedio, puede ser un chollo fantástico; solo recuerda sumar unos 15–20 euros adicionales del primer encordado si viene sin cuerdas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué modelo comprar según tu caso",
+    "paragraphs": [
+      "Si quieres la mejor raqueta todoterreno por debajo de 100 €/$ para aprender técnica y progresar durante años, elige la Babolat Boost Aero (o la Babolat Boost Drive si prefieres un aro 105 más permisivo): ambas son 100% grafito real.",
+      "Si eres senior o buscas máxima potencia sin esfuerzo con swing corto, la Head Ti.S6 es tu mejor aliada. Y si tienes buena fuerza física y prefieres algo más de peso en mano con presupuesto ajustado, la Wilson Blade Feel 100 ofrece un tacto más sólido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Merece la pena comprar una raqueta de tenis de 40 euros en Amazon?",
+      "answer": "Solo si vas a jugar dos veces al año en vacaciones. Para tomar clases semanales o jugar partidos de club, una raqueta de aluminio de 40 euros vibra demasiado, limita tu progresión técnica y suele deformarse al intentar reencordarla."
+    },
+    {
+      "question": "¿Las raquetas de menos de 100 €/$ vienen con funda y encordadas?",
+      "answer": "La gran mayoría de modelos en este rango (como Babolat Boost Aero, Boost Drive, Head Ti.S6 y Wilson Blade Feel 100) se venden ya encordadas de fábrica y listas para jugar, aunque muchas marcas actuales ya no incluyen funda completa por sostenibilidad."
+    },
+    {
+      "question": "¿Se puede reencordar una raqueta de grafito barata?",
+      "answer": "Sí, siempre que sea de grafito integral (como las Babolat Boost) o compuesto resistente de marca reconocida. Puedes montar perfectamente un multifilamento o un poliéster blando a 22–24 kg sin ningún riesgo para el marco."
+    },
+    {
+      "question": "¿Qué talla de puño elijo si compro por internet?",
+      "answer": "La talla L2 (4 1/4 pulgadas) es la más común para mujeres y manos medianas-pequeñas, mientras que la L3 (4 3/8 pulgadas) es el estándar masculino. Si dudas entre dos tallas, elige siempre la menor porque puedes engrosarla fácilmente añadiendo un overgrip."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-raqueta-tenis-gramos",
+    "yonex-percept-100-analisis",
+    "tecnifibre-tfight-iso-300-analisis",
+    "raquetas-tenis-ligeras-260-280g"
+  ],
+  "wordCount": 1968,
+  "readTime": "10 min de lectura"
+}

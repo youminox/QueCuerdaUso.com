@@ -1,0 +1,184 @@
+{
+  "id": 102,
+  "slug": "como-detectar-fisura-marco-raqueta-carbono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Cómo saber si tu raqueta tiene una fisura estructural o solo pintura saltada",
+  "metaDescription": "Pruebas acústicas, inspección de garganta y puente, y riesgos reales de encordar un marco de grafito agrietado en máquina.",
+  "primaryKeyword": "como saber si marco raqueta tenis esta fisurado",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Super Tape",
+    "Wilson Blade 98 16x19",
+    "Head Speed MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Inspección de marco",
+    "recommendedTension": "No encordar si hay fisura",
+    "gaugeOrWeight": "Grafito 100%",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para distinguir una fisura estructural de un simple desconchón de pintura, inspecciona con buena luz si la marca atraviesa la capa negra de carbono bajo el barniz, presiona suavemente los laterales del aro para ver si la línea se abre y golpea la zona con los nudillos: un marco sano suena seco y sólido, mientras que uno fisurado produce un chasquido hueco o zumbido apagado.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Babolat Super Tape (Cinta protectora)",
+      "badge": "Prevención de roces en la cabeza",
+      "bestFor": "Jugadores que deslizan en tierra batida o pista dura y quieren proteger el aro de raspaduras",
+      "stringOrGearType": "Cinta adhesiva protectora de poliuretano resistente",
+      "gaugeOrWeight": "4–5 g por tira (500 mm x 32 mm)",
+      "tensionOrSpec": "Se aplica sobre el protector plástico superior (bumper)",
+      "priceRange": "8–12 €/$ (rollo varios usos)",
+      "keySpecs": [
+        "Protege el grafito de la cabeza cuando el protector plástico se desgasta",
+        "Evita que las piedrecillas de la pista levanten la pintura y expongan el carbono",
+        "Fácil de retirar y sustituir sin dejar residuos"
+      ],
+      "pros": [
+        "Alarga mucho la vida estética y estructural de la punta del aro",
+        "Económica y válida para cualquier marca de raqueta",
+        "Mantiene el valor de reventa del marco"
+      ],
+      "cons": [
+        "Añade unos 3–5 gramos en la punta, subiendo ligeramente el swingweight"
+      ],
+      "analysis": "Muchas fisuras en la zona de las 11 y la 1 del reloj empiezan cuando el protector plástico superior (bumper) se gasta por raspar bolas bajas y deja el carbono al aire. Usar una cinta como la Babolat Super Tape protege ese punto crítico sin tener que cambiar los canutillos completos cada pocos meses.",
+      "queryES": "Babolat Super Tape protector raqueta tenis",
+      "queryUS": "Babolat Super Tape tennis racquet head tape"
+    },
+    {
+      "name": "Head Speed MP (Marco de reemplazo)",
+      "badge": "Referencia polivalente si toca renovar",
+      "bestFor": "Jugadores intermedios-avanzados cuya raqueta actual tiene fisura confirmada",
+      "stringOrGearType": "Raqueta de grafito 100% · Aro 100 in² · Patrón 16x19",
+      "gaugeOrWeight": "300 g sin encordar",
+      "tensionOrSpec": "Balance 320 mm · Perfil 23 mm",
+      "priceRange": "190–240 €/$",
+      "keySpecs": [
+        "Construcción monocasco en grafito de alta estabilidad",
+        "Equilibrio muy neutro entre potencia, control y confort",
+        "Compatible con cualquier tipo de cordaje entre 21 y 25 kg"
+      ],
+      "pros": [
+        "Fácil adaptación si vienes de casi cualquier marco moderno de 300 g",
+        "Excelente estabilidad en bloqueos y voleas",
+        "Amplia disponibilidad de repuestos de canutillos (grommets)"
+      ],
+      "cons": [
+        "Se vende habitualmente sin encordar"
+      ],
+      "analysis": "Cuando una fisura estructural confirma que tu marco ha llegado al final de su vida útil, seguir jugando con él solo empeora el tacto y arriesga una rotura en máquina. Modelos polivalentes como la Head Speed MP ofrecen una transición inmediata y fiable si buscas reemplazar una raqueta estándar de 300 gramos.",
+      "queryES": "Head Speed MP raqueta tenis",
+      "queryUS": "Head Speed MP tennis racquet"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Pintura saltada vs grieta en el carbono: cómo mirar la marca",
+      "level": 2,
+      "paragraphs": [
+        "Las raquetas modernas llevan varias capas de imprimación, color, calcomanías y laca transparente sobre las láminas de fibra de carbono. Un golpe contra la pista, otro marco en dobles o el roce con el banco suele hacer saltar un trozo de pintura o dibujar una raya blanca superficial que asusta, pero que no afecta en nada a la resistencia del grafito.",
+        "Para diferenciarlo, ilumina la zona de lado con la linterna del móvil. En un desconchón estético verás un borde escalonado de pintura y, en el fondo, un carbono negro liso e intacto. En una fisura real verás una línea fina y oscura —a menudo con un patrón en zigzag o rodeando el marco— que se hunde en el material compuesto y no desaparece al pasar la uña."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico rápido: 4 pruebas para detectar una fisura",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna prueba aislada es infalible al 100% si la fisura está oculta bajo los canutillos de plástico, pero combinar la inspección visual con la prueba acústica y la de flexión permite detectar el 95% de los marcos rotos antes de llevarlos a encordar.",
+        "Utiliza esta tabla paso a paso para evaluar tu raqueta en menos de tres minutos."
+      ],
+      "table": {
+        "caption": "Guía de inspección para distinguir pintura saltada de una fisura estructural",
+        "headers": [
+          "Prueba",
+          "Marco sano (solo pintura)",
+          "Posible fisura estructural"
+        ],
+        "rows": [
+          [
+            "Inspección visual con luz",
+            "Capa superficial levantada; fondo de carbono continuo",
+            "Línea oscura que atraviesa capas o rodea el tubo del aro"
+          ],
+          [
+            "Prueba acústica (nudillos)",
+            "Sonido seco, uniforme y sólido en todo el aro",
+            "Sonido hueco, apagado o vibración tipo \"cascabel\""
+          ],
+          [
+            "Presión suave en el aro",
+            "La marca no cambia de grosor al flexionar ligeramente",
+            "La grieta se abre o cambia de brillo al presionar"
+          ],
+          [
+            "Revisión de canutillos (grommets)",
+            "Ojales intactos; sin hundimiento de la cuerda",
+            "La cuerda se hunde en el carbono o el aro pierde simetría"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si ves una línea sospechosa justo en la unión de la garganta (en la \"V\" del puente) o a las 3 y las 9 del reloj tras un golpe fuerte, no fuerces el marco ni lo encuerdes a tensiones altas: esas son las zonas de mayor estrés mecánico."
+      }
+    },
+    {
+      "heading": "Las zonas críticas donde nacen las fisuras ocultas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una raqueta se fisura por fatiga o por un golpe contra el suelo, casi nunca se parte en mitad de un punto limpio; suele agrietarse en silencio en tres puntos concretos. El primero es la parte interior del puente o la garganta (donde el corazón se une al aro), que absorbe toda la torsión de los golpes descentrados.",
+        "El segundo punto son las 10 y las 2 del reloj, donde los impactos contra la pista al intentar levantar una dejada aplastan el carbono bajo el protector plástico. El tercero son los propios agujeros de los canutillos si se ha jugado con un protector roto: la cuerda bajo 23 kilos de tensión actúa como una sierra y corta el borde del grafito."
+      ],
+      "bullets": [
+        "Revisa la parte interna de la \"V\" de la garganta con buena luz tras cualquier golpe contra el suelo.",
+        "Sustituye el juego de canutillos (bumper) si el plástico está desgastado hasta verse el carbono debajo."
+      ]
+    },
+    {
+      "heading": "Qué pasa si encuerdas una raqueta fisurada en máquina",
+      "level": 2,
+      "paragraphs": [
+        "Encordar un marco de grafito agrietado somete la zona dañada a una tracción combinada de entre 20 y 25 kilos por cuerda, además de la presión lateral de los soportes de la máquina. En el mejor de los casos, la fisura se abrirá unos milímetros más durante el tensado y la raqueta perderá toda su rigidez y salida de bola.",
+        "En el peor escenario, el aro colapsa de golpe al tensar las últimas horizontales, partiendo la raqueta en dos en la propia máquina. Por eso los encordadores profesionales revisan el marco antes de sujetarlo y suelen declinar responsabilidad si detectan una grieta previa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede reparar una raqueta de tenis de grafito fisurada?",
+      "answer": "Existen reparaciones con parches de carbono y resina epoxi, pero en el tenis rara vez merecen la pena salvo por valor sentimental. El parche añade peso y rigidez en un punto concreto, alterando el balance, la flexión original y la seguridad al reencordar."
+    },
+    {
+      "question": "¿Una fisura en el marco puede provocar dolor de codo o muñeca?",
+      "answer": "Sí. Cuando el carbono está agrietado, el marco pierde su capacidad de flexionar de forma uniforme y genera vibraciones anómalas e impactos muy secos cada vez que golpeas fuera del centro, lo que puede irritar el antebrazo."
+    },
+    {
+      "question": "¿La garantía de la marca cubre una raqueta fisurada?",
+      "answer": "Cubre defectos de fabricación (como grietas internas en la garganta sin señales de impacto externo), pero no cubre golpes contra el suelo, la red, la valla o daños por mal encordado. Si no tiene raspones en la zona, consulta con la tienda presentando el ticket."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "babolat-pure-drive-analisis-opiniones",
+    "babolat-pure-strike-analisis",
+    "babolat-boost-aero-drive-analisis"
+  ],
+  "wordCount": 1198,
+  "readTime": "6 min de lectura"
+}

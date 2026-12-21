@@ -1,0 +1,190 @@
+{
+  "id": 50,
+  "slug": "cuantos-partidos-dura-bote-pelotas-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cuántos partidos dura un bote de pelotas de tenis presurizadas",
+  "metaDescription": "Evolución de la presión interna desde que abres el bote, desgaste del fieltro según superficie y cuándo cambiar de pelotas en club.",
+  "primaryKeyword": "cuantos partidos dura bote pelotas tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head Tour",
+    "Wilson US Open",
+    "Pascal Box 3B"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Durabilidad de pelotas",
+    "recommendedTension": "2 a 4 partidos (sin presurizar)",
+    "gaugeOrWeight": "Bote de 3 o 4 bolas",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sin presurizador, un bote de pelotas presurizadas ofrece rendimiento óptimo durante 2 a 3 partidos (3 a 5 horas de juego intenso), o entre 7 y 14 días desde su apertura antes de perder demasiada presión interna. Con un presurizador bien sellado, la vida útil del núcleo puede duplicarse hasta los 5 o 7 partidos, quedando limitada principalmente por el desgaste del fieltro según la superficie.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Head Tour (antes Head ATP)",
+      "badge": "Gran estabilidad de bote",
+      "bestFor": "Jugadores de club que buscan pelotas vivas y consistentes durante varios partidos",
+      "stringOrGearType": "Pelota presurizada ITF con tecnología Encore",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas",
+      "tensionOrSpec": "Bote presurizado ~14 PSI",
+      "priceRange": "7–9 €/$ (bote 4 bolas)",
+      "keySpecs": [
+        "Núcleo de caucho formulado para ralentizar la pérdida de presión",
+        "Fieltro SmartOptik de alta visibilidad en pistas cubiertas y exteriores",
+        "Aprobada por la ITF para competición oficial"
+      ],
+      "pros": [
+        "Mantiene un bote firme durante más tiempo que modelos recreativos",
+        "Respuesta muy predecible tanto en pista dura como en tierra batida",
+        "Muy fácil de conseguir en cajones de 18 o 24 botes"
+      ],
+      "cons": [
+        "En jugadores muy pegadores puede resultar algo viva la primera hora"
+      ],
+      "analysis": "La Head Tour es una de las pelotas más equilibradas del circuito amateur cuando se mide el coste por partido. Mientras algunos botes económicos se quedan blandos tras un solo encuentro a tres sets, su núcleo mantiene una firmeza constante durante dos o tres partidos completos antes de acusar el paso de los días.",
+      "queryES": "Head Tour pelotas tenis bote",
+      "queryUS": "Head Tour tennis balls can"
+    },
+    {
+      "name": "Wilson US Open",
+      "badge": "Fieltro de referencia en pista dura",
+      "bestFor": "Partidos exigentes en pista rápida donde el fieltro se desgasta rápido",
+      "stringOrGearType": "Pelota presurizada ITF de lana tex/tech",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas (Extra Duty / Regular)",
+      "tensionOrSpec": "Homologada ITF / Grand Slam",
+      "priceRange": "8–10 €/$ (bote 4 bolas)",
+      "keySpecs": [
+        "Fieltro Milliken de lana natural de alta densidad",
+        "Versión Extra Duty específica para resistir pistas duras abrasivas",
+        "Sensación de impacto nítida y controlable desde el primer juego"
+      ],
+      "pros": [
+        "Desgaste del fieltro mucho más uniforme en cemento y resina",
+        "Tacto profesional muy apreciado en ligas sociales y torneos",
+        "No se esponja en exceso ni pierde forma con golpes pesados"
+      ],
+      "cons": [
+        "Al abrir el bote sin presurizador, su pico máximo dura 2–3 partidos"
+      ],
+      "analysis": "En pistas duras de cemento poroso o resinas sintéticas, muchas pelotas mueren antes por fuera que por dentro. La Wilson US Open destaca precisamente por la calidad de su fieltro: resiste la abrasión sin quedarse calva en el primer set, permitiendo aprovechar el bote completo durante más horas reales de juego.",
+      "queryES": "Wilson US Open pelotas tenis",
+      "queryUS": "Wilson US Open tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Los dos relojes que matan una pelota de tenis",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres un bote de pelotas presurizadas, empiezan a correr dos relojes independientes que determinan cuándo dejarán de ser aptas para jugar un partido serio. El primer reloj es el tiempo calendario: desde el momento en que rompes el precinto, el aire comprimido del interior atraviesa lentamente las paredes de caucho, juegues o no.",
+        "El segundo reloj es el desgaste mecánico por impactos y fricción contra el suelo. Cada golpe con topspin, cada bote sobre cemento áspero o tierra batida húmeda va debilitando el núcleo y arrancando o apelmazando las fibras del fieltro. En competición profesional las pelotas se cambian cada nueve juegos; en tenis de club, el margen realista es bastante más amplio."
+      ],
+      "bullets": [
+        "Pérdida por tiempo (sin jugar): un bote abierto pierde entre el 15 % y el 25 % de su bote en 10–14 días.",
+        "Pérdida por uso: impactos fuertes a 120–180 km/h aceleran la fatiga del caucho y pelan el fieltro.",
+        "Factores externos: el frío reduce la presión interna (bote más bajo) y la humedad apelmaza el fieltro."
+      ]
+    },
+    {
+      "heading": "Duración realista de un bote según nivel y superficie",
+      "level": 2,
+      "paragraphs": [
+        "No dura lo mismo un bote en manos de dos jugadores de iniciación que pelotean suave una hora, que en un partido de liga regional entre pegadores con mucho efecto sobre cemento rugoso. Además, el uso de un presurizador cambia por completo la ecuación del desgaste temporal.",
+        "La siguiente tabla muestra la vida útil real de un bote de pelotas de gama media-alta en condiciones habituales de club."
+      ],
+      "table": {
+        "caption": "Duración estimada de un bote de pelotas presurizadas por uso y superficie",
+        "headers": [
+          "Escenario de juego",
+          "Duración sin presurizador",
+          "Duración con presurizador",
+          "Motivo principal del cambio"
+        ],
+        "rows": [
+          [
+            "Iniciación / peloteo suave (1 día/sem)",
+            "3 – 4 semanas (3–4 sesiones)",
+            "6 – 8 semanas",
+            "Pérdida progresiva de presión y suciedad del fieltro"
+          ],
+          [
+            "Club intermedio en tierra batida",
+            "3 – 4 partidos (4–6 h)",
+            "6 – 8 partidos",
+            "Fieltro ennegrecido y pesado por polvo y humedad"
+          ],
+          [
+            "Club intermedio en pista dura",
+            "2 – 3 partidos (3–4,5 h)",
+            "4 – 6 partidos",
+            "Fieltro desgastado/liso por abrasión del cemento"
+          ],
+          [
+            "Competición / pegadores altos",
+            "1 – 2 partidos (2–3 h)",
+            "3 – 4 partidos",
+            "Pérdida de viveza en el rebote y pelo excesivo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Señales claras de que ha llegado el momento de cambiar de bote",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tenistas siguen jugando con pelotas muertas por costumbre, sin darse cuenta de que alteran su técnica y sobrecargan el brazo. Una pelota sin presión obliga a acelerar más el swing para que pase la red y genera un bote bajo que fuerza la espalda y las rodillas.",
+        "La prueba más rápida en pista es la del bote libre: deja caer la pelota desde la altura de tus ojos (aproximadamente 1,70–1,80 m) sobre pista dura; una pelota sana debe rebotar aproximadamente hasta la altura de tu cintura o cadera (alrededor del 53–58 % de la altura de caída según normativa ITF)."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Nunca dejes tus botes abiertos en el maletero del coche en verano o invierno. Los cambios extremos de temperatura degradan el caucho y disparan la pérdida de presión: a 5 °C una pelota bota notablemente menos que a 22 °C."
+      }
+    },
+    {
+      "heading": "Qué hacer con las pelotas usadas para alargar su utilidad",
+      "level": 2,
+      "paragraphs": [
+        "Que una pelota ya no sirva para un partido de liga no significa que deba ir directa a la basura. El ciclo más inteligente para cualquier jugador frecuente es escalonar su uso: estrena bote para partidos oficiales o retos importantes, pásalo a entrenamientos o partidos amistosos cuando tenga dos sesiones, y destínalo finalmente al cesto de saques.",
+        "Para entrenar el servicio en un carro de 60 pelotas, unas bolas con cuatro o cinco partidos encima —siempre que no estén pinchadas ni mojadas— son perfectamente válidas y te permiten repetir cientos de saques sin gastar botes nuevos cada semana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un bote de pelotas cerrado sin abrir?",
+      "answer": "Un bote sellado de fábrica en buenas condiciones (sin golpes en la tapa) conserva su presión reglamentaria durante al menos 18 a 24 meses si se almacena a temperatura ambiente estable, lejos de fuentes de calor directo."
+    },
+    {
+      "question": "¿Se desgastan más rápido las pelotas en pista dura o en tierra batida?",
+      "answer": "El fieltro se desgasta mucho más rápido en pista dura (cemento o resina) por la abrasión directa en cada bote. En tierra batida el fieltro sufre menos abrasión, pero absorbe polvo y humedad que vuelven la pelota más pesada y lenta."
+    },
+    {
+      "question": "¿Merece la pena comprar cajones de pelotas en lugar de botes sueltos?",
+      "answer": "Sí. Comprar un cajón de 18 o 24 botes suele reducir el precio por bote entre un 20 % y un 35 %. Como los botes cerrados no pierden presión, puedes guardarlos en casa durante más de un año sin problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "wilson-us-open-pelotas-analisis",
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "pelotas-all-court-vs-clay-vs-hard-extra-duty"
+  ],
+  "wordCount": 1188,
+  "readTime": "6 min de lectura"
+}

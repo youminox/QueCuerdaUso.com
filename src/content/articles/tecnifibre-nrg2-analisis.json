@@ -1,0 +1,274 @@
+{
+  "id": 131,
+  "slug": "tecnifibre-nrg2-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Tecnifibre NRG2: análisis de potencia elástica y absorción articular",
+  "metaDescription": "Evaluamos Tecnifibre NRG2 (1.24 y 1.32 mm): más potencia gratuita que X-One Biphase, tacto cremoso para el codo y recomendaciones de tensión.",
+  "primaryKeyword": "tecnifibre nrg2 analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre NRG2 1.32",
+    "Tecnifibre X-One Biphase 1.30",
+    "Wilson NXT 16",
+    "Babolat Xcel 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Multifilamento de poliuretano elastómero (SPL)",
+    "recommendedTension": "22–26 kg (48–57 lbs)",
+    "gaugeOrWeight": "1.24 mm (17) / 1.32 mm (16)",
+    "playerLevel": "Intermedio a avanzado con molestias articulares o juego plano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tecnifibre NRG2 es uno de los multifilamentos más cómodos y elásticos del mercado gracias a su construcción de microfibras de poliamida bañadas en poliuretano líquido (PU 400). A diferencia de otros cordajes centrados en el control seco, ofrece una salida de bola generosa, absorción sobresaliente de vibraciones para proteger el codo y una sensación cremosa que rivaliza con la tripa natural a mitad de precio.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de Tecnifibre NRG2 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Calibre",
+      "Potencia",
+      "Confort codo",
+      "Durabilidad",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Tecnifibre NRG2 1.32",
+        "1.32 mm (16)",
+        "Muy alta (9.5/10)",
+        "Sobresaliente (9.5/10)",
+        "Media (6.5/10)",
+        "Brazos sensibles y golpes planos"
+      ],
+      [
+        "Tecnifibre X-One Biphase 1.30",
+        "1.30 mm (16)",
+        "Alta (9/10)",
+        "Muy alto (9/10)",
+        "Media (7/10)",
+        "Máximo toque y respuesta viva"
+      ],
+      [
+        "Wilson NXT 16",
+        "1.30 mm (16)",
+        "Alta (8.5/10)",
+        "Sobresaliente (9.5/10)",
+        "Media-baja (6/10)",
+        "Confort puro y swing compacto"
+      ],
+      [
+        "Babolat Xcel 1.30",
+        "1.30 mm (16)",
+        "Media-alta (8/10)",
+        "Muy alto (9/10)",
+        "Media-alta (7.5/10)",
+        "Multifilamento duradero y estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tecnifibre NRG2 1.32",
+      "badge": "Rey de la potencia elástica",
+      "bestFor": "Jugadores con epicondilitis o swing medio que buscan profundidad fácil",
+      "stringOrGearType": "Multifilamento de poliamida con impregnación PU 400 y recubrimiento SPL",
+      "gaugeOrWeight": "1.32 mm (16) — también disponible en 1.24 mm (17)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs)",
+      "priceRange": "18–23 €/$ (set 12 m)",
+      "keySpecs": [
+        "Impregnación 400% de poliuretano elastómero para retorno elástico",
+        "Recubrimiento Silicium Pyrogene Lubritec (SPL) antifricción",
+        "Rigidez dinámica muy baja (~160 lb/in)",
+        "Disponible en color natural y negro en sets y bobina de 200 m"
+      ],
+      "pros": [
+        "Potencia gratuita superior a la mayoría de multifilamentos del mercado",
+        "Amortiguación excepcional en impactos descentrados",
+        "Buena retención de tensión durante las primeras 10-12 horas"
+      ],
+      "cons": [
+        "Se deshilacha con rapidez en jugadores de mucho topspin",
+        "Puede resultar excesivamente elástico si se encorda por debajo de 22 kg"
+      ],
+      "analysis": "En pista, Tecnifibre NRG2 destaca de inmediato por su efecto trampolín limpio y predecible. Al contactar la pelota, el núcleo de microfibras comprimidas en poliuretano se deforma con suavidad, eliminando el pico de choque que castiga los tendones del antebrazo y el hombro. Frente a su hermano famoso, el X-One Biphase, el NRG2 ofrece un tacto ligeramente más acolchado y menos seco, regalando entre un cinco y un diez por ciento extra de profundidad en golpes defensivos o desde el fondo cuando llegamos forzados. Su recubrimiento SPL ayuda a que las cuerdas deslicen mejor en el cruce y no queden bloqueadas tan pronto como ocurre con otros multifilamentos clásicos, aunque sigue siendo un cordaje pensado para golpes planos, cortados o con efecto moderado. Si rompes cuerda cada dos semanas con poliéster, el calibre 1.32 mm te dará un margen razonable de vida útil sin sacrificar esa dulzura tan característica.",
+      "queryES": "Tecnifibre NRG2 1.32 cordaje tenis",
+      "queryUS": "Tecnifibre NRG2 16 tennis string"
+    },
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Alternativa más nítida",
+      "bestFor": "Jugadores avanzados que priorizan control y sensación nítida tipo tripa",
+      "stringOrGearType": "Multifilamento con proceso Biphasic de alta elasticidad",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "20–26 €/$ (set 12 m)",
+      "keySpecs": [
+        "Tratamiento térmico Bifásico que incrementa la respuesta",
+        "Mezcla de fibras H2C de alta tenacidad",
+        "Menor elongación inicial que NRG2",
+        "Excelente precisión en voleas y dejadas"
+      ],
+      "pros": [
+        "Tacto más firme y conectado con la pelota que NRG2",
+        "Mejor control direccional en swings rápidos",
+        "Estética y acabado premium en color natural o rojo"
+      ],
+      "cons": [
+        "Precio ligeramente superior por set",
+        "Algo menos indulgente en impactos fuera del punto dulce"
+      ],
+      "analysis": "Tecnifibre X-One Biphase comparte laboratorio con NRG2, pero responde a una filosofía distinta. Gracias a su proceso térmico bifásico, las fibras mantienen una respuesta más viva y crujiente, acercándose mucho al comportamiento de la tripa natural en cuanto a lectura del impacto. En el juego de red y en los restos agresivos, X-One Biphase permite colocar la bola con un punto más de precisión que NRG2, evitando esa sensación ligeramente gomosa que algunos pegadores notan cuando aceleran al máximo. Sin embargo, para quien sufre dolor en el epicóndilo o busca ayuda extra para pasar la red desde tres metros detrás de la línea de fondo, NRG2 sigue siendo más generoso y cómodo. En definitiva, X-One es el hermano técnico para el jugador agresivo de toque, mientras NRG2 es el aliado perfecto para ganar potencia sin esfuerzo y proteger la articulación.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje",
+      "queryUS": "Tecnifibre X-One Biphase 16 tennis string"
+    },
+    {
+      "name": "Wilson NXT 16",
+      "badge": "Clásico del confort",
+      "bestFor": "Tenistas recreativos e intermedios con historial de lesiones en el brazo",
+      "stringOrGearType": "Multifilamento Xycro microfibras con poliuretano",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs)",
+      "priceRange": "17–22 €/$ (set 12 m)",
+      "keySpecs": [
+        "Fibras Xycro patentadas para máxima absorción de choque",
+        "Sensación muy blanda desde el primer peloteo",
+        "Amplia disponibilidad en tiendas y Amazon",
+        "Ideal para raquetas rígidas de perfil ancho"
+      ],
+      "pros": [
+        "Confort inmediato sin periodo de adaptación",
+        "Suaviza marcos muy rígidos con gran eficacia",
+        "Muy fácil de manejar en la red y golpes cortados"
+      ],
+      "cons": [
+        "Pérdida de tensión más acusada que NRG2 tras varias sesiones",
+        "Se mueve bastante en el tamiz y requiere reacomodo manual"
+      ],
+      "analysis": "Wilson NXT 16 ha sido durante décadas el sinónimo de confort en las tiendas de tenis. Su estructura de microfibras Xycro unidas por resina de poliuretano ofrece una amortiguación muy similar a la de Tecnifibre NRG2 en los primeros dos o tres partidos. Donde se aprecia la diferencia al analizar ambos cordajes en taller y en pista es a partir de la quinta hora de juego: NRG2 conserva mejor su elasticidad útil gracias al recubrimiento SPL y la mayor densidad de PU 400, mientras que NXT tiende a ablandarse más rápido y a moverse lateralmente entre las cuerdas horizontales. Si juegas una vez por semana con golpes planos y buscas aliviar una raqueta muy rígida de más de 68 RA, Wilson NXT cumple de maravilla, aunque NRG2 ofrece una relación consistencia-potencia superior a medio plazo.",
+      "queryES": "Wilson NXT 16 cordaje tenis",
+      "queryUS": "Wilson NXT 16 tennis string"
+    },
+    {
+      "name": "Babolat Xcel 1.30",
+      "badge": "Mayor vida útil",
+      "bestFor": "Jugadores que quieren confort multifilamento con mejor resistencia al roce",
+      "stringOrGearType": "Multifilamento de poliamida con recubrimiento de poliuretano resistente",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs)",
+      "priceRange": "18–24 €/$ (set 12 m)",
+      "keySpecs": [
+        "Capa exterior reforzada contra el deshilachado prematuro",
+        "Potencia moderada y controlada",
+        "Buen comportamiento como cuerda horizontal en híbridos",
+        "Tacto suave y silencioso en el impacto"
+      ],
+      "pros": [
+        "Mayor resistencia a la abrasión que NRG2 y Wilson NXT",
+        "Menor desplazamiento de cuerdas tras impactos con efecto",
+        "Muy estable para encordar en híbrido con poliéster"
+      ],
+      "cons": [
+        "Menor salida de bola gratuita que Tecnifibre NRG2",
+        "Tacto algo más apagado y menos expresivo"
+      ],
+      "analysis": "Babolat Xcel 1.30 ocupa un espacio interesante para quien ha probado Tecnifibre NRG2, ha disfrutado de su comodidad, pero ha roto el cordaje demasiado pronto por culpa del roce entre verticales y horizontales. Babolat dotó al Xcel de un recubrimiento externo más tenaz que retrasa el clásico deshilachado de los multifilamentos. En pista, esto se traduce en un golpeo algo más contenido: la bola no sale despedida con tanta alegría como en el NRG2, lo que ayuda a controlar raquetas potentes tipo Pure Drive o Ezone 100. Si tu prioridad absoluta es el alivio articular y ganar profundidad con poco esfuerzo, quédate con NRG2; si necesitas unos días extra de duración o buscas un cruce suave para un híbrido con poliéster liso, Xcel es una alternativa muy sólida.",
+      "queryES": "Babolat Xcel 1.30 cordaje tenis",
+      "queryUS": "Babolat Xcel 16 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Arquitectura PU 400 y recubrimiento SPL: por qué Tecnifibre NRG2 cuida el brazo",
+      "level": 2,
+      "paragraphs": [
+        "El secreto del rendimiento de Tecnifibre NRG2 reside en la proporción entre fibras de poliamida y matriz de poliuretano. Mientras muchos multifilamentos económicos utilizan un núcleo simple rodeado de una funda fina, NRG2 sumerge cientos de filamentos ultrafinos en poliuretano líquido mediante el proceso PU 400, alcanzando una capacidad de elongación elástica muy superior al poliéster convencional.",
+        "Cuando la pelota impacta fuera del centro del tamiz —el origen principal de la vibración de alta frecuencia que sobrecarga los extensores del antebrazo—, la matriz de poliuretano absorbe la energía cinética antes de que viaje por el marco hacia la muñeca y el codo. Además, el acabado superficial SPL reduce la fricción en las intersecciones, permitiendo que las cuerdas verticales vuelvan a su sitio con mayor fluidez."
+      ],
+      "bullets": [
+        "Rigidez dinámica aproximada de 160 lb/in, casi un 30% inferior a un co-poliéster suave.",
+        "Mayor amortiguación en pistas duras rápidas donde la pelota llega con mucho peso.",
+        "Respuesta homogénea tanto en clima templado como en días fríos de invierno."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Evita usar pinzas demasiado apretadas al encordar NRG2: un exceso de presión puede aplastar la matriz de poliuretano y dejar marcas blancas que debilitan la cuerda antes del primer partido."
+      }
+    },
+    {
+      "heading": "Calibre 1.24 mm frente a 1.32 mm y tensiones recomendadas en kg y lbs",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el calibre correcto en Tecnifibre NRG2 marca la diferencia entre disfrutar de un cordaje equilibrado o perder el control de la bola. La versión de 1.32 mm (gauge 16) es la más vendida en Amazon y la más recomendable para el 80% de los tenistas de club, ya que aporta la masa necesaria para contener la elasticidad del PU 400 y resiste mejor el desgaste en tierra batida o polvo de ladrillo.",
+        "Por su parte, el calibre 1.24 mm (gauge 17) está orientado a raquetas con patrón cerrado 18x20 o a jugadores veteranos y juveniles con velocidad de swing moderada que necesitan máxima altura sobre la red y mejor mordida de la pelota. En cuanto a la tensión, conviene subir entre 1 y 2 kg respecto a lo que usarías con un monofilamento."
+      ],
+      "bullets": [
+        "Raquetas de control (tamiz 97-98 sq in): 23–25 kg (51–55 lbs) con calibre 1.24 o 1.32 mm.",
+        "Raquetas polivalentes y potencia (tamiz 100 sq in): 24–26 kg (53–57 lbs) en 1.32 mm para evitar que la bola vuele larga.",
+        "Híbrido con poliéster liso en verticales: coloca NRG2 1.32 mm en horizontales con 1 kg más que las verticales."
+      ]
+    },
+    {
+      "heading": "Comportamiento en pista: fondo, volea, saque y uso en híbridos",
+      "level": 2,
+      "paragraphs": [
+        "Desde la línea de fondo, Tecnifibre NRG2 brilla en golpes planos y ligeramente liftados. La pelota penetra en el lecho de cuerdas y sale con una trayectoria profunda sin necesidad de forzar el hombro. En el saque plano y cortado, la velocidad inicial es excelente, aunque en el segundo servicio con mucho kick notarás menos rotación que con un poliéster perfilado.",
+        "En la red y en las dejadas, la suavidad del impacto proporciona una conexión muy agradable con el marco, facilitando amortiguar voleas rápidas del rival. También funciona de maravilla como cuerda horizontal en un encordado híbrido junto a un poliéster redondo y suave como Yonex PolyTour Pro o Kirschbaum Pro Line II, suavizando el golpe sin perder del todo el efecto."
+      ]
+    },
+    {
+      "heading": "Durabilidad, deshilachado y relación calidad-precio frente a otros multifilamentos",
+      "level": 2,
+      "paragraphs": [
+        "Como todo multifilamento de alta gama, NRG2 presenta el clásico deshilachado progresivo (fraying) a medida que las fibras externas se desgastan. Este fenómeno es completamente normal y no indica un defecto de fabricación; de hecho, muchos jugadores encuentran que el cordaje alcanza su punto dulce de suavidad justo cuando empieza a mostrar pelusa superficial.",
+        "Si juegas dos veces por semana con efecto moderado, puedes esperar entre 12 y 20 horas de rendimiento óptimo antes de la rotura. Quienes entrenan con mucho topspin en arcilla o rompen con frecuencia deberían valorar el formato bobina de 200 metros o reservar NRG2 únicamente para las cuerdas horizontales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar Tecnifibre NRG2 en Amazon",
+    "paragraphs": [
+      "Antes de añadir el set a tu carrito, revisa dos detalles clave en la ficha del producto: el calibre exacto (1.24 mm o 1.32 mm) y el color. El acabado natural suele ofrecer una sensación ligeramente más elástica, mientras que la versión negra aporta un punto mínimo de firmeza visual y estética sobria en raquetas oscuras.",
+      "Si estás saliendo de una epicondilitis o nunca has usado un multifilamento premium, empieza por el set individual de 12 metros en 1.32 mm encordado a 24 kg (53 lbs). Una vez confirmes que la potencia y el tacto encajan con tu raqueta, dar el salto a la bobina de 200 metros reduce el coste por encordado en más de un 35%."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre Tecnifibre NRG2 y Tecnifibre X-One Biphase?",
+      "answer": "Tecnifibre NRG2 ofrece mayor potencia elástica y un tacto más cremoso y amortiguado, ideal para proteger el codo y ganar profundidad fácil. X-One Biphase resulta un poco más firme, nítido y preciso en golpes rápidos, acercándose más a la respuesta viva de la tripa natural, aunque a un precio ligeramente superior."
+    },
+    {
+      "question": "¿Es recomendable Tecnifibre NRG2 si tengo epicondilitis o dolor de hombro?",
+      "answer": "Sí, es una de las mejores opciones del mercado para aliviar el codo de tenista sin gastar lo que cuesta la tripa natural. Su impregnación de poliuretano PU 400 reduce drásticamente las vibraciones nocivas. Para máxima protección, elige calibre 1.32 mm entre 22 y 24 kg según el tamaño de tu aro."
+    },
+    {
+      "question": "¿Cuánto dura un encordado de Tecnifibre NRG2 antes de romperse?",
+      "answer": "En jugadores de club con golpes planos o efecto moderado suele durar entre 12 y 20 horas de juego efectivo. Si aplicas mucho topspin en pista de tierra batida, el deshilachado aparecerá pronto y puede romperse en 6 a 10 horas, momento en el que conviene probar un híbrido."
+    },
+    {
+      "question": "¿Qué tensión poner en Tecnifibre NRG2 si vengo de usar poliéster?",
+      "answer": "Como norma general, debes subir entre 1,5 y 2,5 kg respecto a tu tensión habitual con monofilamento de poliéster. Por ejemplo, si encordabas un poliéster a 22 kg (48 lbs), prueba Tecnifibre NRG2 entre 23,5 y 24,5 kg (52–54 lbs) para evitar que la bola se escape larga."
+    }
+  ],
+  "relatedSlugs": [
+    "encordado-hibrido-tenis-como-funciona-mains-crosses",
+    "diferencial-tension-verticales-horizontales-tenis",
+    "por-que-se-deshilacha-multifilamento-fraying",
+    "cuidados-tripa-natural-humedad-lluvia-tierra"
+  ],
+  "wordCount": 2156,
+  "readTime": "11 min de lectura"
+}

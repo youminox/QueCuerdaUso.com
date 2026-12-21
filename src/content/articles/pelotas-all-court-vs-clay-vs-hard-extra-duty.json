@@ -1,0 +1,184 @@
+{
+  "id": 51,
+  "slug": "pelotas-all-court-vs-clay-vs-hard-extra-duty",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Pelotas All Court vs Clay Court vs Extra Duty: diferencias de fieltro",
+  "metaDescription": "Aprende a leer la etiqueta de cada bote para elegir fieltro denso en cemento o fieltro repelente al polvo y humedad en tierra batida.",
+  "primaryKeyword": "diferencia pelotas tenis all court clay extra duty",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Wilson US Open Extra Duty",
+    "Wilson Roland Garros Clay",
+    "Dunlop Fort All Court"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Tipos de fieltro ITF",
+    "recommendedTension": "Según superficie de pista",
+    "gaugeOrWeight": "56,0 – 59,4 g (ITF)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre pelotas All Court, Clay Court y Extra Duty está en el tejido, la densidad y el tratamiento del fieltro exterior. Extra Duty usa un fieltro más grueso y tejido suelto para resistir la abrasión del cemento y pistas duras; Clay Court emplea un fieltro más corto y tratado para repeler el polvo rojo y la humedad; y All Court busca un equilibrio intermedio válido para cualquier superficie.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Wilson US Open Extra Duty",
+      "badge": "Especialista en pista dura",
+      "bestFor": "Partidos en cemento poroso, resina acrílica o pistas rápidas abrasivas",
+      "stringOrGearType": "Pelota presurizada con fieltro Extra Duty",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas",
+      "tensionOrSpec": "Fieltro grueso de alta resistencia a la abrasión",
+      "priceRange": "8–10 €/$ (bote 4 bolas)",
+      "keySpecs": [
+        "Tejido de lana denso diseñado para frenar el desgaste en asfalto o resina",
+        "Costura robusta que evita que el fieltro se despegue en impactos fuertes",
+        "Bote vivo y consistente durante varios sets en pista rápida"
+      ],
+      "pros": [
+        "No se queda calva tras el primer partido en cemento áspero",
+        "Mantiene suficiente pelo para agarrar el topspin y el slice",
+        "Excelente control direccional en superficies rápidas"
+      ],
+      "cons": [
+        "En tierra batida húmeda tiende a esponjarse y volverse muy pesada"
+      ],
+      "analysis": "Jugar con una pelota Clay o Regular Duty sobre cemento abrasivo es tirar el dinero: en cuarenta minutos el fieltro desaparece y la bola vuela sin control. La Wilson US Open Extra Duty está construida específicamente para soportar esa lija superficial, conservando su textura y velocidad aerodinámica estable durante todo el encuentro.",
+      "queryES": "Wilson US Open Extra Duty pelotas tenis",
+      "queryUS": "Wilson US Open Extra Duty tennis balls"
+    },
+    {
+      "name": "Wilson Roland Garros Clay",
+      "badge": "Diseñada para tierra batida",
+      "bestFor": "Jugadores de polvo de ladrillo que quieren evitar bolas pesadas y oscurecidas",
+      "stringOrGearType": "Pelota presurizada Clay Court con tratamiento hidrofóbico",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas",
+      "tensionOrSpec": "Fieltro corto repelente a humedad y arcilla",
+      "priceRange": "8–11 €/$ (bote 4 bolas)",
+      "keySpecs": [
+        "Fieltro tejido más apretado para que la arcilla no penetre hasta el núcleo",
+        "Tratamiento específico resistente a la humedad del riego matinal",
+        "Núcleo calibrado para ofrecer un bote limpio sobre superficie blanda"
+      ],
+      "pros": [
+        "Conserva su color amarillo visible durante más juegos en arcilla",
+        "No se convierte en una piedra pesada cuando la pista está recién regada",
+        "Velocidad más viva y fluida en intercambios largos"
+      ],
+      "cons": [
+        "Si se usa en pista dura abrasiva se desgasta mucho más rápido que una Extra Duty"
+      ],
+      "analysis": "En tierra batida, el enemigo no es la abrasión sino el polvo y el agua del riego. La Wilson Roland Garros Clay utiliza un fieltro más compacto que evita atrapar partículas de ladrillo triturado entre las fibras, manteniendo el peso reglamentario de la pelota y evitando esa sensación pesada y lenta que sobrecarga la muñeca tras dos sets.",
+      "queryES": "Wilson Roland Garros Clay pelotas tenis",
+      "queryUS": "Wilson Roland Garros Clay tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el fieltro cambia por completo el partido según la pista",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el núcleo de caucho de todas las pelotas homologadas por la ITF cumple unos rangos muy estrictos de tamaño, peso y rebote, el fieltro exterior es el responsable de la aerodinámica, la resistencia al desgaste y la interacción con el suelo. Elegir el fieltro incorrecto para tu pista altera la velocidad del juego mucho más de lo que parece.",
+        "En una pista dura (cemento, greenset o resina acrílica), el suelo actúa como papel de lija en cada bote y arranca fibras constantemente. En tierra batida, en cambio, la superficie es blanda y apenas lija el fieltro, pero el polvo rojo y la humedad se incrustan en un tejido demasiado suelto y añaden gramos de peso extra a cada pelota."
+      ],
+      "bullets": [
+        "Extra Duty (Hard Court): tejido más grueso y mullido para resistir abrasión y frenar ligeramente la velocidad en pistas rápidas.",
+        "Regular Duty / Clay Court: tejido más corto, apretado y con menor retención de polvo y humedad.",
+        "All Court: solución polivalente pensada para clubes con pistas mixtas o cambios frecuentes de superficie."
+      ]
+    },
+    {
+      "heading": "Comparativa de etiquetas: All Court vs Clay Court vs Extra Duty",
+      "level": 2,
+      "paragraphs": [
+        "Al mirar un bote en la tienda o en internet, las marcas utilizan nomenclaturas ligeramente distintas (a veces verás 'Regular Duty' en lugar de 'Clay', o 'All Court' en lugar de 'Tour'). Saber interpretar esa etiqueta evita comprar un cajón que se degrade en la mitad de tiempo.",
+        "La siguiente tabla resume qué puedes esperar de cada tipo de pelota según la superficie donde juegas habitualmente."
+      ],
+      "table": {
+        "caption": "Guía de elección de pelotas según tipo de fieltro y superficie",
+        "headers": [
+          "Tipo en etiqueta",
+          "Estructura del fieltro",
+          "Superficie recomendada",
+          "Qué ocurre si la usas en otra pista"
+        ],
+        "rows": [
+          [
+            "Extra Duty (Hard Court)",
+            "Lana gruesa, pelo más largo y abierto",
+            "Pista dura (cemento, resina, asfalto)",
+            "En tierra batida absorbe polvo, se esponja y se vuelve lenta"
+          ],
+          [
+            "Clay Court / Regular Duty",
+            "Pelo más corto, tejido compacto, tratado",
+            "Tierra batida / polvo de ladrillo y moqueta",
+            "En pista dura se pela en pocos juegos y vuela demasiado rápido"
+          ],
+          [
+            "All Court",
+            "Densidad y longitud de fibra intermedias",
+            "Uso mixto (dura, hierba artificial, tierra seca)",
+            "Rinde bien en todo, aunque dura algo menos en cemento muy áspero"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El caso especial de las pistas de césped artificial y moqueta",
+      "level": 2,
+      "paragraphs": [
+        "En muchos clubes españoles y latinoamericanos abundan las pistas de césped artificial con arena de sílice o moqueta sintética. Estas superficies no son tan abrasivas como el cemento puro, pero tampoco generan el polvo rojo de la tierra batida tradicional.",
+        "Para este tipo de pistas, las pelotas All Court (como la Dunlop Fort All Court o la Head Tour) suelen ser la opción más acertada. Una Extra Duty puede resultar algo lenta y esponjosa sobre moqueta, mientras que una Clay pura a veces bota demasiado rápida si la arena está muy compactada."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si juegas en pista cubierta en invierno con mucha condensación o en tierra batida recién regada, las pelotas Clay con tratamiento hidrofóbico marcan una diferencia enorme en la salud del brazo: evitan golpear bolas empapadas que pesan hasta 5 gramos más de lo normal."
+      }
+    },
+    {
+      "heading": "Cómo influye la altitud en la elección de la pelota",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas en ciudades situadas por encima de los 1.000 o 1.200 metros sobre el nivel del mar (como Madrid en ciertos momentos secos de verano, Bogotá, Ciudad de México o Quito), el aire es menos denso y las pelotas presurizadas estándar botan más alto y viajan más rápido.",
+        "En esas condiciones existen versiones 'High Altitude' con presión interna ligeramente menor, o bien conviene priorizar pelotas con fieltro más denso (tipo All Court o Extra Duty incluso en tierra seca) para que el rozamiento del aire frene ligeramente la trayectoria."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede jugar en tierra batida con pelotas All Court?",
+      "answer": "Sí, las pelotas All Court funcionan correctamente en tierra batida seca y son las más usadas en clubes polideportivos. Solo notarás ventaja real con una Clay específica cuando la pista esté húmeda, recién regada o con mucha tierra suelta."
+    },
+    {
+      "question": "¿Las pelotas Extra Duty botan más que las Clay?",
+      "answer": "No necesariamente en altura de bote, pero sí se sienten más firmes en pista dura porque el fieltro más grueso amortigua el choque inicial contra el cemento y resiste mejor sin perder aerodinámica."
+    },
+    {
+      "question": "¿Qué significa Regular Duty en los botes americanos?",
+      "answer": "Es la denominación equivalente que usan marcas como Wilson o Penn en Norteamérica para referirse a pelotas pensadas para tierra batida (clay) o pistas cubiertas poco abrasivas, frente a las Extra Duty de pista dura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "como-funciona-presurizador-pelotas-tenis-psi",
+    "cuantos-partidos-dura-bote-pelotas-tenis",
+    "pelotas-presurizadas-vs-sin-presion-diferencias"
+  ],
+  "wordCount": 1185,
+  "readTime": "6 min de lectura"
+}

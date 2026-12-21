@@ -1,0 +1,188 @@
+{
+  "id": 256,
+  "slug": "botiquin-basico-tenista-llevar-raquetero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raqueteros-y-mochilas",
+  "title": "Botiquín básico de pista para llevar siempre en tu raquetero de tenis",
+  "metaDescription": "Elementos compactos contra ampollas, rozaduras, calambres, pequeños cortes y golpes de calor en partidos de verano.",
+  "primaryKeyword": "botiquin basico tenista raquetero lesiones",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raquetero térmico tenis",
+    "thermoguard cct+",
+    "mochila raquetas"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Pure Aero RH6",
+    "Wilson Super Tour 9 Pack",
+    "Tourna Grip RX Lotion"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Prevención y primeros auxilios en pista",
+    "recommendedTension": "No aplica (equipamiento de raquetero)",
+    "gaugeOrWeight": "Peso total aproximado: 250–350 g",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Un botiquín de pista eficaz cabe en un neceser de 200 gramos dentro del bolsillo lateral del raquetero y debe resolver cinco imprevistos habituales: ampollas en manos y pies (apósitos hidrocoloides y esparadrapo de tela), pequeños cortes por caídas en pista dura (gasas estériles y clorhexidina en monodosis), calambres por calor (sales minerales o electrolitos), rozaduras y sobrecargas agudas (bolsa de frío instantáneo).",
+  "products": [
+    {
+      "name": "Babolat Pure Aero RH6",
+      "badge": "Organización de torneo",
+      "bestFor": "Jugadores de club que necesitan bolsillos laterales separados para botiquín y accesorios",
+      "stringOrGearType": "Raquetero de 6 raquetas con compartimento isotérmico y bolsillos laterales",
+      "gaugeOrWeight": "Capacidad 42 L · 2 compartimentos principales",
+      "tensionOrSpec": "Bolsillo rígido lateral para accesorios y botiquín",
+      "priceRange": "85–110 € / $99–125 USD",
+      "keySpecs": [
+        "Bolsillo lateral semirrígido ideal para guardar neceser médico sin aplastarlo",
+        "Compartimento térmico que protege raquetas y evita calor extremo",
+        "Espacio ventilado separado para zapatillas o ropa húmeda",
+        "Correas acolchadas tipo mochila para desplazamientos cómodos"
+      ],
+      "pros": [
+        "Acceso rápido al botiquín en los cambios de lado sin vaciar todo el bolso",
+        "Tamaño equilibrado para llevar 3 raquetas, toalla, agua y primeros auxilios",
+        "Material exterior resistente a la abrasión de pistas rápidas"
+      ],
+      "cons": [
+        "Para torneos de fin de semana con varias mudas puede quedarse justo frente a un RH9",
+        "El neceser médico debe ir en bolsa estanca si llevas líquidos"
+      ],
+      "analysis": "Tener un buen botiquín sirve de poco si queda enterrado bajo zapatillas usadas o botes de pelotas. El Babolat Pure Aero RH6 destaca precisamente por sus dos bolsillos laterales de acceso inmediato, uno de ellos con carcasa semirrígida donde puedes alojar un estuche sanitario compacto sin riesgo de que las cremalleras o el peso de las raquetas rompan los envases. Además, mantener el botiquín siempre en el mismo bolsillo te permite encontrar esparadrapo o electrolitos en segundos durante un descanso de noventa segundos.",
+      "queryES": "Babolat Pure Aero RH6 raquetero",
+      "queryUS": "Babolat Pure Aero 6 pack tennis bag"
+    },
+    {
+      "name": "Tourna Grip RX Lotion",
+      "badge": "Control de sudor y ampollas",
+      "bestFor": "Tenistas que sufren ampollas o pérdida de agarre por sudoración excesiva",
+      "stringOrGearType": "Loción secante antideslizante para manos",
+      "gaugeOrWeight": "Bote compacto de 60 ml",
+      "tensionOrSpec": "Aplicación rápida antes o durante el partido",
+      "priceRange": "9–13 € / $10–14 USD",
+      "keySpecs": [
+        "Formato reducido de 60 ml apto para bolsillo del raquetero",
+        "Secado instantáneo sin dejar residuos pegajosos en el overgrip",
+        "Reduce la fricción húmeda que origina ampollas en la palma",
+        "Compatible con overgrips secos tipo Tourna y adherentes"
+      ],
+      "pros": [
+        "Evita que el mango gire en la mano en partidos de verano",
+        "Disminuye la aparición de rozaduras en la base del pulgar y dedos",
+        "Rinde decenas de aplicaciones por bote"
+      ],
+      "cons": [
+        "Requiere lavarse las manos tras el partido para retirar el polvo secante",
+        "No sustituye al cambio de overgrip cuando este ya está saturado"
+      ],
+      "analysis": "Muchas ampollas en la mano del tenista no se producen por falta de callo, sino porque el sudor ablanda la piel y el puño resbala milímetros en cada impacto descentrado. Llevar un bote de Tourna Grip RX Lotion dentro del botiquín del raquetero corta ese problema de raíz en partidos húmedos o de pleno agosto. Basta una gota entre las palmas en el cambio de lado para recuperar tacto seco y proteger la piel sin manchar la ropa.",
+      "queryES": "Tourna Grip RX locion manos tenis",
+      "queryUS": "Tourna Grip RX grip enhancer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cuidado de manos, pies y prevención de ampollas en pista",
+      "level": 2,
+      "paragraphs": [
+        "Las ampollas y levantamientos de piel en dedos o talones son el contratiempo más frecuente en un partido de tenis y el que más rápido puede obligarte a retirarte si no actúas en el primer cambio de lado. En cuanto notes un punto caliente en la base del pulgar o en el arco del pie, detente a protegerlo antes de que se forme la vesícula. El esparadrapo de tela (tipo tape deportivo rígido de 2,5 cm) ofrece una segunda piel muy resistente a la fricción del mango.",
+        "Cuando la ampolla ya ha aparecido o se ha roto, los apósitos hidrocoloides específicos (Compeed o equivalentes) amortiguan el golpe y sellan la herida frente al polvo de ladrillo o la arena de la pista. Añade siempre un par de tiritas elásticas de tela y un cortaúñas pequeño para evitar uñas rotas tras frenadas bruscas."
+      ],
+      "bullets": [
+        "Esparadrapo de tela rígido (2,5 cm): ideal para vendar dedos, pulgar y zonas de roce en el empeine.",
+        "Apósitos hidrocoloides en dos tamaños: uno para dedos de la mano y otro más ancho para el talón.",
+        "Un par de calcetines técnicos de repuesto en bolsa hermética para cambiarlos si se empapan de sudor."
+      ]
+    },
+    {
+      "heading": "Curas rápidas para caídas, cortes y rozaduras",
+      "level": 2,
+      "paragraphs": [
+        "Una caída sobre pista dura de resina o cemento abrasivo deja raspones llenos de micrograva y suciedad. Nunca tapes una herida sin limpiarla antes, ya que la arena incrustada retrasa la cicatrización y provoca infecciones. En lugar de cargar con botellas pesadas de agua oxigenada o alcohol, lleva tres sobres de suero fisiológico en monodosis para arrastrar la tierra y otras tres monodosis de clorhexidina transparente.",
+        "Completa este bloque con cuatro gasas estériles dobladas y un rollo pequeño de venda cohesiva autoadhesiva. Este tipo de venda se pega sobre sí misma sin adherirse al vello ni a la piel, lo que permite sujetar una gasa en la rodilla o el codo y seguir jugando sin que el sudor la despegue."
+      ],
+      "table": {
+        "caption": "Checklist compacto del botiquín de tenis (menos de 300 g)",
+        "headers": [
+          "Categoría",
+          "Contenido recomendado",
+          "Uso principal en pista"
+        ],
+        "rows": [
+          [
+            "Piel y ampollas",
+            "4 apósitos hidrocoloides + 1 rollo tape de tela",
+            "Proteger puntos calientes en dedos y talones"
+          ],
+          [
+            "Heridas y caídas",
+            "3 monodosis suero + 3 clorhexidina + 4 gasas",
+            "Limpiar raspones de pista dura o tierra batida"
+          ],
+          [
+            "Hidratación y calor",
+            "2 sobres de sales minerales / electrolitos",
+            "Prevenir calambres en partidos largos con calor"
+          ],
+          [
+            "Impactos y rozaduras",
+            "1 bolsa de frío instantáneo + vaselina en stick",
+            "Contusiones, torceduras leves y rozaduras en muslos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hidratación, calambres y protección solar en verano",
+      "level": 2,
+      "paragraphs": [
+        "En partidos a tres sets bajo el sol, beber solo agua no repone el sodio y el potasio perdidos por el sudor, lo que dispara la aparición de calambres en gemelos y cuádriceps. Guardar dos o tres sobres monodosis de sales minerales o pastillas efervescentes de electrolitos en el neceser ocupa menos que un paquete de chicles y te permite preparar una bebida isotónica en cualquier fuente del club.",
+        "Incluye también un stick pequeño de crema solar resistente al sudor (FPS 50+) que no pique en los ojos y un bálsamo labial con protección UV. Si juegas en meses calurosos, una bolsa de frío químico instantáneo —de las que se activan al apretar la ampolla interior— es un recurso valioso tanto para una torcedura de tobillo como para enfriar la nuca ante un amago de golpe de calor."
+      ],
+      "callout": {
+        "label": "Consejo de pista",
+        "text": "Revisa tu botiquín cada cambio de estación: el calor acumulado dentro del raquetero degrada los adhesivos del esparadrapo y puede estropear geles o cremas abiertas."
+      }
+    },
+    {
+      "heading": "Cómo organizar el botiquín dentro del raquetero sin perder espacio",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es llevar los elementos sueltos por los bolsillos, donde acaban manchados de tierra batida o aplastados por los botes de pelotas. Utiliza un estuche de nylon ligero con cremallera o una bolsa tipo zip reforzada y dedícale siempre el mismo compartimento exterior del raquetero. Así, si sufres un corte o necesitas tapar una ampolla en pleno partido, sabrás exactamente dónde buscar sin perder tiempo del descanso.",
+        "Evita incluir tijeras con punta afilada que puedan perforar el forro del raquetero; sustitúyelas por unas mini tijeras de punta roma o corta el tape previamente en tiras de longitud útil antes de salir de casa. Con menos de 300 gramos de peso extra tendrás cubierto prácticamente cualquier percance menor de pista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene llevar analgésicos o antiinflamatorios en el botiquín del raquetero?",
+      "answer": "No es recomendable automedicarse en mitad de un partido, especialmente si estás deshidratado, ya que algunos antiinflamatorios pueden irritar el estómago o afectar al riñón bajo esfuerzo intenso. Limita tu botiquín a material de cura externa, sales minerales y frío local; ante dolor agudo, lo prudente es parar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre esparadrapo normal y tape deportivo rígido?",
+      "answer": "El esparadrapo farmacéutico convencional suele despegarse en cuanto aparece el sudor y cede con la fricción del mango. El tape deportivo de tela tiene un adhesivo de óxido de zinc mucho más potente y un tejido inelástico que aguanta horas de juego protegiendo dedos o tobillos."
+    },
+    {
+      "question": "¿Sirve el mismo botiquín para pistas cubiertas y exteriores?",
+      "answer": "La base de curas, ampollas y frío instantáneo es idéntica. En pistas exteriores durante primavera y verano conviene añadir únicamente protector solar resistente al sudor, sobres extra de electrolitos y una gorra o muñequera de repuesto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-raqueteros-termicos-tenis",
+    "como-organizar-raquetero-torneos-fin-semana",
+    "como-protege-compartimento-termico-tension-cordaje",
+    "como-viajar-avion-raquetas-tenis-cabina"
+  ],
+  "wordCount": 1387,
+  "readTime": "7 min de lectura"
+}

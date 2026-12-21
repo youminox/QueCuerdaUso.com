@@ -1,0 +1,199 @@
+{
+  "id": 294,
+  "slug": "lanzapelotas-bateria-litio-vs-plomo-corriente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Lanzapelotas de batería de litio vs plomo-ácido vs corriente AC",
+  "metaDescription": "Comparamos peso en maletero, ciclos de carga, facilidad de sustitución de batería y autonomía real en pistas sin enchufe.",
+  "primaryKeyword": "lanzapelotas bateria litio vs plomo ac",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Spinshot Player",
+    "Slinger Bag Grand Slam Pack",
+    "Nisplay N1"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Alimentación Li-Ion / Plomo SLA / Red AC",
+    "recommendedTension": "Autonomía 2–5 horas según batería",
+    "gaugeOrWeight": "Peso total máquina 12–23 kg",
+    "playerLevel": "Entrenadores y jugadores autónomos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las máquinas lanzapelotas con batería de litio (Li-Ion) son la mejor opción para la mayoría de jugadores particulares porque reducen entre 4 y 7 kg el peso al cargarlas en el maletero, aguantan más de 800 ciclos de carga y mantienen potencia constante. Las de plomo-ácido son más baratas de sustituir pero pesadas y delicadas si se descargan, mientras que la corriente AC solo conviene en clubes con enchufe fijo.",
+  "products": [
+    {
+      "name": "Spinshot Player",
+      "badge": "Litio programable",
+      "bestFor": "Jugadores exigentes que entrenan solos secuencias de golpes en pistas sin enchufe",
+      "stringOrGearType": "Lanzapelotas profesional con opción de batería interna o externa de litio/SLA",
+      "gaugeOrWeight": "Aprox. 18–20 kg (con batería de litio)",
+      "tensionOrSpec": "Autonomía 2.5–3.5 horas / Control por app móvil",
+      "priceRange": "1.600–2.100 €/$",
+      "keySpecs": [
+        "12 ejercicios programables de fábrica y personalización vía teléfono",
+        "Oscilación horizontal y vertical aleatoria para simular partido",
+        "Opción de módulo de batería de litio ligero extraíble",
+        "Capacidad para 120 pelotas y velocidad hasta 110 km/h"
+      ],
+      "pros": [
+        "Permite extraer la batería para cargarla en casa sin subir toda la máquina",
+        "Entrega velocidad y topspin estables hasta el final de la carga",
+        "Chasis robusto con ruedas grandes para bordillos"
+      ],
+      "cons": [
+        "Inversión inicial elevada frente a modelos recreativos",
+        "Con batería de plomo-ácido supera los 22 kg en vacío"
+      ],
+      "analysis": "La Spinshot Player demuestra en la práctica por qué la tecnología de batería marca la diferencia en una máquina de entrenamiento real. Al poder elegir versión con batería de litio extraíble, ahorras varios kilos cada vez que la subes al maletero del coche tras una sesión intensa de cestos. Además, poder desacoplar la batería para cargarla en el enchufe del salón —dejando la máquina en el garaje— alarga su vida útil al evitar olvidos de carga y temperaturas extremas.",
+      "queryES": "Spinshot Player maquina lanzapelotas tenis",
+      "queryUS": "Spinshot Player tennis ball machine"
+    },
+    {
+      "name": "Slinger Bag Grand Slam Pack",
+      "badge": "Portabilidad con litio",
+      "bestFor": "Tenistas de club que buscan máxima ligereza y montaje en dos minutos",
+      "stringOrGearType": "Lanzapelotas portátil tipo trolley con batería de litio integrada",
+      "gaugeOrWeight": "15 kg (sin pelotas)",
+      "tensionOrSpec": "Autonomía 3–3.5 horas / Carga por adaptador estándar",
+      "priceRange": "850–1.050 €/$",
+      "keySpecs": [
+        "Batería de iones de litio de 6.6 Ah integrada y reemplazable",
+        "Formato maleta con ruedas y compartimento para raquetas",
+        "Pack con base osciladora, tubo recogepelotas y soporte móvil",
+        "Velocidad regulable hasta ~73 km/h con fuerte topspin"
+      ],
+      "pros": [
+        "Muy fácil de transportar incluso por escaleras o transporte público",
+        "Autonomía suficiente para dos sesiones largas por carga",
+        "Mantenimiento mínimo frente a máquinas con baterías de plomo"
+      ],
+      "cons": [
+        "No lanza bolas completamente planas ni slice",
+        "La batería de litio tarda unas 4–5 horas en recarga completa"
+      ],
+      "analysis": "El éxito del Slinger Bag se apoya directamente en su batería de litio: con apenas 15 kg totales puedes llevarlo con una mano desde el aparcamiento hasta la pista sin lesionarte la espalda. Aunque su mecanismo de un solo rodillo genera siempre topspin (algo a tener en cuenta si buscas entrenar restos planos), la eficiencia energética del litio le permite ofrecer tres horas sólidas de lanzamiento continuo. Su sistema de extracción trasera facilita cambiar la batería si tras varios años pierde capacidad.",
+      "queryES": "Slinger Bag lanzapelotas tenis",
+      "queryUS": "Slinger Bag tennis ball machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias clave entre batería de litio, plomo-ácido y corriente AC",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir un lanzapelotas, la mayoría de compradores se fijan en la velocidad máxima o en la oscilación aleatoria, pero olvidan el factor que decide si acabarás usando la máquina cada semana o dejándola abandonada en el trastero: el sistema de alimentación. Subir y bajar 24 kilos del maletero pasa factura rápido, y descubrir que la pista municipal no tiene toma de corriente inutiliza cualquier modelo exclusivamente AC.",
+        "Hoy conviven tres sistemas en el mercado: baterías de plomo-ácido selladas (SLA, heredadas de modelos clásicos como Lobster o Spinfire antiguos), baterías de iones de litio (Li-Ion / LiFePO4) presentes en máquinas modernas portátiles, y la alimentación directa por cable a la red eléctrica (AC)."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de sistemas de alimentación en máquinas lanzapelotas",
+        "headers": [
+          "Criterio práctico",
+          "Batería Litio (Li-Ion)",
+          "Plomo-Ácido (SLA)",
+          "Corriente AC (Cable)"
+        ],
+        "rows": [
+          [
+            "Peso añadido de la batería",
+            "1.5 a 2.5 kg",
+            "6 a 9 kg",
+            "0 kg (requiere alargador)"
+          ],
+          [
+            "Ciclos de vida útiles",
+            "800–1.500 cargas",
+            "250–400 cargas",
+            "Ilimitado (sin batería)"
+          ],
+          [
+            "Autonomía típica en pista",
+            "2.5 a 5 horas",
+            "2 a 3.5 horas",
+            "Continua mientras haya luz"
+          ],
+          [
+            "Coste de batería de repuesto",
+            "180–320 €/$",
+            "45–80 €/$",
+            "No aplica"
+          ],
+          [
+            "Portabilidad sin enchufe",
+            "Total",
+            "Total (pero pesada)",
+            "Nula sin generador"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si compras una máquina con batería de litio, nunca la guardes descargada al 0% durante el invierno; déjala alrededor del 50–60% de carga en un lugar fresco para evitar degradar las celdas."
+      }
+    },
+    {
+      "heading": "Peso en el maletero y ergonomía real de transporte",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de peso entre un pack de plomo-ácido de 12V/18Ah y su equivalente en litio ronda los 5 a 7 kilos. Puede parecer poco sobre el papel, pero cuando sumas el chasis de la máquina, los motores de doble rueda y una cesta con 100 pelotas (otros 6 kilos extra), pasar de 18 kg a 25 kg convierte cada carga en el coche en un esfuerzo incómodo.",
+        "Además, en las máquinas de litio modernas como Spinshot o Nisplay N1, la batería suele ser un módulo compacto extraíble. Eso permite transportarla por separado en la mochila, reducir el bulto al levantar la máquina y recargarla cómodamente en casa sin tener que arrastrar todo el carro hasta un enchufe."
+      ]
+    },
+    {
+      "heading": "Autonomía, potencia constante y coste real de sustitución",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías de plomo-ácido tienen una desventaja clara durante la sesión: a medida que baja el voltaje en la última media hora, algunos motores reducen ligeramente la velocidad de lanzamiento y la distancia de la bola acorta. En cambio, las baterías de litio mantienen una curva de descarga mucho más plana, ofreciendo bolas consistentes hasta que el indicador avisa del corte.",
+        "Por otro lado, el plomo-ácido conserva una baza económica: cuando muere tras dos o tres años, un recambio estándar de 12V cuesta apenas 50 o 60 euros en cualquier tienda de electrónica. Reemplazar un pack propietario de litio cuesta entre tres y cuatro veces más, aunque dura muchos más ciclos si se cuida bien."
+      ],
+      "bullets": [
+        "Plomo-ácido: exige recargar justo después de cada uso; dejarla vacía la sulfata en semanas.",
+        "Litio: tolera cargas parciales sin efecto memoria y pierde muy poca carga en reposo.",
+        "Corriente AC: ideal únicamente para escuelas de tenis con pista fija y toma eléctrica segura."
+      ]
+    },
+    {
+      "heading": "Qué opción elegir según dónde y cuánto entrenes",
+      "level": 2,
+      "paragraphs": [
+        "Si entrenas en pistas municipales, urbanizaciones o clubes donde casi nunca hay un enchufe libre cerca de la valla, descarta la corriente AC pura. Incluso con un alargador de 30 metros resulta engorroso y peligroso cruzar cables por la zona de paso. Entre litio y plomo, el litio compensa con creces para el jugador particular que carga la máquina solo en su coche dos veces por semana.",
+        "Reserva el plomo-ácido únicamente si encuentras una oferta de segunda mano en buen estado y no te importa cargar peso extra, o si buscas un modelo dual (batería + cargador AC externo) para sesiones maratonianas en club."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un lanzapelotas enchufado a la corriente mientras carga la batería?",
+      "answer": "Depende del fabricante. Algunos modelos permiten funcionar directamente con el adaptador AC conectado como alimentación externa, mientras que otros (como Slinger Bag) bloquean el motor durante la carga para proteger la electrónica de la batería de litio. Consulta siempre el manual antes de enchufarlo en pista."
+    },
+    {
+      "question": "¿Cuántos años dura una batería de litio en un lanzapelotas?",
+      "answer": "Con un uso medio de una o dos sesiones semanales y evitando temperaturas extremas dentro del coche al sol, una batería de litio suele rendir entre 4 y 6 años manteniendo más del 80% de su autonomía original."
+    },
+    {
+      "question": "¿Puedo convertir mi lanzapelotas antiguo de plomo-ácido a batería de litio?",
+      "answer": "En muchas máquinas de 12V sí es posible instalar una batería LiFePO4 de 12.8V con las mismas dimensiones y terminales Faston, reduciendo el peso a la mitad. Eso sí, necesitarás usar un cargador específico para litio, ya que el cargador antiguo de plomo puede dañar la batería nueva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "tourna-ballport-deluxe-80-cesto-analisis",
+    "herramientas-accesorios-encordado-tenis",
+    "redes-portatiles-rebotadores-entrenar-tenis-casa"
+  ],
+  "wordCount": 1306,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,198 @@
+{
+  "id": 72,
+  "slug": "poliester-redondo-vs-perfilado-rugoso-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Poliéster redondo vs perfilado (octogonal/cuadrado) vs rugoso",
+  "metaDescription": "Analizamos cómo influye la geometría transversal de la cuerda en el agarre de bola, el mantenimiento de tensión y la fricción con las cruzadas.",
+  "primaryKeyword": "cordaje redondo vs perfilado octogonal tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Solinco Hyper-G 1.25",
+    "Luxilon ALU Power 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Geometría de monofilamento",
+    "recommendedTension": "20–24 kg (44–53 lbs)",
+    "gaugeOrWeight": "1.20–1.30 mm",
+    "playerLevel": "Intermedio a Competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El poliéster redondo ofrece mejor deslizamiento (snapback), mayor durabilidad y una respuesta más consistente durante más horas. El poliéster perfilado (cuadrado, pentagonal u octogonal) muerde más la pelota desde el primer golpe para generar topspin fácil, mientras que el rugoso añade textura superficial pero pierde sus aristas y efecto más rápido por desgaste.",
+  "products": [
+    {
+      "name": "Solinco Hyper-G 1.25",
+      "badge": "Referencia perfilada cuadrada",
+      "bestFor": "Jugadores de topspin intenso que quieren máxima mordida y ángulo de lanzamiento alto",
+      "stringOrGearType": "Monofilamento co-poliéster de sección cuadrada",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "11–14 €/$ (set 12,2 m)",
+      "keySpecs": [
+        "Sección transversal cuadrada de 4 aristas definidas",
+        "Calibre 1.25 mm en color verde neón",
+        "Gran agarre de pelota en tierra batida y pista dura",
+        "Excelente relación prestaciones-precio en bobina"
+      ],
+      "pros": [
+        "Genera un topspin muy pesado gracias a sus cuatro cantos afilados",
+        "Control sólido que permite acelerar el brazo sin miedo a pasarse",
+        "Retención de tensión por encima de la media en cuerdas perfiladas"
+      ],
+      "cons": [
+        "Sus aristas aceleran el serrado sobre las cuerdas horizontales",
+        "Tacto algo más seco que un poliéster redondo blando"
+      ],
+      "analysis": "El Solinco Hyper-G 1.25 representa a la perfección las virtudes de un poliéster perfilado de cuatro lados. Al impactar con trayectoria ascendente, sus aristas cuadradas se clavan en el fieltro de la pelota y ayudan a imprimir rotaciones elevadas sin exigir una velocidad de cabeza de raqueta profesional. A cambio, ese mismo perfil angular genera más fricción en los cruces con las horizontales que una cuerda lisa, por lo que funciona de maravilla en patrones 16x19 si se cambia con regularidad.",
+      "queryES": "Solinco Hyper-G 1.25 cordaje tenis",
+      "queryUS": "Solinco Hyper-G 1.25 tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "Icono redondo de competición",
+      "bestFor": "Tenistas de golpe limpio y rápido que priorizan sensación, potencia controlada y snapback",
+      "stringOrGearType": "Monofilamento co-poliéster redondo con aluminio",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "16–20 €/$ (set 12,2 m)",
+      "keySpecs": [
+        "Sección perfectamente circular de baja fricción",
+        "Mezcla de co-poliéster con fibras de aluminio",
+        "Calibre 1.25 mm muy usado en el circuito ATP y WTA",
+        "Respuesta viva y conexión directa con la bola"
+      ],
+      "pros": [
+        "Deslizamiento superior entre verticales y horizontales",
+        "Trayectoria predecible tanto en golpes planos como liftados",
+        "Sensación nítida y potente en impactos centrados"
+      ],
+      "cons": [
+        "Menor mordida pasiva a baja velocidad de swing que un perfilado",
+        "Pérdida de jugabilidad notable tras 10–12 horas de máxima exigencia"
+      ],
+      "analysis": "Que la mayoría de profesionales sigan eligiendo cuerdas redondas como el Luxilon ALU Power 1.25 tiene una explicación mecánica clara: el efecto real no nace solo de la forma de la cuerda, sino de cuánto se desplaza la vertical y con qué velocidad regresa a su posición. Su superficie lisa y circular reduce el rozamiento en las intersecciones, logrando un snapback fluido y una salida de bola limpia que no sufre bloqueos prematuros.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje tenis",
+      "queryUS": "Luxilon ALU Power 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo genera efecto realmente un cordaje de tenis",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito muy extendido de que una cuerda con forma de estrella o llena de rugosidades genera automáticamente más efecto que una cuerda redonda. En laboratorio y en pista, la física demuestra que el topspin depende de dos factores combinados: la fricción inicial contra el fieltro de la pelota y, sobre todo, el efecto snapback (el desplazamiento lateral de las cuerdas verticales y su retorno elástico).",
+        "Cuando la pelota impacta con ángulo de cepillado, la cuerda redonda se desliza con enorme suavidad sobre la horizontal porque apenas presenta aristas que se claven en los cruces. En cambio, la cuerda perfilada agarra la pelota con sus cantos y produce un ángulo de lanzamiento ligeramente más alto, facilitando que el jugador amateur levante bolas profundas con menos esfuerzo."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si te gusta el agarre de una cuerda perfilada pero notas que se bloquea pronto, prueba un híbrido con poliéster perfilado en verticales y poliéster redondo muy liso en horizontales."
+      }
+    },
+    {
+      "heading": "Poliéster redondo vs. perfilado vs. rugoso: diferencias clave",
+      "level": 2,
+      "paragraphs": [
+        "Cada geometría responde a un estilo de golpeo y a un nivel de mantenimiento distinto. Elegir bien no consiste en buscar la cuerda más agresiva del catálogo, sino la que mejor casa con la velocidad de tu swing y tu patrón de encordado (16x19 frente a 18x20).",
+        "Las cuerdas rugosas (textured/rough) añaden muescas o hoyuelos en toda la superficie del polímero. Ofrecen un tacto ligeramente más blando y un extra de mordida durante las primeras cuatro horas, pero sufren un desgaste acelerado en la zona dulce hasta quedar prácticamente lisas."
+      ],
+      "bullets": [
+        "Poliéster redondo (ej. ALU Power, PolyTour Pro): máxima consistencia, menor serrado entre cuerdas y respuesta predecible en golpes planos y liftados.",
+        "Poliéster perfilado (ej. Hyper-G cuadrado, RPM Blast octogonal): bordes definidos que muerden la bola, mayor ángulo de lanzamiento y sensación más crujiente.",
+        "Poliéster rugoso (ej. ALU Power Rough): textura superficial que suaviza levemente el impacto y añade agarre inicial, pero pierde su relieve rápido."
+      ]
+    },
+    {
+      "heading": "Comparativa técnica de geometrías en pista",
+      "level": 2,
+      "paragraphs": [
+        "En esta tabla resumimos el comportamiento real de las tres familias de monofilamento tras probarlas en raquetas de aro 100 y patrón 16x19 a 22 kg de tensión."
+      ],
+      "table": {
+        "caption": "Comparativa entre poliéster redondo, perfilado y rugoso",
+        "headers": [
+          "Atributo en pista",
+          "Poliéster Redondo",
+          "Poliéster Perfilado (4–8 caras)",
+          "Poliéster Rugoso"
+        ],
+        "rows": [
+          [
+            "Mordida inicial (spin fácil)",
+            "Media-Alta (vía snapback)",
+            "Muy Alta",
+            "Alta (primeras horas)"
+          ],
+          [
+            "Deslizamiento (snapback)",
+            "Excelente y duradero",
+            "Bueno al inicio, luego frena",
+            "Medio (mayor fricción)"
+          ],
+          [
+            "Resistencia al serrado (notching)",
+            "Alta",
+            "Media-Baja",
+            "Media-Baja"
+          ],
+          [
+            "Consistencia de trayectoria",
+            "Muy Alta",
+            "Media-Alta",
+            "Media"
+          ],
+          [
+            "Perfil de jugador ideal",
+            "Pegador limpio y versátil",
+            "Jugador de topspin y tierra batida",
+            "Quien busca mordida suave temporal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué las aristas también tienen su lado oscuro",
+      "level": 2,
+      "paragraphs": [
+        "Las mismas aristas afiladas que muerden el fieltro de la pelota también actúan como pequeñas sierras en los cruces contra las cuerdas horizontales. En patrones muy abiertos como 16x18 o 16x19, un poliéster cuadrado o pentagonal excava muescas profundas (notching) en la cuerda cruzada en pocas sesiones.",
+        "Una vez que la horizontal tiene un surco marcado, la vertical queda atrapada en esa ranura y deja de deslizarse. En ese momento, una cuerda redonda sigue ofreciendo snapback limpio mientras que la perfilada ya ha perdido su ventaja de efecto. Por eso, si juegas con poliéster perfilado, es aún más importante respetar el cambio periódico o combinarlo con una horizontal redonda y lubricada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál dura más tiempo: un poliéster redondo o uno perfilado?",
+      "answer": "El poliéster redondo suele durar más horas útiles tanto por resistencia física como por mantenimiento de su geometría. Al no tener cantos afilados, excava menos muescas en los cruces y conserva el efecto snapback durante más partidos."
+    },
+    {
+      "question": "¿Qué perfil genera más efecto: cuadrado, pentagonal u octogonal?",
+      "answer": "Cuantos menos lados tiene el polígono (cuadrado de 4 caras o pentagonal de 5), más pronunciadas son sus aristas y mayor es la mordida directa sobre la pelota. El perfil octogonal (8 caras) representa un punto intermedio más cercano a la suavidad de una cuerda redonda."
+    },
+    {
+      "question": "¿Se puede mezclar una cuerda perfilada con una redonda en híbrido?",
+      "answer": "Sí, es una de las combinaciones más inteligentes en pista. Montar un poliéster perfilado en las verticales para agarrar la bola y un poliéster redondo muy liso en las horizontales reduce la fricción interna y prolonga el snapback."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "luxilon-alu-power-analisis-opiniones",
+    "mejores-cordajes-tenis-calidad-precio",
+    "mejores-cordajes-tenis-efectos-topspin"
+  ],
+  "wordCount": 1154,
+  "readTime": "6 min de lectura"
+}

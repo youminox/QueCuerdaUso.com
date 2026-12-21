@@ -1,0 +1,204 @@
+{
+  "id": 300,
+  "slug": "terminologia-tenis-espana-latinoamerica-equivalencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Diccionario técnico de tenis España vs Latinoamérica (kg/lbs y pistas)",
+  "metaDescription": "Guía práctica de equivalencias entre cordaje/encordado, tierra batida/polvo de ladrillo, pista/cancha y tablas de kilos, libras y Gauge.",
+  "primaryKeyword": "equivalencias terminologia tenis espana latinoamerica",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Head Tour",
+    "Wilson Pro Overgrip"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Guía de equivalencias técnicas ES / LATAM",
+    "recommendedTension": "20–26 kg = 44–57 lbs",
+    "gaugeOrWeight": "1.20–1.30 mm = Gauge 17L–16",
+    "playerLevel": "Todos los niveles hispanohablantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque el tenis en español comparte las mismas reglas, el vocabulario técnico varía mucho entre España y Latinoamérica: cordaje equivale a encordado o cuerda, tierra batida a polvo de ladrillo o arcilla, y pista a cancha. Además, en España y Sudamérica suele encordarse en kilogramos y milímetros (23 kg / 1.25 mm), mientras que en México, EE. UU. y parte de Centroamérica predominan las libras y el sistema Gauge (51 lbs / 17).",
+  "products": [
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Estándar internacional",
+      "bestFor": "Jugadores de ambos lados del Atlántico que buscan spin y control en co-poliéster",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal",
+      "gaugeOrWeight": "1.25 mm / Gauge 17",
+      "tensionOrSpec": "22–24 kg / 48–53 lbs",
+      "priceRange": "13–17 €/$ (set 12 m / 40 ft)",
+      "keySpecs": [
+        "Etiquetado dual en milímetros (1.25 mm) y Gauge (17)",
+        "Sección octogonal para mordida de bola en tierra batida o polvo de ladrillo",
+        "Disponible en set individual (12 m) y bobina/rollo de 200 m (660 ft)",
+        "Respuesta firme ideal para marcos modernos 16x19"
+      ],
+      "pros": [
+        "Fácil de encontrar en tiendas de España, México, Argentina y EE. UU.",
+        "Gran capacidad de efecto snapback en golpes liftados",
+        "Control sólido en pistas rápidas y canchas de cemento"
+      ],
+      "cons": [
+        "Pierde tensión tras 10–12 horas si se mantiene demasiado tiempo en la raqueta",
+        "Algo rígido para brazos sensibles en tensiones superiores a 25 kg (55 lbs)"
+      ],
+      "analysis": "Babolat RPM Blast 1.25 es un ejemplo perfecto de cómo leer un blíster sin importar en qué país compres. En su empaque verás tanto 1.25 mm (la medida métrica habitual en Europa y el Cono Sur) como 17 (el calibre Gauge usado en Norteamérica), además de la longitud expresada en 12 metros y 40 pies. Conocer esta equivalencia evita errores habituales al pedirle al encordador: si buscas exactamente esta cuerda, pedir 1.25 mm o Gauge 17 te garantiza el mismo grosor real.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 17 tennis string"
+    },
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Accesorio universal",
+      "bestFor": "Cualquier jugador que necesite renovar el agarre del puño/mango",
+      "stringOrGearType": "Overgrip o cubregrip adherente de poliuretano",
+      "gaugeOrWeight": "0.60 mm de espesor",
+      "tensionOrSpec": "Compatible con tallas L1–L5 (4 1/8 – 4 5/8)",
+      "priceRange": "18–24 €/$ (pack de 12)",
+      "keySpecs": [
+        "Válido para puños europeos (L2, L3) y americanos (4 1/4, 4 3/8)",
+        "Tacto adherente (tacky) de referencia mundial",
+        "Longitud suficiente para empuñaduras estándar y XL",
+        "Fácil sustitución sin herramientas"
+      ],
+      "pros": [
+        "Mismo producto bajo el mismo nombre en España y toda América",
+        "Tacto cómodo y predecible desde el primer juego",
+        "No altera de forma brusca el grosor del grip"
+      ],
+      "cons": [
+        "Se ensucia rápido con el polvo de ladrillo",
+        "Pierde adherencia con humedad extrema"
+      ],
+      "analysis": "Aunque en unos países lo llamen overgrip, en otros cubregrip o cinta de agarre, el Wilson Pro Overgrip mantiene exactamente las mismas especificaciones en todo el mundo. Su longitud cubre sin problemas tanto mangos L2 (4 1/4) como L4 (4 1/2), permitiendo mantener una referencia constante de tacto si viajas para competir o entrenas en distintas regiones.",
+      "queryES": "Wilson Pro Overgrip 12 pack",
+      "queryUS": "Wilson Pro Overgrip 12 pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Vocabulario de equipamiento y pistas: España frente a Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Si lees reseñas de raquetas en foros españoles, argentinos, mexicanos o chilenos, es fácil encontrarse con términos distintos para describir exactamente el mismo objeto. En España se habla de cordaje, encordar, pista de tierra batida, raquetero y pelotas; en buena parte de Sudamérica se dice encordado, encordar, cancha de polvo de ladrillo o arcilla, bolso o raquetero y bolas o pelotas.",
+        "Algo parecido ocurre con los accesorios: lo que en Madrid o Barcelona llaman muñequera, cinta de plomo o grip de cuero, en otros países puede aparecer como muñequera, lead tape o grip base. Dominar ambos registros te permite comparar análisis, pedir recambios online y entender sin dudas las recomendaciones de cualquier encordador profesional."
+      ],
+      "table": {
+        "caption": "Glosario rápido de equivalencias técnicas en español (España y Latinoamérica)",
+        "headers": [
+          "Concepto técnico",
+          "Término habitual en España",
+          "Término habitual en Latinoamérica"
+        ],
+        "rows": [
+          [
+            "Cuerdas de la raqueta",
+            "Cordaje / Cuerdas",
+            "Encordado / Cuerda"
+          ],
+          [
+            "Superficie naranja",
+            "Tierra batida",
+            "Polvo de ladrillo / Arcilla"
+          ],
+          [
+            "Superficie de cemento/resina",
+            "Pista dura / Pista rápida",
+            "Cancha dura / Cancha rápida"
+          ],
+          [
+            "Bolsa para raquetas",
+            "Raquetero",
+            "Raquetero / Bolso de tenis"
+          ],
+          [
+            "Recubrimiento exterior del mango",
+            "Overgrip",
+            "Overgrip / Cubregrip"
+          ],
+          [
+            "Golpe con efecto hacia delante",
+            "Liftado / Topspin",
+            "Topspin / Con efecto"
+          ],
+          [
+            "Golpe corto que muere tras la red",
+            "Dejada",
+            "Drop shot / Corta"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Cuando viajes a jugar un torneo en otro país, lleva anotada tu tensión en ambas unidades (por ejemplo: 23 kg / 51 lbs) y el calibre en milímetros (1.25 mm) para evitar malentendidos en el taller del club."
+      }
+    },
+    {
+      "heading": "Tabla de conversión de tensiones: kilogramos (kg) vs libras (lbs)",
+      "level": 2,
+      "paragraphs": [
+        "La equivalencia matemática exacta es 1 kilogramo = 2,20462 libras. En la práctica diaria de un taller de encordado se redondea al número entero de libra más cercano, porque las máquinas electrónicas suelen trabajar en saltos de 0,5 kg o de 1 libra.",
+        "Confundir ambas escalas es imposible al encordar (nadie pondría 50 kg porque rompería el marco), pero sí es muy frecuente no saber a qué equivale exactamente una recomendación en libras que viste en un foro estadounidense. Ten a mano estos rangos habituales de club y competición:"
+      ],
+      "bullets": [
+        "20 kg = 44 lbs | 21 kg = 46 lbs (tensión baja: más potencia, confort y salida de bola).",
+        "22 kg = 48.5 lbs | 23 kg = 50.7 lbs (punto medio estándar en co-poliéster moderno).",
+        "24 kg = 53 lbs | 25 kg = 55 lbs (tensión media-alta: más control en multifilamento o tripa).",
+        "26 kg = 57 lbs (tensión alta para máximo control en cordajes muy elásticos)."
+      ]
+    },
+    {
+      "heading": "Calibres de cuerda (milímetros vs Gauge) y tallas de puño (L vs pulgadas)",
+      "level": 2,
+      "paragraphs": [
+        "El sistema Gauge (G) americano funciona a la inversa que los milímetros: cuanto mayor es el número de Gauge, más fina es la cuerda. Así, un Gauge 16 equivale aproximadamente a 1.30 mm, un 16L a 1.25–1.28 mm, un 17 a 1.20–1.25 mm y un 18 a 1.15 mm. Como cada marca interpreta ligeramente el término 16L o 17, lo más fiable siempre es fijarse en la cifra en milímetros impresa en el paquete.",
+        "Con las tallas de puño (grip) pasa algo similar. Europa utiliza la escala L1 a L5, mientras que Estados Unidos y parte de Latinoamérica usan fracciones de pulgada. L2 corresponde a 4 1/4 pulgadas (la talla más popular en mujeres y hombres de mano pequeña-media), L3 equivale a 4 3/8 pulgadas (el estándar masculino más vendido) y L4 a 4 1/2 pulgadas."
+      ]
+    },
+    {
+      "heading": "Cómo pedir tu encordado sin errores en cualquier taller del mundo",
+      "level": 2,
+      "paragraphs": [
+        "Para que tu raqueta salga exactamente igual de la máquina en Madrid, Buenos Aires o Ciudad de México, especifica siempre cuatro datos claros: modelo exacto de cuerda, calibre en milímetros, tensión en la unidad de la máquina del encordador (indicando si quieres diferencia entre verticales y horizontales, por ejemplo 23/22 kg) y si deseas pre-estirado en caso de montar multifilamento o tripa.",
+        "Recordar que las verticales se llaman mains en inglés o principales en algunos talleres, y las horizontales crosses o cruzadas, te ayudará también a leer cualquier etiqueta de híbrido sin confusiones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A cuántas libras equivalen 23 kilos de tensión en una raqueta?",
+      "answer": "23 kilogramos equivalen exactamente a 50,7 libras, por lo que en la práctica cualquier encordador que trabaje en sistema imperial lo redondeará a 51 lbs. Si buscas 22 kg, la equivalencia práctica es 48 o 49 lbs."
+    },
+    {
+      "question": "¿El Gauge 17 siempre mide 1.25 mm?",
+      "answer": "No siempre de forma idéntica: aunque en marcas como Babolat o Wilson el Gauge 17 suele corresponder a 1.25 mm, en otras marcas como Luxilon o Tecnifibre el 1.25 mm se etiqueta como 16L y el 17 equivale a 1.20 mm. Por eso conviene revisar siempre la medida en milímetros."
+    },
+    {
+      "question": "¿Qué diferencia hay entre pista de tierra batida y polvo de ladrillo?",
+      "answer": "Ninguna en el juego: son exactamente la misma superficie de arcilla triturada (generalmente ladrillo molido rojo). En España y Europa se denomina tierra batida, mientras que en Argentina, Uruguay, Chile y gran parte de Sudamérica se llama polvo de ladrillo o arcilla."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "que-es-efecto-snapback-cordaje-tenis",
+    "que-tension-cordaje-usar-tenis-kg-libras"
+  ],
+  "wordCount": 1296,
+  "readTime": "7 min de lectura"
+}

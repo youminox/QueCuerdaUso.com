@@ -1,0 +1,197 @@
+{
+  "id": 183,
+  "slug": "pelotas-entrenamiento-canasto-vs-competicion-itf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Pelotas de entrenamiento (canasto) vs pelotas homologadas ITF de torneo",
+  "metaDescription": "Diferencias en consistencia de bote, grosor de caucho y coste por unidad para elegir bien según entrenes saques o juegues ligas.",
+  "primaryKeyword": "pelotas tenis entrenamiento vs competicion itf",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Head Trainer Pressureless",
+    "Dunlop Fort All Court",
+    "Tourna Ballport Deluxe 80"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Comparativa técnica de pelotas",
+    "recommendedTension": "Presurizadas ~14 PSI vs Sin presión",
+    "gaugeOrWeight": "56,0–59,4 g (estándar ITF)",
+    "playerLevel": "Todos los niveles y entrenadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pelotas homologadas ITF llevan gas presurizado (~14 PSI) y ofrecen un bote vivo y uniforme para partidos, aunque pierden presión en pocas semanas tras abrir el tubo. Las de entrenamiento o canasto suelen ser sin presión (pressureless), con caucho más grueso: duran meses sin deshincharse, pero resultan más pesadas y duras al impacto, ideales para máquinas lanzapelotas y cestos de saque.",
+  "products": [
+    {
+      "name": "Head Trainer Pressureless",
+      "badge": "Estándar de canasto",
+      "bestFor": "Sesiones largas de saque, lanzapelotas y escuelas que priorizan durabilidad",
+      "stringOrGearType": "Pelota sin presión interna (núcleo de caucho grueso)",
+      "gaugeOrWeight": "Cubo o bolsa de 60–72 unidades",
+      "tensionOrSpec": "Bote mecánico constante sin pérdida de gas",
+      "priceRange": "75–95 € / $79–99 USD (pack 60 uds.)",
+      "keySpecs": [
+        "No pierde presión aunque pase meses almacenada",
+        "Fieltro resistente pensado para fricción continua",
+        "Compatible con tolvas de máquinas lanzapelotas",
+        "Coste por sesión muy inferior al de los botes presurizados"
+      ],
+      "pros": [
+        "Siempre lista para entrenar sin depender de presurizadores",
+        "Aguanta cientos de impactos hasta que se pela el fieltro",
+        "Bote predecible entre todas las unidades del cesto"
+      ],
+      "cons": [
+        "Tacto más seco y pesado que una pelota de torneo",
+        "No recomendable si sufres epicondilitis aguda"
+      ],
+      "analysis": "La Head Trainer Pressureless resuelve el problema principal del cesto de entrenamiento: abrir 18 botes presurizados y descubrir un mes después que la mitad han perdido el gas. Al obtener su rebote exclusivamente de la elasticidad de una pared de caucho más gruesa, mantiene la misma altura de bote durante meses en el maletero o en la tolva de una máquina lanzapelotas. Eso sí, conviene alternarla con pelotas presurizadas antes de competir para no acostumbrar el timing al impacto ligeramente más pesado.",
+      "queryES": "Head Trainer pelotas tenis sin presion cubo",
+      "queryUS": "Head Trainer pressureless tennis balls"
+    },
+    {
+      "name": "Dunlop Fort All Court",
+      "badge": "Referencia homologada ITF",
+      "bestFor": "Partidos de liga, torneos sociales y entrenamientos de ritmo real",
+      "stringOrGearType": "Pelota presurizada homologada ITF con núcleo HD Core",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas · Cajón de 18 botes",
+      "tensionOrSpec": "Presión interna estándar ~14 PSI",
+      "priceRange": "7–9 € bote / $6–8 USD · 110–135 € cajón",
+      "keySpecs": [
+        "Homologación ITF oficial para competición",
+        "Fieltro HD Pro Cloth de alta visibilidad",
+        "Núcleo presurizado con rebote vivo y nítido",
+        "Comportamiento equilibrado en tierra batida y pista dura"
+      ],
+      "pros": [
+        "Sensación clásica y confortable en el impacto con el cordaje",
+        "Bote muy consistente durante los primeros 2 o 3 sets",
+        "Excelente relación entre control y velocidad en pista rápida"
+      ],
+      "cons": [
+        "Pierde presión progresivamente a los 10–14 días de abrir el bote",
+        "Más cara si la usas para llenar un canasto de 80 bolas"
+      ],
+      "analysis": "La Dunlop Fort All Court representa el estándar de competición que la mayoría de jugadores de club reconoce al instante. Frente a una pelota de entrenamiento sin presión, ofrece una deformación más progresiva sobre el encordado, mayor sensación de control en dejadas y voleas, y menor vibración transmitida al codo. Para quienes juegan ligas semanales, la estrategia más rentable es comprar por cajones de 18 botes y reutilizar las pelotas de partido en el cesto de saque durante las dos semanas siguientes.",
+      "queryES": "Dunlop Fort All Court pelotas tenis",
+      "queryUS": "Dunlop Fort All Court tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia física entre pelota presurizada ITF y pelota sin presión",
+      "level": 2,
+      "paragraphs": [
+        "Una pelota homologada por la ITF para torneos está rellena de aire o nitrógeno comprimido a unos 14 PSI por encima de la presión atmosférica. Ese gas interno es el responsable de cerca del 60 % de su capacidad de rebote, permitiendo utilizar una carcasa de caucho relativamente fina y ligera. Al golpear, la pelota se comprime con suavidad sobre las cuerdas y sale despedida con un sonido limpio y vivo.",
+        "En cambio, la mayoría de pelotas específicas de canasto (pressureless) carecen de gas comprimido en su interior. Para alcanzar la altura de bote reglamentaria —entre 135 y 147 cm al soltarla desde 254 cm sobre hormigón—, el fabricante engrosa la pared de caucho. Eso hace que no se deshinchen nunca, pero incrementa la rigidez inicial del impacto hasta que el fieltro se ablanda tras varias sesiones."
+      ],
+      "bullets": [
+        "Presurizada ITF: tacto blando, máxima velocidad inicial y vida útil limitada por fuga de gas.",
+        "Sin presión (canasto): bote inmune al paso del tiempo, mayor durabilidad de caucho y tacto más firme.",
+        "Presurizada de entrenamiento (cajón club): igual construcción que la de torneo pero con fieltro algo más económico."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si entrenas con pelotas sin presión nuevas usando un co-poliéster rígido a más de 24 kg, notarás el impacto mucho más seco en el brazo. Baja 1 o 1,5 kg la tensión si haces sesiones frecuentes de lanzapelotas."
+      }
+    },
+    {
+      "heading": "Comparativa de bote, confort en el brazo y coste por sesión",
+      "level": 2,
+      "paragraphs": [
+        "Elegir mal el tipo de pelota suele traducirse en frustración o gasto innecesario. Quien llena un carro de 75 pelotas con botes presurizados de gama alta y solo entrena los fines de semana descubre que a las tres semanas las bolas apenas botan a la altura de la cintura. Por el contrario, jugar un partido amistoso serio con pelotas sin presión recién sacadas de la bolsa altera las referencias de profundidad y cansa más la muñeca.",
+        "La siguiente tabla resume las diferencias prácticas que encontrarás en pista al comparar ambos formatos según su uso habitual:"
+      ],
+      "table": {
+        "caption": "Pelotas de canasto (sin presión) vs homologadas ITF de competición",
+        "headers": [
+          "Criterio técnico",
+          "Entrenamiento / Canasto (Sin presión)",
+          "Competición ITF (Presurizadas)"
+        ],
+        "rows": [
+          [
+            "Fuente del rebote",
+            "Grosor y elasticidad del caucho",
+            "Gas comprimido (~14 PSI) + caucho fino"
+          ],
+          [
+            "Duración del bote",
+            "6 a 12 meses (hasta pelar el fieltro)",
+            "3 a 6 partidos (o semanas sin presurizador)"
+          ],
+          [
+            "Sensación de impacto",
+            "Más pesada y firme al principio",
+            "Viva, elástica y más amable con el codo"
+          ],
+          [
+            "Uso en lanzapelotas",
+            "Óptima (no aplasta la tolva ni pierde bote)",
+            "Regular (obliga a usar presurizador continuo)"
+          ],
+          [
+            "Coste por 60 unidades",
+            "75–95 € (inversión única anual)",
+            "110–145 € cada pocas semanas si se degradan"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué ocurre con el fieltro en tierra batida frente a pista dura",
+      "level": 2,
+      "paragraphs": [
+        "En pista dura de resina acrílica o cemento poroso, la abrasión sobre la felpa es constante y una pelota de canasto sin presión acaba perdiendo pelo antes de que su caucho falle. Cuando el fieltro desaparece por completo, la pelota vuela demasiado rápido, patina en las cuerdas y deja de agarrar el efecto liftado, aunque siga botando alto.",
+        "En tierra batida o polvo de ladrillo, la humedad y la arcilla fina apelmazan la felpa, haciendo que la pelota gane peso durante la sesión. Las pelotas homologadas ITF específicas para clay llevan tratamientos que repelen ligeramente la humedad y evitan que el fieltro se abra en exceso. Si entrenas en tierra batida, sacude y seca tus pelotas de canasto después de cada jornada para que no se endurezcan."
+      ]
+    },
+    {
+      "heading": "Cómo combinar ambos tipos para gastar menos sin perder sensaciones",
+      "level": 2,
+      "paragraphs": [
+        "La fórmula más eficiente para el jugador habitual consiste en separar estrictamente el material de partido del material de volumen. Reserva siempre botes presurizados homologados ITF para los encuentros de liga, torneos y partidos de entrenamiento con marcador. Si utilizas un presurizador manual de rosca con bomba al terminar cada partido, podrás estirar esas mismas pelotas hasta 10 o 12 sets con un bote muy digno.",
+        "Cuando esas pelotas de partido pierdan fieltro o bajen de presión tras varias semanas, pásalas al cesto de saques si todavía botan bien, o bien mantén un canasto dedicado de pelotas sin presión exclusivamente para la máquina lanzapelotas y los ejercicios de pies. De este modo nunca mezclas bolas muertas con bolas nuevas en el mismo cesto."
+      ],
+      "bullets": [
+        "No mezcles pelotas presurizadas gastadas con pelotas sin presión en la misma tolva: cambia la altura de golpeo en cada bola.",
+        "Guarda el cesto en interior; el frío extremo endurece el caucho de las pelotas sin presión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las pelotas sin presión son malas para el codo de tenista?",
+      "answer": "Pueden resultar más exigentes si sufres epicondilitis previa o si son pelotas muy económicas de caucho duro. Como tienen paredes más gruesas y menos deformación elástica inicial, transmiten algo más de vibración al marco. Si tienes molestias, prioriza pelotas presurizadas frescas conservadas en presurizador."
+    },
+    {
+      "question": "¿Cuánto duran unas pelotas de competición ITF una vez abierto el bote?",
+      "answer": "Sin presurizador, la presión interna empieza a escapar desde el primer minuto y en dos o tres semanas pierden gran parte de su viveza, aunque no hayan tocado la pista. Jugando, su rendimiento óptimo dura entre 2 y 4 partidos exigentes antes de que el fieltro se desgaste o el bote baje."
+    },
+    {
+      "question": "¿Qué pelotas funcionan mejor en una máquina lanzapelotas?",
+      "answer": "Las pelotas sin presión de calidad (como Head Trainer o Tretorn Micro X) son la opción más práctica porque mantienen un diámetro y bote homogéneos durante meses, evitando atascos en los rodillos de lanzamiento y ahorrando el trabajo de presurizar 70 bolas cada semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "head-tour-xt-pelotas-analisis",
+    "wilson-us-open-pelotas-analisis",
+    "dunlop-fort-all-court-analisis"
+  ],
+  "wordCount": 1397,
+  "readTime": "7 min de lectura"
+}

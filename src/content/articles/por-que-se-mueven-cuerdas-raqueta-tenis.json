@@ -1,0 +1,193 @@
+{
+  "id": 149,
+  "slug": "por-que-se-mueven-cuerdas-raqueta-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Por qué se mueven las cuerdas de tu raqueta y cuándo toca reencordar",
+  "metaDescription": "Diferencia entre el desplazamiento normal del nylon/multifilamento y el bloqueo por muescas (notching) cuando un poliéster ha perdido elasticidad.",
+  "primaryKeyword": "por que se mueven las cuerdas raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat RPM Blast 1.25",
+    "Head Velocity MLT 1.30",
+    "Wilson Revolve 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Fricción, snap-back y notching",
+    "recommendedTension": "20–24 kg (44–53 lbs)",
+    "gaugeOrWeight": "1.25 mm (17) / 1.30 mm (16)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cuerdas se mueven porque la pelota las empuja lateralmente durante el impacto (especialmente en golpes con efecto). En cordajes de nailon o multifilamento es normal que se queden torcidas por mayor fricción superficial. En cambio, si usas un poliéster y las cuerdas dejan de volver a su sitio (fallo del snap-back), significa que se han creado muescas (notching) y el cordaje ha muerto: toca reencordar.",
+  "products": [
+    {
+      "name": "Wilson Revolve 1.25",
+      "badge": "Snap-back ultra rápido",
+      "bestFor": "Jugadores que buscan que las cuerdas vuelvan siempre a su sitio y generen mucho efecto",
+      "stringOrGearType": "Monofilamento co-poliéster redondo con aditivo de baja fricción UHMW",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "11–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Sección redonda con recubrimiento de ultra baja fricción",
+        "Retorno elástico (snap-back) sobresaliente entre impactos",
+        "Resistencia elevada a la formación temprana de muescas",
+        "Tacto intermedio ni demasiado rígido ni gomoso"
+      ],
+      "pros": [
+        "Cuerdas prácticamente alineadas tras cada peloteo durante más horas",
+        "Excelente generación de topspin sin castigar tanto el brazo como un perfil afilado",
+        "Gran control direccional en golpes rápidos"
+      ],
+      "cons": [
+        "Como todo poliéster, pierde elasticidad tras 12–15 horas intensas",
+        "Menor mordida directa que un poliéster hexagonal en bolas lentas"
+      ],
+      "analysis": "El Wilson Revolve 1.25 fue diseñado específicamente para maximizar el efecto snap-back: la capacidad de las cuerdas verticales de deslizarse lateralmente al golpear la pelota y regresar al instante a su posición original, impartiendo rotación adicional. Gracias a su superficie lisa de baja fricción, tarda mucho más tiempo en quedar bloqueado por muescas en los cruces que los poliésteres rugosos o texturizados, siendo ideal para quienes odian recolocar las cuerdas entre puntos.",
+      "queryES": "Wilson Revolve 1.25 cordaje tenis",
+      "queryUS": "Wilson Revolve 1.25 tennis string"
+    },
+    {
+      "name": "Babolat RPM Blast 1.25",
+      "badge": "Referencia en mordida y efecto",
+      "bestFor": "Jugadores agresivos con swing rápido que priorizan máximo topspin y control",
+      "stringOrGearType": "Monofilamento co-poliéster octogonal con recubrimiento de silicona",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "15–19 €/$ (set 12 m)",
+      "keySpecs": [
+        "Perfil octogonal de 8 caras que muerde la pelota",
+        "Capa exterior de silicona reticulada para facilitar el deslizamiento inicial",
+        "Gran estabilidad y control para golpes de alta potencia",
+        "Calibre 1.25 mm equilibrado para aros 98 y 100"
+      ],
+      "pros": [
+        "Mordida brutal y trayectoria parabólica segura en tierra batida",
+        "Se mantiene muy recto durante las primeras 6–8 horas de juego",
+        "Respuesta firme y predecible en golpes potentes"
+      ],
+      "cons": [
+        "Cuando se gasta la silicona y aparecen muescas, se bloquea y se vuelve rígido",
+        "Requiere reencordar cada 10–15 horas para no sobrecargar el brazo"
+      ],
+      "analysis": "El Babolat RPM Blast 1.25 ilustra perfectamente el ciclo de vida de un poliéster de competición. Durante las primeras horas, su baño de silicona permite que las ocho aristas agarren la pelota y las cuerdas regresen limpiamente a su sitio. Sin embargo, cuando esa capa se desgasta por el roce y las aristas excavan muescas en las horizontales, el RPM Blast empieza a quedarse torcido tras los intercambios. Esa es la señal inequívoca de que ha perdido su elasticidad y necesita pasar por la máquina de encordar.",
+      "queryES": "Babolat RPM Blast 1.25 cordaje tenis",
+      "queryUS": "Babolat RPM Blast 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La física del movimiento: fricción entre cuerdas y el efecto snap-back",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que impactas una pelota con algo de efecto liftado o cortado, las cuerdas verticales (mains) se desplazan lateralmente varios milímetros sobre las horizontales (crosses) por la fuerza de cizallamiento de la pelota. En un mundo ideal de baja fricción, en cuanto la pelota abandona el encordado, la tensión de la cuerda vertical la hace regresar de golpe a su posición recta original. A ese látigo de retorno se le llama snap-back, y es el responsable principal de generar topspin moderno.",
+        "Cuando una cuerda se queda visiblemente movida y torcida después del punto, significa que la fricción entre la cuerda vertical y la horizontal ha superado a la fuerza de retorno elástico de la cuerda. Es decir, la cuerda se ha quedado atascada fuera de su sitio."
+      ],
+      "callout": {
+        "label": "Dato clave de encordador",
+        "text": "Un poliéster nuevo casi nunca se queda torcido porque es rígido, resbaladizo y tiene mucho retorno. Si tu poliéster empieza a quedarse cruzado y fuera de sitio entre puntos, no es normal: es el aviso de que está muerto."
+      }
+    },
+    {
+      "heading": "Por qué el nailon se mueve desde el primer día y el poliéster no",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental distinguir entre materiales antes de alarmarse. Si juegas con tripa sintética (Synthetic Gut), multifilamento o tripa natural, es completamente normal que las cuerdas se muevan y tengas que recolocarlas con los dedos después de cada peloteo intenso. Estos cordajes tienen una superficie más blanda y con mayor coeficiente de fricción, por lo que no deslizan con la misma facilidad que un poliéster recubierto.",
+        "En un multifilamento, mover y enderezar las cuerdas entre puntos no indica que esté roto o inservible; simplemente forma parte de su comportamiento mecánico hasta que las fibras se deshilachan o se parten. En cambio, en un monofilamento de poliéster, quedarse bloqueado fuera de sitio es sinónimo de pérdida de tensión y desgaste."
+      ],
+      "table": {
+        "caption": "Diagnóstico según el tipo de cordaje cuando las cuerdas se quedan movidas",
+        "headers": [
+          "Tipo de cordaje",
+          "¿Es normal que se mueva?",
+          "Causa principal",
+          "¿Cuándo toca reencordar?"
+        ],
+        "rows": [
+          [
+            "Poliéster / Co-poliéster",
+            "No (debe volver solo)",
+            "Pérdida de tensión + muescas (notching)",
+            "En cuanto se queda trabado o tras 12–15 h"
+          ],
+          [
+            "Multifilamento",
+            "Sí, desde las primeras horas",
+            "Mayor fricción de la resina PU",
+            "Cuando se deshilacha mucho o pierde control"
+          ],
+          [
+            "Tripa sintética (Synthetic Gut)",
+            "Sí, es habitual",
+            "Envoltura blanda y menor retorno",
+            "Al perder tensión notable o antes de partir"
+          ],
+          [
+            "Híbrido (Poli + Multi)",
+            "Poco al inicio, más luego",
+            "El poliéster excava muescas en el multi",
+            "Cuando las muescas frenan el snap-back"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El bloqueo por muescas (notching) y el riesgo para el brazo",
+      "level": 2,
+      "paragraphs": [
+        "Si separas con los dedos una cuerda vertical de una horizontal en un cordaje con varias horas de uso, verás pequeñas hendiduras o escalones en la zona de cruce. Ese fenómeno se conoce como notching (formación de muescas). Al principio son microscópicas, pero tras 10 o 15 horas de juego, la cuerda vertical queda literalmente encajada dentro del surco que ha cavado en la horizontal.",
+        "Cuando esto ocurre en un poliéster, el cordaje pierde su capacidad de absorber vibraciones y de deslizarse. La cama de cuerdas se vuelve rígida como una tabla, el control disminuye porque la pelota sale de forma errática y toda la energía del impacto que antes absorbía la elasticidad de la cuerda pasa directamente a tu muñeca y a tu codo. Jugar con un poliéster bloqueado y sin vida es una de las causas más frecuentes de epicondilitis en jugadores de club."
+      ],
+      "bullets": [
+        "Revisa el centro del dulce cada 3–4 partidos separando ligeramente dos cuerdas con los dedos.",
+        "Si las muescas superan un tercio del grosor de la cuerda, programa el reencordado.",
+        "Si llevas más de 20 horas con el mismo poliéster sin romperlo, córtalo aunque parezca entero."
+      ]
+    },
+    {
+      "heading": "Cómo reducir el desplazamiento molesto de las cuerdas",
+      "level": 2,
+      "paragraphs": [
+        "Si juegas con multifilamento o Synthetic Gut y te molesta tener que alinear las cuerdas tras cada punto, puedes optar por modelos con recubrimiento de baja fricción (como Head Velocity MLT) o subir ligeramente la tensión en 1 kg para compactar la cama de cuerdas. Otra solución clásica es colocar pequeños protectores de teflón (string savers) en las intersecciones centrales.",
+        "Si prefieres el rendimiento del poliéster pero quieres que el efecto snap-back dure más semanas, evita los cordajes con aristas muy agresivas o rugosos que se autodestruyen rápido en los cruces, y apuesta por un co-poliéster redondo de baja fricción en calibre 1.25 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo recolocar las cuerdas con la mano entre puntos?",
+      "answer": "Al contrario, es un buen hábito si usas nylon, multifilamento o tripa natural. Mantener las cuerdas alineadas garantiza una respuesta uniforme en el siguiente golpe y evita que la fricción se concentre siempre en un mismo punto mal apoyado."
+    },
+    {
+      "question": "¿Por qué se me mueven más las cuerdas centrales que las de los lados?",
+      "answer": "Porque la gran mayoría de tus golpes impactan en el centro del punto dulce, que es donde las cuerdas soportan mayor deflexión y rozamiento. Además, las cuerdas centrales son más largas y flexan más que las laterales."
+    },
+    {
+      "question": "¿Poner un protector (string saver) sirve para un poliéster muerto?",
+      "answer": "No. Los string savers sirven para reducir la fricción en tripa natural o multifilamentos caros y alargar su vida antes de que rompan. Si un poliéster ya ha perdido su elasticidad y tensión, ponerle protectores no le devolverá la vida ni protegerá tu codo."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "signum-pro-poly-plasma-analisis",
+    "cordajes-monofilamento-poliester-guia-compra",
+    "diferencias-calibres-cordaje-tenis-mm-gauge"
+  ],
+  "wordCount": 1362,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,195 @@
+{
+  "id": 96,
+  "slug": "sirve-realmente-antivibrador-tenis-codo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "¿Sirve realmente el antivibrador de tenis para evitar el codo de tenista?",
+  "metaDescription": "La verdad física basada en estudios de vibración: qué frecuencias de sonido filtra el antivibrador y por qué NO sustituye a un cordaje cómodo.",
+  "primaryKeyword": "sirve antivibrador raqueta tenis codo",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Custom Damp",
+    "Wilson Pro Feel Dampener",
+    "Tecnifibre X-One Biphase 1.30"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Física y confort del brazo",
+    "recommendedTension": "No altera la tensión",
+    "gaugeOrWeight": "2–4 gramos",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, un antivibrador de tenis no previene ni cura el codo de tenista (epicondilitis). Los estudios de biomecánica demuestran que estas pequeñas piezas de silicona solo amortiguan las vibraciones agudas de alta frecuencia (el sonido metálico \"ping\" de las cuerdas por encima de 500 Hz), pero no reducen el choque inicial ni las vibraciones de baja frecuencia del marco (100–200 Hz) que viajan hacia el tendón.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Solución real para el codo",
+      "bestFor": "Jugadores con epicondilitis o sensibilidad articular que necesitan reducir el impacto real",
+      "stringOrGearType": "Multifilamento de fibras de poliamida y poliuretano",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "22–24 kg (48–53 lbs)",
+      "priceRange": "17–21 €/$ (set 12 m)",
+      "keySpecs": [
+        "Absorbe el choque estructural desde el primer milisegundo de contacto",
+        "Elasticidad cercana a la tripa natural con gran confort",
+        "Reduce drásticamente la transmisión de vibraciones al antebrazo"
+      ],
+      "pros": [
+        "Alivio real y medible para el epicóndilo frente a cualquier poliéster",
+        "Excelente salida de bola y tacto nítido",
+        "No requiere bajar la tensión a extremos incontrolables"
+      ],
+      "cons": [
+        "Precio superior al de un poliéster estándar y menor duración en pegadores extremos"
+      ],
+      "analysis": "Si te preocupa el codo de tenista, invertir en un multifilamento de referencia como el Tecnifibre X-One Biphase 1.30 tiene un impacto biomecánico infinitamente mayor que cualquier accesorio de goma. Sus fibras elásticas disipan la energía del choque antes de que llegue al marco y al mango.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje tenis",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    },
+    {
+      "name": "Babolat Custom Damp",
+      "badge": "Antivibrador para confort acústico",
+      "bestFor": "Jugadores sanos que prefieren un sonido más seco y amortiguado al golpear",
+      "stringOrGearType": "Antivibrador de silicona con inserto metálico opcional",
+      "gaugeOrWeight": "3–4 g aprox.",
+      "tensionOrSpec": "Instalación bajo la última cuerda horizontal",
+      "priceRange": "7–10 €/$ (pack de 2)",
+      "keySpecs": [
+        "Elimina el timbre metálico agudo de las cuerdas tras el impacto",
+        "Incluye cápsula extraíble para ajustar el grado de amortiguación acústica",
+        "Fijación segura entre las dos cuerdas centrales"
+      ],
+      "pros": [
+        "Mejora la sensación auditiva y psicológica del golpe",
+        "No se suelta con facilidad en golpes descentrados",
+        "Muy fácil de colocar y quitar"
+      ],
+      "cons": [
+        "No protege los tendones ni sustituye un cambio de cordaje o técnica"
+      ],
+      "analysis": "Aunque no evite lesiones, el Babolat Custom Damp cumple perfectamente su función real: silenciar el zumbido agudo del encordado para ofrecer un sonido más compacto y agradable. Si te gusta jugar sin ese \"ping\" en la cabeza, es uno de los diseños más fiables que existen.",
+      "queryES": "Babolat Custom Damp antivibrador tenis",
+      "queryUS": "Babolat Custom Damp tennis dampener"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué filtra exactamente un antivibrador (y qué pasa directo a tu codo)",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué el antivibrador tiene tan buena fama pero tan poco efecto médico, hay que separar dos fenómenos físicos que ocurren en los primeros milisegundos tras golpear la pelota. El primero es la vibración de alta frecuencia de las cuerdas (generalmente por encima de 500–600 Hz), que es la responsable del sonido agudo tipo campana que escuchas cuando el tamiz vibra en el aire.",
+        "El segundo fenómeno es el choque de impacto y la flexión estructural del marco (frecuencias bajas, entre 100 y 200 Hz). Esas ondas de baja frecuencia son las que sacuden el puño y generan microtraumatismos en los tendones extensores del antebrazo. Un trozo de silicona de 3 gramos apoyado en dos cuerdas no tiene masa suficiente para frenar la flexión del marco de grafito."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa: qué reduce de verdad la carga en el codo de tenista",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparece una molestia en la cara externa del codo, muchos jugadores compran un antivibrador más grande o una banda de compresión y siguen jugando con el mismo poliéster viejo a 25 kilos. Eso apenas maquilla el problema.",
+        "En esta tabla comparamos el impacto real que tienen distintas medidas de equipamiento sobre la carga que recibe el epicóndilo."
+      ],
+      "table": {
+        "caption": "Eficacia real frente al codo de tenista: antivibrador vs cambios estructurales",
+        "headers": [
+          "Medida aplicada",
+          "Efecto sobre sonido de cuerdas",
+          "Efecto real sobre choque en el codo",
+          "Prioridad recomendada"
+        ],
+        "rows": [
+          [
+            "Poner antivibrador de silicona",
+            "Alto (elimina el \"ping\")",
+            "Nulo o despreciable",
+            "Opcional (solo preferencia acústica)"
+          ],
+          [
+            "Cambiar poliéster por multifilamento",
+            "Medio-alto (sonido más apagado)",
+            "Muy alto (reduce el pico de impacto)",
+            "Prioridad #1"
+          ],
+          [
+            "Bajar tensión 2–3 kg",
+            "Medio",
+            "Alto (mayor tiempo de contacto)",
+            "Prioridad #2"
+          ],
+          [
+            "Ajustar talla de puño y overgrip nuevo",
+            "Nulo",
+            "Alto (evita apretar en exceso)",
+            "Prioridad #2"
+          ],
+          [
+            "Pasar a raqueta de menor rigidez (<63 RA)",
+            "Medio",
+            "Muy alto (menos flexión brusca)",
+            "Prioridad #3 (si el marco es muy rígido)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si notas el codo cargado después de jugar, no busques un antivibrador tipo \"gusano\" más largo: corta tu poliéster si lleva más de 15–20 horas en la raqueta y monta un multifilamento de 1.30 mm."
+      }
+    },
+    {
+      "heading": "Por qué tantos profesionales juegan con (o sin) antivibrador",
+      "level": 2,
+      "paragraphs": [
+        "Si ves un torneo ATP o WTA, notarás que aproximadamente la mitad del circuito lleva antivibrador y la otra mitad —incluidos jugadores con golpes potentísimos como Roger Federer históricamente o Carlos Alcaraz en ciertas etapas— juega sin nada. Ninguno de los dos grupos se lesiona más o menos por llevar esa goma.",
+        "La razón por la que muchos tenistas lo usan es puramente sensorial: el cerebro asocia un sonido seco y compacto con un golpe limpio y controlado, mientras que el timbre agudo de algunas raquetas huecas sin antivibrador resulta molesto o da sensación de golpe \"hueco\". Si te ayuda a sentirte más cómodo auditivamente, úsalo sin problema, pero sabiendo que no es un seguro médico."
+      ]
+    },
+    {
+      "heading": "Dónde colocarlo legalmente y qué revisar si ya tienes molestias",
+      "level": 2,
+      "paragraphs": [
+        "Según el reglamento de la ITF, el antivibrador debe colocarse siempre fuera del patrón de cuerdas cruzadas: es decir, por debajo de la última cuerda horizontal inferior (lo más habitual) o por encima de la primera superior, sin quedar en medio del cruce de verticales y horizontales donde impacta la bola.",
+        "Si ya tienes dolor en el codo, revisa en orden tres cosas antes de volver a la pista: primero, la antigüedad y el material de tu cordaje; segundo, que el puño no sea demasiado fino y tenga un overgrip adherente para no apretar de más; y tercero, que tu revés a una mano o derecha no lleguen tarde impactando detrás del cuerpo."
+      ],
+      "bullets": [
+        "Nunca coloques el antivibrador dentro de la zona de cruce de las cuerdas (es antirreglamentario en torneos).",
+        "Los modelos tipo botón son ligeros (2–3 g) y no alteran el balance; los largos de silicona suman 4–5 g en la cabeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un antivibrador largo tipo gusano protege más el codo que uno de botón?",
+      "answer": "No. Aunque cubre más cuerdas y apaga todavía más el sonido del encordado, sigue filtrando únicamente las vibraciones de alta frecuencia de las cuerdas y no frena el choque estructural que llega al antebrazo."
+    },
+    {
+      "question": "¿Cambiar a un antivibrador altera la potencia o el control de la raqueta?",
+      "answer": "En la práctica no altera el rendimiento de las cuerdas ni la tensión. Un modelo pesado (5 g) añade una cantidad mínima de peso en la zona baja del aro, pero el cambio en el comportamiento de la pelota es prácticamente imperceptible."
+    },
+    {
+      "question": "¿Qué debo hacer primero si empiezo a notar epicondilitis?",
+      "answer": "Descansa hasta bajar la inflamación, consulta con un fisioterapeuta para revisar la técnica y sustituye el cordaje de poliéster por un multifilamento elástico (o baja la tensión al menos 2–3 kg) antes de retomar los partidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "cuanto-engorda-overgrip-como-agrandar-puno",
+    "diferencia-grip-base-y-overgrip-tenis",
+    "wilson-pro-overgrip-analisis-opiniones"
+  ],
+  "wordCount": 1167,
+  "readTime": "6 min de lectura"
+}

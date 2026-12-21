@@ -1,0 +1,188 @@
+{
+  "id": 273,
+  "slug": "raquetas-alargadas-plus-275-pulgadas-ventajas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Raquetas alargadas (Plus / 27,5 pulgadas): más alcance o más fatiga",
+  "metaDescription": "Ventajas reales en velocidad de saque y alcance lateral frente al aumento de swingweight y exigencia en devoluciones rápidas.",
+  "primaryKeyword": "raquetas tenis alargadas plus 27.5 pulgadas",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Pure Drive Plus",
+    "Yonex EZONE 100",
+    "Head Speed MP"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Longitud de raqueta estándar vs Plus",
+    "recommendedTension": "22–25 kg (48–55 lbs)",
+    "gaugeOrWeight": "27,5 in (69,8 cm) vs 27,0 in (68,5 cm)",
+    "playerLevel": "Intermedio avanzado a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Las raquetas alargadas (Plus o XL, de 27,5 pulgadas / 69,8 cm frente a las 27 pulgadas estándar) ofrecen un aumento real de palanca: generan entre un 3 % y un 6 % más de potencia en el saque, amplían el alcance en bolas abiertas y dan más espacio al revés a dos manos. Sin embargo, ese centímetro extra eleva el swingweight entre 12 y 18 puntos, reduciendo la maniobrabilidad en restos rápidos, voleas reflejas y partidos largos.",
+  "products": [
+    {
+      "name": "Babolat Pure Drive Plus",
+      "badge": "Referencia Plus del mercado",
+      "bestFor": "Sacadores agresivos y jugadores de fondo con revés a dos manos que buscan máxima palanca",
+      "stringOrGearType": "Raqueta de potencia alargada (27,5 pulgadas / 698 mm)",
+      "gaugeOrWeight": "300 g sin encordar · 100 in² · 27,5 in",
+      "tensionOrSpec": "23–26 kg (50–57 lbs) · 16x19",
+      "priceRange": "215–265 € / $249–269 USD",
+      "keySpecs": [
+        "Longitud extendida de 27,5 pulgadas (1,3 cm más que el modelo estándar)",
+        "Swingweight elevado (~330+ encordada) con enorme peso de bola",
+        "Aro de 100 in² y perfil rígido para máxima salida de servicio",
+        "Mango cómodo para colocar ambas manos en el revés"
+      ],
+      "pros": [
+        "Saques planos y liftados claramente más pesados y con mejor ángulo",
+        "Gran penetración desde el fondo de la pista sin perder profundidad",
+        "Alcance extra muy útil en pasings a la carrera y bolas altas"
+      ],
+      "cons": [
+        "Más lenta de mover en devoluciones contra primeros saques rápidos",
+        "Mayor exigencia para el hombro y la muñeca si llegas tarde al impacto"
+      ],
+      "analysis": "La Babolat Pure Drive Plus es el modelo que ha popularizado el formato de 27,5 pulgadas entre jugadores de club y circuito profesional. Aunque en la báscula pesa exactamente los mismos 300 gramos sin encordar que la Pure Drive estándar, al alejar el aro 1,3 centímetros de la mano la sensación de inercia cambia por completo. En el servicio permite golpear desde un punto más alto y abrir ángulos imposibles; a cambio, exige anticipar mejor la preparación en restos rápidos.",
+      "queryES": "Babolat Pure Drive Plus raqueta",
+      "queryUS": "Babolat Pure Drive Plus tennis racket"
+    },
+    {
+      "name": "Yonex EZONE 100",
+      "badge": "Alternativa estándar 27\" ágil",
+      "bestFor": "Jugadores que quieren potencia moderna y punto dulce amplio sin el extra de fatiga de una Plus",
+      "stringOrGearType": "Raqueta de potencia y confort en longitud estándar (27 in)",
+      "gaugeOrWeight": "300 g sin encordar · 100 in² · 27,0 in",
+      "tensionOrSpec": "21–25 kg (46–55 lbs) · 16x19",
+      "priceRange": "215–260 € / $249–269 USD",
+      "keySpecs": [
+        "Longitud estándar de 68,5 cm (27 pulgadas) para máxima agilidad",
+        "Cabeza isométrica que amplía el punto dulce sin alargar el marco",
+        "Swingweight más contenido (~318 encordada) fácil de acelerar en red",
+        "Gran estabilidad y sensación suave en impactos descentrados"
+      ],
+      "pros": [
+        "Mucho más rápida de preparar en restos bloqueados y voleas de reflejo",
+        "Menor fatiga en el brazo en partidos a tres sets",
+        "Excelente compromiso entre potencia fácil y control direccional"
+      ],
+      "cons": [
+        "Un punto menos de palanca bruta en el primer servicio que una 27,5\"",
+        "Mango ligeramente más corto para manos muy grandes en revés a dos manos"
+      ],
+      "analysis": "Comparar una versión Plus con la Yonex EZONE 100 de longitud estándar ayuda a entender qué ganas y qué sacrificas. La EZONE 100 mantiene un swingweight ágil que facilita acelerar la cabeza ante bolas rápidas y defender en la red con soltura, ofreciendo ya de por sí una gran potencia gracias a su diseño isométrico. Solo si tu juego gira alrededor del saque dominante y golpes pesados desde el fondo te compensará dar el salto a 27,5 pulgadas.",
+      "queryES": "Yonex EZONE 100 raqueta tenis",
+      "queryUS": "Yonex EZONE 100 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué cambia físicamente al pasar de 27 a 27,5 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Media pulgada —apenas 1,27 centímetros— parece insignificante en una cinta métrica, pero en física rotacional tiene un impacto enorme. Al alargar la raqueta manteniendo el mismo peso estático de 300 gramos, la masa de la cabeza queda más alejada del eje de giro de tu muñeca y hombro. Esto dispara el swingweight (inercia al movimiento) entre 12 y 18 puntos respecto a la versión estándar del mismo modelo.",
+        "En términos prácticos, la cabeza de la raqueta llega con más energía cinética a la pelota, pero también requiere más fuerza muscular para iniciar el swing y frenarlo tras el impacto. Por eso muchas marcas limitan sus versiones Plus a 27,5 pulgadas y han dejado casi en desuso los antiguos modelos extremos de 28 o 29 pulgadas."
+      ],
+      "bullets": [
+        "Longitud estándar: 27,0 pulgadas (68,5 cm), equilibrio entre maniobrabilidad y palanca.",
+        "Longitud Plus / XL: 27,5 pulgadas (69,8 cm), máximo permitido habitual en gamas comerciales.",
+        "Límite máximo oficial ITF: 29,0 pulgadas (73,66 cm) para competición."
+      ]
+    },
+    {
+      "heading": "Ventajas reales en pista: saque, alcance y revés a dos manos",
+      "level": 2,
+      "paragraphs": [
+        "Donde primero brilla una raqueta de 27,5 pulgadas es en el servicio. Al ganar altura de impacto y mayor velocidad tangencial en la punta del aro, consigues ángulos más agresivos sobre la línea y un plus de velocidad tanto en el primer saque plano como en el segundo liftado. Jugadores de estatura media-baja suelen notar especialmente ese centímetro adicional para superar la cinta con mayor margen.",
+        "La segunda gran ventaja aparece en el revés a dos manos y en las bolas abiertas defensivas. El mango ofrece más espacio para colocar ambas manos con comodidad, y el alcance extra te permite devolver bolas en carrera o globos altos que con un marco estándar se escaparían por la punta."
+      ],
+      "table": {
+        "caption": "Comparativa práctica: raqueta estándar (27\") vs raqueta alargada Plus (27,5\")",
+        "headers": [
+          "Aspecto en pista",
+          "Estándar (27,0 pulgadas)",
+          "Alargada Plus (27,5 pulgadas)"
+        ],
+        "rows": [
+          [
+            "Velocidad y ángulo de saque",
+            "Alto (referencia equilibrada)",
+            "Muy alto (+3 % a +6 % de palanca)"
+          ],
+          [
+            "Maniobrabilidad en red y resto",
+            "Excelente rapidez de reacción",
+            "Más lenta de colocar ante bolas al cuerpo"
+          ],
+          [
+            "Swingweight típico (300 g)",
+            "315–322 puntos encordada",
+            "328–338 puntos encordada"
+          ],
+          [
+            "Fatiga en brazo/hombro",
+            "Moderada y fácil de gestionar",
+            "Mayor exigencia en muñeca y manguito rotador"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El peaje oculto: swingweight, restos rápidos y fatiga muscular",
+      "level": 2,
+      "paragraphs": [
+        "Todo lo que ganas en palanca desde el fondo y en el saque se paga cuando el ritmo del intercambio sube o cuando juegas cerca de la red. En devoluciones contra buenos sacadores, esos 15 puntos extra de swingweight hacen que llegues una fracción de segundo más tarde si no acortas la preparación. También resulta más torpe cuando la pelota viene directa al cuerpo y necesitas recoger la raqueta rápidamente.",
+        "Desde el punto de vista físico, mover un marco de 27,5 pulgadas durante dos horas y media castiga más el antebrazo, la muñeca y la parte anterior del hombro. Si ya arrastras antecedentes de molestias en el codo o sueles jugar con preparaciones tardías, una Plus puede acentuar los impactos descentrados por fatiga."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si decides probar una raqueta de 27,5 pulgadas, empieza bajando 1 kg la tensión habitual o usando calibre 1.25 mm en lugar de 1.30 mm para compensar la rigidez percibida por el aumento de swingweight."
+      }
+    },
+    {
+      "heading": "Para qué perfil de jugador merece la pena una 27,5 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Las raquetas Plus encajan especialmente bien en jugadores de fondo con revés a dos manos, buen juego de piernas y preparación temprana que basan su esquema en dominar con el primer saque y mandar desde el centro de la pista. También son una herramienta interesante para doblistas que buscan alcance extra en bolas altas o para tenistas de estatura contenida que desean ganar altura en el servicio.",
+        "Por el contrario, si juegas con revés a una mano, subes con frecuencia a volear o prefieres una raqueta ágil que te permita defender en el último instante con un golpe de muñeca, la longitud estándar de 27 pulgadas seguirá siendo tu mejor aliada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sujetar una raqueta Plus más arriba del mango en la red para compensar el largo?",
+      "answer": "Sí, es un truco muy habitual conocido como 'choking up': adelantar un centímetro la mano en el puño cuando restas o voleas reduce al instante el swingweight efectivo y devuelve la agilidad de una raqueta estándar."
+    },
+    {
+      "question": "¿Cabe una raqueta de 27,5 pulgadas en cualquier raquetero convencional?",
+      "answer": "En la gran mayoría de raqueteros de 6, 9 o 12 raquetas cabe sin problemas, aunque en mochilas pequeñas de tenis el extremo del mango suele sobresalir ligeramente más por la cremallera superior."
+    },
+    {
+      "question": "¿Cambia la cantidad de cordaje necesaria para encordar una raqueta Plus?",
+      "answer": "No de forma significativa si mantiene el mismo tamaño de aro (por ejemplo 100 in²) y patrón 16x19, ya que la longitud extra está en el mango y el cuello, no en el tamaño del tamiz."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "como-emparejar-dos-raquetas-iguales-matching",
+    "como-leer-especificaciones-cuello-raqueta-tenis",
+    "configuracion-raqueta-cordaje-saque-volea"
+  ],
+  "wordCount": 1351,
+  "readTime": "7 min de lectura"
+}

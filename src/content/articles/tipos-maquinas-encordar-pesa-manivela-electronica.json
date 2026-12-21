@@ -1,0 +1,195 @@
+{
+  "id": 44,
+  "slug": "tipos-maquinas-encordar-pesa-manivela-electronica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Máquinas de encordar: pesa basculante, manivela y electrónica comparadas",
+  "metaDescription": "Diferencias reales entre tensión constante (drop-weight / electrónica) y bloqueo mecánico (lockout), velocidad de encordado y mantenimiento.",
+  "primaryKeyword": "tipos maquinas encordar drop weight manivela electronica",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma X-2",
+    "Gamma Progression II 602FC",
+    "Tourna 175-CS"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Drop-Weight vs Crank vs Electrónica",
+    "recommendedTension": "Tensión constante vs Lockout",
+    "gaugeOrWeight": "20 – 45 min por raqueta según sistema",
+    "playerLevel": "Desde usuario doméstico hasta club"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las máquinas de pesa basculante (drop-weight) y las electrónicas aplican tensión constante real (compensan el estiramiento de la cuerda), mientras que las de manivela (lockout) bloquean el muelle al alcanzar la cifra y suelen quedar un 5–8% por debajo. La pesa basculante es económica y fiable para casa; la electrónica ofrece máxima velocidad y precisión para alto volumen.",
+  "products": [
+    {
+      "name": "Gamma X-2",
+      "badge": "Mejor inicio drop-weight",
+      "bestFor": "Jugadores que encuerdan 1 o 2 raquetas al mes en casa con presupuesto ajustado",
+      "stringOrGearType": "Máquina manual de pesa basculante de 2 puntos y pinzas volantes",
+      "gaugeOrWeight": "Base compacta de aluminio / ~11 kg",
+      "tensionOrSpec": "Rango 4 – 41 kg (9 – 90 lbs) tensión constante",
+      "priceRange": "280–350 €/$",
+      "keySpecs": [
+        "Sistema de pesa basculante con trinquete unidireccional",
+        "Montaje ligero de 2 puntos fácil de guardar en un armario",
+        "Incluye dos pinzas volantes compuestas y herramientas básicas",
+        "Cero mantenimiento electrónico ni calibraciones periódicas"
+      ],
+      "pros": [
+        "La puerta de entrada más fiable al encordado de tensión constante",
+        "Ocupa poquísimo espacio y se transporta sin esfuerzo",
+        "Se amortiza en unos 12–15 encordados"
+      ],
+      "cons": [
+        "Las pinzas volantes pierden algo más de tensión que unas pinzas fijas",
+        "El montaje de 2 puntos exige centrar con mucho cuidado el marco"
+      ],
+      "analysis": "La Gamma X-2 demuestra por qué la tecnología de pesa basculante sigue imbatida en la gama de entrada. Al basarse puramente en la gravedad y el brazo de palanca, aplica exactamente la misma fuerza hoy que dentro de diez años, sin motores que fallen ni muelles que pierdan temple. Su embrague de trinquete permite nivelar la barra en horizontal en dos o tres movimientos rápidos, logrando una tensión constante real superior incluso a la de muchas máquinas de manivela mucho más caras. Aunque sus pinzas volantes y el soporte de dos puntos son más lentos que una máquina de club, para encordar tus propias raquetas en casa resulta precisa, compacta y prácticamente indestructible.",
+      "queryES": "Gamma X-2 maquina encordar tenis",
+      "queryUS": "Gamma X-2 tennis stringing machine"
+    },
+    {
+      "name": "Tourna 175-CS",
+      "badge": "Calidad de club",
+      "bestFor": "Encordadores frecuentes que buscan 6 puntos, pinzas fijas y opción de actualización",
+      "stringOrGearType": "Máquina de encordar con soporte de 6 puntos y pinzas fijas",
+      "gaugeOrWeight": "Chasis robusto de aluminio / pinzas de diamante",
+      "tensionOrSpec": "4 – 40 kg (9 – 89 lbs) según cabezal",
+      "priceRange": "650–850 €/$",
+      "keySpecs": [
+        "Torre de montaje de 6 puntos con ajuste fino milimétrico",
+        "Pinzas fijas de acción rápida con bloqueo por gravedad o palanca",
+        "Base compatible con cabezal electrónico Wise 2086 en el futuro",
+        "Bandeja integrada de herramientas para trabajar ordenado"
+      ],
+      "pros": [
+        "Rigidez estructural sobresaliente para tensiones altas",
+        "Pinzas fijas suaves que no marcan multifilamentos ni tripa",
+        "Plataforma ampliable si algún día quieres dar el salto a electrónico"
+      ],
+      "cons": [
+        "Peso considerable para moverla de sitio continuamente",
+        "Inversión inicial superior a una máquina básica de 2 puntos"
+      ],
+      "analysis": "La Tourna 175-CS ilustra la importancia de invertir en una buena base mecánica independientemente del sistema de tracción. Su chasis con seis puntos de soporte y pinzas fijas de acero diamantado ofrece la misma estabilidad que una máquina profesional de torneo, eliminando las torsiones del aro y el deslizamiento en los nudos. Además, este tipo de plataforma robusta permite trabajar cómodo durante sesiones largas de varias raquetas seguidas, y admite actualizaciones futuras hacia cabezales electrónicos de tensión constante (como el popular Wise 2086). Si encuerdas para ti, tu familia y compañeros de club cada semana, la diferencia en rapidez y comodidad respecto a una base sencilla se nota desde el primer día.",
+      "queryES": "Tourna maquina encordar tenis",
+      "queryUS": "Tourna 175-CS stringing machine"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tensión constante vs bloqueo mecánico (lockout): la diferencia clave",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comparar precios o marcas, debes entender la diferencia física entre un sistema de tensión constante (constant pull) y uno de bloqueo mecánico (lockout). Cuando tiras de una cuerda de tenis —sobre todo multifilamentos, nailon o tripa sintética—, el material sigue cediendo y estirándose durante varios segundos después de alcanzar la tensión marcada.",
+        "Una máquina de tensión constante (pesa basculante o electrónica) continúa tirando activamente para absorber ese estiramiento hasta que tú cierras la pinza. En cambio, una máquina de manivela (lockout) detiene el carro mediante un freno mecánico justo en el instante en que el muelle alcanza los kilos fijados; en los segundos siguientes la cuerda se relaja un 5% a 8%, por lo que el tamiz final queda ligeramente más blando a igualdad de cifra en la escala."
+      ],
+      "bullets": [
+        "Tensión constante (pesa y electrónica): compensa la relajación inicial de la cuerda.",
+        "Lockout (manivela): se detiene al instante; conviene subir +1,5 kg si buscas el mismo tacto.",
+        "En poliésteres muy rígidos la diferencia entre ambos sistemas es menor (~3–4%)."
+      ]
+    },
+    {
+      "heading": "Máquina de pesa basculante (Drop-Weight): pros, contras y precisión",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas de pesa basculante funcionan por gravedad: una pesa calibrada se desliza sobre una barra graduada y, al dejarla caer hasta quedar horizontal, aplica la tensión exacta sobre la cuerda. Es el sistema más económico, portátil y duradero del mercado, ya que no depende de electricidad ni de muelles que se fatiguen con el tiempo.",
+        "Su principal desventaja es la velocidad: nivelar la barra en horizontal en cada una de las 35 o 38 cuerdas lleva más tiempo, situando el encordado completo entre 35 y 50 minutos. Eso sí, si buscas un modelo con embrague de trinquete y pinzas fijas (como la Gamma Progression II 602FC), la precisión de tensión que obtendrás rivaliza directamente con máquinas electrónicas mucho más caras."
+      ]
+    },
+    {
+      "heading": "Manivela (Crank) y Electrónica: velocidad y comparativa general",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas de manivela (crank o lockout) fueron el estándar de las tiendas durante décadas porque permiten encordar una raqueta en apenas 20 o 25 minutos sin necesidad de enchufe. Al girar la manivela, un muelle interno mide la fuerza y dispara un freno automático al llegar al objetivo. Requieren comprobar la calibración con un dinamómetro cada pocos meses, pero son rápidas y muy robustas.",
+        "Por encima se sitúan las máquinas electrónicas de tensión constante, equipadas con un motor lineal o rotativo controlado por microprocesador. Basta pulsar un botón o pisar un pedal para que el cabezal tire, mantenga la tensión constante, pite al estabilizarse e incluso aplique funciones como el pre-estiramiento (pre-stretch) o el incremento automático de nudo. Son la elección natural para clubes o encordadores con alto volumen semanal."
+      ],
+      "table": {
+        "caption": "Comparativa de los 3 tipos de máquinas de encordar",
+        "headers": [
+          "Tipo de máquina",
+          "Sistema de tensión",
+          "Velocidad media",
+          "Mantenimiento / Calibración",
+          "Rango de precio orientativo"
+        ],
+        "rows": [
+          [
+            "Pesa basculante (Drop-Weight)",
+            "Tensión constante (gravedad)",
+            "35 – 50 min",
+            "Nulo (no se descalibra)",
+            "250 – 700 €/$"
+          ],
+          [
+            "Manivela (Crank / Lockout)",
+            "Bloqueo mecánico (muelle)",
+            "20 – 30 min",
+            "Medio (calibrar muelle)",
+            "600 – 1.400 €/$"
+          ],
+          [
+            "Electrónica de sobremesa / pie",
+            "Tensión constante (motor)",
+            "15 – 25 min",
+            "Bajo-medio (cuidado eléctrico)",
+            "1.000 – 4.000+ €/$"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué máquina elegir según cuántas raquetas encuerdes al mes",
+      "level": 2,
+      "paragraphs": [
+        "Si encuerdas entre una y cuatro raquetas al mes para ti o tu familia, una máquina de pesa basculante de 6 puntos con pinzas fijas es la compra más inteligente: inviertes una vez, nunca se descalibra y logras encordados de tensión constante impecables. Si el presupuesto es muy ajustado y solo encuerdas una raqueta al mes, un modelo compacto de 2 puntos como la Gamma X-2 cumple perfectamente.",
+        "En cambio, si empiezas a encordar para compañeros de equipo o un pequeño club (más de 8 o 10 raquetas semanales), el tiempo que ahorras con una máquina de manivela o electrónica compensa rápidamente la inversión extra. Y recuerda un detalle esencial: el tipo de pinzas (fijas frente a volantes) y el soporte del aro (6 puntos frente a 2 puntos) influyen casi tanto en la calidad final del trabajo como el propio cabezal tensor."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si compras una máquina de manivela o electrónica usada, pide siempre comprobarla con un calibrador de tensión digital o de muelle antes de cerrar el trato, y revisa que las pinzas fijas no tengan los dientes desgastados ni dejen marcas en el poliéster."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una máquina de pesa basculante es menos precisa que una electrónica?",
+      "answer": "En términos de fuerza aplicada, no: la gravedad no falla y la barra horizontal ejerce exactamente la tensión marcada. La diferencia está en la velocidad de trabajo y en la comodidad, ya que una electrónica mantiene la misma rapidez y fluidez sin cansar el brazo."
+    },
+    {
+      "question": "¿Por qué dicen que una máquina de manivela deja las cuerdas más blandas?",
+      "answer": "Porque utiliza bloqueo mecánico (lockout): en cuanto llega a los 23 kg fijados, se frena y deja de tirar. En los dos segundos siguientes antes de cerrar la pinza, la cuerda se estira ligeramente y cae a unos 21,5 kg reales. Por eso muchos encordadores compensan subiendo 1–1,5 kg."
+    },
+    {
+      "question": "¿Merece la pena pagar más por 6 puntos de sujeción y pinzas fijas?",
+      "answer": "Sí, totalmente. Si puedes permitírtelo, el salto de 2 puntos con pinzas volantes a 6 puntos con pinzas fijas es la mejora que más se nota en seguridad para el marco, retención de tensión en los extremos y rapidez al encordar."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar las pinzas de la máquina?",
+      "answer": "Conviene limpiar las mordazas de las pinzas cada 10 o 15 encordados con un cepillo pequeño y un poco de alcohol isopropílico. Así eliminas los restos de recubrimiento de silicona o cera de los cordajes que hacen que las pinzas patinen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "slinger-bag-lanzapelotas-analisis-opiniones",
+    "como-encordar-raqueta-tenis-en-casa-paso-a-paso",
+    "como-hacer-nudo-parnell-y-starting-knot-tenis"
+  ],
+  "wordCount": 1499,
+  "readTime": "8 min de lectura"
+}

@@ -1,0 +1,197 @@
+{
+  "id": 42,
+  "slug": "como-hacer-nudo-parnell-y-starting-knot-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maquinas-y-entrenamiento",
+  "title": "Cómo hacer el nudo Parnell y el nudo de inicio sin perder tensión",
+  "metaDescription": "Explicación paso a paso de los nudos preferidos por encordadores profesionales para rematar sin dañar los ojales ni soltar kilos.",
+  "primaryKeyword": "como hacer nudo parnell encordado tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "máquina lanzapelotas tenis",
+    "encordadora raquetas casa",
+    "bobina 200m"
+  ],
+  "amazonBrandsModels": [
+    "Gamma Starting Clamp",
+    "Pro's Pro Stringing Tool Kit",
+    "Gamma X-2"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Nudos profesionales de encordado",
+    "recommendedTension": "+1 – 2 kg en la cuerda previa al nudo",
+    "gaugeOrWeight": "Cola final de 6 – 8 mm tras el corte",
+    "playerLevel": "Encordadores domésticos y de club"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El nudo Parnell se realiza pasando el extremo por encima y alrededor de la cuerda ancla para hacer un primer medio nudo que se aprieta contra el ojal, seguido de un segundo bucle paralelo en el que la punta entra por dentro del lazo anterior formando un cierre compacto y plano. El nudo de inicio (starting knot) añade una doble vuelta interior abultada para no colarse por el ojal.",
+  "products": [
+    {
+      "name": "Gamma Starting Clamp",
+      "badge": "Herramienta imprescindible",
+      "bestFor": "Iniciar verticales o cruzadas sin nudo de inicio y apretar nudos Parnell sin dañar el marco",
+      "stringOrGearType": "Pinza inicial exterior de triple muelle",
+      "gaugeOrWeight": "Acero tratado / superficies diamantadas",
+      "tensionOrSpec": "Soporta hasta 40+ kg sin deslizamiento",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Triple resorte de alta presión que no marca el poliéster",
+        "Permite tensar la primera cruzada y rematar con otro nudo Parnell",
+        "Sirve como puente extensor cuando te quedas corto de cuerda",
+        "Ideal para tirar suavemente de los nudos al asentarlos"
+      ],
+      "pros": [
+        "Sustituye al nudo de inicio voluminoso por un Parnell limpio en las 4 esquinas",
+        "Evita tirones bruscos con alicates de punta que pueden cortar la cuerda",
+        "Dura prácticamente toda la vida"
+      ],
+      "cons": [
+        "Requiere aprender la técnica de puente para tensar la primera cuerda",
+        "Algo más cara que unas pinzas de arranque genéricas"
+      ],
+      "analysis": "La Gamma Starting Clamp es posiblemente la mejor inversión de menos de cincuenta euros que puede hacer cualquier encordador doméstico. Aunque su nombre indica que sirve para iniciar cuerdas —permitiéndote sujetar la primera cruzada desde el exterior del marco para rematarla luego con un elegante nudo Parnell en lugar de un nudo de inicio grande—, su utilidad diaria va mucho más allá. Resulta perfecta para sujetar el sobrante al asentar los dos lazos del nudo Parnell con tracción controlada en línea con el ojal, evitando doblar la cuerda en ángulo agudo contra el borde del plástico. Además, si alguna vez calculas mal la longitud y te faltan diez centímetros para llegar al tambor del tensor, hace de puente extensor y te salva el encordado.",
+      "queryES": "Gamma Starting Clamp tenis",
+      "queryUS": "Gamma Starting Clamp tennis"
+    },
+    {
+      "name": "Pro's Pro Stringing Tool Kit",
+      "badge": "Kit completo",
+      "bestFor": "Tener punzón, alicates de corte y pinzas de sujeción listos en el banco",
+      "stringOrGearType": "Estuche de herramientas básicas de encordado",
+      "gaugeOrWeight": "4–5 piezas en funda",
+      "tensionOrSpec": "Compatible con todos los calibres (1.10 – 1.40 mm)",
+      "priceRange": "25–38 €/$",
+      "keySpecs": [
+        "Incluye alicates curvos para guiar cuerdas en ojales compartidos",
+        "Cortador plano de precisión para dejar colas de 6–8 mm",
+        "Punzón recto para abrir paso en ojales estrechos sin dañar el marco",
+        "Estuche rígido de almacenamiento ordenado"
+      ],
+      "pros": [
+        "Reúne en un solo paquete todo lo necesario para trabajar los nudos",
+        "El cortador al ras evita puntas afiladas que corten al jugador",
+        "Precio muy accesible para empezar"
+      ],
+      "cons": [
+        "Los alicates no sustituyen a una starting clamp de triple muelle",
+        "Conviene usar el punzón con mucho tacto para no raspar la cuerda ya tensada"
+      ],
+      "analysis": "Contar con herramientas dedicadas marca la diferencia entre un nudo apretado al milímetro y una chapuza que afloja la última cuerda en cinco minutos. El Pro's Pro Stringing Tool Kit reúne las piezas clave para preparar los ojales de anclaje y rematar cada cierre con limpieza. Los alicates de punta curva facilitan enormemente pasar la cola de cuerda por ojales compartidos donde ya pasa una vertical gruesa, mientras que el cortador diagonal al ras deja la cola final exacta de 6 a 8 milímetros sin rebabas. El punzón debe usarse con suavidad —preferiblemente lubricado con un poco de cera o saliva— únicamente para abrir ligeramente el túnel del ojal antes de introducir la cuerda, nunca para hacer palanca sobre un monofilamento bajo tensión.",
+      "queryES": "kit herramientas encordar tenis Pros Pro",
+      "queryUS": "tennis stringing tool kit pliers awl"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el nudo Parnell es el estándar de los encordadores profesionales",
+      "level": 2,
+      "paragraphs": [
+        "Entre todos los nudos de remate (tie-off knots) que existen en el tenis —como el nudo doble medio (double half-hitch) o el nudo Pro—, el nudo Parnell, popularizado por el maestro encordador Richard Parnell, es el favorito indiscutible en los torneos ATP y WTA. Su ventaja radica en su geometría de autobloqueo: en lugar de apilar dos lazos iguales que pueden deslizarse o quedar sueltos, el segundo bucle pasa por debajo del primero y queda mordido contra la cuerda ancla.",
+        "Visualmente es más pequeño, compacto y estético que el doble medio nudo tradicional, lo que evita que sobresalga demasiado del perfil del aro o roce los dedos en zonas cercanas al puente. Además, al repartir la presión de forma plana contra el ojal de plástico, reduce el riesgo de partir el ojal en cordajes finos de poliéster de 1,18 o 1,20 milímetros."
+      ],
+      "bullets": [
+        "Autobloqueo progresivo: cuanto más tira la cuerda interior, más se cierra el nudo.",
+        "Perfil compacto y plano que no abulta ni se engancha.",
+        "Funciona igual de bien en monofilamentos rígidos, multifilamentos y tripa natural."
+      ]
+    },
+    {
+      "heading": "Cómo hacer el nudo Parnell paso a paso sin perder kilos",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que acabas de tensar la última vertical o la última cruzada, has sujetado la cuerda con tu pinza fija lo más cerca posible del marco y has liberado el tensor. Introduce el extremo libre por el ojal de anclaje designado (donde ya pasa una cuerda ancla). Lleva la punta por encima de esa cuerda ancla, rodéala por debajo y vuelve a pasar la punta hacia arriba atravesando el bucle que acabas de formar: este es tu primer medio nudo.",
+        "Antes de apretar, vuelve a rodear la cuerda ancla en la misma dirección, pero esta vez mete la punta por el interior del primer bucle (paralela a la cuerda que sale del ojal) en dirección al aro. Tira primero suavemente para asentar el primer lazo pegado al ojal de plástico y luego sujeta la cola con la pinza inicial o los alicates para dar un tirón firme y lineal que cierre el segundo lazo. Nunca sueltes la pinza fija de la máquina hasta que el nudo esté completamente asentado."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de los nudos más usados en encordado de tenis",
+        "headers": [
+          "Tipo de nudo",
+          "Uso principal",
+          "Tamaño / Riesgo de colarse",
+          "Estabilidad de tensión"
+        ],
+        "rows": [
+          [
+            "Nudo Parnell",
+            "Remate de verticales y cruzadas (tie-off)",
+            "Compacto; riesgo muy bajo",
+            "Muy alta (autobloqueante)"
+          ],
+          [
+            "Doble Medio Nudo (Double Half-Hitch)",
+            "Remate básico de iniciación",
+            "Medio; puede ceder algo en poliéster",
+            "Media"
+          ],
+          [
+            "Starting Knot (Nudo de inicio)",
+            "Inicio de cruzadas sin pinza exterior",
+            "Voluminoso; diseñado para no colarse",
+            "Alta (si se asienta antes de tensar)"
+          ],
+          [
+            "Nudo Pro / Wilson Knot",
+            "Remate alternativo compacto",
+            "Muy compacto; requiere práctica",
+            "Alta"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo hacer el nudo de inicio (Starting Knot) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si encuerdas a dos piezas (4 nudos) y todavía no tienes una pinza inicial (starting clamp) para arrancar las cruzadas, necesitarás hacer un nudo de inicio en la parte superior del aro. A diferencia de un nudo de remate, el starting knot va a recibir toda la fuerza directa del primer tirón de la máquina (22 o 24 kg) sin nada que lo frene salvo su propio tamaño frente al agujero del ojal, por lo que debe ser lo bastante abultado para no colarse dentro del marco.",
+        "Para atarlo, pasa la cuerda por el ojal de inicio dejando unos 15 centímetros de cola hacia fuera. Rodea la cuerda ancla formando un bucle amplio y pasa la punta por dentro dos veces seguidas (en lugar de una sola vuelta), creando una espiral doble. Luego realiza un segundo medio nudo sencillo alrededor de la cuerda ancla para fijar el conjunto y aprieta progresivamente antes de tensar la primera cruzada. Comprueba que el nudo apoya sobre el reborde del ojal sin hundirse."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si el ojal donde apoyas el nudo de inicio está muy desgastado o es ancho (como en algunos marcos Prince o Babolat con ojales Woofer), intercala un pequeño trozo de cuerda vieja de 1 cm atrapado dentro del nudo o usa directamente una pinza inicial exterior para rematar con un Parnell."
+      }
+    },
+    {
+      "heading": "Cómo evitar la pérdida de tensión en la cuerda del nudo",
+      "level": 2,
+      "paragraphs": [
+        "Es físicamente imposible que un nudo conserve el 100% de la tensión de la última cuerda: entre el pequeño tramo sin tensar que va desde la pinza fija hasta el ojal y el microdeslizamiento al asentar el nudo, esa última línea siempre cede algo. Para minimizar esta pérdida, coloca la pinza fija lo más pegada posible al borde interno del marco antes de soltar el tensor, reduciendo al máximo la cuerda muerta.",
+        "Además, la mayoría de encordadores profesionales aplican un incremento de 1 a 2 kilos (2 a 4 libras) exclusivamente en la última cuerda antes de cada nudo (la última vertical de cada lado y la última cruzada). Por último, nunca utilices el peso de la máquina ni gires los alicates bruscamente para apretar el nudo: tira con firmeza en dirección paralela al aro y usa un movimiento de vaivén suave (rocking motion) con la pinza de arranque para que los lazos se asienten sin morder el cordaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el error más grave al hacer un nudo Parnell?",
+      "answer": "El fallo más común es apretar el nudo tirando en ángulo perpendicular al marco o enrollando la cuerda alrededor del mango de unos alicates metálicos sin protección, lo que puede morder el poliéster y provocar que el nudo se parta a las pocas horas de juego."
+    },
+    {
+      "question": "¿Qué longitud debo dejar en la cola del nudo al cortar?",
+      "answer": "Deja siempre una cola limpia de entre 6 y 8 milímetros. Si la cortas al ras del nudo, un ligero asentamiento inicial puede hacer que la punta se escurra y el nudo se deshaga por completo. Si la dejas demasiado larga, puede arañar los dedos o engancharse."
+    },
+    {
+      "question": "¿Puedo usar un nudo de inicio (starting knot) como nudo de remate final?",
+      "answer": "No es necesario ni recomendable. El starting knot es demasiado grande para un remate final y cuesta más asentarlo sin que quede flojo cuando la cuerda ya está bajo tensión. Para rematar al final usa siempre el nudo Parnell o un doble medio nudo."
+    },
+    {
+      "question": "¿Cómo sé qué ojales son los correctos para atar los nudos?",
+      "answer": "Los fabricantes suelen marcar los ojales de nudo en el propio marco con la palabra TIE OFF o con un ojal de plástico notablemente más ancho que los demás. Si no está impreso, consulta la ficha técnica oficial de patrón de tu modelo antes de empezar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-maquinas-encordar-raquetas-tenis",
+    "mejores-maquinas-lanzapelotas-tenis",
+    "mejores-cestos-tubos-recogepelotas-tenis",
+    "slinger-bag-lanzapelotas-analisis-opiniones"
+  ],
+  "wordCount": 1683,
+  "readTime": "9 min de lectura"
+}

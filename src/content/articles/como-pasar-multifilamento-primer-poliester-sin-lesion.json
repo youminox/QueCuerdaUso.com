@@ -1,0 +1,198 @@
+{
+  "id": 108,
+  "slug": "como-pasar-multifilamento-primer-poliester-sin-lesion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Cómo pasar de multifilamento a tu primer co-poliéster sin lesionarte",
+  "metaDescription": "Plan progresivo en 3 pasos (híbrido, soft poly a baja tensión y control de horas) para hacer el salto al poliéster protegiendo el codo.",
+  "primaryKeyword": "pasar de multifilamento a poliester tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre Triax 1.28",
+    "Luxilon Element 1.25",
+    "Yonex PolyTour Pro 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Transición biomecánica Multifilamento -> Co-poliéster",
+    "recommendedTension": "Bajar 2–3 kg (4–6 lbs) respecto al multifilamento",
+    "gaugeOrWeight": "1.20 mm – 1.25 mm (calibres finos más suaves)",
+    "playerLevel": "Intermedio en progresión con rompedura frecuente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pasar de multifilamento a co-poliéster sin lesionarte el codo ni el hombro debes hacer una transición en tres fases: primero probar un cordaje híbrido o fusionado (como Tecnifibre Triax), después montar un poliéster blando en calibre 1.25 mm bajando la tensión entre 2 y 3 kg respecto a tu multifilamento habitual, y finalmente sustituirlo cada 15–20 horas de juego aunque no se haya roto.",
+  "products": [
+    {
+      "name": "Tecnifibre Triax 1.28",
+      "badge": "Paso 1: Puente seguro",
+      "bestFor": "Jugadores que rompen multifilamento en menos de 15 horas pero temen la rigidez del poliéster",
+      "stringOrGearType": "Cordaje fusionado (50 % co-poliéster / 50 % poliamida)",
+      "gaugeOrWeight": "1.28 mm (16L)",
+      "tensionOrSpec": "23–25 kg (50–55 lbs)",
+      "priceRange": "16–21 € / $ (set 12 m)",
+      "keySpecs": [
+        "Combina fibras de poliéster dentro de una matriz elástica de poliamida",
+        "Control claramente superior a un multifilamento clásico",
+        "No transmite vibraciones secas al epicóndilo",
+        "Se deshilacha progresivamente avisando antes de romperse"
+      ],
+      "pros": [
+        "Transición prácticamente sin riesgo articular",
+        "Mantiene la tensión de forma uniforme hasta la rotura",
+        "Buen compromiso entre efecto y comodidad"
+      ],
+      "cons": [
+        "Precio por set superior al de un monofilamento estándar",
+        "Menor snapback puro que un poliéster 100 %"
+      ],
+      "analysis": "Tecnifibre Triax 1.28 es el escalón intermedio más inteligente del mercado antes de encordar una raqueta entera con monofilamento. Al estar compuesto mitad por fibras de poliéster y mitad por poliamida con poliuretano, ofrece un control direccional y una durabilidad netamente superiores a los de un multifilamento convencional como NRG2 o X-One Biphase, pero conservando la capacidad de amortiguar el impacto. Si tras dos o tres semanas con Triax notas que necesitas todavía más topspin y que tu brazo responde sin fatiga, estarás listo para el paso siguiente.",
+      "queryES": "Tecnifibre Triax 1.28 cordaje tenis",
+      "queryUS": "Tecnifibre Triax 1.28 tennis string"
+    },
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Paso 2: Primer poliéster suave",
+      "bestFor": "Tenistas que dan el salto definitivo al monofilamento buscando confort y control predecible",
+      "stringOrGearType": "Monofilamento co-poliéster blando redondo",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "20.5–22.5 kg (45–50 lbs) en aro 100",
+      "priceRange": "11–15 € / $ (set 12 m)",
+      "keySpecs": [
+        "Uno de los co-poliésteres más suaves y equilibrados del circuito",
+        "Perfil redondo que evita entalladuras bruscas en híbridos",
+        "Excelente retención de tensión frente a otros poliésteres blandos",
+        "Respuesta homogénea en golpes planos y liftados"
+      ],
+      "pros": [
+        "Muy amigable con codo y muñeca si se encuerda a baja tensión",
+        "Fácil de controlar sin efecto trampolín excesivo",
+        "Precio accesible para reencordar con regularidad"
+      ],
+      "cons": [
+        "Si se monta por encima de 24 kg pierde su ventaja de confort",
+        "Menor mordida extrema que un cordaje hexagonal"
+      ],
+      "analysis": "Yonex PolyTour Pro 1.25 (junto con Luxilon Element) es la puerta de entrada más segura al mundo del poliéster puro. Su sección redonda y su composición elástica permiten encordarlo en un rango de 20.5 a 22.5 kg sin que la bola pierda control, ofreciendo una sensación limpia y controlada. Muchos jugadores cometen el error de empezar en el poliéster con cuerdas muy rígidas o perfiladas a 24–25 kg y terminan con sobrecarga en el antebrazo en cuestión de tres partidos; con PolyTour Pro a tensión moderada evitas ese choque térmico articular.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué muchos jugadores se lesionan al cambiar de multifilamento a poliéster",
+      "level": 2,
+      "paragraphs": [
+        "El salto brusco de un cordaje multifilamento a un monofilamento de poliéster es una de las causas más frecuentes de epicondilitis lateral y sobrecarga en el hombro entre jugadores de club. El motivo es doble: por un lado, el poliéster tiene una rigidez dinámica mucho más alta y absorbe menos energía en el impacto, transfiriendo un pico de choque mayor a los tendones del antebrazo.",
+        "Por otro lado, existe un error de tensión muy extendido: mantener los mismos 24 o 25 kg que usabas con tu multifilamento anterior. Al encordar un poliéster a tensión alta de multifilamento, el tamiz se convierte en una tabla rígida que exige acelerar el brazo el doble para que la bola pase la red, multiplicando la fatiga muscular y tendinosa desde la primera semana."
+      ],
+      "bullets": [
+        "Rigidez mayor del monofilamento frente a miles de microfibras elásticas.",
+        "Error habitual de copiar exactamente la tensión del multifilamento.",
+        "Mantener el poliéster puesto durante meses porque 'no se ha roto'."
+      ]
+    },
+    {
+      "heading": "Plan progresivo en 3 pasos para hacer la transición sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "La forma más segura de adaptar tus tendones y tu técnica al comportamiento del co-poliéster es dividir el cambio en tres etapas claras durante dos o tres meses. En el Paso 1, evita el cambio total de golpe: utiliza un cordaje fusionado como Tecnifibre Triax o monta un encordado híbrido poniendo un poliéster blando en las cuerdas principales (21–22 kg) y tu multifilamento habitual en las transversales (23–24 kg). Así ganas control y durabilidad conservando casi todo el acolchado.",
+        "En el Paso 2, si tras varias semanas no sientes ninguna molestia después de jugar, puedes pasar al set completo de un co-poliéster suave redondo en calibre 1.25 mm (como Yonex PolyTour Pro o Luxilon Element), bajando obligatoriamente entre 2 y 3 kg respecto a la tensión que llevabas con multifilamento. En el Paso 3, establece una regla de mantenimiento estricta para cuidar tu salud articular."
+      ],
+      "table": {
+        "caption": "Hoja de ruta recomendada para pasar de multifilamento a co-poliéster según fase",
+        "headers": [
+          "Fase",
+          "Configuración recomendada",
+          "Calibre",
+          "Tensión orientativa (aro 100)",
+          "Objetivo biomecánico"
+        ],
+        "rows": [
+          [
+            "Base actual",
+            "Multifilamento completo",
+            "1.30 mm",
+            "24–25 kg (53–55 lbs)",
+            "Confort máximo y potencia fácil"
+          ],
+          [
+            "Paso 1 (Puente)",
+            "Tecnifibre Triax o Híbrido (Poli suave / Multi)",
+            "1.25 / 1.30 mm",
+            "21.5 kg / 23.5 kg",
+            "Ganar control sin golpe seco"
+          ],
+          [
+            "Paso 2 (Salto)",
+            "Co-poliéster blando redondo completo",
+            "1.25 mm (o 1.20)",
+            "20.5–22 kg (45–48 lbs)",
+            "Snapback y spin protegiendo el codo"
+          ],
+          [
+            "Paso 3 (Mantenimiento)",
+            "Cambio preventivo cada 15–20 h",
+            "1.25 mm",
+            "20.5–22 kg",
+            "Evitar jugar con poliéster 'muerto'"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La regla de las horas: el peligro oculto del poliéster que no se rompe",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del multifilamento, que mantiene buenas propiedades elásticas hasta que sus fibras se deshilachan y rompen, el co-poliéster sufre relajación plástica interna con el paso del tiempo y los golpes. Tras unas 15 a 20 horas de juego real (o unos dos meses en jugadores de una vez por semana), el poliéster pierde su capacidad de estiramiento y retorno.",
+        "Cuando un monofilamento se queda 'muerto', deja de absorber el impacto aunque el cordaje siga intacto a simple vista. Jugar durante cuatro o seis meses con el mismo poliéster porque todavía no ha partido es el camino más directo hacia la lesión de codo. Si juegas poco y sabes que no vas a cortar el cordaje cada dos meses, quédate en un híbrido o en un multifilamento de calidad."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si pasas a poliéster y notas cualquier tirantez en la cara externa del codo al día siguiente de entrenar, corta el cordaje de inmediato y baja otro kilo más o vuelve al montaje híbrido con multifilamento en las transversales."
+      }
+    },
+    {
+      "heading": "Cuándo NO deberías pasarte todavía a un poliéster completo",
+      "level": 2,
+      "paragraphs": [
+        "El co-poliéster no es una medalla de nivel ni una obligación para jugar mejor. Su ventaja real aparece cuando tienes un swing rápido y completo, golpeas con suficiente velocidad de cabeza como para flexar el cordaje y rompes multifilamento en menos de 10 o 12 horas de pista.",
+        "Si tu golpe es corto, juegas principalmente plano a ritmo suave o has sufrido epicondilitis en los últimos doce meses, cambiar a poliéster completo suele empeorar tu profundidad de bola y aumentar el riesgo de recaída. En esos perfiles, un multifilamento moderno o un híbrido suave rinden muchísimo mejor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos debo bajar la tensión al pasar de multifilamento a poliéster?",
+      "answer": "La recomendación estándar es bajar entre 2 y 3 kg (4 a 6 lbs) respecto a tu tensión habitual con multifilamento. Por ejemplo, si encordabas multifilamento a 24 kg, empieza con tu primer co-poliéster suave entre 21 y 22 kg."
+    },
+    {
+      "question": "¿Es mejor empezar por un poliéster redondo o uno hexagonal con aristas?",
+      "answer": "Siempre conviene empezar por un poliéster redondo y elástico (como Yonex PolyTour Pro o Luxilon Element) en calibre 1.25 mm. Los poliésteres perfilados rígidos generan más vibración y fricción inicial hasta que el brazo se adapta."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar un poliéster si no se rompe?",
+      "answer": "Para proteger el codo y mantener el control, lo recomendable es sustituirlo cada 15 a 20 horas de juego efectivo, o como máximo cada 2 o 3 meses si juegas una vez por semana, aunque visualmente parezca en buen estado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "encordado-hibrido-tenis-como-funciona-mains-crosses",
+    "hibrido-clasico-vs-hibrido-invertido-federer",
+    "que-cordaje-tension-usar-epicondilitis-codo-tenista"
+  ],
+  "wordCount": 1348,
+  "readTime": "7 min de lectura"
+}

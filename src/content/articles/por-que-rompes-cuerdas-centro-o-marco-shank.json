@@ -1,0 +1,197 @@
+{
+  "id": 191,
+  "slug": "por-que-rompes-cuerdas-centro-o-marco-shank",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Por qué rompes las cuerdas en el centro o junto al marco (rotura shank)",
+  "metaDescription": "Diagnóstico según el punto exacto de rotura: desgaste por fricción de spin, canutillos cortantes o golpes descentrados cerca del aro.",
+  "primaryKeyword": "por que rompo cuerdas raqueta tenis rapido",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Head Lynx Tour 1.30",
+    "Luxilon 4G 1.30",
+    "Babolat Super Tape"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Diagnóstico de rotura de cordaje",
+    "recommendedTension": "21–24 kg según calibre",
+    "gaugeOrWeight": "1.25–1.30 mm · Patrón 16x19 / 18x20",
+    "playerLevel": "Jugadores con roturas frecuentes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si rompes las cuerdas en el centro del tamiz tras pocas horas, la causa es la fricción por topspin (notching) entre verticales y horizontales o un calibre demasiado fino. En cambio, si la cuerda se parte justo al lado del marco (rotura shank), se debe a golpes descentrados con alta cizalladura, a un canutillo (grommet) roto con borde cortante o a un daño en la pinza al encordar.",
+  "products": [
+    {
+      "name": "Head Lynx Tour 1.30",
+      "badge": "Resistencia al notching",
+      "bestFor": "Pegadores con mucho topspin que rompen el centro en menos de 10 horas",
+      "stringOrGearType": "Monofilamento co-poliéster hexagonal de firmeza media-alta",
+      "gaugeOrWeight": "1.30 mm (calibre 16)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "12–16 € set / 115–145 € bobina 200 m",
+      "keySpecs": [
+        "Perfil de 6 caras suavizadas que muerde la bola sin serrarse rápido",
+        "Calibre grueso 1.30 mm con excelente resistencia al corte",
+        "Mantenimiento de tensión muy por encima de la media",
+        "Respuesta sólida en golpes descentrados cerca del aro"
+      ],
+      "pros": [
+        "Aguanta muchas horas de liftado intenso antes de entallarse",
+        "Control sobresaliente para jugadores de swing largo",
+        "Disponible en bobina de 200 m con gran relación coste-duración"
+      ],
+      "cons": [
+        "Tacto firme que requiere buena velocidad de brazo",
+        "No recomendable si sufres molestias recientes en el codo"
+      ],
+      "analysis": "Head Lynx Tour en calibre 1.30 mm es una de las soluciones más directas cuando rompes cuerdas centrales cada semana por puro desgaste de fricción. Muchos poliésteres afilados de 1.20 mm se serruchan a sí mismos en cuanto pierden su capa lubricante inicial. Al subir a 1.30 mm con un co-poliéster más denso y estable como Lynx Tour (especialmente en color champán o gris), duplicas la sección útil antes de que la muesca alcance el punto crítico de rotura sin sacrificar el agarre de spin.",
+      "queryES": "Head Lynx Tour 1.30 cordaje tenis",
+      "queryUS": "Head Lynx Tour 1.30 tennis string"
+    },
+    {
+      "name": "Luxilon 4G 1.30",
+      "badge": "Máxima durabilidad y tensión",
+      "bestFor": "Jugadores agresivos que rompen rápido y odian notar caída de tensión",
+      "stringOrGearType": "Monofilamento co-poliéster liso de alta densidad",
+      "gaugeOrWeight": "1.30 mm (calibre 16)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "19–24 € set / $19–23 USD",
+      "keySpecs": [
+        "Superficie lisa que minimiza la fricción cruzada entre cuerdas",
+        "Retención de tensión líder en su categoría",
+        "Calibre 1.30 mm muy resistente a roturas por cizalladura",
+        "Estabilidad máxima en intercambios rápidos"
+      ],
+      "pros": [
+        "No se entalla tan rápido como los poliésteres rugosos o hexagonales",
+        "Mantiene el control durante semanas sin volverse incontrolable",
+        "Gran resistencia en impactos fuertes contra bolas pesadas"
+      ],
+      "cons": [
+        "Rigidez elevada: conviene encordarlo 1,5–2 kg más bajo",
+        "Precio por set superior al de otros poliésteres"
+      ],
+      "analysis": "Cuando el problema es la rotura prematura en el punto dulce por fricción entre cuerdas, pasar a un poliéster liso y denso como Luxilon 4G 1.30 reduce drásticamente el efecto sierra. Al carecer de aristas afiladas, las cuerdas verticales deslizan con suavidad sobre las horizontales y tardan mucho más en excavar muescas profundas. Además, su excelente estabilidad molecular evita esa pérdida brusca de tensión que te obliga a golpear aún más tenso y forzar roturas.",
+      "queryES": "Luxilon 4G 1.30 cordaje tenis",
+      "queryUS": "Luxilon 4G 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Rotura en el centro del tamiz: fricción por spin y efecto sierra",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una cuerda se rompe en las dos o tres verticales centrales del punto dulce, casi siempre es una buena señal técnica: estás impactando limpio con el centro de la raqueta y generando suficiente aceleración para que las cuerdas se desplacen lateralmente en cada golpe. Ese movimiento de vaivén (snapback) provoca rozamiento directo contra las cuerdas horizontales.",
+        "Con el paso de las horas, cada cruce va excavando una muesca (notching) en la cuerda vertical hasta reducir su diámetro a la mitad. En ese momento, un golpe potente basta para partirla. Si rompes en menos de 6 u 8 horas con un poliéster de 1.25 mm, estás usando un calibre demasiado fino para tu velocidad de swing o un perfil con aristas muy agresivas que se autodestruye rápido."
+      ],
+      "bullets": [
+        "Sube de calibre: pasa de 1.20 mm a 1.25 mm o de 1.25 mm a 1.30 mm.",
+        "Pasa de poliéster rugoso/afilado a uno liso o de aristas suaves.",
+        "En patrones muy abiertos (16x18 o 16x16), las cuerdas recorren más distancia y se desgastan antes."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Mira las muescas de tus cuerdas antes de que rompan: si ves una hendidura profunda superior a un tercio del grosor, cambia el cordaje antes de tu próximo partido importante."
+      }
+    },
+    {
+      "heading": "Rotura junto al marco (shank): golpes descentrados y canutillos dañados",
+      "level": 2,
+      "paragraphs": [
+        "La rotura llamada shank ocurre cuando el cordaje se parte justo a la salida de un ojal o a menos de dos centímetros del aro, normalmente en la parte superior (las 12 del reloj) o en los laterales. A diferencia de la rotura central, aquí no hay desgaste progresivo por muescas: la cuerda se corta de golpe por un pico de tensión puntual o por cizalladura.",
+        "Cuando golpeas la pelota en el borde del tamiz (un cañazo o golpe descentrado muy rápido), la cuerda sufre un estiramiento brusco y se dobla en ángulo agudo contra el borde del ojal plástico (grommet). Si además ese canutillo está agrietado o desgastado por el roce contra la pista, el borde afilado del grafito del marco actúa como una cuchilla sobre el poliéster."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según la ubicación exacta de la rotura",
+        "headers": [
+          "Zona de rotura",
+          "Causa más probable",
+          "Aspecto del corte",
+          "Solución práctica"
+        ],
+        "rows": [
+          [
+            "Centro del tamiz (verticales)",
+            "Fricción normal por topspin (notching)",
+            "Cuerda entallada y afinada en el cruce",
+            "Subir calibre a 1.30 mm o usar poliéster liso"
+          ],
+          [
+            "Borde superior (11–1 del reloj)",
+            "Golpe descentrado rápido o canutillo roto",
+            "Corte limpio cerca del ojal sin desgaste previo",
+            "Revisar grommets superiores y bajar 1 kg"
+          ],
+          [
+            "Salida de un nudo",
+            "Nudo apretado en exceso o mordaza dañada",
+            "Rotura pegada al aro en cuerda de amarre",
+            "Revisar presión de pinzas y usar nudo Parnell"
+          ],
+          [
+            "Zona lateral (3 o 9 del reloj)",
+            "Impacto tardío contra marco + poliéster seco",
+            "Corte recto en cuerda casi nueva",
+            "Usar calibre 1.25–1.30 mm y evitar frío extremo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El papel del frío, la tensión alta y los errores al encordar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores notan que rompen cuerdas junto al marco de forma inexplicable durante los meses de invierno. Los monofilamentos de poliéster —especialmente los más rígidos y finos de 1.18 o 1.20 mm— pierden ductilidad con temperaturas por debajo de 10 °C. Si encuerdas además a 25 o 26 kg, un único golpe descentrado con una pelota fría y pesada supera el límite de elasticidad instantánea de la cuerda y la parte en seco.",
+        "También conviene inspeccionar el trabajo de encordado si las roturas shank se repiten en el mismo ojal. Una pinza de máquina demasiado cerrada que aplasta la cuerda deja una fractura blanca en el poliéster; si esa marca coincide justo a la salida del ojal o cerca de un nudo, la cuerda romperá en los primeros veinte minutos de juego."
+      ]
+    },
+    {
+      "heading": "Cómo revisar los canutillos (grommets) en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de volver a encordar tras una rotura pegada al marco, pasa la yema del dedo y observa a contraluz la tira de canutillos por la parte interior del aro, justo donde murió la cuerda. Si el tubo plástico está aplastado, rajado o ha desaparecido dejando el borde negro del grafito al aire, el siguiente cordaje volverá a cortarse en el mismo sitio.",
+        "En esos casos puedes sustituir el juego completo de canutillos de la raqueta o, como arreglo rápido de taller, insertar un pequeño tubo protector de teflón (tubing) en ese ojal concreto durante el encordado para aislar la cuerda del canto vivo del marco."
+      ],
+      "bullets": [
+        "Usa cinta protectora en la cabeza del marco si sueles raspar bolas bajas en pista dura.",
+        "No guardes la raqueta en el maletero helado antes de jugar con poliéster fino."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me rompen siempre las cuerdas cerca de los nudos al sacar?",
+      "answer": "Puede deberse a que la pinza de la máquina aplastó el extremo al hacer el nudo final, a un ojal de amarre dañado o a un giro brusco al apretar el nudo con alicates. Si ocurre repetidamente, cambia de encordador o pídele que revise la presión de las mordazas y el estado de los ojales de nudo."
+    },
+    {
+      "question": "¿Un cordaje más tenso dura más o se rompe antes?",
+      "answer": "Un cordaje muy tenso no dura más; de hecho, en poliésteres rígidos o en golpes descentrados junto al marco tiende a romperse antes porque tiene menos margen de elongación elástica para absorber un impacto fuera del punto dulce."
+    },
+    {
+      "question": "¿Cuánto debería durar un poliéster de 1.25 mm antes de romperse o cortarse?",
+      "answer": "Para un jugador intermedio con spin moderado, un poliéster de 1.25 mm suele durar entre 12 y 20 horas de juego antes de perder elasticidad o romperse. Si lo partes en menos de 6 horas en el centro, pasa a 1.30 mm; si no lo rompes nunca en meses, conviene cortarlo igualmente cada 20–25 horas de uso."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "tension-cordaje-invierno-frio-vs-verano-calor",
+    "tension-cordaje-tierra-batida-vs-pista-dura",
+    "encordar-poliester-baja-tension-menos-20-kg"
+  ],
+  "wordCount": 1424,
+  "readTime": "7 min de lectura"
+}

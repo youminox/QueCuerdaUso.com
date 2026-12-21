@@ -1,0 +1,183 @@
+{
+  "id": 61,
+  "slug": "como-elegir-talla-zapatillas-tenis-margen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-de-tenis",
+  "title": "Cómo elegir tu talla exacta de zapatillas de tenis (margen de puntera)",
+  "metaDescription": "Cómo medir tu pie al final del día y dejar los 0,5–1 cm exactos para frenar en pista sin golpear las uñas ni perder sujeción de talón.",
+  "primaryKeyword": "como elegir talla zapatillas de tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "zapatillas tenis clay espiga",
+    "suela all court",
+    "estabilidad lateral"
+  ],
+  "amazonBrandsModels": [
+    "Asics Gel-Resolution 9",
+    "Babolat Jet Mach 3",
+    "Wilson Rush Pro 4.0"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Tallaje y ajuste de calzado de tenis",
+    "recommendedTension": "Margen delantero de 0,5 a 1 cm (ancho de un dedo meñique)",
+    "gaugeOrWeight": "Medición en cm / talla JP con calcetín técnico",
+    "playerLevel": "Todos los niveles y tipos de pisada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con la talla de tus zapatillas de tenis, mide tu pie más largo al final de la tarde llevando tus calcetines deportivos habituales y suma entre 0,5 y 1 cm (medio número respecto a tu calzado de calle) a esa longitud en centímetros. Ese margen evita que los dedos choquen contra la puntera al frenar en seco sin provocar deslizamiento en el talón.",
+  "products": [
+    {
+      "name": "Asics Gel-Resolution 9",
+      "badge": "Referencia en sujeción",
+      "bestFor": "Jugadores de fondo que frenan fuerte lateralmente y buscan horma estándar-ceñida",
+      "stringOrGearType": "Zapatilla de tenis de máxima estabilidad (suela All Court o Clay)",
+      "gaugeOrWeight": "420 g aprox. (talla 42,5 EU)",
+      "tensionOrSpec": "Horma media con tecnología Dynawall y ajuste firme en mediopié",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Tallaje fiel a la guía en centímetros (CM / JP)",
+        "Refuerzo lateral Dynawall para frenadas agresivas",
+        "Puntera protegida PGuard contra arrastre",
+        "Buen bloqueo de talón sin rozaduras"
+      ],
+      "pros": [
+        "Estabilidad lateral sobresaliente en cambios de dirección",
+        "La puntera reforzada resiste el desgaste del saque y la volea",
+        "Talón muy bien abrazado para evitar holguras"
+      ],
+      "cons": [
+        "Horma algo estrecha en antepié si tienes el pie muy ancho",
+        "Requiere un par de sesiones para ablandar el upper"
+      ],
+      "analysis": "La Asics Gel-Resolution 9 es un referente para entender la importancia de medir el pie en centímetros antes de pedir talla online. Su estructura rígida Dynawall envuelve el mediopié con mucha firmeza para que el pie no baile dentro de la zapatilla al deslizar o frenar en pista dura. Si compras tu número justo de calle sin dejar los 0,5–0,8 cm de margen delantero, la puntera reforzada PGuard acabará golpeando tus uñas en cada frenada brusca tras una dejada. En cambio, respetando la medida en centímetros (CM) con calcetín técnico grueso, ofrece un ajuste tipo guante en el talón con el espacio justo delante para que los dedos trabajen sin presión.",
+      "queryES": "Asics Gel-Resolution 9 zapatillas tenis",
+      "queryUS": "Asics Gel-Resolution 9 tennis shoes"
+    },
+    {
+      "name": "Wilson Rush Pro 4.0",
+      "badge": "Horma más cómoda y ancha",
+      "bestFor": "Tenistas con empeine alto o antepié ancho que buscan comodidad inmediata",
+      "stringOrGearType": "Zapatilla de tenis polivalente de horma generosa",
+      "gaugeOrWeight": "395 g aprox. (talla 42,5 EU)",
+      "tensionOrSpec": "Antepié amplio con chasis 4D Support 2.0",
+      "priceRange": "110–140 €/$",
+      "keySpecs": [
+        "Caja de dedos ligeramente más ancha que Asics o Nike",
+        "Malla transpirable Sensifeel 2.0 de tacto suave",
+        "Chasis dividido contra torsiones",
+        "Drop equilibrado de 9 mm"
+      ],
+      "pros": [
+        "No comprime los dedos laterales en pies anchos",
+        "Comodidad notable desde el primer partido",
+        "Buena ventilación en sesiones largas de verano"
+      ],
+      "cons": [
+        "Puede resultar algo holgada si tienes el pie muy fino",
+        "Algo menos de bloqueo extremo en tobillo que la Gel-Resolution"
+      ],
+      "analysis": "Muchos jugadores cometen el error de subir una talla entera de largo simplemente porque sienten apretados los dedos por los lados. Si tu pie es ancho en la zona del metatarso, la solución correcta no es comprar un barco demasiado largo que provoque ampollas en el talón, sino elegir una horma más generosa como la Wilson Rush Pro 4.0. Su puntera ofrece unos milímetros extra de anchura lateral manteniendo un ajuste fiel en longitud. De este modo puedes dejar exactamente el margen recomendado de 0,7 cm delante del dedo gordo sin sufrir opresión en el dedo meñique ni perder estabilidad al arrancar hacia la red.",
+      "queryES": "Wilson Rush Pro 4.0 zapatillas tenis",
+      "queryUS": "Wilson Rush Pro 4.0 tennis shoes"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no debes usar tu talla de calle ni medir en talla EU",
+      "level": 2,
+      "paragraphs": [
+        "Las tallas europeas (EU) y americanas (US) varían de forma notable entre fabricantes: un 43 EU en Babolat o Nike no equivale exactamente a los mismos milímetros internos que un 43 EU en Asics o Wilson. La única referencia fiable y universal para comparar marcas sin equivocarte es la medida en centímetros (CM o talla japonesa JP) impresa en la lengüeta de todas las zapatillas deportivas.",
+        "Además, las frenadas frontales y laterales del tenis someten al pie a fuerzas muy superiores a las de caminar o correr en línea recta. Al plantar el pie para frenar un esprint hacia una dejada, el pie se desliza unos milímetros hacia delante dentro del calzado: si no hay espacio libre en la puntera, los dedos impactan contra el refuerzo frontal y aparecen las temidas uñas negras."
+      ],
+      "table": {
+        "caption": "Guía rápida de margen delantero en zapatillas de tenis según ajuste",
+        "headers": [
+          "Margen delante del dedo largo",
+          "Sensación en pista",
+          "Riesgo / Diagnóstico"
+        ],
+        "rows": [
+          [
+            "Menos de 0,3 cm (justo)",
+            "Choque en frenadas y bajadas hacia la red",
+            "Alto riesgo de uñas negras y dolor en dedos"
+          ],
+          [
+            "0,5 a 1,0 cm (ideal)",
+            "Libertad de dedos con bloqueo firme de talón",
+            "Ajuste óptimo para competir y entrenar"
+          ],
+          [
+            "Más de 1,5 cm (grande)",
+            "El pie patina dentro al cambiar de dirección",
+            "Ampollas por fricción y riesgo de esguince"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo medir tus pies paso a paso en casa sin margen de error",
+      "level": 2,
+      "paragraphs": [
+        "Realiza la medición siempre al final de la tarde o después de caminar un rato, momento en el que el pie se encuentra ligeramente dilatado de forma natural, imitando lo que ocurre tras una hora de partido. Ponte exactamente los calcetines técnicos de tenis que usas para jugar, ya que su grosor acolchado suma entre 2 y 3 milímetros respecto a un calcetín fino de vestir.",
+        "Coloca un folio pegado al rodapié de una pared, apoya el talón tocando suavemente la pared y carga el peso del cuerpo por igual sobre ambos pies. Marca con un lápiz vertical el punto más adelantado de tu dedo más largo (que a veces es el segundo dedo y no el gordo) y mide ambos pies: elige siempre la medida del pie más largo y súmale entre 0,5 y 0,8 cm para consultar la tabla en CM de la marca."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si estás entre dos tallas tras sumar el margen de 0,5 cm, elige la media talla superior y utiliza un doble atado en los últimos ojales (nudo de corredor) para bloquear el talón sin apretar la puntera."
+      }
+    },
+    {
+      "heading": "Ancho de horma, empeine y pruebas clave al recibir tus zapatillas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando te pruebes las zapatillas nuevas en casa sobre una superficie limpia, átalas hasta el último ojal y realiza tres comprobaciones rápidas antes de estrenarlas en pista. Primero, ponte de puntillas y simula una frenada frontal suave: el dedo más largo no debe tocar nunca la pared delantera de la puntera. Segundo, intenta levantar el talón mientras mantienes la punta apoyada: el cuello del talón debe sujetarte sin deslizarse hacia arriba.",
+        "Tercero, presta atención a la anchura lateral del antepié y a la altura del empeine. Si notas adormecimiento o presión en los laterales del pie nada más atártelas, la horma es demasiado estrecha para tu anatomía; no esperes a que 'cedan' porque las zapatillas de tenis modernas llevan refuerzos plásticos laterales diseñados precisamente para no estirarse."
+      ],
+      "bullets": [
+        "Asics (Gel-Resolution / Solution Speed): horma media a estrecha; tallaje muy fiel en CM.",
+        "Babolat (Jet Mach 3 / Propulse Fury): horma media, ajuste envolvente en arco.",
+        "Wilson (Rush Pro 4.0) y New Balance (opciones 2E): mejores alternativas para pies anchos."
+      ]
+    },
+    {
+      "heading": "El papel de los calcetines técnicos y las plantillas en el tallaje",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que suele pasarse por alto al ajustar la talla es la combinación entre plantilla y calcetín. Si utilizas plantillas ortopédicas personalizadas para corregir la pisada o proteger el arco plantar, recuerda probarte las zapatillas siempre con tus plantillas puestas tras retirar las originales de fábrica, ya que suelen ser más gruesas en el talón y reducen el volumen interno disponible.",
+        "Por su parte, los calcetines específicos de tenis con rizo en talón y metatarso rellenan los microhuecos internos, evacúan el sudor y evitan que el pie patine dentro del calzado en giros explosivos. Invertir en buenos calcetines deportivos mejora tanto el ajuste real como cualquier ajuste fino de media talla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo comprar media talla más en zapatillas de tenis que en zapatillas de calle?",
+      "answer": "En la mayoría de casos sí, especialmente si tu calzado de calle te queda justo. Sumar medio número (aproximadamente 0,5 cm extra) garantiza ese margen delantero de seguridad para que los dedos no golpeen la puntera al frenar en seco durante el partido."
+    },
+    {
+      "question": "¿Cuánto ceden las zapatillas de tenis con el uso?",
+      "answer": "A diferencia del calzado de piel o de running ligero, las zapatillas de tenis ceden muy poco a lo largo y a lo ancho porque incorporan jaulas de TPU y punteras reforzadas para soportar la tracción lateral. Si te aprietan de largo o de ancho en la tienda, seguirán apretándote en pista."
+    },
+    {
+      "question": "¿Qué hago si tengo un pie claramente más largo que el otro?",
+      "answer": "Siempre debes comprar la talla que corresponda a tu pie más largo dejando el margen de 0,5–0,8 cm en ese pie. En el pie más corto puedes compensar la ligera holgura usando el último ojal superior con lazada de bloqueo para que el talón quede perfectamente sujeto."
+    }
+  ],
+  "relatedSlugs": [
+    "asics-gel-resolution-9-analisis",
+    "asics-court-ff-3-analisis",
+    "mejores-zapatillas-tenis-pista-dura-all-court",
+    "por-que-no-jugar-tenis-zapatillas-running"
+  ],
+  "wordCount": 1433,
+  "readTime": "7 min de lectura"
+}

@@ -1,0 +1,194 @@
+{
+  "id": 123,
+  "slug": "perfil-marco-beam-width-raqueta-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Perfil del marco (Beam Width de 19 a 26 mm): cómo cambia tu golpe",
+  "metaDescription": "Por qué los perfiles finos y planos priorizan control y flexión mientras los marcos anchos y aerodinámicos multiplican la potencia gratuita.",
+  "primaryKeyword": "perfil marco beam width raqueta tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Pure Drive 100",
+    "Wilson Pro Staff 97",
+    "Babolat Pure Aero 100"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Geometría de raqueta",
+    "recommendedTension": "Según perfil (21–25 kg)",
+    "gaugeOrWeight": "19 mm a 26 mm (Beam Width)",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El perfil del marco o beam width (medido en milímetros de grosor lateral) determina directamente la rigidez estructural y la potencia gratuita de una raqueta. Los perfiles finos (19–21,5 mm) flexionan más y ofrecen máximo control y sensación para swings amplios, mientras que los perfiles anchos (23–26 mm+) apenas se doblan y devuelven mucha más energía y perdón en impactos descentrados.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Babolat Pure Drive 100",
+      "badge": "Referencia en perfil ancho (23–26–23 mm)",
+      "bestFor": "Jugadores de club e intermedios que buscan potencia fácil, profundidad y estabilidad en el resto",
+      "stringOrGearType": "Raqueta de potencia moderna (perfil variable ancho)",
+      "gaugeOrWeight": "300 g (sin encordar) / Cabeza 100 in²",
+      "tensionOrSpec": "Perfil 23 / 26 / 23 mm | Rigidez ~72 RA",
+      "priceRange": "200–250 €/$",
+      "keySpecs": [
+        "Sección central ancha de 26 mm que minimiza la flexión del aro",
+        "Aro de 100 pulgadas cuadradas muy generoso en el punto dulce",
+        "Patrón abierto 16x19 con salida de bola rápida",
+        "Gran estabilidad al bloquear primeros saques potentes"
+      ],
+      "pros": [
+        "Potencia gratuita inmediata incluso en posición defensiva",
+        "Muy fácil de usar desde el fondo de pista",
+        "Perdona golpes fuera del centro mejor que un marco fino"
+      ],
+      "cons": [
+        "Menor sensación de conexión directa con la pelota",
+        "Su rigidez alta requiere elegir un cordaje cómodo si tienes codo sensible"
+      ],
+      "analysis": "La Babolat Pure Drive 100 es el ejemplo perfecto de cómo un perfil ancho de 26 mm en el centro transforma la respuesta del grafito. Al resistir la flexión durante el impacto, el marco transfiere casi toda la energía de regreso a la pelota, ideal para quienes buscan profundidad sin tener que acelerar cada bola al cien por cien.",
+      "queryES": "Babolat Pure Drive 100 raqueta tenis",
+      "queryUS": "Babolat Pure Drive 100 tennis racket"
+    },
+    {
+      "name": "Wilson Pro Staff 97",
+      "badge": "Clásico de perfil fino (21,5 mm plano)",
+      "bestFor": "Tenistas avanzados con técnica completa que priorizan precisión quirúrgica y tacto clásico",
+      "stringOrGearType": "Raqueta de control (perfil plano constante)",
+      "gaugeOrWeight": "315 g (sin encordar) / Cabeza 97 in²",
+      "tensionOrSpec": "Perfil 21,5 mm plano | Rigidez ~66 RA",
+      "priceRange": "230–280 €/$",
+      "keySpecs": [
+        "Perfil constante de 21,5 mm con sección cuadrada (box beam)",
+        "Corta el aire con gran limpieza en golpes planos y cortados",
+        "Respuesta muy fiel y lineal según la velocidad de tu swing",
+        "Equilibrio Head Light para maniobrar en la red"
+      ],
+      "pros": [
+        "Control milimétrico para atacar líneas con confianza",
+        "Sensación clásica de flexión y conexión con la bola",
+        "Estabilidad sobresaliente en voleas y bloqueos si impactas centrado"
+      ],
+      "cons": [
+        "No regala potencia: si llegas forzado, la bola se queda corta",
+        "Punto dulce más exigente que una 100 in² de perfil ancho"
+      ],
+      "analysis": "En el extremo opuesto se sitúa la Wilson Pro Staff 97, con un perfil constante de 21,5 mm. Ese grosor contenido permite que el marco flexione ligeramente al contacto, alargando la sensación de control y evitando que la pelota salga disparada cuando aceleras el brazo al máximo.",
+      "queryES": "Wilson Pro Staff 97 raqueta tenis",
+      "queryUS": "Wilson Pro Staff 97 tennis racket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significan las tres cifras del perfil (ej. 23 / 26 / 23 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras la ficha técnica de una raqueta, a veces ves un único número (como 21,5 mm) y otras veces tres números separados por barras (como 23 / 26 / 23 mm). Esas cifras indican el grosor del marco en milímetros en tres puntos concretos: la punta del aro, la zona media de la cabeza (3 y 9 en punto) y el corazón o garganta de la raqueta.",
+        "Un perfil constante (flat beam o box beam) mantiene el mismo grosor en todo el contorno y suele buscar flexión uniforme y tacto clásico. Un perfil variable, en cambio, ensancha la parte media hasta los 25 o 26 mm para reforzar la zona de mayor torsión y crear una estructura más rígida que despida la pelota con mayor velocidad."
+      ],
+      "table": {
+        "caption": "Comparativa práctica según el ancho de perfil (Beam Width) en raquetas de tenis",
+        "headers": [
+          "Rango de perfil",
+          "Tipo de raqueta",
+          "Potencia vs Control",
+          "Perfil de jugador ideal"
+        ],
+        "rows": [
+          [
+            "19 – 21,5 mm",
+            "Control clásico (ej. Pro Staff, Prestige)",
+            "Control máximo / Potencia baja",
+            "Avanzado con swing largo y rápido que genera su propia fuerza"
+          ],
+          [
+            "22 – 23,5 mm",
+            "Polivalente / Híbrida (ej. Speed, Blade, Strike)",
+            "Equilibrio entre control y salida",
+            "Intermedio-avanzado que busca tacto moderno sin perder pegada"
+          ],
+          [
+            "24 – 26 mm",
+            "Potencia y efectos (ej. Pure Drive, Pure Aero)",
+            "Potencia alta / Control moderado",
+            "Club, intermedio o competidor de fondo que busca bola pesada fácil"
+          ],
+          [
+            "+26,5 mm (Oversize)",
+            "Máxima asistencia / Confort",
+            "Potencia muy alta / Gran perdón",
+            "Principiante o veterano con swing corto que necesita profundidad"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo afecta el grosor del marco a la rigidez, la potencia y el codo",
+      "level": 2,
+      "paragraphs": [
+        "En ingeniería de materiales, duplicar o aumentar el grosor de una viga hueca de grafito incrementa de forma exponencial su resistencia a la flexión. Por eso, las raquetas de perfil ancho suelen registrar índices de rigidez elevados (entre 68 y 73 RA), mientras que los marcos finos se mueven habitualmente entre 58 y 65 RA.",
+        "¿Qué ocurre en el impacto? Un marco fino cede unos milímetros hacia atrás al chocar con la bola, absorbiendo parte de la energía cinética pero devolviendo una sensación de control y confort muy limpia. Un marco ancho apenas flexiona, obligando a que sea el cordaje quien haga todo el trabajo de deformación; eso te regala metros de profundidad en cada golpe, aunque también transmite un impacto más seco si usas un poliéster tenso."
+      ],
+      "callout": {
+        "label": "Relación perfil–cordaje",
+        "text": "Si eliges una raqueta de perfil ancho (24–26 mm) y rigidez alta, compensa bajando 1 o 2 kg la tensión del cordaje o usando un co-poliéster elástico para no castigar el antebrazo."
+      }
+    },
+    {
+      "heading": "Forma del perfil: sección cuadrada (box) frente a sección aerodinámica",
+      "level": 2,
+      "paragraphs": [
+        "No solo importa cuántos milímetros mide el marco, sino qué forma tiene visto en corte transversal. Los marcos de sección cuadrada o rectangular (box beam) ofrecen una respuesta muy estable y tradicional en golpes planos y reveses cortados, porque el canto sólido transmite exactamente dónde ha tocado la pelota.",
+        "Por el contrario, las raquetas modernas orientadas al liftado como la Babolat Pure Aero 100 combinan un perfil de 23–26 mm con cantos redondeados y afilados (aero beam). Esta geometría reduce la resistencia aerodinámica cuando subes la raqueta de abajo hacia arriba en un ángulo pronunciado, ayudando a ganar velocidad de cabeza para generar más revoluciones por minuto."
+      ],
+      "bullets": [
+        "Perfil fino + sección cuadrada: ideal para jugadores de toque, volea y golpeo plano.",
+        "Perfil medio (22–23 mm): el punto dulce para el 70 % de jugadores de club que quieren crecer sin quedarse cortos de potencia.",
+        "Perfil ancho aerodinámico (23–26 mm): máximo aliado para el tenis moderno de fondo con mucho liftado y defensas rápidas."
+      ]
+    },
+    {
+      "heading": "Cómo elegir tu perfil ideal según tu velocidad de swing y nivel",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tenistas aficionados se enamoran de la estética de un marco fino de 20 mm porque es el que usan sus ídolos, pero en partido sufren para pasar la pelota más allá del cuadro de saque cuando están cansados. Sé honesto con tu velocidad de brazo: si tu swing es compacto o juegas a la contra, un perfil de 23 a 26 mm te hará ganar partidos con menos desgaste.",
+        "Si por el contrario tienes un gesto amplio, aceleras con facilidad y tu problema habitual es que las bolas se te marchan largas por detrás de la línea de fondo, bajar a un perfil de 21 o 22 mm te dará ese margen de seguridad extra que no se consigue solo subiendo kilos al cordaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un perfil más ancho siempre provoca más dolor de codo?",
+      "answer": "No necesariamente, pero los marcos anchos suelen ser más rígidos (70+ RA) y absorben menos choque que un marco flexible de 21 mm. Si usas un marco de 25–26 mm con un multifilamento o un poliéster blando a baja tensión, puede ser perfectamente cómodo."
+    },
+    {
+      "question": "¿Se nota mucha diferencia entre 21 mm y 24 mm en una raqueta de 300 gramos?",
+      "answer": "Sí, se nota desde los primeros peloteos. Con el mismo peso de 300 g, una raqueta de 24–26 mm ofrece bastante más potencia gratuita y un punto dulce más tolerante, mientras que la de 21 mm exige golpear más centrado y acelerar más para lograr la misma profundidad."
+    },
+    {
+      "question": "¿Qué perfil de marco es mejor para hacer golpes cortados y voleas?",
+      "answer": "Para el slice y las voleas de toque suelen rendir mejor los perfiles finos o medios (19 a 22,5 mm), ya que cortan el aire con facilidad y permiten sentir mejor el ángulo de la cara en impactos suaves."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "cuantos-anos-dura-raqueta-tenis-grafito",
+    "mejores-raquetas-tenis-nivel-intermedio",
+    "mejores-raquetas-tenis-principiantes"
+  ],
+  "wordCount": 1365,
+  "readTime": "7 min de lectura"
+}

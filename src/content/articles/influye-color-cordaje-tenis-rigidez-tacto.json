@@ -1,0 +1,206 @@
+{
+  "id": 162,
+  "slug": "influye-color-cordaje-tenis-rigidez-tacto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "¿Influye el color del cordaje de tenis en su rigidez y sensaciones?",
+  "metaDescription": "La química detrás de los pigmentos negro, amarillo, blanco y plata en co-poliésteres y por qué el mismo modelo puede sentirse distinto según el color.",
+  "primaryKeyword": "influye el color del cordaje de tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Yonex PolyTour Pro 1.25",
+    "Head Lynx 1.25",
+    "Kirschbaum Pro Line II 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Co-poliéster monofilamento pigmentado",
+    "recommendedTension": "20–24 kg (44–53 lbs)",
+    "gaugeOrWeight": "1.20–1.30 mm (calibres 17–16)",
+    "playerLevel": "Intermedio, avanzado y competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, el color del cordaje influye ligeramente en la rigidez dinámica, la fricción superficial y el tacto percibido en pista, especialmente en monofilamentos de co-poliéster. Los aditivos y pigmentos usados para teñir el polímero base (como el negro de humo o el dióxido de titanio blanco) modifican su cristalización durante la extrusión, generando diferencias medibles de entre un 3 % y un 7 % en rigidez.",
+  "products": [
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Referencia por color",
+      "bestFor": "Jugadores que buscan comparar tacto entre amarillo flúor y grafito",
+      "stringOrGearType": "Monofilamento co-poliéster redondo",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "11–15 €/$ (set 12 m)",
+      "keySpecs": [
+        "Disponible en amarillo flúor, azul y negro grafito",
+        "Rigidez moderada (~185–195 lb/in)",
+        "Excelente mantenimiento de tensión",
+        "Perfil liso de baja fricción"
+      ],
+      "pros": [
+        "La versión amarilla ofrece un tacto algo más vivo y elástico",
+        "La versión grafito aporta un punto extra de control seco",
+        "Muy estable en raquetas de aro 98 y 100"
+      ],
+      "cons": [
+        "Si cambias de color sin ajustar 0,5 kg puedes notar distinto lanzamiento",
+        "Menor mordida de spin que un poliéster octogonal"
+      ],
+      "analysis": "Yonex PolyTour Pro 1.25 es uno de los mejores bancos de pruebas para comprobar cómo afecta el pigmento a un mismo co-poliéster. En pista dura y tierra batida, el modelo amarillo flúor muestra una respuesta ligeramente más amortiguada y con mayor salida de bola en golpes descentrados. Por el contrario, el PolyTour Pro en acabado grafito o negro transmite una sensación más firme y directa en el momento del impacto, ideal para quienes pegan plano o buscan contener un patrón 16x19 abierto. En máquina electrónica, ambos soportan tensiones de 22 kg con gran regularidad, aunque el amarillo suele resultar algo más amable con la muñeca tras sesiones largas de entrenamiento.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 1.25 tennis string"
+    },
+    {
+      "name": "Head Lynx 1.25",
+      "badge": "Tacto vivo en colores claros",
+      "bestFor": "Jugadores de club que alternan entre versión amarilla, antracita y roja",
+      "stringOrGearType": "Monofilamento co-poliéster elástico",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–25 kg (46–55 lbs)",
+      "priceRange": "10–14 €/$ (set 12 m)",
+      "keySpecs": [
+        "Composición de mezcla de copolímeros elásticos",
+        "Disponible en amarillo neón, antracita, rojo y azul",
+        "Buen confort para ser monofilamento",
+        "Retorno rápido para snapback fluido"
+      ],
+      "pros": [
+        "El color amarillo resulta notablemente más confortable en el brazo",
+        "El antracita ofrece mayor sensación de control direccional",
+        "Precio competitivo en set y bobina de 200 m"
+      ],
+      "cons": [
+        "Pierde algo de vivacidad pasadas las 12–14 horas de juego intenso",
+        "Las versiones más oscuras pueden sentirse más secas en invierno"
+      ],
+      "analysis": "Head Lynx 1.25 ilustra con claridad las diferencias sutiles que perciben encordadores y jugadores habituales entre tintes. La variante amarilla destaca por un contacto algo más elástico y un ángulo de lanzamiento medio-alto que ayuda a levantar bolas profundas desde el fondo en polvo de ladrillo. En cambio, el acabado antracita se comporta de forma ligeramente más nítida y contenida al golpear cerca de las líneas. Aunque la arquitectura interna del copolímero es idéntica, la carga mineral del pigmento oscuro altera levemente la fricción entre cuerdas principales y cruzadas, por lo que conviene mantener el mismo color cuando ya tienes calibrada tu tensión habitual.",
+      "queryES": "Head Lynx 1.25 cordaje tenis",
+      "queryUS": "Head Lynx 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La química de los pigmentos durante la extrusión del poliéster",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un fabricante produce un cordaje de co-poliéster, parte de una resina polimérica translúcida o lechosa a la que añade aditivos plastificantes, estabilizadores UV y masterbatch de color antes de fundirla y extruirla. Esos pigmentos no son simples tintes líquidos inertes: ocupan volumen dentro de la matriz plástica y actúan como agentes nucleantes que modifican cómo se alinean las cadenas moleculares al enfriarse en el baño de agua.",
+        "El ejemplo más conocido en la industria es el negro de humo (carbon black), utilizado para lograr tonos negros opacos o grafito intenso. Estas partículas microscópicas aumentan ligeramente la dureza superficial y reducen la elasticidad bajo cargas rápidas. En el extremo opuesto, los pigmentos fluorescentes amarillos o naranjas suelen requerir cargas minerales distintas que preservan algo mejor la elongación elástica en el impacto."
+      ],
+      "bullets": [
+        "Negro / Grafito: mayor presencia de negro de humo, tacto más seco, firme y controlado.",
+        "Amarillo flúor / Lima: pigmentación orgánica ligera, respuesta más viva y algo más elástica.",
+        "Blanco opaco: alto contenido en dióxido de titanio (TiO2), superficie algo más rígida y fricción media.",
+        "Plata / Metálico: partículas reflectantes que suelen aportar firmeza y menor fricción superficial."
+      ]
+    },
+    {
+      "heading": "Diferencias reales por color en laboratorio y en pista",
+      "level": 2,
+      "paragraphs": [
+        "En mediciones de rigidez dinámica realizadas por laboratorios independientes de encordado, la variación entre dos colores del mismo modelo y calibre suele situarse entre un 3 % y un 7 %. Puede parecer un margen pequeño sobre el papel, pero equivale aproximadamente a subir o bajar entre 0,5 y 1 kg la tensión en máquina cuando encordamos a 22 kg (48 lbs).",
+        "En pista, esa diferencia se traduce principalmente en el sonido del impacto, el tiempo de permanencia de la pelota en el tamiz y la facilidad para generar snapback. Muchos jugadores que alternan entre un set negro y uno amarillo del mismo rollo perciben que el negro 'muerde' con más firmeza y el amarillo despide la bola con algo más de confort."
+      ],
+      "table": {
+        "caption": "Comportamiento típico según el pigmento en co-poliésteres de 1.25 mm",
+        "headers": [
+          "Color del cordaje",
+          "Agente habitual",
+          "Rigidez relativa",
+          "Tacto en impacto",
+          "Perfil recomendado"
+        ],
+        "rows": [
+          [
+            "Negro / Grafito",
+            "Negro de humo",
+            "Alta (+3 % a +6 %)",
+            "Seco, nítido y firme",
+            "Pegadores planos que buscan control"
+          ],
+          [
+            "Blanco sólido",
+            "Dióxido de titanio",
+            "Media-Alta",
+            "Crujiente, algo más áspero",
+            "Jugadores clásicos de pista dura"
+          ],
+          [
+            "Amarillo flúor",
+            "Pigmento orgánico UV",
+            "Media-Baja",
+            "Vivo, elástico y cómodo",
+            "Topspin en tierra batida y brazo sensible"
+          ],
+          [
+            "Plata / Gris claro",
+            "Aditivo metálico / mica",
+            "Media",
+            "Deslizante y uniforme",
+            "Quienes priorizan snapback constante"
+          ],
+          [
+            "Natural / Translúcido",
+            "Sin carga opaca",
+            "Referencia base",
+            "Elástico y directo",
+            "Híbridos y pruebas de tensión pura"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Fricción entre cuerdas, desgaste y efecto visual en el juego",
+      "level": 2,
+      "paragraphs": [
+        "Además de la rigidez interna del polímero, el pigmento influye en el coeficiente de fricción entre las cuerdas verticales y horizontales. Algunos acabados blancos o mate presentan una rugosidad microscópica superior que frena ligeramente el retorno de las principales tras el golpe, mientras que ciertos tonos metálicos o translúcidos deslizan con mayor suavidad durante las primeras horas.",
+        "Tampoco conviene subestimar el factor visual. En condiciones de poca luz artificial o sobre pistas azules de cancha rápida, un cordaje amarillo flúor o rojo ofrece mayor contraste respecto al marco oscuro, lo que a algunos tenistas les transmite sensación de cabeza más rápida, mientras que otros prefieren el negro para evitar distracciones visuales al preparar la volea."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si encuentras tu tensión exacta con un color concreto y decides cambiar a otro tono del mismo modelo, ajusta medio kilo: baja 0,5 kg al pasar de amarillo a negro, o sube 0,5 kg si pasas de negro a amarillo flúor."
+      }
+    },
+    {
+      "heading": "Cómo probar si el cambio de color afecta a tu raqueta",
+      "level": 2,
+      "paragraphs": [
+        "La única forma fiable de comprobar cuánto influye el pigmento en tu juego es realizar una prueba controlada en dos raquetas idénticas. Encuerda ambas el mismo día, en la misma máquina y a idénticos kilogramos (por ejemplo, 22/21 kg en cuatro nudos), montando el color claro en una y el oscuro en otra.",
+        "Juega 20 minutos alternando cada tres juegos en peloteo cruzado y saque plano. Presta atención a la altura de la trayectoria sobre la red y a la vibración residual en el antebrazo tras impactar bolas rápidas. Si notas más de medio metro de diferencia en profundidad media, sabrás que tu sensibilidad al pigmento justifica fijar un único color en tu bobina de 200 metros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El color influye también en cordajes multifilamento y tripa sintética?",
+      "answer": "En multifilamentos y tripas sintéticas el efecto del color es mucho menor que en el poliéster. Como las fibras internas de poliamida suelen mantenerse en tono natural y solo se tiñe el recubrimiento exterior de poliuretano, la rigidez apenas varía, aunque un recubrimiento muy pigmentado puede cambiar ligeramente la suavidad superficial."
+    },
+    {
+      "question": "¿Pierde antes la tensión un cordaje de color claro que uno negro?",
+      "answer": "No existe una regla universal, pero algunos pigmentos fluorescentes se degradan algo más rápido bajo radiación solar intensa si dejas la raqueta expuesta. En cambio, el negro absorbe más calor dentro del raquetero en verano, lo que también acelera la relajación térmica del poliéster si no usas compartimento isotérmico."
+    },
+    {
+      "question": "¿Qué color de poliéster suele ser más cómodo para el codo?",
+      "answer": "Dentro de una misma referencia de co-poliéster, las versiones en amarillo flúor, azul claro o acabado natural translúcido suelen resultar ligeramente más elásticas y confortables que las variantes negro opaco o blanco sólido. Si tienes molestias en el epicóndilo, prioriza siempre bajar calibre a 1.20 mm o usar un híbrido."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "cordajes-monofilamento-poliester-guia-compra",
+    "cordajes-poliester-blandos-soft-poly",
+    "cordajes-perfilados-octogonales-pentagonales-spin"
+  ],
+  "wordCount": 1417,
+  "readTime": "7 min de lectura"
+}

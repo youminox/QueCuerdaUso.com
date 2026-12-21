@@ -1,0 +1,193 @@
+{
+  "id": 119,
+  "slug": "donde-poner-cinta-plomo-tungsteno-raqueta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Dónde colocar cinta de plomo o tungsteno (3 y 9, 12 o en el puño)",
+  "metaDescription": "Mapa exacto de personalización: cómo sumar estabilidad lateral, elevar el punto dulce o hacer tu raqueta más Head Light gramo a gramo.",
+  "primaryKeyword": "donde colocar cinta plomo raqueta tenis 3 9 12",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Tourna Tungsten Tape",
+    "Tourna Lead Tape 1/4",
+    "Babolat Balancing Tape"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Personalización de raqueta",
+    "recommendedTension": "Añadir 2–6 g por fase",
+    "gaugeOrWeight": "Cinta 1/4 o 1/2 pulgada",
+    "playerLevel": "Intermedio / Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas estabilidad torsional y un punto dulce más ancho frente a golpes descentrados, coloca la cinta de plomo o tungsteno a las 3 y 9 en punto del aro. Si quieres máxima potencia, mayor swingweight y un punto dulce más alto, colócala a las 12. Para contrarrestar el peso en cabeza y hacer la raqueta más manejable (Head Light), añade masa dentro o alrededor del puño.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Tourna Lead Tape 1/4",
+      "badge": "Estándar de precisión (1/4 pulgada)",
+      "bestFor": "Jugadores que quieren ajustar el peso gramo a gramo en el canal interior del aro",
+      "stringOrGearType": "Cinta adhesiva de plomo de 6,35 mm de ancho",
+      "gaugeOrWeight": "0,25 g por centímetro aprox. (1 g por cada 4 cm)",
+      "tensionOrSpec": "Adhesivo acrílico de alta fijación",
+      "priceRange": "7–10 €/$ (rollo de 1,8 m)",
+      "keySpecs": [
+        "Anchura estrecha (1/4\") que encaja limpia junto a los canutillos sin taparlos",
+        "Fácil de cortar con tijera y retirar sin dejar residuos agresivos",
+        "Permite repartir 2 g a cada lado de forma simétrica",
+        "Formato estándar en talleres de encordado"
+      ],
+      "pros": [
+        "Cálculo sencillo del peso añadido por longitud",
+        "Discreta estéticamente bajo el borde interior del marco",
+        "Muy económica para probar múltiples configuraciones"
+      ],
+      "cons": [
+        "Contiene plomo, conviene lavarse las manos tras manipularla",
+        "En golpes muy descentrados puede despegarse si no se presiona bien"
+      ],
+      "analysis": "La cinta Tourna Lead Tape de 1/4 de pulgada es la herramienta clásica de cualquier personalizador. Su anchura estrecha permite pegarla en el bisel interior del marco sin invadir los agujeros de las cuerdas, facilitando pruebas progresivas de 2 o 3 gramos antes de decidir una configuración definitiva.",
+      "queryES": "Tourna cinta plomo raqueta tenis 1/4",
+      "queryUS": "Tourna Lead Tape 1/4 inch tennis"
+    },
+    {
+      "name": "Tourna Tungsten Tape",
+      "badge": "Alternativa segura sin plomo",
+      "bestFor": "Tenistas que manipulan la raqueta con frecuencia o prefieren evitar el contacto con plomo",
+      "stringOrGearType": "Tiras de polímero denso con tungsteno",
+      "gaugeOrWeight": "Tiras precortadas o rollo (alta densidad)",
+      "tensionOrSpec": "100 % libre de plomo (no tóxico)",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Material no tóxico seguro para manipular en pista",
+        "Grosor compacto que no molesta bajo el overgrip",
+        "Adhesivo resistente al sudor y vibraciones",
+        "Ideal para añadir masa tanto en aro como en puño"
+      ],
+      "pros": [
+        "Cero riesgo de exposición al plomo",
+        "Muy fácil de instalar en tiras simétricas",
+        "Misma eficacia física en swingweight y twistweight"
+      ],
+      "cons": [
+        "Algo más gruesa y cara por gramo que el plomo tradicional"
+      ],
+      "analysis": "Si quieres experimentar con la polarización de tu raqueta sin preocuparte por residuos metálicos en la bolsa o en las manos, la Tourna Tungsten Tape ofrece exactamente el mismo efecto inercial por gramo con total tranquilidad. Es especialmente práctica si vas a colocar peso debajo del grip de reemplazo.",
+      "queryES": "Tourna cinta tungsteno raqueta tenis",
+      "queryUS": "Tourna Tungsten Tape tennis"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mapa del reloj de la raqueta: qué cambia en cada posición",
+      "level": 2,
+      "paragraphs": [
+        "Para personalizar una raqueta con criterio, imagina la cabeza del marco como la esfera de un reloj: las 12 en punto están en la punta superior, las 3 y las 9 en los laterales medios y las 6 en el corazón. Cada gramo que añades modifica tres variables físicas distintas: el peso estático total, el punto de balance y el momento de inercia o swingweight (cuánto cuesta acelerar la cabeza en el golpe).",
+        "Cuanto más lejos del puño coloques la cinta, mayor será el incremento de swingweight por cada gramo añadido. Por eso, cuatro gramos en la punta a las 12 transforman por completo la sensación de golpeo, mientras que cuatro gramos en el puño apenas se notan al mover la muñeca."
+      ],
+      "table": {
+        "caption": "Efecto biomecánico según la zona donde colocas la cinta de plomo o tungsteno",
+        "headers": [
+          "Posición en la raqueta",
+          "Cambio en balance y swingweight",
+          "Efecto en el punto dulce",
+          "Para qué perfil de jugador sirve"
+        ],
+        "rows": [
+          [
+            "3 y 9 en punto",
+            "Sube ligeramente a Head Heavy y aumenta bastante el swingweight",
+            "Ensancha el punto dulce lateral y frena la torsión (twistweight)",
+            "Quien sufre ante bolas pesadas o descentradas en la red y resto"
+          ],
+          [
+            "12 en punto (punta)",
+            "Desplaza mucho el balance a cabeza y dispara el swingweight",
+            "Eleva el punto dulce hacia la parte alta del tamiz",
+            "Pegadores de fondo que buscan más peso de bola y potencia en saque"
+          ],
+          [
+            "10 y 2 en punto",
+            "Aumento medio-alto de swingweight y balance hacia arriba",
+            "Amplía y eleva el punto dulce a la vez",
+            "Equilibrio entre estabilidad lateral y extra de pegada"
+          ],
+          [
+            "Puño / Tapón inferior",
+            "Hace la raqueta más Head Light con mínimo aumento de swingweight",
+            "No ensancha el punto dulce, pero estabiliza el agarre",
+            "Para contrapesar plomo en cabeza o ganar maniobrabilidad en muñeca"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo ganar estabilidad lateral a las 3 y 9 sin perder maniobrabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que la raqueta te vibra o gira en la mano cuando restas un primer saque potente o bloqueas una volea difícil, tu prioridad no es añadir potencia bruta sino aumentar el twistweight (resistencia a la torsión sobre el eje longitudinal). Colocar cinta a las 3 y 9 en punto es la modificación más agradecida para jugadores de club con raquetas de 285 a 300 gramos.",
+        "Empieza de forma conservadora: pega dos tiras de 1,5 gramos a las 3 y otras dos de 1,5 gramos a las 9 (3 gramos en total, repartidos simétricamente entre la cara interna izquierda y derecha del aro). Juega dos sesiones completas antes de añadir más. La mayoría de jugadores encuentran su punto óptimo entre 3 y 6 gramos totales en esa zona."
+      ],
+      "callout": {
+        "label": "Regla de oro del ajuste",
+        "text": "Añade siempre de 2 a 4 gramos por prueba y anota la longitud exacta de cada tira. Si pones 10 gramos de golpe, la raqueta se volverá lenta en defensa y acabarás sobrecargando el hombro."
+      }
+    },
+    {
+      "heading": "Cuándo poner peso a las 12 o en el puño para equilibrar el balance",
+      "level": 2,
+      "paragraphs": [
+        "Colocar cinta a las 12 en punto es una cirugía mayor para el swingweight: cada 2 gramos en la punta equivalen aproximadamente a subir 6 o 7 puntos de swingweight. Es ideal si sientes que tu pelota flota corta y quieres más profundidad gratuita o si tu zona natural de impacto está en el tercio superior del tamiz. Eso sí, exige buena preparación temprana.",
+        "Si tras añadir 4 gramos en el aro notas que la raqueta cabecea demasiado y llegas tarde al revés o a la volea, compensa colocando entre 6 y 10 gramos en el puño. Puedes enrollar la cinta alrededor del mango justo encima del tapón (debajo del grip base) o abrir la trampilla del tapón e introducir masilla o tungsteno fijado con algodón. De este modo conservarás la estabilidad del aro pero recuperarás un balance Head Light ágil en la mano."
+      ],
+      "bullets": [
+        "Limpia el marco con alcohol isopropílico antes de pegar la cinta para que el sudor o el polvo de tierra batida no la suelten.",
+        "Divide cada peso entre ambos lados del cordaje interior del marco para mantener la simetría.",
+        "Para calcular los centímetros, pesa una tira de 20 cm en báscula de precisión o revisa el gramaje por pulgada indicado por el fabricante."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al tunear una raqueta con plomo o tungsteno",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es intentar convertir una raqueta ligera de 270 gramos en un modelo profesional de 330 gramos pegando tiras por todo el marco. Los marcos muy ligeros suelen tener perfiles anchos y rigidez alta; si les añades demasiado peso en la cabeza pueden volverse torpes y exigentes para el codo.",
+        "Otro error clásico es olvidar que el overgrip ya añade unos 5 a 7 gramos al puño. Antes de añadir tungsteno en el mango, pesa la raqueta con su cordaje, antivibrador y overgrip habituales en una báscula de cocina digital, y mide su punto de equilibrio sobre el canto de una regla para partir de datos reales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de cinta de plomo se suelen poner para notar diferencia?",
+      "answer": "En la cabeza del aro (a las 3 y 9 o a las 12), apenas 3 o 4 gramos totales ya producen una diferencia perceptible en estabilidad y peso de bola. En el puño, en cambio, suelen necesitarse entre 6 y 12 gramos para notar un cambio claro en el balance."
+    },
+    {
+      "question": "¿Es mejor poner la cinta debajo del protector superior (bumper) o a la vista?",
+      "answer": "Si ya tienes clara tu configuración definitiva, colocarla debajo del protector o bajo el grip base queda más limpio y protegido de golpes contra el suelo. Mientras estés haciendo pruebas, pégala por el interior del aro para poder retirarla o moverla sin desencordar."
+    },
+    {
+      "question": "¿La cinta de tungsteno funciona igual que la de plomo?",
+      "answer": "Sí, a efectos de física y sensaciones en pista, 4 gramos de tungsteno a las 3 y 9 producen exactamente el mismo efecto que 4 gramos de plomo. La única diferencia es que el tungsteno no es tóxico y resulta un poco más grueso y costoso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "mejores-grips-base-reemplazo-tenis",
+    "como-poner-overgrip-tenis-paso-a-paso",
+    "como-saber-talla-grip-puno-raqueta-tenis"
+  ],
+  "wordCount": 1412,
+  "readTime": "7 min de lectura"
+}

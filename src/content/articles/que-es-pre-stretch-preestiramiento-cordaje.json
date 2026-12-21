@@ -1,0 +1,194 @@
+{
+  "id": 113,
+  "slug": "que-es-pre-stretch-preestiramiento-cordaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Qué es el pre-stretch (preestiramiento) del cordaje y cuándo usarlo",
+  "metaDescription": "Diferencias entre preestirar tripa natural o multifilamento frente a co-poliéster, porcentajes recomendados (5–10%) y efecto en el confort.",
+  "primaryKeyword": "que es pre stretch cordaje tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Touch VS 1.30",
+    "Tecnifibre X-One Biphase 1.30",
+    "Luxilon 4G 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Técnica de encordado",
+    "recommendedTension": "Pre-stretch 5–10%",
+    "gaugeOrWeight": "Según cordaje (1.25–1.30 mm)",
+    "playerLevel": "Intermedio / Competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pre-stretch o preestiramiento es una técnica de encordado que aplica una tensión momentánea superior (entre un 5 % y un 10 % extra) o un estiramiento manual previo antes de fijar cada cuerda. Sirve para eliminar la fluencia inicial del material y estabilizar la tensión durante las primeras horas, siendo muy recomendable en tripa natural y multifilamentos, pero contraproducente en la mayoría de co-poliésteres.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Babolat Touch VS 1.30",
+      "badge": "Referencia para pre-stretch suave",
+      "bestFor": "Jugadores que buscan máxima retención de tensión y tacto en híbridos o encordado completo",
+      "stringOrGearType": "Tripa natural bovina con recubrimiento protector",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–26 kg (51–57 lbs) con pre-stretch 5–10%",
+      "priceRange": "42–50 €/$ (set 12 m)",
+      "keySpecs": [
+        "Alta elasticidad natural que agradece un preestiramiento controlado",
+        "Reduce el efecto memoria de la bobina al encordar",
+        "Mantiene la jugabilidad hasta la rotura física",
+        "Excelente en híbridos junto a un poliéster liso"
+      ],
+      "pros": [
+        "Retención de tensión superior tras un pre-stretch del 5–10%",
+        "Facilita el manejo de la cuerda sin que se rice en el taller",
+        "Confort articular de primer nivel en el impacto"
+      ],
+      "cons": [
+        "Coste elevado frente a cuerdas sintéticas",
+        "Sensible a la humedad si se juega sin recubrimiento intacto"
+      ],
+      "analysis": "La tripa natural es el material donde el preestiramiento demuestra su mayor utilidad práctica. Un pre-stretch manual suave o electrónico al 5–10 % elimina las dobleces del empaquetado en espiral y asienta las fibras de colágeno antes de cerrar las pinzas, logrando un encordado uniforme desde el primer peloteo sin perder la elasticidad característica de la Babolat Touch VS.",
+      "queryES": "Babolat Touch VS 1.30 cordaje tenis",
+      "queryUS": "Babolat Touch VS 1.30 tennis string"
+    },
+    {
+      "name": "Tecnifibre X-One Biphase 1.30",
+      "badge": "Multifilamento beneficiado por 5% de pre-stretch",
+      "bestFor": "Tenistas de club que quieren potencia cómoda con menor caída inicial de tensión",
+      "stringOrGearType": "Multifilamento de poliuretano y poliamida",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "23–25 kg (51–55 lbs) con pre-stretch 5%",
+      "priceRange": "17–22 €/$ (set 12 m)",
+      "keySpecs": [
+        "Fibras sometidas a tratamiento térmico bifásico",
+        "Mejora la estabilidad de las primeras 2 horas con pre-stretch ligero",
+        "Gran absorción de vibraciones en marcos rígidos",
+        "Calibre 1.30 mm equilibrado entre tacto y duración"
+      ],
+      "pros": [
+        "Evita esa sensación de cama elástica excesiva al estrenar raqueta",
+        "Protege el codo y el hombro frente a impactos descentrados",
+        "Buena salida de bola sin esfuerzo"
+      ],
+      "cons": [
+        "Un pre-stretch superior al 10 % puede restarle algo de viveza",
+        "Menor durabilidad que un monofilamento en pegadores con mucho liftado"
+      ],
+      "analysis": "Los multifilamentos de gama alta como el Tecnifibre X-One Biphase suelen perder entre 1,5 y 2 kg durante las primeras veinticuatro horas tras salir de la máquina. Aplicar un pre-stretch electrónico del 5 % permite que el cordaje entregue desde el primer partido la respuesta firme y controlada que esperas, sin endurecer en exceso el tamiz.",
+      "queryES": "Tecnifibre X-One Biphase 1.30 cordaje tenis",
+      "queryUS": "Tecnifibre X-One Biphase 1.30 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona exactamente el preestiramiento en la máquina de encordar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una cuerda sale de su sobre o bobina y se somete a tracción por primera vez, sufre una deformación viscoelástica inmediata conocida como fluencia inicial. Si la máquina tira a 24 kg y el encordador cierra la pinza de inmediato, en los minutos siguientes esa cuerda cederá parte de su tensión mientras se acomoda alrededor de los canutillos y nudos. El pre-stretch busca adelantar ese asentamiento antes de fijar cada tramo.",
+        "Existen dos formas de ejecutarlo: de manera electrónica o de forma manual. En las máquinas electrónicas de tiro constante, el cabezal tira primero un porcentaje extra sobre la tensión objetivo —por ejemplo, sube a 26,4 kg si has pedido 24 kg con un 10 % de pre-stretch— y luego relaja hasta los 24 kg exactos antes de que el encordador cierre la pinza. En el método manual, utilizado sobre todo en tripa natural, se sujeta la cuerda por la mitad en un poste liso y se estira suavemente con el peso del cuerpo durante unos segundos antes de empezar a encordar."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si encordas con máquina electrónica, el pre-stretch del 5 % o 10 % no sustituye a dejar trabajar el cabezal unos instantes: espera un par de segundos en cada tiro para que la pinza fije la tensión real sin apresuramientos."
+      }
+    },
+    {
+      "heading": "Porcentaje de pre-stretch recomendado según el material del cordaje",
+      "level": 2,
+      "paragraphs": [
+        "No todos los polímeros ni fibras reaccionan igual cuando se les sobreestira. Mientras que la tripa natural y el multifilamento tienen capacidad de recuperación elástica y toleran bien un tirón previo moderado, los monofilamentos de poliéster poseen una estructura molecular mucho más plástica: si los estiras por encima de su límite elástico antes de jugar, pierden parte de su capacidad de deformación y se vuelven más rígidos y secos desde la primera bola.",
+        "La siguiente tabla resume cuándo conviene activar el pre-stretch, en qué porcentaje y qué impacto real notarás en pista."
+      ],
+      "table": {
+        "caption": "Guía práctica de pre-stretch según tipo de cordaje de tenis",
+        "headers": [
+          "Tipo de cordaje",
+          "¿Usar pre-stretch?",
+          "Porcentaje recomendado",
+          "Efecto en pista y durabilidad elástica"
+        ],
+        "rows": [
+          [
+            "Tripa natural",
+            "Sí, muy recomendable",
+            "5 % – 10 % (o manual suave)",
+            "Elimina memoria de bobina y estabiliza la tensión sin perder confort"
+          ],
+          [
+            "Multifilamento",
+            "Sí, opcional según tacto",
+            "5 % (máximo 10 %)",
+            "Reduce la caída de tensión inicial y aporta control desde el primer juego"
+          ],
+          [
+            "Tripa sintética (nailon)",
+            "Opcional",
+            "5 %",
+            "Útil si buscas un tacto ligeramente más seco y menos rebote al estrenar"
+          ],
+          [
+            "Co-poliéster moderno",
+            "No (salvo excepciones)",
+            "0 % (máx. 5 % si se pide control extremo)",
+            "Preestirarlo mata parte de su elasticidad útil y aumenta la rigidez al impacto"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué no debes preestirar un co-poliéster salvo casos muy concretos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores piden pre-stretch pensando que así su cordaje de poliéster no perderá tensión con las horas. En realidad ocurre un fenómeno distinto: el poliéster ya tiene una ventana de elasticidad muy corta, y al someterlo a un 10 % o 15 % de sobreestiramiento en la máquina consumes de golpe una parte de su vida elástica. El resultado en pista es un tamiz que se siente más muerto, con menos efecto látigo (snapback) y mayor transmisión de vibraciones al antebrazo.",
+        "La única excepción habitual se da en jugadores de competición con velocidades de swing muy altas que utilizan poliésteres blandos o de calibre fino (1.20 mm) y notan que la cuerda pierde demasiado control en el primer entrenamiento. Incluso en ese escenario, los encordadores de torneo suelen preferir subir directamente 0,5 o 1 kg la tensión nominal o elegir un poliéster de mejor retención como el Luxilon 4G antes que aplicar un pre-stretch agresivo."
+      ],
+      "bullets": [
+        "Evita superar el 10 % de pre-stretch en cualquier cuerda: por encima de ese umbral aumentas el riesgo de dañar fibras internas.",
+        "En montajes híbridos (tripa o multifilamento en verticales y poliéster en horizontales), aplica pre-stretch solo en las cuerdas blandas y desactívalo en el poliéster.",
+        "Si notas dolor de codo tras un encordado con poliéster preestirado, vuelve a 0 % de pre-stretch y baja 1 kg la tensión."
+      ]
+    },
+    {
+      "heading": "Impacto en el confort, la salida de bola y la sensación del tamiz",
+      "level": 2,
+      "paragraphs": [
+        "En términos biomecánicos, un encordado con pre-stretch ofrece una curva de deflexión más corta y predecible durante los primeros partidos. Si eres de los que estrena raqueta y siente que las dos primeras horas la pelota sale demasiado disparada hasta que la cuerda se asienta, un 5 % de pre-stretch en multifilamento o tripa te dará esa respuesta constante desde el calentamiento.",
+        "Por el contrario, si valoras la amortiguación y el tiempo de contacto de la pelota en el cordaje (dwell time), un preestiramiento excesivo te hará sentir la raqueta como una tabla. La clave está en usarlo como una herramienta de precisión para domar cuerdas muy elásticas, nunca como un truco universal para alargar la vida de un monofilamento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El pre-stretch hace que el cordaje dure más horas sin romperse?",
+      "answer": "No alarga la resistencia física frente al roce ni evita que rompas la cuerda por abrasión. Lo que consigue el pre-stretch es estabilizar la tensión inicial durante las primeras horas en materiales elásticos como la tripa natural y el multifilamento, reduciendo esa caída brusca tras el encordado."
+    },
+    {
+      "question": "¿Qué diferencia hay entre subir 1 kg de tensión y aplicar un 5 % de pre-stretch?",
+      "answer": "Subir 1 kg mantiene la tensión final más alta en todo momento, haciendo el tamiz más rígido de forma permanente. Un 5 % de pre-stretch estira momentáneamente la cuerda y luego vuelve a tu tensión elegida, eliminando la holgura inicial sin cambiar el peso objetivo del encordado."
+    },
+    {
+      "question": "¿Puedo pedir pre-stretch si juego con Babolat RPM Blast o Luxilon ALU Power?",
+      "answer": "No es recomendable. Tanto el Babolat RPM Blast como el Luxilon ALU Power son co-poliésteres cuya virtud reside en su elasticidad inicial para generar efecto y control. Si les aplicas pre-stretch en máquina, acelerarás su fatiga interna y sentirás el golpeo más seco y duro."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "tension-cordaje-tierra-batida-vs-pista-dura",
+    "encordar-poliester-baja-tension-menos-20-kg",
+    "luxilon-alu-power-analisis-opiniones"
+  ],
+  "wordCount": 1412,
+  "readTime": "7 min de lectura"
+}

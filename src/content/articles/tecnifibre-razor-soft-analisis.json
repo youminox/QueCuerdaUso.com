@@ -1,0 +1,269 @@
+{
+  "id": 109,
+  "slug": "tecnifibre-razor-soft-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Tecnifibre Razor Soft: análisis del co-poliéster con aditivo PU",
+  "metaDescription": "Análisis de Tecnifibre Razor Soft (evolución de Razor Code): mezcla de precisión firme y mayor elasticidad para jugadores de club y torneo.",
+  "primaryKeyword": "tecnifibre razor soft analisis",
+  "secondaryKeywords": [
+    "comprar amazon opiniones",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Tecnifibre Razor Soft 1.25",
+    "Yonex PolyTour Pro 1.25",
+    "Luxilon ALU Power 1.25",
+    "Head Hawk Touch 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Co-poliéster redondo con aditivo PU",
+    "recommendedTension": "21–24 kg (46–53 lbs)",
+    "gaugeOrWeight": "1.20 mm (18) / 1.25 mm (17) / 1.30 mm (16)",
+    "playerLevel": "Intermedio avanzado a competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tecnifibre Razor Soft perfecciona la fórmula de precisión del clásico Razor Code añadiendo poliuretano (PU) en su composición. El resultado es un monofilamento redondo de control firme que suaviza el impacto sobre el brazo y mejora el tiempo de permanencia de la bola en el tamiz, compitiendo de tú a tú con Yonex PolyTour Pro y Head Hawk Touch en raquetas modernas.",
+  "comparisonTable": {
+    "caption": "Comparativa de Tecnifibre Razor Soft frente a sus rivales de control en Amazon",
+    "headers": [
+      "Cordaje",
+      "Composición / Perfil",
+      "Control",
+      "Confort",
+      "Mantenimiento de tensión"
+    ],
+    "rows": [
+      [
+        "Tecnifibre Razor Soft 1.25",
+        "Co-poliéster + PU / Redondo",
+        "Muy alto (9/10)",
+        "Alto (8/10)",
+        "Alto (8/10)"
+      ],
+      [
+        "Yonex PolyTour Pro 1.25",
+        "Poliéster suave / Redondo",
+        "Alto (8,5/10)",
+        "Muy alto (8,5/10)",
+        "Alto (8/10)"
+      ],
+      [
+        "Luxilon ALU Power 1.25",
+        "Co-poliéster + aluminio / Redondo",
+        "Muy alto (9,5/10)",
+        "Medio-bajo (6/10)",
+        "Bajo-medio (6/10)"
+      ],
+      [
+        "Head Hawk Touch 1.25",
+        "Co-poliéster Crystal Core / Redondo",
+        "Muy alto (9/10)",
+        "Alto (8/10)",
+        "Alto (8,5/10)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tecnifibre Razor Soft 1.25",
+      "badge": "Análisis principal · Control suave",
+      "bestFor": "Jugadores de swing rápido que buscan precisión sin la dureza de Razor Code",
+      "stringOrGearType": "Monofilamento co-poliéster redondo con PU",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "13–17 €/$ (set 12 m)",
+      "keySpecs": [
+        "Aditivo de poliuretano para amortiguación selectiva",
+        "Perfil liso de baja fricción entre cuerdas",
+        "Ángulo de lanzamiento medio-bajo muy controlado",
+        "Disponible en negro y carbono/blanco"
+      ],
+      "pros": [
+        "Control direccional excelente cuando aceleras el golpe al máximo",
+        "Sensación mucho más conectada y menos seca que Razor Code",
+        "Buena estabilidad de tensión durante más horas de partido"
+      ],
+      "cons": [
+        "No regala potencia ni efecto en golpes lentos o defensivos",
+        "Precio por set ligeramente superior a poliésteres básicos"
+      ],
+      "analysis": "En pista, Tecnifibre Razor Soft 1.25 ofrece exactamente lo que prometía su desarrollo junto a jugadores del circuito: conservar la precisión quirúrgica de Razor Code eliminando ese punto de rigidez metálica que fatigaba el antebrazo en partidos largos. Al impactar fuerte desde el fondo, el aditivo de poliuretano aporta una ligera sensación de agarre en el tamiz que permite dirigir la pelota con confianza hacia las líneas. Su perfil redondo favorece un snapback limpio y una trayectoria baja y penetrante, ideal para pegadores que atacan dentro de la pista o juegan con raquetas potentes de aro 100. No es un cordaje pensado para principiantes ni para quien busca ayuda gratuita en profundidad, sino una herramienta de precisión para tenistas con buena velocidad de brazo.",
+      "queryES": "Tecnifibre Razor Soft 1.25 cordaje tenis",
+      "queryUS": "Tecnifibre Razor Soft 17 tennis string"
+    },
+    {
+      "name": "Yonex PolyTour Pro 1.25",
+      "badge": "Referencia en confort",
+      "bestFor": "Jugadores de club y competición que priorizan suavidad y consistencia",
+      "stringOrGearType": "Monofilamento poliéster redondo suave",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "12–16 €/$ (set 12 m)",
+      "keySpecs": [
+        "Poliéster de baja rigidez dinámica",
+        "Gran homogeneidad de fabricación",
+        "Respuesta muy predecible en todo el tamiz",
+        "Excelente en raquetas de rigidez media-alta"
+      ],
+      "pros": [
+        "Tacto muy cómodo desde el primer minuto",
+        "Control equilibrado con buena salida de bola",
+        "Muy fácil de adaptar para cualquier jugador intermedio"
+      ],
+      "cons": [
+        "Menor mordida y firmeza límite que Razor Soft",
+        "Puede sentirse algo blando si pegas muy plano a alta velocidad"
+      ],
+      "analysis": "Yonex PolyTour Pro 1.25 es el competidor más cercano en Amazon. Comparte la filosofía de poliéster redondo cómodo, aunque PolyTour Pro tiene un carácter algo más elástico y permisivo en golpes lentos. Razor Soft, en cambio, se mantiene más firme cuando subes la intensidad del intercambio, ofreciendo un techo de control ligeramente superior para jugadores que pegan muy duro.",
+      "queryES": "Yonex PolyTour Pro 1.25 cordaje tenis",
+      "queryUS": "Yonex PolyTour Pro 125 tennis string"
+    },
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "Estándar profesional",
+      "bestFor": "Competidores con técnica depurada que buscan máxima respuesta inmediata",
+      "stringOrGearType": "Monofilamento co-poliéster con fibras de aluminio",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "20–23 kg (44–51 lbs)",
+      "priceRange": "18–23 €/$ (set 12 m)",
+      "keySpecs": [
+        "Mezcla clásica de polímero y aluminio",
+        "Sensación nítida e incomparable en las primeras horas",
+        "Potencia controlada y gran spin por snapback",
+        "Referencia histórica en el circuito ATP y WTA"
+      ],
+      "pros": [
+        "Conexión y respuesta eléctrica en golpes limpios",
+        "Combinación única de potencia y control en impactos fuertes",
+        "Muerde muy bien pese a ser redondo"
+      ],
+      "cons": [
+        "Pierde tensión y viveza muy rápido (4–6 horas)",
+        "Precio notablemente más alto y tacto más exigente para el brazo"
+      ],
+      "analysis": "Luxilon ALU Power 1.25 sigue siendo el referente de sensaciones puras durante las dos primeras sesiones, pero su caída de tensión rápida y su precio elevado obligan a reencordar constantemente. Tecnifibre Razor Soft 1.25 ofrece cerca del 85–90 % de ese control firme, pero con un impacto más amable y una curva de rendimiento mucho más estable para quien no cambia cuerdas cada cuatro horas.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje tenis",
+      "queryUS": "Luxilon ALU Power 125 tennis string"
+    },
+    {
+      "name": "Head Hawk Touch 1.25",
+      "badge": "Alternativa de toque fino",
+      "bestFor": "Jugadores avanzados que buscan tacto en voleas, dejadas y control",
+      "stringOrGearType": "Monofilamento co-poliéster Crystal Core",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–24 kg (46–53 lbs)",
+      "priceRange": "13–17 €/$ (set 12 m)",
+      "keySpecs": [
+        "Núcleo cristalino para equilibrar elasticidad y firmeza",
+        "Gran retención de tensión",
+        "Respuesta muy silenciosa y limpia",
+        "Ideal en marcos de control 97–98 pulgadas"
+      ],
+      "pros": [
+        "Toque excelente en dejadas y juego cerca de la red",
+        "Mantiene sus prestaciones durante muchas horas",
+        "Control sólido sin castigar las articulaciones"
+      ],
+      "cons": [
+        "Algo menos de chispa en pelotas defensivas que Razor Soft",
+        "Menor generación de efecto en golpes cortos"
+      ],
+      "analysis": "Head Hawk Touch 1.25 comparte perfil redondo y público objetivo con Razor Soft. Hawk Touch destaca especialmente por su amortiguación sorda y su precisión en marcos de aro pequeño, mientras que Razor Soft resulta ligeramente más vivo y dinámico en el fondo de la pista, adaptándose muy bien a raquetas modernas de 100 pulgadas.",
+      "queryES": "Head Hawk Touch 1.25 cordaje tenis",
+      "queryUS": "Head Hawk Touch 17 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Del Razor Code al Razor Soft: qué aporta el poliuretano en el co-poliéster",
+      "level": 2,
+      "paragraphs": [
+        "El Tecnifibre Razor Code original se ganó el respeto de jugadores profesionales por su firmeza y precisión, pero para muchos tenistas de club resultaba demasiado exigente y seco en jornadas largas. En Razor Soft, la marca francesa mantiene la base de co-poliéster de alto módulo e introduce un aditivo de poliuretano (PU), el mismo polímero responsable de la elasticidad en sus famosos multifilamentos.",
+        "En la cancha, ese ajuste químico suaviza el pico de impacto inicial. Cuando golpeas una derecha plana o un revés cortado, notas que la pelota se asienta mejor en el cordaje en lugar de rebotar de golpe contra una superficie rígida. Esto mejora el control en golpes de toque y reduce la fatiga en muñeca y codo sin sacrificar la estabilidad del tamiz en peloteos rápidos."
+      ],
+      "bullets": [
+        "Mantiene el ADN de control direccional de la línea Razor.",
+        "Reduce las vibraciones secas en impactos ligeramente descentrados.",
+        "Ofrece un ángulo de lanzamiento medio-bajo ideal para atacar la pelota."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si vienes de Razor Code y cambias a Razor Soft, no necesitas bajar kilos de entrada; su aditivo PU ya aporta el punto extra de confort manteniendo la misma tensión."
+      }
+    },
+    {
+      "heading": "Control, efecto y salida de bola en pista dura y tierra batida",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un cordaje redondo y liso, Tecnifibre Razor Soft no genera topspin por fricción de aristas, sino por la velocidad de retorno de sus cuerdas (snapback). Para jugadores que ya poseen una técnica fluida y aceleran bien la cabeza de la raqueta, este comportamiento es una ventaja: la trayectoria de la pelota es muy predecible y evita que los golpes planos se queden cortos o se marchen largos sin aviso.",
+        "En pista dura y cancha rápida brilla especialmente por la capacidad para absorber la velocidad del rival y redirigirla con precisión hacia las esquinas. En tierra batida cumple muy bien en el juego agresivo, aunque si tu tenis depende de bolas muy altas con rotación extrema, un perfilado como Black Code te dará un arco más pronunciado."
+      ]
+    },
+    {
+      "heading": "Calibres disponibles (1.20, 1.25 y 1.30 mm) y tensión recomendada",
+      "level": 2,
+      "paragraphs": [
+        "El calibre estrella en cualquier análisis de Tecnifibre Razor Soft es el 1.25 mm (gauge 17), ya que equilibra perfectamente firmeza, durabilidad y sensación de bola en raquetas de 98 a 100 pulgadas cuadradas. El calibre 1.20 mm es una joya oculta para patrones cerrados 18x20 o para jugadores que quieren más viveza y snapback sin renunciar al control del poliéster redondo.",
+        "Por su parte, el calibre 1.30 mm está reservado a grandes pegadores que rompen cuerda cada semana o buscan un bloqueo adicional en marcos muy potentes. En cuanto a tensión, la horquilla ideal se sitúa entre 21 y 23,5 kg (46 a 52 lbs), recordando que en poliésteres de control conviene no excederse con los kilos para no cerrar en exceso el punto dulce."
+      ],
+      "bullets": [
+        "1.20 mm: ideal en patrones 18x20 o a 22 kg para mayor spin y tacto.",
+        "1.25 mm: la opción más versátil para todo tipo de jugadores intermedios-avanzados.",
+        "1.30 mm: máxima durabilidad y control en raquetas potentes de aro 100."
+      ]
+    },
+    {
+      "heading": "Durabilidad y comparativa frente a Yonex PolyTour Pro y Luxilon ALU Power",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes de Razor Soft frente a otros poliésteres suaves es su retención de tensión. Mientras que opciones como Luxilon ALU Power sufren una caída brusca tras las primeras cuatro o cinco horas de pista, Razor Soft conserva una respuesta homogénea durante 10 a 14 horas de juego antes de empezar a perder firmeza.",
+        "Frente a Yonex PolyTour Pro 1.25, ambos comparten un enfoque amigable para el brazo, pero el Tecnifibre ofrece una respuesta algo más nítida y firme cuando el ritmo del partido sube. Si sientes que PolyTour Pro se te vuelve demasiado elástico cuando golpeas al límite, Razor Soft te dará ese plus de sujeción sin perder comodidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir Tecnifibre Razor Soft al comprar en Amazon",
+    "paragraphs": [
+      "Tecnifibre Razor Soft es una compra excelente si juegas con raquetas modernas de potencia o polivalentes (como Babolat Pure Drive, Pure Aero, Head Speed MP o Wilson Ultra) y necesitas un cordaje que domestique la salida de bola sin convertir tu raqueta en una tabla. También es muy recomendable si te gustaba la precisión de Razor Code o ALU Power pero buscabas algo más respetuoso con tu brazo y con mejor relación duración-precio.",
+      "Si encuerdas más de una vez al mes, el carrete de 200 metros en Amazon suele compensar desde el décimo encordado respecto al precio de los sets individuales de 12 metros. Elige 1.25 mm en color negro o blanco según tu preferencia estética y ajusta la tensión entre 21 y 23 kg para sacarle todo el rendimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre Tecnifibre Razor Code y Razor Soft?",
+      "answer": "Razor Soft incorpora un aditivo de poliuretano que reduce la rigidez en el impacto y mejora el confort y la sensación de agarre sobre la pelota. Razor Code es más seco, firme y exigente, pensado casi en exclusiva para pegadores de nivel muy alto."
+    },
+    {
+      "question": "¿Sirve Tecnifibre Razor Soft para generar mucho topspin?",
+      "answer": "Al ser un cordaje redondo, genera buen spin mediante el deslizamiento y retorno rápido de las cuerdas (snapback) cuando aceleras el brazo, pero no ofrece la mordida gratuita de un poliéster pentagonal o cuadrado en golpes lentos."
+    },
+    {
+      "question": "¿A qué tensión debo encordar Razor Soft 1.25?",
+      "answer": "Para la gran mayoría de jugadores en raquetas de 98 o 100 pulgadas, entre 21 y 23 kg (46 a 51 lbs) es el punto óptimo. Si juegas con un patrón 18x20 muy cerrado, puedes bajar incluso a 20 o 21 kg para ganar profundidad."
+    },
+    {
+      "question": "¿Se puede usar en un encordado híbrido?",
+      "answer": "Sí, funciona muy bien tanto en las cuerdas verticales combinado con un multifilamento en las horizontales para ganar confort, como en las horizontales para suavizar y dar control a una vertical perfilada más agresiva."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencias-calibres-cordaje-tenis-mm-gauge",
+    "tecnifibre-black-code-analisis",
+    "que-es-efecto-snapback-cordaje-tenis",
+    "que-tension-cordaje-usar-tenis-kg-libras"
+  ],
+  "wordCount": 1816,
+  "readTime": "9 min de lectura"
+}

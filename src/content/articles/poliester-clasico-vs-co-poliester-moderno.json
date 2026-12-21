@@ -1,0 +1,192 @@
+{
+  "id": 125,
+  "slug": "poliester-clasico-vs-co-poliester-moderno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cordajes-poliester-y-efectos",
+  "title": "Poliéster clásico vs co-poliéster moderno: aditivos que cambian el tacto",
+  "metaDescription": "Cómo los aditivos químicos de poliuretano, silicona y aluminio transformaron los alambres rígidos de los 90 en co-poliésteres jugables.",
+  "primaryKeyword": "diferencia poliester y co poliester tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje poliéster tenis",
+    "tensión kg lbs",
+    "calibre 1.25 mm"
+  ],
+  "amazonBrandsModels": [
+    "Luxilon ALU Power 1.25",
+    "Tecnifibre Razor Soft 1.25",
+    "Yonex PolyTour Pro 1.25"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Química de cordajes",
+    "recommendedTension": "20–24 kg (44–53 lbs)",
+    "gaugeOrWeight": "1.20–1.30 mm",
+    "playerLevel": "Intermedio / Competición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre el poliéster clásico de primera generación y el co-poliéster moderno está en los aditivos químicos mezclados durante la extrusión. Mientras el poliéster puro (PET básico) era un alambre rígido con gran pérdida de tensión y tacto seco, los co-poliésteres combinan polímeros flexibles, poliuretano, silicona o fibras de aluminio para ganar elasticidad, confort articular, snapback y mejor retención de tensión.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Luxilon ALU Power 1.25",
+      "badge": "Hito del co-poliéster con aluminio",
+      "bestFor": "Jugadores avanzados y competidores con swing rápido que buscan respuesta viva y control",
+      "stringOrGearType": "Monofilamento co-poliéster con fibras de aluminio",
+      "gaugeOrWeight": "1.25 mm (16L)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "18–23 €/$ (set 12 m)",
+      "keySpecs": [
+        "Mezcla de poliéter-éter con partículas de aluminio en su matriz",
+        "Gran capacidad de respuesta energética respecto al poliéster puro",
+        "Superficie lisa de alta velocidad de retorno (snapback)",
+        "Referencia histórica en el circuito profesional"
+      ],
+      "pros": [
+        "Combinación única de control seco y salida explosiva al acelerar",
+        "Precisión quirúrgica en golpes planos y liftados",
+        "Tacto metálico nítido muy apreciado por jugadores de nivel alto"
+      ],
+      "cons": [
+        "Pierde tensión útil tras 10–14 horas de juego intenso",
+        "Precio elevado frente a co-poliésteres de gama media"
+      ],
+      "analysis": "El Luxilon ALU Power 1.25 marcó la frontera entre los viejos poliésteres de los años noventa y la era moderna. Al incorporar aluminio y otros copolímeros en la fórmula, consiguió que un monofilamento de control ofreciera una sensación viva y un retorno rápido de la cuerda sin parecer un cable rígido.",
+      "queryES": "Luxilon ALU Power 1.25 cordaje tenis",
+      "queryUS": "Luxilon ALU Power 1.25 tennis string"
+    },
+    {
+      "name": "Tecnifibre Razor Soft 1.25",
+      "badge": "Co-poliéster moderno con aditivo de poliuretano",
+      "bestFor": "Tenistas de club y competición que quieren control de monofilamento con mayor confort para el brazo",
+      "stringOrGearType": "Monofilamento co-poliéster con núcleo aditivado en poliuretano",
+      "gaugeOrWeight": "1.25 mm (17)",
+      "tensionOrSpec": "21–23 kg (46–51 lbs)",
+      "priceRange": "13–17 €/$ (set 12 m)",
+      "keySpecs": [
+        "Aditivos de poliuretano que suavizan la rigidez al impacto",
+        "Buen equilibrio entre firmeza direccional y absorción de vibraciones",
+        "Calibre 1.25 mm polivalente para aros de 98 y 100 in²",
+        "Mantiene una respuesta estable durante más sesiones"
+      ],
+      "pros": [
+        "Mucho más amable con el codo y el hombro que un poliéster clásico",
+        "Permite jugar a 22 kg sin sensación de tabla",
+        "Excelente control en devoluciones rápidas"
+      ],
+      "cons": [
+        "No genera tanto agarre extremo como un perfilado de aristas vivas"
+      ],
+      "analysis": "La evolución hacia el confort queda perfectamente representada en el Tecnifibre Razor Soft 1.25. Gracias a los aditivos de poliuretano integrados en su mezcla, conserva la precisión de un co-poliéster de torneo pero filtra el golpeo seco, convirtiéndose en una opción muy equilibrada para jugadores habituales.",
+      "queryES": "Tecnifibre Razor Soft 1.25 cordaje tenis",
+      "queryUS": "Tecnifibre Razor Soft 1.25 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "De los alambres rígidos de los años 90 a la química de los copolímeros",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparecieron los primeros monofilamentos de poliéster puro (tereftalato de polietileno sin apenas modificaciones), su único objetivo era evitar que los pegadores de tierra batida rompieran el cordaje cada dos horas. Eran cuerdas extremadamente duras, casi plásticas, que se sentían como un alambre al impactar y obligaban a bajar mucho la tensión para no lesionarse el brazo.",
+        "El salto llegó cuando los fabricantes comenzaron a formular co-poliésteres: mezclas químicas donde la base de poliéster se combina durante la extrusión con otros monómeros y aditivos diseñados para alterar la rigidez dinámica, la fricción superficial y la memoria elástica. Hoy en día, prácticamente el 95 % de los cordajes que las tiendas llaman «poliéster» son en realidad co-poliésteres de segunda, tercera o cuarta generación."
+      ]
+    },
+    {
+      "heading": "Qué hace cada aditivo químico en tu cordaje (poliuretano, silicona, aluminio)",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante guarda su proporción exacta como secreto industrial, pero los aditivos más habituales cumplen funciones muy concretas que puedes notar en pista desde los primeros juegos.",
+        "La siguiente tabla resume cómo transforman estos compuestos el comportamiento del monofilamento."
+      ],
+      "table": {
+        "caption": "Aditivos habituales en co-poliésteres modernos y su efecto real en pista",
+        "headers": [
+          "Aditivo / Tecnología",
+          "Función física en la cuerda",
+          "Sensación para el tenista",
+          "Ejemplo representativo"
+        ],
+        "rows": [
+          [
+            "Poliuretano (PU) / Elastómeros",
+            "Reduce la rigidez estática y aumenta la deformación elástica",
+            "Mayor confort articular y tiempo de contacto más suave",
+            "Tecnifibre Razor Soft / Yonex PolyTour Pro"
+          ],
+          [
+            "Silicona / Fluoropolímeros",
+            "Disminuye el coeficiente de fricción cuerda contra cuerda",
+            "Snapback más rápido y mayor facilidad para generar liftado",
+            "Cordajes con recubrimiento ultra deslizante"
+          ],
+          [
+            "Partículas metálicas (Aluminio)",
+            "Modifica la transferencia de energía y firmeza del núcleo",
+            "Respuesta más viva y nítida al acelerar el brazo",
+            "Luxilon ALU Power 1.25"
+          ],
+          [
+            "Poliéster clásico puro (sin aditivos)",
+            "Alta rigidez inicial y baja recuperación elástica",
+            "Tacto muy seco, muerto y exigente para el codo",
+            "Monofilamentos básicos económicos de primera generación"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Comparativa en pista: pérdida de tensión, confort y snapback",
+      "level": 2,
+      "paragraphs": [
+        "Un mito habitual es creer que el poliéster clásico dura más tiempo jugable que un co-poliéster moderno. Aunque ambos resisten muy bien el roce antes de partirse físicamente, el poliéster puro sufre una caída de tensión abrupta en las primeras horas y se queda inerte enseguida, transmitiendo vibraciones sin devolver energía.",
+        "Los co-poliésteres modernos, especialmente aquellos con resinas de baja fricción y tratamientos térmicos controlados (como el Yonex PolyTour Pro), mantienen una curva de elasticidad mucho más plana. Además, al deslizar mejor las cuerdas verticales sobre las horizontales, el efecto látigo (snapback) se conserva durante más partidos, ayudando a que la pelota caiga dentro de la pista con peso."
+      ],
+      "callout": {
+        "label": "Señal de cambio",
+        "text": "Incluso en los mejores co-poliésteres con aditivos de poliuretano, los polímeros terminan fatigándose por los impactos. Si notas que las cuerdas dejan de volver a su sitio o el golpeo suena más hueco, toca cortar y reencordar."
+      }
+    },
+    {
+      "heading": "Cómo elegir entre un co-poliéster firme y uno blando según tu raqueta",
+      "level": 2,
+      "paragraphs": [
+        "No existe un co-poliéster universal perfecto: la clave está en compensar la rigidez de tu marco. Si juegas con una raqueta muy rígida y de perfil ancho (70+ RA), un co-poliéster suave aditivado con poliuretano como el Tecnifibre Razor Soft o el Yonex PolyTour Pro equilibrará el conjunto y cuidará tu tendón extensor del codo.",
+        "Si por el contrario utilizas un marco clásico y flexible (60–65 RA) y tienes un swing rápido de competición, un co-poliéster más firme y reactivo como el Luxilon ALU Power te dará ese punto extra de precisión y mordiente que necesita una raqueta blanda para no perder chispa."
+      ],
+      "bullets": [
+        "Evita los monofilamentos sin marca excesivamente baratos (bobinas de 20 €): suelen ser poliésteres básicos de primera generación muy duros para el brazo.",
+        "Si vienes de multifilamento y quieres probar tu primer monofilamento, elige un co-poliéster blando en calibre 1.20 o 1.25 mm a 20–21 kg."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El co-poliéster es igual de seguro para el codo que un multifilamento?",
+      "answer": "No llega al nivel de amortiguación de un multifilamento o de la tripa natural, porque sigue siendo un monofilamento sólido. Sin embargo, los co-poliésteres blandos modernos son muchísimo más cómodos que el poliéster clásico de los años noventa si se encordan a tensiones moderadas."
+    },
+    {
+      "question": "¿Por qué los co-poliésteres lisos con silicona generan tanto efecto?",
+      "answer": "Porque el liftado moderno depende en gran medida de cuánto se desplazan las cuerdas verticales y de la rapidez con la que vuelven a su posición original (snapback). La silicona reduce el roce entre cuerdas y facilita ese retroceso rápido."
+    },
+    {
+      "question": "¿Sigue fabricándose poliéster clásico puro hoy en día?",
+      "answer": "Sí, todavía se vende en bobinas muy económicas orientadas a escuelas o jugadores que rompen muchísimo y solo buscan resistencia física al mínimo coste, pero para casi cualquier jugador de club compensa invertir unos euros más en un co-poliéster moderno."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-rpm-blast-analisis-opiniones",
+    "que-tension-cordaje-usar-tenis-kg-libras",
+    "tension-alta-vs-tension-baja-tenis",
+    "cada-cuanto-cambiar-cordaje-tenis"
+  ],
+  "wordCount": 1182,
+  "readTime": "6 min de lectura"
+}

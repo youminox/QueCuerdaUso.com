@@ -1,0 +1,192 @@
+{
+  "id": 121,
+  "slug": "que-cordaje-poner-raqueta-nino-junior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "multifilamentos-hibridos-y-codo",
+  "title": "Qué cordaje y tensión poner en una raqueta junior (8 a 14 años)",
+  "metaDescription": "Por qué los médicos deportivos desaconsejan poliéster rígido en edades de crecimiento y qué calibres/tensiones favorecen una técnica sana.",
+  "primaryKeyword": "que cordaje poner raqueta nino junior",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "cordaje multifilamento",
+    "epicondilitis codo tenista",
+    "confort brazo"
+  ],
+  "amazonBrandsModels": [
+    "Prince Synthetic Gut Duraflex 16",
+    "Head Velocity MLT 1.30",
+    "Babolat Pure Drive Junior 26"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Cordaje infantil y junior",
+    "recommendedTension": "19–22 kg (42–48 lbs)",
+    "gaugeOrWeight": "1.25–1.30 mm (Multifilamento / SynGut)",
+    "playerLevel": "Junior (8 a 14 años)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En raquetas junior para niños de 8 a 14 años se debe poner un cordaje multifilamento o una tripa sintética blanda en calibres de 1.25 a 1.30 mm, encordado entre 19 y 22 kg (42–48 lbs). Los médicos deportivos y entrenadores desaconsejan el poliéster rígido en edades de crecimiento porque las articulaciones y cartílagos aún están en formación y la falta de masa muscular impide generar suficiente velocidad de cabeza.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Head Velocity MLT 1.30",
+      "badge": "Mejor multifilamento para junior",
+      "bestFor": "Niños y adolescentes de 9 a 14 años que entrenan varios días por semana y necesitan proteger el brazo",
+      "stringOrGearType": "Multifilamento de poliamida con recubrimiento de baja fricción",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "20–22 kg (44–48 lbs)",
+      "priceRange": "10–13 €/$ (set 12 m)",
+      "keySpecs": [
+        "Excelente absorción de impactos en raquetas ligeras de 240–265 g",
+        "Recubrimiento exterior que facilita algo de efecto sin rigidez",
+        "Mantiene elasticidad constante hasta que rompe",
+        "Precio muy contenido frente a otros multifilamentos"
+      ],
+      "pros": [
+        "Protege codo, muñeca y hombro en crecimiento",
+        "Ayuda a pasar la bola con profundidad sin forzar el gesto",
+        "No se cristaliza aunque el niño tarde meses en romper"
+      ],
+      "cons": [
+        "Menor resistencia a la abrasión si el junior ya pega muy fuerte con 13–14 años"
+      ],
+      "analysis": "El Head Velocity MLT 1.30 es una apuesta segura para raquetas junior de 25 o 26 pulgadas y primeras raquetas de adulto ligeras. Aporta la amortiguación necesaria para evitar sobrecargas en el codo de crecimiento y, gracias a su capa exterior lisa, permite que el niño empiece a trabajar el liftado con naturalidad.",
+      "queryES": "Head Velocity MLT 1.30 cordaje tenis",
+      "queryUS": "Head Velocity MLT 1.30 tennis string"
+    },
+    {
+      "name": "Prince Synthetic Gut Duraflex 16",
+      "badge": "Opción económica y duradera",
+      "bestFor": "Escuelas de tenis y niños de 8 a 12 años que empiezan a competir con bolas verdes o estándar",
+      "stringOrGearType": "Tripa sintética de núcleo sólido con envoltura Duraflex",
+      "gaugeOrWeight": "1.30 mm (16)",
+      "tensionOrSpec": "19–22 kg (42–48 lbs)",
+      "priceRange": "6–9 €/$ (set 12 m)",
+      "keySpecs": [
+        "Tacto vivo y predecible para aprender la técnica base",
+        "Mayor resistencia física que un multifilamento básico",
+        "Peso ligero y buena salida de bola en swings cortos",
+        "Disponible en bobinas para familias o clubes"
+      ],
+      "pros": [
+        "Relación calidad-precio imbatible para reencordar sin gastar de más",
+        "Muy tolerante en golpes descentrados",
+        "No transmite vibraciones secas como un poliéster"
+      ],
+      "cons": [
+        "Las cuerdas verticales tienden a moverse tras varias horas de juego"
+      ],
+      "analysis": "Si buscas un cordaje fiable para sustituir la cuerda de fábrica de una raqueta infantil sin gastar veinte euros por cambio, el Prince Synthetic Gut Duraflex 16 cumple con creces. Ofrece un equilibrio muy sano entre control, confort y durabilidad para jugadores en etapa formativa.",
+      "queryES": "Prince Synthetic Gut Duraflex 16 cordaje tenis",
+      "queryUS": "Prince Synthetic Gut Duraflex 16 tennis string"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué evitar el poliéster en niños y adolescentes en crecimiento",
+      "level": 2,
+      "paragraphs": [
+        "Es tentador poner en la raqueta de un niño de diez años el mismo poliéster negro u octogonal que usan los profesionales en televisión, sobre todo si el joven jugador pide más efecto o rompe alguna cuerda. Sin embargo, desde el punto de vista biomecánico es uno de los errores más frecuentes en las escuelas de tenis.",
+        "Un niño entre 8 y 13 años todavía tiene los cartílagos de crecimiento abiertos en codo, muñeca y hombro, y su raqueta pesa poco (entre 230 y 265 gramos). Al tener menos masa en el marco para absorber el choque de la pelota, un monofilamento de poliéster rígido devuelve mucha más vibración hacia el brazo. Además, el poliéster exige acelerar muy rápido la raqueta para deformar la cuerda; si el niño no tiene esa velocidad, acaba acortando el gesto o empujando la bola de forma antinatural."
+      ],
+      "callout": {
+        "label": "Criterio médico-deportivo",
+        "text": "Antes de los 13–14 años —salvo en casos excepcionales de competición nacional con raqueta de 285 g+ y roturas cada semana— el monofilamento completo de poliéster no aporta beneficios y sí multiplica el riesgo de epicondilitis juvenil."
+      }
+    },
+    {
+      "heading": "Tabla recomendada de cordaje y tensión según edad y tamaño de raqueta",
+      "level": 2,
+      "paragraphs": [
+        "A medida que el jugador pasa de pelota naranja y verde a pelota amarilla estándar, y cambia de una raqueta de 25 pulgadas a una de 26 o 27 pulgadas, la tensión y el tipo de cuerda deben acompañar esa progresión sin perder nunca la comodidad en el impacto.",
+        "Esta tabla sirve de referencia práctica para encordar según la etapa de desarrollo."
+      ],
+      "table": {
+        "caption": "Guía de cordaje y tensión recomendada para tenistas junior (8 a 14 años)",
+        "headers": [
+          "Edad y raqueta habitual",
+          "Pelota utilizada",
+          "Cordaje recomendado",
+          "Tensión recomendada (kg / lbs)"
+        ],
+        "rows": [
+          [
+            "8 – 9 años (25 pulgadas)",
+            "Punto naranja / verde",
+            "Tripa sintética o multifilamento 1.30 mm",
+            "19 – 20,5 kg (42 – 45 lbs)"
+          ],
+          [
+            "10 – 11 años (26 pulgadas)",
+            "Punto verde / amarilla",
+            "Multifilamento o tripa sintética 1.25–1.30 mm",
+            "20 – 21,5 kg (44 – 47 lbs)"
+          ],
+          [
+            "12 – 13 años (26\" o 27\" ligera)",
+            "Amarilla estándar",
+            "Multifilamento 1.30 mm (o híbrido suave si rompe)",
+            "21 – 22,5 kg (46 – 50 lbs)"
+          ],
+          [
+            "14 años competición (+280 g)",
+            "Amarilla estándar",
+            "Híbrido multifilamento + co-poliéster blando (1.20–1.25)",
+            "21 – 23 kg (46 – 51 lbs)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo dar el paso a un híbrido suave o co-poliéster fino",
+      "level": 2,
+      "paragraphs": [
+        "El único motivo real para introducir poliéster en edad cadete o infantil avanzada es que el jugador rompa el multifilamento en menos de cinco o seis horas de entrenamiento de forma repetida. Incluso en ese punto, el salto no debe ser directo a un poliéster grueso y duro a 25 kg.",
+        "La transición más saludable consiste en montar un cordaje híbrido: multifilamento en las cuerdas verticales para mantener el confort y la salida de bola, y un co-poliéster blando y fino (1.20 o 1.25 mm) en las horizontales a unos 20–21 kg. Si más adelante se pasa a poliéster completo a partir de los 14–15 años, conviene elegir un modelo elástico y renovarlo cada 15–20 horas de juego."
+      ],
+      "bullets": [
+        "Sustituye siempre el cordaje de nailon básico que traen de fábrica las raquetas junior de gama alta como la Babolat Pure Drive Junior 26 si notas que ha perdido elasticidad en tienda.",
+        "Si el niño se queja de molestias en la cara interna o externa del codo tras entrenar, baja 1,5 kg la tensión y vuelve a un multifilamento 100 %.",
+        "Evita calibres 1.35 mm demasiado gruesos en raquetas de 25 pulgadas, ya que apagan la respuesta de la pelota."
+      ]
+    },
+    {
+      "heading": "Cómo influye la tensión baja en el aprendizaje técnico del golpe",
+      "level": 2,
+      "paragraphs": [
+        "Encordar por debajo de 22 kg en edades tempranas tiene una ventaja pedagógica enorme: permite que la pelota salga con profundidad usando una mecánica fluida y relajada, sin que el niño tenga que dar tirones bruscos con el hombro o muñequear para llegar al fondo de la pista.",
+        "Cuando un junior juega con tensiones demasiado altas (24 o 25 kg) en una raqueta de 250 gramos, el tamiz se vuelve rígido y corto de potencia, fomentando golpes agarrotados. Mantener un multifilamento como Head Velocity MLT o una tripa sintética como Prince Synthetic Gut Duraflex alrededor de los 20–21 kg favorece swings amplios, limpios y seguros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hay que cambiar el cordaje de fábrica de una raqueta junior nueva?",
+      "answer": "En raquetas de iniciación de aluminio no hace falta, pero en raquetas junior de grafito (25 o 26 pulgadas) sí conviene hacerlo si vienen con un cordaje muy básico o llevan meses encordadas en tienda. Un multifilamento nuevo a 20–21 kg mejora mucho el tacto y la comodidad."
+    },
+    {
+      "question": "¿Cada cuánto hay que reencordar la raqueta de un niño si no rompe?",
+      "answer": "Si lleva multifilamento o tripa sintética y juega dos o tres días por semana, basta con reencordar cada 3 a 4 meses o cuando la cuerda se rompa. Si excepcionalmente lleva poliéster, habría que cortarlo cada 15–20 horas aunque siga entero."
+    },
+    {
+      "question": "¿Qué calibre es mejor para un niño de 10 años: 1.25 mm o 1.30 mm?",
+      "answer": "Para 10 años ambos funcionan bien, pero el 1.30 mm en multifilamento o tripa sintética ofrece un punto extra de durabilidad y control en impactos descentrados sin sacrificar confort. Si el niño tiene poca fuerza y busca más ayuda de la cuerda, el 1.25 mm le dará algo más de viveza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cordajes-codo-tenista-epicondilitis",
+    "wilson-nxt-cordaje-multifilamento-analisis",
+    "mejores-cordajes-tenis-principiantes",
+    "babolat-xcel-cordaje-analisis"
+  ],
+  "wordCount": 1297,
+  "readTime": "7 min de lectura"
+}

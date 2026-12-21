@@ -1,0 +1,188 @@
+{
+  "id": 264,
+  "slug": "zapatillas-tenis-mujer-vs-hombre-diferencias-horma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-de-tenis",
+  "title": "Zapatillas de tenis de mujer vs hombre: diferencias reales de horma y peso",
+  "metaDescription": "Explicamos el ajuste más estrecho en talón (horma B vs D), densidad de espuma adaptada al peso corporal y cuándo conviene cada versión.",
+  "primaryKeyword": "diferencia zapatillas tenis mujer hombre horma",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "zapatillas tenis clay espiga",
+    "suela all court",
+    "estabilidad lateral"
+  ],
+  "amazonBrandsModels": [
+    "Asics Gel-Resolution 9 Mujer",
+    "Babolat Jet Mach 3 Mujer",
+    "Wilson Rush Pro 4.0"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Biomecánica y ajuste de calzado",
+    "recommendedTension": "No aplica (zapatillas de pista)",
+    "gaugeOrWeight": "Horma B (mujer) vs Horma D (hombre) · 290–390 g",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Las zapatillas de tenis de mujer no son simplemente versiones masculinas en otros colores: utilizan una horma estándar B (más estrecha en el talón y el mediopié para evitar deslizamientos internos), cuentan con un collarín de tobillo algo más bajo y montan espumas de mediasuela calibradas para un peso corporal medio inferior. Las versiones de hombre parten de horma D (más ancha) y compuestos ligeramente más firmes para soportar cargas mayores en frenadas laterales.",
+  "products": [
+    {
+      "name": "Asics Gel-Resolution 9 Mujer",
+      "badge": "Máxima estabilidad horma B",
+      "bestFor": "Jugadoras de fondo que buscan sujeción lateral sólida y talón bien recogido",
+      "stringOrGearType": "Zapatilla de estabilidad de competición (versión mujer)",
+      "gaugeOrWeight": "335 g aprox. (talla EU 39) · Horma B",
+      "tensionOrSpec": "Disponible en suela Clay (espiga) y All Court",
+      "priceRange": "115–150 € / $125–150 USD",
+      "keySpecs": [
+        "Sistema Dynawall y Dynawrap adaptados al contorno estrecho del mediopié femenino",
+        "Talonera cerrada que impide el juego del calcáneo en arrancadas",
+        "Mediasuela FlyteFoam calibrada para absorber impacto con respuesta ágil",
+        "Refuerzo PGuard en puntera para arrastres en tierra batida o pista dura"
+      ],
+      "pros": [
+        "Ajuste firme sin huecos laterales en pies estrechos o normales",
+        "Estabilidad lateral líder del mercado en frenadas agresivas",
+        "Gran durabilidad de la suela AHAR+ en uso frecuente"
+      ],
+      "cons": [
+        "Peso algo superior al de zapatillas rápidas de velocidad",
+        "Puede resultar justa en el empeine si tienes pie muy ancho"
+      ],
+      "analysis": "La Asics Gel-Resolution 9 en versión femenina ilustra perfectamente por qué merece la pena respetar la horma específica. Aunque comparte arquitectura con el modelo masculino, su talón es sensiblemente más estrecho y la caja del mediopié abraza mejor el arco sin necesidad de apretar los cordones hasta juntar los ojales. Para jugadoras de club y competición que deslizan o apoyan fuerte desde el fondo, ofrece una sensación de seguridad difícil de igualar.",
+      "queryES": "Asics Gel Resolution 9 mujer tenis",
+      "queryUS": "Asics Gel Resolution 9 women tennis shoes"
+    },
+    {
+      "name": "Babolat Jet Mach 3 Mujer",
+      "badge": "Ligereza y dinamismo",
+      "bestFor": "Jugadoras ágiles que priorizan rapidez de pies y peso pluma",
+      "stringOrGearType": "Zapatilla rápida de malla Matryx EVO",
+      "gaugeOrWeight": "285 g aprox. (talla EU 39) · Horma B",
+      "tensionOrSpec": "Suela Michelin Clay o All Court",
+      "priceRange": "105–140 € / $119–149 USD",
+      "keySpecs": [
+        "Tejido técnico Matryx EVO con fibras de aramida y poliamida",
+        "Peso muy contenido para acelerar cambios de dirección",
+        "Amortiguación KPRS-X en talón adaptada al impacto femenino",
+        "Suela Michelin de alta resistencia al desgaste"
+      ],
+      "pros": [
+        "Sensación inmediata de velocidad desde el primer entrenamiento",
+        "Transpirabilidad excelente en partidos veraniegos",
+        "Ajuste anatómico ceñido sin rigidez molesta en los dedos"
+      ],
+      "cons": [
+        "Menor contención estructural que una Gel-Resolution en jugadoras pesadas",
+        "El upper fino protege menos si arrastras mucho el empeine"
+      ],
+      "analysis": "En la Babolat Jet Mach 3 de mujer, la diferencia respecto al modelo masculino se aprecia tanto en la ligereza general como en la compresión del inserto KPRS-X del talón. Una zapatilla de velocidad masculina suele llevar una espuma más densa que puede resultar dura para una tenista de 55 o 60 kilos; aquí la amortiguación responde con suavidad desde el primer apoyo, manteniendo una transición rápida hacia la red.",
+      "queryES": "Babolat Jet Mach 3 mujer tenis",
+      "queryUS": "Babolat Jet Mach 3 women tennis shoes"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Horma B vs Horma D: qué cambia realmente en talón, arco y antepié",
+      "level": 2,
+      "paragraphs": [
+        "En la industria del calzado deportivo, la anchura estándar de mujer se denomina horma B, mientras que la de hombre corresponde a la horma D. La diferencia no está únicamente en el largo o en una simple reducción proporcional: anatómicamente, el pie femenino tiende a presentar un talón más estrecho en relación con la anchura del antepié y un puente ligeramente más alto.",
+        "Cuando una mujer con pie estrecho o normal compra una zapatilla de hombre por encontrar una oferta o una talla grande disponible, el primer problema aparece en el retropié: el talón baila milímetros en cada frenada, provocando rozaduras en el tendón de Aquiles y pérdida de precisión en los cambios de dirección."
+      ],
+      "bullets": [
+        "Talón: más ceñido en la versión de mujer para bloquear el calcáneo.",
+        "Mediopié: mayor curvatura en el arco y menor volumen interior sobre el empeine.",
+        "Collarín del tobillo: ligeramente más rebajado en modelos femeninos para no rozar el maléolo."
+      ]
+    },
+    {
+      "heading": "Densidad de la espuma y amortiguación según el peso corporal",
+      "level": 2,
+      "paragraphs": [
+        "Otro aspecto menos visible pero determinante es la calibración de la mediasuela (EVA, FlyteFoam o Pebax). Las marcas diseñan la dureza de la espuma en función del peso medio estimado del usuario: las zapatillas masculinas suelen emplear compuestos algo más firmes para evitar que la suela colapse bajo jugadores de 75 a 90 kg en frenadas bruscas.",
+        "Por su parte, los modelos femeninos montan espumas ligeramente más reactivas y compresibles para que una jugadora de 50 a 68 kg active realmente la amortiguación en cada salto de saque o apoyo lateral. Usar una zapatilla masculina demasiado firme cuando pesas poco se traduce en una pisada seca y menor confort plantar."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre calzado de tenis de mujer y de hombre",
+        "headers": [
+          "Elemento técnico",
+          "Zapatilla de mujer (Horma B)",
+          "Zapatilla de hombre (Horma D)"
+        ],
+        "rows": [
+          [
+            "Ancho de talón y mediopié",
+            "Más estrecho y anatómico",
+            "Más amplio y voluminoso"
+          ],
+          [
+            "Densidad de mediasuela",
+            "Calibrada para menor carga (más compresible)",
+            "Más firme para soportar mayor inercia"
+          ],
+          [
+            "Peso medio (misma gama)",
+            "30–50 g más ligera en tallas equivalentes",
+            "Mayor masa estructural y refuerzos"
+          ],
+          [
+            "Tallas habituales",
+            "EU 36 a 42,5 aprox.",
+            "EU 40 a 48+ aprox."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo puede convenir comprar la versión del otro género",
+      "level": 2,
+      "paragraphs": [
+        "Existen excepciones prácticas donde cruzar de categoría tiene todo el sentido. Una mujer con pie ancho, empeine alto o que calza un 42–43 EU suele encontrarse mucho más cómoda en una horma D masculina (o en versiones Wide femeninas), evitando compresión en el quinto metatarsiano y adormecimiento de los dedos tras una hora de partido.",
+        "A la inversa, un hombre con pie muy estrecho y peso ligero (por debajo de 65 kg) que calce entre un 40 y un 42 EU puede beneficiarse de la horma B femenina si nota que las zapatillas masculinas le quedan holgadas incluso apretando los cordones al máximo."
+      ],
+      "callout": {
+        "label": "Consejo de ajuste",
+        "text": "Para acertar con la talla al cambiar entre versión de hombre y mujer, guíate siempre por los centímetros reales (cm / JP) de la plantilla y no por el número europeo (EU), que varía entre marcas."
+      }
+    },
+    {
+      "heading": "Cómo comprobar en casa que la horma es la adecuada para ti",
+      "level": 2,
+      "paragraphs": [
+        "Cuando recibas unas zapatillas nuevas compradas online, pruébatelas en casa con los calcetines técnicos de tenis que usas habitualmente y átalas utilizando el último ojal superior si lo tiene. Realiza dos o tres frenadas laterales suaves sobre una alfombra y comprueba que el talón no se eleva ni un milímetro y que el borde exterior del pie no sobresale por encima de la base de la suela.",
+        "Si notas presión directa en los laterales de los dedos pequeños o ves que la lengüeta queda muy abierta porque el empeine tira de los cordones, esa horma es demasiado estrecha para tu pie; cambiar a una horma D o a un modelo ancho como Wilson Rush Pro o K-Swiss Hypercourt evitará ampollas y sobrecargas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La suela de espiga (Clay) o All Court dura menos en zapatillas de mujer?",
+      "answer": "No. El compuesto de caucho exterior (como AHAR+ de Asics o Michelin de Babolat) es exactamente el mismo en ambos géneros; lo que cambia es la horma superior y la densidad de la espuma intermedia."
+    },
+    {
+      "question": "¿Si soy mujer con pie ancho puedo usar zapatillas de tenis de hombre?",
+      "answer": "Sí, es una solución muy habitual y efectiva si calzas a partir del 40 EU. Fíjate únicamente en la medida en centímetros de la etiqueta y prueba el ajuste en el talón para asegurarte de que no queda suelto."
+    },
+    {
+      "question": "¿Por qué las zapatillas de tenis de mujer pesan menos que las de hombre?",
+      "answer": "Además de fabricarse en tallas más pequeñas de media, emplean una base de suela ligeramente más estrecha y refuerzos calibrados para menores picos de fuerza lateral, reduciendo entre 30 y 50 gramos por pie."
+    }
+  ],
+  "relatedSlugs": [
+    "asics-gel-resolution-9-analisis",
+    "mejores-zapatillas-tenis-tierra-batida",
+    "asics-court-ff-3-analisis",
+    "mejores-zapatillas-tenis-pista-dura-all-court"
+  ],
+  "wordCount": 1280,
+  "readTime": "7 min de lectura"
+}

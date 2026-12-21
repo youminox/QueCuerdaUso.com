@@ -1,0 +1,193 @@
+{
+  "id": 111,
+  "slug": "cuantos-anos-dura-raqueta-tenis-grafito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "raquetas-de-tenis",
+  "title": "Cuántos años dura el grafito de una raqueta de tenis (fatiga de marco)",
+  "metaDescription": "Cómo afectan cientos de encordados, impactos y cambios térmicos a las fibras de carbono y cuándo se nota que un marco perdió respuesta.",
+  "primaryKeyword": "cuantos anos dura una raqueta de tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "raqueta tenis grafito",
+    "peso 300g",
+    "patrón 16x19"
+  ],
+  "amazonBrandsModels": [
+    "Yonex EZONE 100",
+    "Wilson Clash 100",
+    "Wilson Super Tour 9 Pack"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Fatiga estructural de grafito / fibra de carbono",
+    "recommendedTension": "Respetar rango del fabricante (ej. 21–25 kg)",
+    "gaugeOrWeight": "Marcos de 270–320 g en uso intensivo o amateur",
+    "playerLevel": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una raqueta de tenis de grafito dura entre 2 y 3 años en jugadores frecuentes de competición que encuerdan cada pocas semanas, y entre 5 y 8 años (o más) en tenistas recreativos de club. La pérdida de rendimiento no se debe al paso del tiempo en el armario, sino a la fatiga de las resinas y fibras de carbono tras cientos de ciclos de encordado, impactos descentrados, golpes contra el suelo y calor extremo.",
+  "products": [
+    {
+      "name": "Yonex EZONE 100",
+      "badge": "Excelente estabilidad estructural",
+      "bestFor": "Jugadores que renuevan un marco fatigado buscando potencia suave y control de calidad japonés",
+      "stringOrGearType": "Raqueta de grafito HM de alta tolerancia y durabilidad",
+      "gaugeOrWeight": "300 g / 645 cm² (100 sq in)",
+      "tensionOrSpec": "22–25 kg (48–55 lbs)",
+      "priceRange": "210–260 € / $ (sin encordar)",
+      "keySpecs": [
+        "Control de calidad japonés con mínimas variaciones entre unidades",
+        "Grafito 2G-Namd Speed resistente a ciclos repetidos de encordado",
+        "Sistema VDM en el mango que protege contra vibraciones residuales",
+        "Ojales bien reforzados para facilitar el reemplazo futuro"
+      ],
+      "pros": [
+        "Mantiene muy bien la firmeza del aro tras múltiples encordados",
+        "Fácil adaptación si vienes de casi cualquier marco moderno de 100",
+        "Gran disponibilidad de repuestos de grommets (canutillos)"
+      ],
+      "cons": [
+        "Requiere revisar los canutillos superiores si raspas mucho en pista dura",
+        "Inversión inicial alta respecto a modelos de gamas anteriores"
+      ],
+      "analysis": "Cuando llega el momento de jubilar una raqueta fatigada de hace cinco o siete años, la Yonex EZONE 100 es una de las renovaciones más agradecidas del mercado. Su construcción en grafito de alto módulo y la precisión dimensional de fábrica garantizan que, si decides comprar dos unidades iguales para alternarlas en liga o torneo, ambas respondan de forma prácticamente idéntica. Además, Yonex cuida mucho el suministro de juegos de ojales y protectores superiores, permitiendo alargar la vida útil de la cabeza del marco durante años.",
+      "queryES": "Yonex EZONE 100 300g raqueta tenis",
+      "queryUS": "Yonex EZONE 100 tennis racquet"
+    },
+    {
+      "name": "Wilson Super Tour 9 Pack",
+      "badge": "Protección térmica Thermoguard",
+      "bestFor": "Tenistas que buscan proteger el grafito de sus raquetas frente al calor del coche y la humedad",
+      "stringOrGearType": "Raquetero térmico de gran capacidad con compartimento Thermoguard",
+      "gaugeOrWeight": "Capacidad hasta 9 raquetas / 2 compartimentos principales",
+      "tensionOrSpec": "Forro aislante térmico para preservar resinas y tensión",
+      "priceRange": "95–130 € / $",
+      "keySpecs": [
+        "Compartimento con revestimiento Thermoguard contra temperaturas extremas",
+        "Paneles laterales moldeados que protegen los marcos de golpes",
+        "Correas acolchadas tipo mochila para transporte cómodo",
+        "Espacio separado para calzado y accesorios"
+      ],
+      "pros": [
+        "Reduce drásticamente el estrés térmico sobre el grafito y el cordaje",
+        "Protege las raquetas ante golpes cotidianos en desplazamientos",
+        "Estructura rígida que no se deforma con facilidad"
+      ],
+      "cons": [
+        "Voluminoso si solo llevas una raqueta y un bote de pelotas",
+        "Precio superior al de fundas simples sin aislamiento"
+      ],
+      "analysis": "Gran parte de la degradación prematura del grafito y de las resinas epoxi que unen las capas de carbono no ocurre golpeando pelotas, sino dejando el raquetero en el maletero del coche a 50 grados en verano. Contar con un raquetero con aislamiento térmico real como el Wilson Super Tour 9 Pack protege tanto la integridad estructural del marco como la retención de tensión de tus cordajes entre partidos.",
+      "queryES": "Wilson Super Tour 9 Pack raquetero tenis",
+      "queryUS": "Wilson Super Tour 9 Pack tennis bag"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la fatiga del grafito y por qué una raqueta pierde respuesta",
+      "level": 2,
+      "paragraphs": [
+        "Las raquetas modernas están fabricadas con láminas de fibra de carbono unidas mediante resinas epoxi moldeadas a alta presión y temperatura. Aunque el grafito no se oxida ni caduca por estar guardado en casa, cada impacto contra la pelota somete al aro a miles de microflexiones. Con el paso de los años y cientos de horas en pista, la matriz de resina acumula microfisuras microscópicas invisibles desde el exterior.",
+        "A ese desgaste de juego se suma el factor más determinante para la vida útil del marco: la máquina de encordar. Cada vez que se encuerda una raqueta a 23 o 25 kg, el aro soporta una compresión enorme al tensar las cuerdas verticales antes de equilibrarse con las horizontales. Un jugador profesional que encuerda cada partido nota la pérdida de rigidez en cuestión de meses; un aficionado que encuerda dos veces al año puede usar el mismo marco durante una década."
+      ],
+      "bullets": [
+        "Microfisuras en la resina epoxi por impactos repetidos y golpes contra la pista.",
+        "Estrés mecánico acumulado en cada ciclo de encordado.",
+        "Degradación térmica por calor extremo en coches o sol directo."
+      ]
+    },
+    {
+      "heading": "Cuántos años dura según tu frecuencia de juego y encordado",
+      "level": 2,
+      "paragraphs": [
+        "Medir la vida útil de una raqueta en años calendario puede llevar a engaño si no se cruza con el volumen real de horas y encordados. Un marco usado una hora cada domingo sufre muy poca fatiga, mientras que una raqueta sometida a entrenamientos diarios de alta intensidad y encordados quincenales envejece tres o cuatro veces más rápido.",
+        "Por eso los encordadores profesionales recomiendan evaluar la longevidad de un marco en función del número aproximado de encordados y del nivel de impacto que soporta cada semana."
+      ],
+      "table": {
+        "caption": "Vida útil estimada de una raqueta de grafito según perfil de jugador",
+        "headers": [
+          "Perfil de jugador",
+          "Horas semanales",
+          "Encordados al año",
+          "Duración óptima del marco"
+        ],
+        "rows": [
+          [
+            "Recreativo ocasional",
+            "1–2 horas",
+            "1–2 veces",
+            "6 a 10 años"
+          ],
+          [
+            "Club regular intermedio",
+            "3–5 horas",
+            "4–6 veces",
+            "4 a 6 años"
+          ],
+          [
+            "Competición / Avanzado",
+            "6–10 horas",
+            "10–20 veces",
+            "2 a 3 años"
+          ],
+          [
+            "Alta competición / ITF",
+            "+12 horas",
+            "+25 veces",
+            "1 a 1.5 años"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Señales claras de que tu raqueta de grafito está fatigada o fisurada",
+      "level": 2,
+      "paragraphs": [
+        "Detectar el envejecimiento paulatino de un marco es difícil cuando juegas siempre con la misma unidad, porque tu brazo se adapta poco a poco. Sin embargo, hay síntomas inequívocos: notas que la bola sale más muerta o sin peso incluso con un cordaje recién puesto, aparece una vibración hueca o metálica extraña al golpear en el centro, o escuchas un crujido sutil al flexionar suavemente la cabeza con las manos.",
+        "También debes vigilar el estado del protector superior (bumper guard) y los canutillos (grommets). Si juegas en pista dura y rozas el suelo al recoger bolas bajas, el plástico protector se gasta y deja al descubierto el grafito vivo del aro. Una vez que el pavimento lija las capas externas de carbono, el marco puede partirse en el siguiente encordado."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si tienes dos raquetas iguales y una es nueva, notarás la fatiga al instante al alternarlas: la unidad vieja sonará más apagada y despedirá ligeramente menos. Cambia los canutillos (grommets) cada 2 años si raspas el aro en pista dura."
+      }
+    },
+    {
+      "heading": "Cómo alargar la vida útil de tu raqueta de tenis",
+      "level": 2,
+      "paragraphs": [
+        "Cuidar el grafito es sencillo si aplicas cuatro hábitos básicos. Primero, nunca dejes la raqueta en el maletero del coche bajo el sol ni cerca de radiadores; usa un raquetero con compartimento térmico. Segundo, si rompes una cuerda vertical u horizontal con tensión alta, corta el resto del encordado en diagonal lo antes posible (empezando por el centro hacia afuera) para liberar la tensión asimétrica que deforma el aro.",
+        "Tercero, acude siempre a encordadores que trabajen con máquinas de seis puntos de sujeción bien calibradas y respeten el rango de tensión del fabricante. Por último, reemplaza el juego de protectores plásticos antes de que el desgaste llegue al carbono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierde propiedades una raqueta nueva si lleva años guardada sin usar?",
+      "answer": "No de forma apreciable si se ha conservado en un lugar seco y a temperatura ambiente estable, lejos de fuentes de calor extremo. Sin encordar ni sufrir impactos, el grafito y la resina mantienen sus propiedades estructurales durante muchos años."
+    },
+    {
+      "question": "¿Qué pasa si sigo jugando con una raqueta que tiene una pequeña fisura?",
+      "answer": "Aunque la fisura parezca superficial, el marco pierde estabilidad torsional, transmite vibraciones anómalas al codo y corre un riesgo muy alto de colapsar por completo la próxima vez que la lleves a encordar bajo tensión."
+    },
+    {
+      "question": "¿Se puede reparar una raqueta de tenis de grafito rota?",
+      "answer": "Existen reparaciones con fibra de carbono y resina, pero suelen alterar el peso, el balance y la rigidez original en el punto reparado. En raquetas de gama media o alta para competición, resulta más seguro y fiable sustituir el marco."
+    }
+  ],
+  "relatedSlugs": [
+    "babolat-pure-aero-100-analisis",
+    "mejores-raquetas-tenis-jugadores-avanzados",
+    "mejores-raquetas-codo-tenista-brazo",
+    "mejores-raquetas-tenis-ninos-junior"
+  ],
+  "wordCount": 1309,
+  "readTime": "7 min de lectura"
+}

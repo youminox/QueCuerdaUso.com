@@ -1,0 +1,197 @@
+{
+  "id": 187,
+  "slug": "soluciones-manos-sudorosas-tenis-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Manos que sudan mucho en tenis: overgrips, magnesio y muñequeras",
+  "metaDescription": "Protocolo práctico para que la raqueta no se escape en el saque con calor húmedo: combinación de muñequera, gel secante y grip seco.",
+  "primaryKeyword": "soluciones sudor manos jugando tenis",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Tourna Grip Original XL",
+    "Tourna Grip RX Lotion",
+    "Babolat VS Original"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Control de sudor y agarre",
+    "recommendedTension": "Overgrip seco + barrera en muñeca",
+    "gaugeOrWeight": "0,40–0,60 mm según overgrip",
+    "playerLevel": "Todos los niveles en clima cálido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que la raqueta resbale con calor y sudor en verano debes combinar tres barreras: una muñequera larga de algodón para cortar el goteo del antebrazo, un overgrip de tacto seco absorbente (tipo Tourna Grip) en lugar de uno pegajoso que se vuelve jabonoso al mojarse, y una loción secante o magnesio líquido aplicado antes de salir a pista.",
+  "products": [
+    {
+      "name": "Tourna Grip Original XL",
+      "badge": "Rey en calor húmedo",
+      "bestFor": "Jugadores con sudoración intensa que ven resbalar cualquier overgrip adherente",
+      "stringOrGearType": "Overgrip seco de poliuretano de célula abierta",
+      "gaugeOrWeight": "0,60 mm aprox. · Longitud XL (99 cm)",
+      "tensionOrSpec": "Tacto seco tipo gamuza que aumenta su agarre con la humedad",
+      "priceRange": "12–16 € pack 10 / $14–18 USD",
+      "keySpecs": [
+        "Color azul característico de poro abierto altamente absorbente",
+        "No se vuelve resbaladizo ni jabonoso cuando se empapa",
+        "Versión XL válida para puños L3, L4 y raquetas extendidas",
+        "Incluye cinta de acabado roja"
+      ],
+      "pros": [
+        "El único overgrip que agarra mejor cuanto más humedad absorbe",
+        "Sensación nítida de los biseles del mango sin acolchado excesivo",
+        "Secado rápido en los descansos entre juegos"
+      ],
+      "cons": [
+        "Durabilidad mecánica más corta: tiende a deshilacharse si aprietas mucho",
+        "Tacto seco en frío que algunos jugadores notan áspero al principio"
+      ],
+      "analysis": "El Tourna Grip Original XL sigue siendo la referencia mundial para partidos con 35 °C o alta humedad relativa. A diferencia de los overgrips adherentes (tacky) como Yonex Super Grap o Wilson Pro Overgrip, que funcionan de maravilla en seco pero se convierten en una pista de patinaje cuando el sudor satura su capa superficial, la estructura porosa de Tourna absorbe el líquido hacia el interior manteniendo la fricción en la palma. Si sudas mucho, lleva siempre dos o tres tiras en el raquetero para cambiarlo en el segundo set.",
+      "queryES": "Tourna Grip Original XL overgrip tenis",
+      "queryUS": "Tourna Grip Original XL tennis overgrip"
+    },
+    {
+      "name": "Tourna Grip RX Lotion",
+      "badge": "Barrera química limpia",
+      "bestFor": "Jugadores con palmas hiperhidróticas que no quieren manchar el grip con polvo blanco",
+      "stringOrGearType": "Loción secante hidroalcohólica con sílice",
+      "gaugeOrWeight": "Bote de 60 ml (2 oz)",
+      "tensionOrSpec": "Efecto seco inmediato sin residuos pegajosos",
+      "priceRange": "10–14 € / $9–12 USD",
+      "keySpecs": [
+        "Fórmula líquida que se seca en 10 segundos al frotar las manos",
+        "No deja polvo blanco suelto sobre ropa ni cordajes",
+        "Repele temporalmente la humedad superficial de la palma",
+        "Formato compacto permitido en cualquier bolsa o bolsillo"
+      ],
+      "pros": [
+        "Alternativa mucho más limpia que el magnesio en bloque o en polvo",
+        "Compatible con cualquier overgrip seco o semiadherente",
+        "Cunde para decenas de partidos con apenas dos gotas"
+      ],
+      "cons": [
+        "Requiere reaplicación en cada cambio de lado largo si sudas muchísimo",
+        "Puede resecar ligeramente la piel si se usa a diario sin lavar después"
+      ],
+      "analysis": "La loción Tourna Grip RX resuelve el punto débil del magnesio tradicional de gimnasio: el polvo blanco que acaba manchando el pantalón, la gorra y saturando los poros del overgrip hasta volverlo acartonado. Aplicando una pequeña cantidad en las palmas limpias cinco minutos antes del calentamiento y reaplicando en los descansos impares, reduces la película de sudor directo sobre el mango sin perder tacto en los dedos para ejecutar dejadas o efectos.",
+      "queryES": "Tourna Grip RX Lotion secante manos tenis",
+      "queryUS": "Tourna Grip RX grip enhancer lotion"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los overgrips adherentes (tacky) fallan cuando sudas mucho",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los jugadores aficionados empieza usando overgrips muy adherentes porque en la tienda o durante los primeros diez minutos de partido ofrecen una sensación pegajosa muy segura. Sin embargo, ese recubrimiento liso de poliuretano sella la superficie: no tiene capacidad real de absorción profunda. En cuanto el sudor aparece en verano, se forma una fina lámina de agua entre tu piel y esa película plástica.",
+        "El resultado en pista es peligroso: al intentar acelerar el saque o golpear un revés agresivo, el mango gira en tu mano o amenaza con salir despedido hacia la red. Cuanto más fuerte aprietas la mano para compensar el deslizamiento, más tensión acumulas en los flexores del antebrazo y peor sale el latigazo de la muñeca."
+      ],
+      "bullets": [
+        "Overgrip adherente (tacky): ideal en climas secos, invierno o sudoración leve.",
+        "Overgrip seco absorbente (dry): imprescindible en verano húmedo y manos sudorosas.",
+        "Overgrip perforado: ayuda algo a ventilar, pero sigue siendo inferior a un tejido seco poroso bajo sudor intenso."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Si notas que tienes que apretar el mango al 90 % de tu fuerza para que la raqueta no gire al impactar, estás forzando los tendones del codo. Cambia a un overgrip seco antes de bajar o subir de peso la raqueta."
+      }
+    },
+    {
+      "heading": "El protocolo en 4 pasos para mantener la mano seca todo el partido",
+      "level": 2,
+      "paragraphs": [
+        "Controlar la sudoración en verano no depende de un único producto milagroso, sino de cortar la entrada de humedad desde el antebrazo y gestionar el secado en los descansos. Gran parte del agua que llega a tu palma en un set largo no nace solo de la mano, sino que resbala por el brazo durante el movimiento del saque.",
+        "Aplica esta secuencia de cuatro barreras combinadas antes y durante los partidos de calor:"
+      ],
+      "table": {
+        "caption": "Sistema combinado de control de humedad según fase del partido",
+        "headers": [
+          "Barrera / Elemento",
+          "Momento de uso",
+          "Función principal",
+          "Alternativa recomendada"
+        ],
+        "rows": [
+          [
+            "Muñequera doble ancha (algodón/rizo)",
+            "Todo el partido en brazo dominante",
+            "Frena el sudor que baja del antebrazo y seca la frente",
+            "Dos muñequeras en días de humedad extrema"
+          ],
+          [
+            "Loción secante o magnesio líquido",
+            "5 min antes de jugar y cambios impares",
+            "Crea capa seca en palma sin ensuciar el mango",
+            "Bolsa de resina / serrín (rosin bag) en bolsa"
+          ],
+          [
+            "Overgrip de tacto seco (Tourna / VS)",
+            "Sustituir en cada cambio de estado",
+            "Absorbe humedad sin volverse resbaladizo",
+            "Babolat VS Original o Head Prime Tour seco"
+          ],
+          [
+            "Toalla de microfibra en banquillo",
+            "Entre cada punto si hace falta / descansos",
+            "Secar mano y empuñadura antes de sacar",
+            "Rotar 2 raquetas iguales para que se airee una"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Magnesio líquido, resina (rosin bag) o polvo: cuál ensucia menos",
+      "level": 2,
+      "paragraphs": [
+        "El carbonato de magnesio en polvo o en bloque clásico seca muy bien al instante, pero presenta un inconveniente claro en tenis: al mezclarse con el sudor sobre un overgrip textil, forma una pasta grisácea que tapona los poros del grip en apenas dos juegos. Si lo utilizas, tendrás que cambiar el overgrip con mucha más frecuencia.",
+        "Las lociones secantes sin polvo (base hidroalcohólica con sílice) y las bolsas de resina (rosin bags, muy usadas en climas tropicales) resultan más limpias. La loción deja la mano mate y seca sin residuos visibles, mientras que la bolsa de resina aporta un ligero punto de fricción seca al palmearla brevemente antes de recibir un resto importante."
+      ]
+    },
+    {
+      "heading": "El truco de rotar dos raquetas iguales y el tamaño correcto del puño",
+      "level": 2,
+      "paragraphs": [
+        "Quienes compiten en veranos húmedos con dos o tres raquetas idénticas tienen una ventaja enorme: cambiar de raqueta cada cuatro o cinco juegos permite que el overgrip de la primera se ventile y evapore parte de la humedad dentro del raquetero abierto (o colgada en la valla a la sombra), recuperando gran parte de su agarre inicial.",
+        "Por último, revisa la talla de tu mango (L2, L3, L4). Un puño demasiado pequeño para tu mano exige mucha más fuerza de cierre de los dedos para evitar que la cabeza rote en golpes descentrados, lo que acelera la sudoración por tensión muscular y multiplica el riesgo de que la raqueta resbale."
+      ],
+      "bullets": [
+        "Nunca dejes la raqueta sudada dentro de una funda de plástico cerrada al terminar: el grip base acumulará moho y mal olor.",
+        "Si el overgrip seco se empapa en el segundo set, cámbialo en el descanso de 90 segundos; se tarda menos de un minuto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué usar una muñequera larga ayuda si el sudor sale de la palma de la mano?",
+      "answer": "Aunque parte del sudor proviene de las glándulas de la palma, un volumen muy importante desciende por gravedad desde el antebrazo cada vez que elevas el brazo para sacar o rematar. Una muñequera ancha de rizo intercepta ese flujo y además te da una superficie seca para secarte la frente sin usar la mano de golpeo."
+    },
+    {
+      "question": "¿Cada cuántos partidos debo cambiar un overgrip seco como Tourna Grip?",
+      "answer": "En verano con sudoración intensa, un overgrip seco suele rendir al máximo entre 1 y 3 partidos (o 2 a 4 horas de juego). Cuando veas que las fibras empiezan a deshilacharse en la zona del talón de la mano o que ya no seca entre puntos, es momento de poner uno nuevo."
+    },
+    {
+      "question": "¿Sirve echar polvos de talco en las manos para jugar al tenis?",
+      "answer": "No, el talco es un lubricante seco pensado para reducir la fricción, justo lo contrario de lo que necesitas al sujetar una raqueta. Al mezclarse con el sudor, el talco vuelve el mango extremadamente resbaladizo y peligroso al sacar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "donde-poner-cinta-plomo-tungsteno-raqueta",
+    "como-cambiar-canutillos-grommets-protector-raqueta",
+    "cada-cuantos-partidos-cambiar-overgrip-tenis"
+  ],
+  "wordCount": 1406,
+  "readTime": "7 min de lectura"
+}

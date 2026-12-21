@@ -1,0 +1,193 @@
+{
+  "id": 168,
+  "slug": "como-limpiar-secar-pelotas-tenis-tierra-batida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-y-presurizadores",
+  "title": "Cómo limpiar y secar pelotas tras jugar en tierra batida húmeda",
+  "metaDescription": "Métodos seguros para retirar polvo y humedad sin destruir el pegamento del fieltro ni deformar el núcleo de caucho.",
+  "primaryKeyword": "como limpiar secar pelotas tenis tierra batida",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "bote pelotas tenis",
+    "presión psi itf",
+    "tierra batida pista dura"
+  ],
+  "amazonBrandsModels": [
+    "Babolat Team Clay",
+    "Pascal Box 3B",
+    "Wilson Roland Garros Clay"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Mantenimiento de pelotas y fieltro",
+    "recommendedTension": "Secado natural a 18–24 °C sin calor directo",
+    "gaugeOrWeight": "Presión interna ~14 PSI",
+    "playerLevel": "Todos los niveles en polvo de ladrillo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar pelotas de tenis manchadas de tierra batida húmeda sin dañarlas, primero deja que la arcilla se seque por completo al aire en un lugar ventilado y nunca uses radiadores ni secadora. Una vez secas, cepíllalas suavemente con un cepillo de cerdas blandas o frota con un paño seco de microfibra, y guárdalas después en un presurizador.",
+  "products": [
+    {
+      "name": "Pascal Box 3B",
+      "badge": "Conservación tras limpieza",
+      "bestFor": "Recuperar y mantener la presión de pelotas limpias entre partidos",
+      "stringOrGearType": "Presurizador activo con bomba y manómetro",
+      "gaugeOrWeight": "Capacidad para 3 pelotas",
+      "tensionOrSpec": "Presión regulable hasta ~28–32 PSI en cámara",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Cilindro de alta resistencia con junta tórica de sellado",
+        "Manómetro integrado con zona verde de tenis",
+        "Incluye bomba manual con boquilla compatible",
+        "Válvula de seguridad de sobrepresión"
+      ],
+      "pros": [
+        "Triplica la vida útil de pelotas de tierra batida limpias",
+        "Mantiene el bote uniforme sin depender del envase original",
+        "Fácil de comprobar la presión exacta antes de jugar"
+      ],
+      "cons": [
+        "Requiere introducir las pelotas completamente secas y sin barro",
+        "Ocupa algo más que un bote convencional en el raquetero"
+      ],
+      "analysis": "Pascal Box 3B es el complemento más eficaz una vez que has limpiado y secado tus pelotas de tierra batida. De nada sirve dejar el fieltro impecable si el núcleo de caucho pierde sus 14 PSI internos en pocos días dentro de la bolsa. Al introducir las pelotas ya secas en el cilindro y bombear hasta la marca de tenis, frenas por completo la fuga de gas a través del caucho. Es fundamental no meter nunca las pelotas húmedas o con restos de arcilla suelta en el presurizador, ya que el polvo rojo puede resecar la junta tórica de goma y comprometer la estanqueidad del cierre.",
+      "queryES": "Pascal Box 3B presurizador pelotas tenis",
+      "queryUS": "Pascal Box 3B tennis ball pressurizer"
+    },
+    {
+      "name": "Wilson Roland Garros Clay",
+      "badge": "Fieltro específico de arcilla",
+      "bestFor": "Jugadores habituales en tierra batida que buscan menor absorción de humedad",
+      "stringOrGearType": "Bote presurizado de pelotas específicas para clay",
+      "gaugeOrWeight": "Bote de 3 o 4 pelotas homologadas ITF",
+      "tensionOrSpec": "Núcleo de caucho natural + fieltro tratado",
+      "priceRange": "7–10 €/$ (bote)",
+      "keySpecs": [
+        "Fieltro diseñado para repeler parte de la humedad de la pista",
+        "Menor apelmazamiento de polvo rojo en comparación con pelotas all-court",
+        "Bote vivo y predecible en intercambios largos",
+        "Homologación oficial ITF"
+      ],
+      "pros": [
+        "Se limpian con mucha más facilidad tras partidos húmedos",
+        "Mantienen buena visibilidad incluso cuando cogen tono rojizo",
+        "Desgaste uniforme en pistas de arcilla recién regadas"
+      ],
+      "cons": [
+        "No están pensadas para durar en pista dura abrasiva",
+        "Precio ligeramente superior a botes genéricos"
+      ],
+      "analysis": "Las Wilson Roland Garros Clay están fabricadas pensando precisamente en el problema del agua y el ladrillo molido. Su fieltro cuenta con un tejido y tratamiento específicos que limitan la cantidad de humedad y polvo que penetra hacia la capa adhesiva. En comparación con una pelota estándar de pista rápida, absorben menos peso durante un partido matutino con la pista recién regada, lo que evita que la pelota se vuelva excesivamente pesada y lenta. Tras el partido, basta con dejarlas airear unas horas y pasar un cepillo suave para recuperar gran parte de su textura original.",
+      "queryES": "Wilson Roland Garros Clay pelotas tenis",
+      "queryUS": "Wilson Roland Garros Clay tennis balls"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no debes lavar las pelotas en lavadora ni secarlas al sol",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pelota sale de una pista de tierra batida húmeda cubierta de barro rojo, la tentación inmediata es meterla en la lavadora dentro de una bolsa de malla o enjuagarla bajo el grifo con agua caliente. Sin embargo, el agua caliente y los detergentes atacan el látex o adhesivo que une el fieltro de lana y nailon al núcleo de caucho, provocando que el pelo se despegue en pocas horas.",
+        "El secado agresivo es igual de perjudicial. Colocar las pelotas sobre un radiador, usar secador de pelo o dejarlas al sol directo en verano acelera la dilatación del gas interior y reseca el caucho vulcanizado. El resultado es una pelota deformada, con microfisuras en la costura y una caída brusca de bote en el siguiente partido."
+      ],
+      "bullets": [
+        "Evita la lavadora: los golpes contra el tambor deshilachan el fieltro y ablandan las costuras.",
+        "Evita el agua caliente y jabones agresivos: degradan el pegamento del recubrimiento.",
+        "Evita fuentes de calor directo: deforman el núcleo de goma y aceleran la pérdida de presión."
+      ]
+    },
+    {
+      "heading": "Protocolo seguro paso a paso para limpiar y secar pelotas de arcilla",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para limpiar pelotas de tierra batida es trabajar en seco o con la mínima humedad posible una vez que el barro ha perdido el agua. Al salir de la pista, sácalas inmediatamente del bote cerrado y del raquetero húmedo; si las dejas encerradas mojadas, la humedad queda atrapada y el polvo se incrusta en la base del tejido.",
+        "Extiéndelas sobre una toalla vieja o una bandeja en una habitación ventilada a temperatura ambiente durante 12 a 24 horas. Cuando la arcilla esté completamente seca y quebradiza, pásales un cepillo suave de zapatería o un cepillo de dientes blando siguiendo movimientos circulares suaves para desprender el polvo sin arrancar fibras."
+      ],
+      "table": {
+        "caption": "Métodos de limpieza y secado según el estado de las pelotas",
+        "headers": [
+          "Estado de la pelota",
+          "Acción recomendada",
+          "Lo que debes evitar",
+          "Resultado esperado"
+        ],
+        "rows": [
+          [
+            "Húmeda con barro fresco",
+            "Secar al aire sobre toalla 12–24 h",
+            "Frotar en húmedo o meter en bote",
+            "La arcilla se seca y suelta fácil"
+          ],
+          [
+            "Seca con polvo rojo adherido",
+            "Cepillo de cerdas blandas en seco",
+            "Cepillo metálico o lija",
+            "Recupera textura y visibilidad"
+          ],
+          [
+            "Manchas persistentes de grasa/arcilla",
+            "Paño ligeramente húmedo con agua fría",
+            "Sumergir en cubo o lavadora",
+            "Limpia superficie sin mojar núcleo"
+          ],
+          [
+            "Limpia y seca tras el partido",
+            "Guardar en presurizador a 28 PSI",
+            "Dejar suelta en el maletero",
+            "Conserva bote vivo varias semanas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Diferencia entre pelotas de competición y pelotas sin presión",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas pelotas presurizadas convencionales para partidos, el cuidado del fieltro va siempre de la mano del control de la presión interna. Una pelota puede quedar visualmente limpia tras cepillarla, pero si ha pasado una semana suelta en un cesto abierto habrá perdido parte de sus 14 PSI internos y botará menos.",
+        "En cambio, si entrenas con pelotas sin presión (pressureless) en cestos de entrenamiento sobre tierra batida, sí toleran mejor un aclarado rápido con agua fría y un paño porque su bote depende del grosor de la pared de goma y no del gas atrapado. Aun así, debes secarlas siempre a la sombra antes de almacenarlas para evitar moho en el fieltro."
+      ],
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "Antes de empezar un partido sobre tierra húmeda, lleva dos juegos de pelotas o limpia el exceso de agua del fieltro golpeándolas suavemente contra la suela limpia o una toalla en cada cambio de lado; así alargarás la vida del encordado, ya que la arcilla húmeda actúa como lija sobre el poliéster."
+      }
+    },
+    {
+      "heading": "Cómo afecta la arcilla incrustada a tu raqueta y cordaje",
+      "level": 2,
+      "paragraphs": [
+        "Limpiar bien las pelotas no solo ahorra dinero en botes nuevos: también protege tus cuerdas. Cuando una pelota acumula sílice y polvo de ladrillo húmedo entre las fibras del fieltro, pesa más en cada impacto y actúa como un abrasivo directo sobre la superficie del cordaje y sobre los ojales de plástico de la raqueta.",
+        "Un fieltro limpio y seco desliza de manera más predecible sobre el tamiz, permite que las cuerdas principales hagan su snapback sin atascarse con barro fino y reduce las vibraciones secas que llegan al brazo al golpear bolas pesadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar una aspiradora o aire comprimido para quitar el polvo seco?",
+      "answer": "Sí, una boquilla de cepillo suave de aspiradora o aire comprimido a baja presión funcionan muy bien una vez que la tierra está completamente seca. Retiran el polvo fino atrapado en la base del fieltro sin someter la costura a rozamiento mecánico agresivo."
+    },
+    {
+      "question": "¿Cuánto tarda en secarse una pelota mojada tras jugar bajo llovizna?",
+      "answer": "En un ambiente interior ventilado a unos 20 °C, una pelota que solo ha absorbido humedad superficial tarda entre 12 y 24 horas en secarse por completo. No la guardes en un presurizador hasta comprobar al tacto que el fieltro y las costuras están totalmente secos."
+    },
+    {
+      "question": "¿Es normal que el fieltro quede ligeramente teñido de naranja aunque esté limpio?",
+      "answer": "Sí, el polvo de ladrillo natural contiene óxidos de hierro que tiñen permanentemente las fibras de lana y nailon tras un par de horas de juego. El objetivo de la limpieza no es devolver el color amarillo de fábrica, sino eliminar las partículas sólidas y la humedad que apelmazan el pelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-tenis-bote-cajon",
+    "mejores-presurizadores-pelotas-tenis",
+    "head-tour-xt-pelotas-analisis",
+    "wilson-us-open-pelotas-analisis"
+  ],
+  "wordCount": 1364,
+  "readTime": "7 min de lectura"
+}

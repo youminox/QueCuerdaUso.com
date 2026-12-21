@@ -1,0 +1,193 @@
+{
+  "id": 298,
+  "slug": "overgrip-perforado-vs-liso-tenis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-overgrips-y-accesorios",
+  "title": "Overgrip perforado vs overgrip liso: transpiración frente a durabilidad",
+  "metaDescription": "Analizamos cuándo los microagujeros ayudan a evacuar el sudor y cuándo reducen el acolchado o se desgastan más rápido en jugadores intensos.",
+  "primaryKeyword": "overgrip perforado vs liso tenis cual elegir",
+  "secondaryKeywords": [
+    "guía técnica tenis",
+    "overgrip tenis",
+    "talla puño l2 l3",
+    "agarre sudor"
+  ],
+  "amazonBrandsModels": [
+    "Wilson Pro Overgrip Perforated",
+    "Wilson Pro Overgrip",
+    "Head Prime Tour"
+  ],
+  "tennisSpecBadge": {
+    "materialOrCategory": "Overgrip poliuretano (Perforado vs Liso)",
+    "recommendedTension": "Cambio cada 3–6 partidos",
+    "gaugeOrWeight": "Espesor 0.55–0.60 mm",
+    "playerLevel": "Todos los niveles según sudoración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El overgrip perforado incorpora microagujeros que mejoran la evacuación de humedad y aportan un tacto ligeramente más seco y aireado para manos que sudan de forma moderada a alta. El overgrip liso, en cambio, ofrece mayor superficie de contacto adherente, un acolchado más uniforme y entre un 20% y un 30% más de durabilidad antes de deshilacharse en jugadores de agarre fuerte.",
+  "products": [
+    {
+      "name": "Wilson Pro Overgrip Perforated",
+      "badge": "Transpiración equilibrada",
+      "bestFor": "Jugadores que aprecian el tacto del Wilson Pro clásico pero necesitan mejor ventilación en verano",
+      "stringOrGearType": "Overgrip de poliuretano microperforado sobre base de fieltro",
+      "gaugeOrWeight": "0.60 mm de espesor",
+      "tensionOrSpec": "Evacuación rápida de humedad manteniendo adherencia suave",
+      "priceRange": "18–24 €/$ (pack de 12 unidades)",
+      "keySpecs": [
+        "Patrón uniforme de microperforaciones en toda la banda",
+        "Misma base elástica y grosor de 0.60 mm que la versión lisa",
+        "Tacto menos pegajoso y mayor sensación de frescor en la palma",
+        "Fácil instalación con extremo cónico y cinta adhesiva"
+      ],
+      "pros": [
+        "Evita la sensación jabonosa cuando empieza a sudar la mano",
+        "Mantiene una buena lectura de las aristas del octógono",
+        "Seca más rápido entre cambios de lado que el modelo liso"
+      ],
+      "cons": [
+        "Los bordes de los agujeros se pelan antes si aprietas mucho el mango",
+        "Ligera pérdida de acolchado continuo bajo los nudillos"
+      ],
+      "analysis": "El Wilson Pro Overgrip Perforated es la respuesta directa para quien adora el tacto suave de la versión estándar pero nota que en julio o agosto la palma patina tras el primer set. Sus microagujeros rompen la película de sudor que suele acumularse sobre el poliuretano liso y permiten que el aire circule cuando cambias de empuñadura. Eso sí, al tener menos material continuo en la superficie, su vida útil es algo más corta si tienes un agarre agresivo o juegas con mucho polvo de ladrillo.",
+      "queryES": "Wilson Pro Overgrip Perforated 12 pack",
+      "queryUS": "Wilson Pro Overgrip Perforated 12 pack"
+    },
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Referencia lisa",
+      "bestFor": "Jugadores que priorizan adherencia limpia, acolchado uniforme y durabilidad",
+      "stringOrGearType": "Overgrip liso adherente (tacky) de fieltro y poliuretano",
+      "gaugeOrWeight": "0.60 mm de espesor",
+      "tensionOrSpec": "Máxima superficie de contacto mano-puño",
+      "priceRange": "18–24 €/$ (pack de 12 unidades)",
+      "keySpecs": [
+        "Superficie continua sin perforaciones para contacto suave",
+        "Excelente absorción de microvibraciones en el puño",
+        "Desgaste uniforme sin puntos débiles en la trama",
+        "Disponible en cubos de 30 y 60 unidades para uso frecuente"
+      ],
+      "pros": [
+        "Mayor resistencia al desgarro en la base del tapón",
+        "Sensación ligeramente más mullida que la variante perforada",
+        "Ideal para climas templados, invierno y pistas cubiertas"
+      ],
+      "cons": [
+        "Retiene el sudor en superficie cuando la humedad es extrema",
+        "Requiere toalla frecuente en días calurosos"
+      ],
+      "analysis": "Frente a la versión perforada, el Wilson Pro Overgrip liso sigue dominando en pistas cubiertas y meses frescos por una razón sencilla: al no tener interrupciones en su capa de poliuretano, ofrece un contacto continuo con la piel y distribuye mejor la presión en los golpes descentrados. Además, sin agujeros que actúen como puntos de inicio de rotura, aguanta más horas de torsión en el tapón inferior antes de empezar a despellejarse.",
+      "queryES": "Wilson Pro Overgrip liso 12 unidades",
+      "queryUS": "Wilson Pro Overgrip 12 pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo influyen los microagujeros en el agarre, el tacto y la humedad",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, un overgrip perforado parece idéntico a su hermano liso salvo por cientos de pequeños orificios repartidos a lo largo de la cinta. Sin embargo, esos microagujeros modifican tres variables físicas en tu mano: reducen el área sólida de poliuretano en contacto con la palma, crean canales de escape para el sudor líquido y cambian ligeramente la textura superficial.",
+        "Cuando tu mano está completamente seca, el overgrip liso resulta más adherente porque toda su superficie toca la piel. En cambio, en cuanto aparece el sudor, una cinta lisa forma una fina capa húmeda que vuelve el mango resbaladizo; es ahí donde las perforaciones drenan parte de esa humedad hacia el fieltro interior y rompen el efecto aquaplaning entre la palma y la raqueta."
+      ]
+    },
+    {
+      "heading": "Comparativa directa: transpiración frente a durabilidad y acolchado",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre perforado y liso siempre implica un intercambio entre ventilación y resistencia mecánica. Cada perforación interrumpe la continuidad del recubrimiento de poliuretano. En jugadores que cambian constantemente de empuñadura o que sujetan el tapón inferior con mucha fuerza al sacar, los bordes de esos agujeros tienden a levantarse y deshilacharse antes.",
+        "También existe una diferencia sutil de acolchado: aunque ambos declaran 0.60 mm de grosor, el modelo liso se siente un punto más compacto y amortiguado bajo los nudillos, mientras que el perforado transmite un tacto ligeramente más fino y texturizado."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas en pista entre overgrip perforado y overgrip liso",
+        "headers": [
+          "Criterio de juego",
+          "Overgrip Perforado",
+          "Overgrip Liso"
+        ],
+        "rows": [
+          [
+            "Evacuación de sudor",
+            "Alta (drena humedad superficial)",
+            "Media (acumula película si sudas mucho)"
+          ],
+          [
+            "Adherencia en seco",
+            "Media-alta con ligera textura",
+            "Máxima (contacto continuo)"
+          ],
+          [
+            "Durabilidad media",
+            "3–4 partidos intensos",
+            "4–6 partidos intensos"
+          ],
+          [
+            "Acolchado percibido",
+            "Algo más firme y aireado",
+            "Más mullido y uniforme"
+          ],
+          [
+            "Mejor época / clima",
+            "Primavera, verano y pista húmeda",
+            "Otoño, invierno y pista cubierta"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo de encordador",
+        "text": "No existe una regla que te obligue a usar el mismo todo el año: monta overgrip liso de octubre a abril para disfrutar de mayor durabilidad y tacto mullido, y pasa al perforado de mayo a septiembre cuando sube el calor."
+      }
+    },
+    {
+      "heading": "Cuándo elegir cada uno según tu tipo de sudoración y empuñadura",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes manos secas o sudoración ligera, un overgrip perforado no te aportará ventajas reales y, de hecho, puede resultarte menos cómodo y obligarte a cambiarlo antes sin necesidad. En ese perfil, un modelo liso clásico (como Wilson Pro Overgrip, Yonex Super Grap o Head Prime Tour) maximiza la sensibilidad en dejadas y voleas.",
+        "Si sudas de forma moderada a alta pero no te gusta la sensación áspera de los overgrips completamente secos de tela (como Tourna Grip), el overgrip perforado es el puente perfecto: conserva el tacto adherente familiar del poliuretano pero aguanta mucho mejor el segundo set bajo el sol."
+      ],
+      "bullets": [
+        "Sudoración baja / clima frío: overgrip liso adherente.",
+        "Sudoración media-alta / verano: overgrip perforado adherente.",
+        "Sudoración extrema / humedad tropical: overgrip seco (dry) de tejido absorbente."
+      ]
+    },
+    {
+      "heading": "Errores comunes al colocar un overgrip perforado",
+      "level": 2,
+      "paragraphs": [
+        "Al encintar un overgrip perforado sobre el mango, evita estirarlo en exceso durante la colocación. Como la cinta tiene menos masa por los agujeros, aplicar demasiada tensión al enrollarla puede rasgar los orificios de los bordes o estrechar demasiado la tira, reduciendo su vida útil desde el primer minuto.",
+        "Procura también mantener un solapamiento constante de unos 2 a 3 milímetros entre vueltas y limpia ligeramente el grip base si está lleno de polvo de ladrillo antes de poner el nuevo, para que la humedad evacuada por las perforaciones no forme barro bajo la cinta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El overgrip perforado engorda menos el puño que el liso?",
+      "answer": "En la práctica ambos tienen casi el mismo espesor nominal (en torno a 0.55–0.60 mm), pero al comprimirse ligeramente más en las zonas perforadas cuando aprietas la mano, el perforado suele sentirse un milímetro más fino y directo sobre las aristas del mango."
+    },
+    {
+      "question": "¿Un overgrip perforado provoca más o menos ampollas que uno liso?",
+      "answer": "Si tus ampollas aparecen porque la mano resbala por el sudor, el perforado ayuda a reducirlas al evacuar humedad. En cambio, si tienes piel muy sensible y manos secas, la textura de los microagujeros puede generar más roce que la superficie continua de un modelo liso."
+    },
+    {
+      "question": "¿Se puede lavar o reutilizar un overgrip perforado?",
+      "answer": "No es recomendable. Una vez que el poliuretano se satura de sales del sudor y polvo de pista, pierde sus propiedades adherentes. Es un consumible económico diseñado para sustituirse cada pocas horas de juego."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-tenis-adherentes-sudor",
+    "donde-poner-cinta-plomo-tungsteno-raqueta",
+    "como-cambiar-canutillos-grommets-protector-raqueta",
+    "cada-cuantos-partidos-cambiar-overgrip-tenis"
+  ],
+  "wordCount": 1220,
+  "readTime": "6 min de lectura"
+}
