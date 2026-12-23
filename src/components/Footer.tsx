@@ -96,8 +96,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-[11px] text-slate-400 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Propiedad de {LEGAL_OWNER.name} (
-            {LEGAL_OWNER.address}).
+            © {new Date().getFullYear()} {SITE_DOMAIN}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#c6e53b] underline decoration-[#c6e53b]/50 underline-offset-2 hover:text-white transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . ({LEGAL_OWNER.address})
           </p>
           <p>
             Contacto:{" "}
